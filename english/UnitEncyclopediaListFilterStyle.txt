@@ -1,0 +1,830 @@
+* [UnitEncyclopediaListFilterStyle|None|display_name]
+>未应用筛选
+No Filter Applied
+* [UnitEncyclopediaListFilterStyle|None|tooltip]
+>无额外筛选
+No added filtering
+* [UnitEncyclopediaListFilterStyle|Cloaking|display_name]
+>隐形
+Cloaking
+* [UnitEncyclopediaListFilterStyle|Cloaking|tooltip]
+>仅包含拥有隐形能力的单位。
+Only include units that have cloaking.
+* [UnitEncyclopediaListFilterStyle|Albedo_1_Low|display_name]
+>Albedo - 低
+Albedo - Low
+* [UnitEncyclopediaListFilterStyle|Albedo_1_Low|tooltip]
+>仅包含反照率不超过 0.4 的单位。
+Only include units with at most 0.4 albedo.
+* [UnitEncyclopediaListFilterStyle|Albedo_2_Mid|display_name]
+>Albedo - 中型
+Albedo - Mid
+* [UnitEncyclopediaListFilterStyle|Albedo_2_Mid|tooltip]
+>仅包含反照率在 0.41 至 0.69 之间的单位。
+Only include units with 0.41 to 0.69 albedo.
+* [UnitEncyclopediaListFilterStyle|Albedo_3_High|display_name]
+>Albedo - 高
+Albedo - High
+* [UnitEncyclopediaListFilterStyle|Albedo_3_High|tooltip]
+>仅包含反照率至少为 0.7 的单位
+Only include units with at least 0.7 albedo
+* [UnitEncyclopediaListFilterStyle|Albedo_4_VeryHigh|display_name]
+>Albedo - 极高
+Albedo - Very High
+* [UnitEncyclopediaListFilterStyle|Albedo_4_VeryHigh|tooltip]
+>仅包含反照率至少为 0.8 的单位
+Only include units with at least 0.8 albedo
+* [UnitEncyclopediaListFilterStyle|Albedo_5_Extreme|display_name]
+>Albedo - 极限
+Albedo - Extreme
+* [UnitEncyclopediaListFilterStyle|Albedo_5_Extreme|tooltip]
+>仅包含 Albedo 至少为 0.86 的单位
+Only include units with at least 0.86 albedo
+* [UnitEncyclopediaListFilterStyle|Armor_1_30mm|display_name]
+>装甲 - 30mm 及以下
+Armor - 30mm Or Less
+* [UnitEncyclopediaListFilterStyle|Armor_1_30mm|tooltip]
+>仅显示装甲厚度不超过 30mm 的单位。
+Only include units with at armor that is at most 30mm thick.
+* [UnitEncyclopediaListFilterStyle|Armor_2_31t50mm|display_name]
+>装甲 - 31-50mm
+Armor - 31-50mm
+* [UnitEncyclopediaListFilterStyle|Armor_2_31t50mm|tooltip]
+>仅包含装甲厚度在 31-50mm 之间的单位。
+Only include units with at armor that is 31-50mm thick.
+* [UnitEncyclopediaListFilterStyle|Armor_3_51t99mm|display_name]
+>装甲 - 51-99mm
+Armor - 51-99mm
+* [UnitEncyclopediaListFilterStyle|Armor_3_51t99mm|tooltip]
+>仅包含装甲厚度在 51-99mm 之间的单位。
+Only include units with at armor that is 51-99mm thick.
+* [UnitEncyclopediaListFilterStyle|Armor_4_100t150mm|display_name]
+>装甲 - 100-150mm
+Armor - 100-150mm
+* [UnitEncyclopediaListFilterStyle|Armor_4_100t150mm|tooltip]
+>仅包含装甲厚度在 100-150mm 之间的单位。
+Only include units with at armor that is 100-150mm thick.
+* [UnitEncyclopediaListFilterStyle|Armor_5_151t200mm|display_name]
+>装甲 - 151-200mm
+Armor - 151-200mm
+* [UnitEncyclopediaListFilterStyle|Armor_5_151t200mm|tooltip]
+>仅包含装甲厚度在 151-200mm 之间的单位。
+Only include units with at armor that is 151-200mm thick.
+* [UnitEncyclopediaListFilterStyle|Armor_6_201mm|display_name]
+>装甲 - 201mm
+Armor - 201mm
+* [UnitEncyclopediaListFilterStyle|Armor_6_201mm|tooltip]
+>仅包含护甲厚度超过 201mm 的单位。
+Only include units with at armor that is more than 201mm thick.
+* [UnitEncyclopediaListFilterStyle|Energy_1_1t9k|display_name]
+>能量 - 1k 至 10k
+Energy - 1k to 10k
+* [UnitEncyclopediaListFilterStyle|Energy_1_1t9k|tooltip]
+>仅包含能耗在 1k 至 9,999k 能量之间的单位
+Only include units that use at least 1k energy to at most 9,999k energy
+* [UnitEncyclopediaListFilterStyle|Energy_2_10k|display_name]
+>能量 - 10k+
+Energy - 10k+
+* [UnitEncyclopediaListFilterStyle|Energy_2_10k|tooltip]
+>仅包含使用至少 10k 能量的单位
+Only include units that use at least 10k energy
+* [UnitEncyclopediaListFilterStyle|Energy_3_100k|display_name]
+>能量 - 100k+
+Energy - 100k+
+* [UnitEncyclopediaListFilterStyle|Energy_3_100k|tooltip]
+>仅包含能耗至少为 100k 的单位
+Only include units that use at least 100k energy
+* [UnitEncyclopediaListFilterStyle|Energy_4_200k|display_name]
+>能量 - 200k+
+Energy - 200k+
+* [UnitEncyclopediaListFilterStyle|Energy_4_200k|tooltip]
+>仅包含使用至少 200k 能量的单位
+Only include units that use at least 200k energy
+* [UnitEncyclopediaListFilterStyle|Energy_5_500k|display_name]
+>能量 - 500k+
+Energy - 500k+
+* [UnitEncyclopediaListFilterStyle|Energy_5_500k|tooltip]
+>仅包含至少消耗 500k 能量的单位
+Only include units that use at least 500k energy
+* [UnitEncyclopediaListFilterStyle|FuelArgon|display_name]
+>燃料 - Argon
+Fuel - Argon
+* [UnitEncyclopediaListFilterStyle|FuelArgon|tooltip]
+>仅包含使用氩燃料的单位。
+Only include units that use argon fuel.
+* [UnitEncyclopediaListFilterStyle|FuelXenon|display_name]
+>燃料 - 氙
+Fuel - Xenon
+* [UnitEncyclopediaListFilterStyle|FuelXenon|tooltip]
+>仅显示使用氙燃料的单位。
+Only include units that use xenon fuel.
+* [UnitEncyclopediaListFilterStyle|FuelRadon|display_name]
+>燃料 - Radon
+Fuel - Radon
+* [UnitEncyclopediaListFilterStyle|FuelRadon|tooltip]
+>仅包含使用氡燃料的单位。
+Only include units that use radon fuel.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Beam|display_name]
+>武器 - 光束
+Weap - Beam
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Beam|tooltip]
+>仅包含拥有某种光束武器的单位。
+Only include units that have some form of beam weapon.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_BeamCoilbeam|display_name]
+>武器 - Coilbeam
+Weap - Coilbeam
+* [UnitEncyclopediaListFilterStyle|Weapon_X_BeamCoilbeam|tooltip]
+>仅包含拥有线圈光束武器的单位。
+Only include units that have a coilbeam weapon.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_BeamAllIntersecting|display_name]
+>武器 - 光束 全交叉
+Weap - Beam All Inter
+* [UnitEncyclopediaListFilterStyle|Weapon_X_BeamAllIntersecting|tooltip]
+>仅包含拥有可命中所有交叉目标的光束武器的单位。
+Only include units that have a beam weapon that hits all intersecting targets.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_BeamPoint|display_name]
+>武器 - 光束点
+Weap - Beam Point
+* [UnitEncyclopediaListFilterStyle|Weapon_X_BeamPoint|tooltip]
+>仅显示装备了点束武器（point_beam）且只命中其瞄准目标的单位。
+Only include units that have a point_beam weapon that hits only the target it is aiming for.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_BeamMultiBeam|display_name]
+>武器 - 光束多重
+Weap - Beam Multi
+* [UnitEncyclopediaListFilterStyle|Weapon_X_BeamMultiBeam|tooltip]
+>仅包含拥有可一次发射多道光束的光束武器的单位（这并不意味着拥有多个光束武器的单位。
+Only include units that have a beam weapon fires multiple beams at once (this doesn't mean units with multiple beam weapons.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Melee|display_name]
+>武器 - 近战
+Weap - Melee
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Melee|tooltip]
+>仅包含拥有近战武器的单位。
+Only include units that have a melee weapon.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Sniper|display_name]
+>武器 - 狙击
+Weap - Sniper
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Sniper|tooltip]
+>仅包含拥有狙击武器的单位。
+Only include units that have a sniper weapon.
+* [UnitEncyclopediaListFilterStyle|TractorBeam|display_name]
+>牵引光束
+Tractor Beam
+* [UnitEncyclopediaListFilterStyle|TractorBeam|tooltip]
+>仅显示拥有牵引光束的单位。
+Only include units that have tractor beams.
+* [UnitEncyclopediaListFilterStyle|TractorReverse|display_name]
+>牵引 - 反向
+Tractor - Reverse
+* [UnitEncyclopediaListFilterStyle|TractorReverse|tooltip]
+>仅包含拥有反向牵引光束的单位。
+Only include units that have reverse tractor beams.
+* [UnitEncyclopediaListFilterStyle|TachyonBeam|display_name]
+>快子光束
+Tachyon Beam
+* [UnitEncyclopediaListFilterStyle|TachyonBeam|tooltip]
+>仅包含拥有快子光束的单位。
+Only include units that have tachyon beams.
+* [UnitEncyclopediaListFilterStyle|GravityField|display_name]
+>重力场
+Gravity Field
+* [UnitEncyclopediaListFilterStyle|GravityField|tooltip]
+>仅包含拥有引力场的单位。
+Only include units that have a gravity field.
+* [UnitEncyclopediaListFilterStyle|AttractantField|display_name]
+>吸引场
+Attractant Field
+* [UnitEncyclopediaListFilterStyle|AttractantField|tooltip]
+>仅包含拥有吸引场的单位。
+Only include units that have an attractant field.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_WeaponJammer|display_name]
+>Weap - 武器干扰器
+Weap - Weapon Jammer
+* [UnitEncyclopediaListFilterStyle|Weapon_X_WeaponJammer|tooltip]
+>仅显示拥有武器干扰器的单位。
+Only include units that have weapon jammers.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_FusionReaction|display_name]
+>武器 - 聚变反应
+Weap - Fusion Reaction
+* [UnitEncyclopediaListFilterStyle|Weapon_X_FusionReaction|tooltip]
+>仅包含部分武器配备聚变反应的单位（穿透护盾）。
+Only include units that have fusion reactions on some of their weapons (shield bypass).
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Knockback|display_name]
+>武器 - 击退
+Weap - Knockback
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Knockback|tooltip]
+>仅包含部分武器带有击退效果的单位。
+Only include units that have knockback on some of their weapons.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_DamageAmplification|display_name]
+>武器 - 伤害增幅
+Weap - Dmg Amp
+* [UnitEncyclopediaListFilterStyle|Weapon_X_DamageAmplification|tooltip]
+>仅包含部分武器拥有伤害增幅的单位。
+Only include units that have damage amplification on some of their weapons.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Vampirism|display_name]
+>武器 - 吸血
+Weap - Vampirism
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Vampirism|tooltip]
+>仅显示部分武器带有吸血属性的单位。
+Only include units that have vampirism on some of their weapons.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_SelfDamage|display_name]
+>武器 - 自伤
+Weap - Self-Dmg
+* [UnitEncyclopediaListFilterStyle|Weapon_X_SelfDamage|tooltip]
+>仅显示部分武器带有自伤效果的单位。
+Only include units that have self-damaging effects on some of their weapons.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Retaliatory|display_name]
+>武器 - 报复
+Weap - Retaliatory
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Retaliatory|tooltip]
+>仅包含拥有在母舰受伤时自动反击的武器的单位。
+Only include units that have a weapon that auto-fires back at the parent ship being injured.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Mirror|display_name]
+>武器 - 镜像
+Weap - Mirror
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Mirror|tooltip]
+>仅包含拥有完整 Mirror 武器的单位。
+Only include units that have a weapon that has a full mirror weapon.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_IonDamage|display_name]
+>武器 - 离子伤害
+Weap - Ion Damage
+* [UnitEncyclopediaListFilterStyle|Weapon_X_IonDamage|tooltip]
+>仅包含拥有造成离子伤害武器的单位（通常会直接摧毁等级低于自身的舰船）。
+Only include units that have a weapon that does ion damage (typically outright destroys ships of lower marks than itself).
+* [UnitEncyclopediaListFilterStyle|Weapon_X_ShieldOverdrive|display_name]
+>武器 - 盾牌超频
+Weap - Shield Overdrive
+* [UnitEncyclopediaListFilterStyle|Weapon_X_ShieldOverdrive|tooltip]
+>仅显示拥有过载目标护盾武器的单位，这类武器通常会导致护盾崩溃。
+Only include units that have a weapon that overdrives target shields, typically causing them to collapse.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_BurstFire|display_name]
+>武器 - 连发
+Weap - Burst Fire
+* [UnitEncyclopediaListFilterStyle|Weapon_X_BurstFire|tooltip]
+>仅包含拥有使用点射模式武器的单位。
+Only include units that have a weapon that uses a burst fire mode.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_InflictsStateChange|display_name]
+>武器 - 施加状态变化
+Weap - Inflicts State Change
+* [UnitEncyclopediaListFilterStyle|Weapon_X_InflictsStateChange|tooltip]
+>仅包含拥有能对目标施加物质状态变化武器的单位。
+Only include units that have a weapon that inflicts a state of matter change on the target.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_DirectAOE|display_name]
+>武器 - 直接 AOE
+Weap - Direct AOE
+* [UnitEncyclopediaListFilterStyle|Weapon_X_DirectAOE|tooltip]
+>仅包含拥有以自身位置立即引爆、产生范围效果的武器的单位。
+Only include units that have a weapon that uses immediate area of effect detonation from its own location.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_AOEAtTarget|display_name]
+>武器 - 目标处范围伤害
+Weap - AOE At Target
+* [UnitEncyclopediaListFilterStyle|Weapon_X_AOEAtTarget|tooltip]
+>仅包含武器在弹药命中目标时产生范围效果爆炸的单位。
+Only include units that have a weapon has area of effect detonations when its shots impact at the target.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_ChainLightning|display_name]
+>武器 - 闪电链
+Weap - Chain Lightning
+* [UnitEncyclopediaListFilterStyle|Weapon_X_ChainLightning|tooltip]
+>仅显示拥有某种形式链式闪电武器的单位。
+Only include units that have a weapon that uses chain lightning in some form.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_MultiShot|display_name]
+>武器 - 多重射击
+Weap - Multi Shot
+* [UnitEncyclopediaListFilterStyle|Weapon_X_MultiShot|tooltip]
+>仅包含武器每次齐射发射多发弹药的单位（不包括光束武器，光束武器归在 multi-beam 中）。
+Only include units that have a weapon that have multiple shots per salvo (not including beam weapons, which are under multi-beam).
+* [UnitEncyclopediaListFilterStyle|Weapon_X_EngineStun|display_name]
+>武器 - 引擎瘫痪
+Weap - Engine Stun
+* [UnitEncyclopediaListFilterStyle|Weapon_X_EngineStun|tooltip]
+>仅包含拥有可对目标造成引擎瘫痪的武器的单位。
+Only include units that have a weapon that causes engine stun on targets.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Paralysis|display_name]
+>武器 - 麻痹
+Weap - Paralysis
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Paralysis|tooltip]
+>仅显示拥有可使目标瘫痪的武器的单位。
+Only include units that have a weapon that cause targets to be paralyzed.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_FFBypass|display_name]
+>武器 - 友伤豁免
+Weap - FF Bypass
+* [UnitEncyclopediaListFilterStyle|Weapon_X_FFBypass|tooltip]
+>仅包含拥有可穿透力场武器的单位。
+Only include units that have a weapon that fires through forcefields.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_TractoredBonus|display_name]
+>武器 - 牵引加成
+Weap - Tractored Bonus
+* [UnitEncyclopediaListFilterStyle|Weapon_X_TractoredBonus|tooltip]
+>仅显示拥有对被其牵引光束束缚的舰船造成额外伤害的武器的单位。
+Only include units that have a weapon that do extra damage to ships they have in their tractor beams.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_UnderFFBonus|display_name]
+>武器 - FF 下的加成
+Weap - Under FF Bonus
+* [UnitEncyclopediaListFilterStyle|Weapon_X_UnderFFBonus|tooltip]
+>仅包含武器在从己方或盟友的力场下方开火时获得加成的单位。
+Only include units that have a weapon that gets a modifier when firing out from under a forcefield of its own faction or allies.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_WeaponPoints|display_name]
+>武器 - 武器点数
+Weap - Weapon Points
+* [UnitEncyclopediaListFilterStyle|Weapon_X_WeaponPoints|tooltip]
+>仅包含拥有使用武器点数的武器的单位。
+Only include units that have a weapon that uses weapon points.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Devour|display_name]
+>武器 - Devour
+Weap - Devour
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Devour|tooltip]
+>仅显示拥有可吞噬敌方单位的武器的单位。
+Only include units that have a weapon that can devour enemies.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Infestation|display_name]
+>武器 - 感染
+Weap - Infestation
+* [UnitEncyclopediaListFilterStyle|Weapon_X_Infestation|tooltip]
+>仅包含拥有可感染敌方单位的武器的单位。
+Only include units that have a weapon that infest enemies.
+* [UnitEncyclopediaListFilterStyle|Weapon_X_DroneGun|display_name]
+>武器 - 无人机枪
+Weap - Drone Gun
+* [UnitEncyclopediaListFilterStyle|Weapon_X_DroneGun|tooltip]
+>仅包含拥有像子弹一样发射无人机的武器的单位。
+Only include units that have a weapon that fire drones out like bullets.
+* [UnitEncyclopediaListFilterStyle|TargetLimiting_OnlyStatic|display_name]
+>目标限制 - 静态
+Target Limit - Static
+* [UnitEncyclopediaListFilterStyle|TargetLimiting_OnlyStatic|tooltip]
+>仅包含拥有只能以静态建筑为目标的武器的单位。
+Only include units that have a weapon that is limited to targeting static structures.
+* [UnitEncyclopediaListFilterStyle|TargetLimiting_OnlyMobile|display_name]
+>目标限制 - 机动
+Target Limit - Mobile
+* [UnitEncyclopediaListFilterStyle|TargetLimiting_OnlyMobile|tooltip]
+>仅包含武器只能以移动单位为目标的单位。
+Only include units that have a weapon that is limited to targeting mobile units.
+* [UnitEncyclopediaListFilterStyle|TargetLimiting_OnlyStrikecraftAndFrigates|display_name]
+>目标限制 - 攻击机+护卫舰
+Target Limit - Strike+FFG
+* [UnitEncyclopediaListFilterStyle|TargetLimiting_OnlyStrikecraftAndFrigates|tooltip]
+>仅包含武器只能以打击机和护卫舰为目标的单位。
+Only include units that have a weapon that is limited to targeting strikecraft and frigates.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_A_Any|display_name]
+>武器攻击提升 - 任意
+Weap AtkUp - Any
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_A_Any|tooltip]
+>仅显示任意武器上拥有任意形式攻击加成的单位。
+Only include units that have any form of attack bonus on any of their weapons.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_AlbedoHigh|display_name]
+>武器攻击提升 - 高反照率
+Weap AtkUp - Hi Albedo
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_AlbedoHigh|tooltip]
+>仅显示武器对高反照率目标拥有任意形式攻击加成的单位。
+Only include units that have any form of attack bonus on any of their weapons, based on their target having a high albedo.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_AlbedoLow|display_name]
+>武器攻击提升 - 低反照率
+Weap AtkUp - Lo Albedo
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_AlbedoLow|tooltip]
+>仅包含任意武器上带有基于目标低反照率的攻击加成的单位。
+Only include units that have any form of attack bonus on any of their weapons, based on their target having a low albedo.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_MassHigh|display_name]
+>武器攻击提升 - 高质量
+Weap AtkUp - Hi Mass
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_MassHigh|tooltip]
+>仅包含武器对高质量目标拥有任意形式攻击加成的单位。
+Only include units that have any form of attack bonus on any of their weapons, based on their target having high mass.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_MassLow|display_name]
+>武器攻击提升 - 低质量
+Weap AtkUp - Lo Mass
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_MassLow|tooltip]
+>仅显示武器上拥有任意形式的攻击加成（基于目标质量较低）的单位。
+Only include units that have any form of attack bonus on any of their weapons, based on their target having low mass.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_ArmorHigh|display_name]
+>武器攻击提升 - 高装甲
+Weap AtkUp - Hi Armor
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_ArmorHigh|tooltip]
+>仅显示其任意武器对厚甲目标拥有任何形式的攻击加成的单位。
+Only include units that have any form of attack bonus on any of their weapons, based on their target having thick armor.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_ArmorLow|display_name]
+>武器攻击提升 - 低装甲
+Weap AtkUp - Lo Armor
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_ArmorLow|tooltip]
+>仅包含武器对装甲薄弱的目标拥有任意形式攻击加成的单位。
+Only include units that have any form of attack bonus on any of their weapons, based on their target having thin armor.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_EnergyHigh|display_name]
+>武器攻击提升 - 高能量
+Weap AtkUp - Hi Energy
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_EnergyHigh|tooltip]
+>仅包含武器上拥有任意形式攻击加成的单位，此类加成取决于目标拥有大型反应堆并大量消耗能量。
+Only include units that have any form of attack bonus on any of their weapons, based on their target having a large reactor and using a lot of energy.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_EnergyLow|display_name]
+>武器攻击提升 - 低能量
+Weap AtkUp - Lo Energy
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_EnergyLow|tooltip]
+>仅包含任意武器对能量需求较低的目标拥有任意形式攻击加成的单位。
+Only include units that have any form of attack bonus on any of their weapons, based on their target having low energy requirements.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_EnginesHigh|display_name]
+>武器攻击提升 - 高引擎
+Weap AtkUp - Hi Engines
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_EnginesHigh|tooltip]
+>仅包含任意武器上带有攻击加成的单位，该加成取决于目标拥有大功率推进的大型引擎。
+Only include units that have any form of attack bonus on any of their weapons, based on their target having large engines with a powerful thrust output.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_EnginesLow|display_name]
+>武器攻击提升 - 低引擎
+Weap AtkUp - Lo Engines
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_EnginesLow|tooltip]
+>仅显示武器上带有某种攻击加成的单位，该加成基于目标引擎较弱、推力输出更低。
+Only include units that have any form of attack bonus on any of their weapons, based on their target having weaker engines with less thrust output.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_Distance|display_name]
+>武器攻击提升 - 距离
+Weap AtkUp - Distance
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_Distance|tooltip]
+>仅显示任意武器上拥有基于目标距离的攻击加成的单位。
+Only include units that have any form of attack bonus on any of their weapons, based on the distance to target.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_TargetHull|display_name]
+>武器攻击提升 - 目标船体
+Weap AtkUp - Target Hull
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_TargetHull|tooltip]
+>仅显示任意武器上拥有与目标船体状态相关的攻击加成的单位。
+Only include units that have any form of attack bonus on any of their weapons, based on something to do with the status of the target's hull health.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_MyHull|display_name]
+>武器攻击提升 - 本舰船体
+Weap AtkUp - Own Hull
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_MyHull|tooltip]
+>仅显示任意武器上拥有与射击方船体状态相关的攻击加成的单位。
+Only include units that have any form of attack bonus on any of their weapons, based on something to do with the status of the shooter's hull health.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_TargetTimeAtPlanet|display_name]
+>武器攻击提升 - 目标时间-在
+Weap AtkUp - Target Time-At
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_TargetTimeAtPlanet|tooltip]
+>仅显示任意武器上带有某种攻击加成、且该加成与目标在当前星球的停留时长相关的单位。
+Only include units that have any form of attack bonus on any of their weapons, based on something to do with how long the target has been at the current planet.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_MyTimeAtPlanet|display_name]
+>武器攻击提升 - 我方驻星时长
+Weap AtkUp - Own Time-At
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_MyTimeAtPlanet|tooltip]
+>仅显示任意武器拥有基于射手在当前星球停留时长的攻击加成的单位。
+Only include units that have any form of attack bonus on any of their weapons, based on something to do with how long the shooter has been at the current planet.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_TargetShields|display_name]
+>武器攻击提升 - 目标盾牌
+Weap AtkUp - Target Shields
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackBonus_B_TargetShields|tooltip]
+>仅显示任意武器的攻击加成与目标护盾状态有关的单位。
+Only include units that have any form of attack bonus on any of their weapons, based on something to do with the status of the target's shields.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackPenalty_A_Any|display_name]
+>武器攻击降低 - 任意
+Weap AtkDn - Any
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackPenalty_A_Any|tooltip]
+>仅包含任意武器上带有攻击惩罚的单位。
+Only include units that have any form of attack penalty on any of their weapons.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackPenalty_B_Distance|display_name]
+>武器攻击降低 - 距离
+Weap AtkDn - Distance
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackPenalty_B_Distance|tooltip]
+>仅显示武器存在基于目标距离的攻击惩罚的单位。
+Only include units that have any form of attack penalty on any of their weapons, based on the distance away of their target.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackPenalty_B_Albedo|display_name]
+>武器攻击降低 - Albedo
+Weap AtkDn - Albedo
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackPenalty_B_Albedo|tooltip]
+>仅显示任意武器存在基于目标反照率的攻击惩罚的单位。
+Only include units that have any form of attack penalty on any of their weapons, based on the albedo of their target.
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackPenalty_B_Mass|display_name]
+>武器攻降 - 质量
+Weap AtkDn - Mass
+* [UnitEncyclopediaListFilterStyle|Weapon_Z_AttackPenalty_B_Mass|tooltip]
+>仅显示其武器存在任何基于目标质量的攻击惩罚的单位。
+Only include units that have any form of attack penalty on any of their weapons, based on the mass of their target.
+* [UnitEncyclopediaListFilterStyle|DeathEffectZombify|display_name]
+>死亡效果 - 僵尸化（任意）
+DE - Zombify (Any)
+* [UnitEncyclopediaListFilterStyle|DeathEffectZombify|tooltip]
+>仅包含武器带有任意一种僵尸化类型'死亡效果'的单位。
+Only include units that have a weapon with a 'death effect' of any of the sorts of zombification.
+* [UnitEncyclopediaListFilterStyle|DeathEffectZombifyAlly|display_name]
+>死亡效果 - 僵尸化（盟友）
+DE - Zombify (Ally)
+* [UnitEncyclopediaListFilterStyle|DeathEffectZombifyAlly|tooltip]
+>仅包含武器拥有“僵尸化”死亡效果的单位，该效果会生成一个友方僵尸。
+Only include units that have a weapon with a 'death effect' of zombification that creates an allied zombie.
+* [UnitEncyclopediaListFilterStyle|DeathEffectZombifyHostileToAll|display_name]
+>DE - 僵尸化（敌对）
+DE - Zombify (Hostile)
+* [UnitEncyclopediaListFilterStyle|DeathEffectZombifyHostileToAll|tooltip]
+>仅包含武器拥有“尸化”死亡效果的单位，该效果会制造出敌视所有人的僵尸。
+Only include units that have a weapon with a 'death effect' of zombification that creates a zombie that is hostile to everyone.
+* [UnitEncyclopediaListFilterStyle|DeathEffectNanocaustation|display_name]
+>DE - 纳米灼烧
+DE - Nanocaustation
+* [UnitEncyclopediaListFilterStyle|DeathEffectNanocaustation|tooltip]
+>仅显示武器拥有"死亡效果"为纳米焚化（nanocaustation，一种僵尸化形式）的单位。
+Only include units that have a weapon with a 'death effect' of nanocaustation (a form of zombification).
+* [UnitEncyclopediaListFilterStyle|DeathEffectNecromancy|display_name]
+>DE - 死灵法术
+DE - Necromancy
+* [UnitEncyclopediaListFilterStyle|DeathEffectNecromancy|tooltip]
+>仅包含武器拥有"死灵法术"死亡效果的单位。
+Only include units that have a weapon with a 'death effect' of necromancy.
+* [UnitEncyclopediaListFilterStyle|DeathEffectMetabolizeAny|display_name]
+>死亡效果 - 代谢（任意）
+DE - Metabolize (Any)
+* [UnitEncyclopediaListFilterStyle|DeathEffectMetabolizeAny|tooltip]
+>仅包含武器拥有任意代谢类“死亡效果”的单位。
+Only include units that have a weapon with a 'death effect' of any of the sort of metabolization.
+* [UnitEncyclopediaListFilterStyle|DeathEffectMetabolizeGreater|display_name]
+>死亡效果 - 代谢（高级）
+DE - Metabolize (Greater)
+* [UnitEncyclopediaListFilterStyle|DeathEffectMetabolizeGreater|tooltip]
+>仅包含拥有“高级代谢”死亡效果的单位。
+Only include units that have a weapon with a 'death effect' of greater metabolization.
+* [UnitEncyclopediaListFilterStyle|CripplesInsteadOfDeath|display_name]
+>致残而非致死
+Cripples Instead Of Death
+* [UnitEncyclopediaListFilterStyle|CripplesInsteadOfDeath|tooltip]
+>仅包含会残废而非死亡的单位。
+Only include units that become crippled rather than dying.
+* [UnitEncyclopediaListFilterStyle|DiesToRemains|display_name]
+>死亡后留下残骸
+Dies To Remains
+* [UnitEncyclopediaListFilterStyle|DiesToRemains|tooltip]
+>仅包含死亡后会留下可重建残骸的单位。
+Only include units that die to rebuildable remains.
+* [UnitEncyclopediaListFilterStyle|DiesWhenParentNotPresent|display_name]
+>母体不存在时死亡
+Dies When Parent Not Present
+* [UnitEncyclopediaListFilterStyle|DiesWhenParentNotPresent|tooltip]
+>仅显示与母舰处于不同星球时会逐渐损耗生命值的单位。
+Only include units that attrition their health away when on a different planet from their parent.
+* [UnitEncyclopediaListFilterStyle|CannotBeRepaired|display_name]
+>无法修复
+Cannot Be Repaired
+* [UnitEncyclopediaListFilterStyle|CannotBeRepaired|tooltip]
+>仅包含无法由工程师及类似单位修理的单位。
+Only include units that cannot be repaired by engineers and similar.
+* [UnitEncyclopediaListFilterStyle|Regenerating|display_name]
+>再生
+Regenerating
+* [UnitEncyclopediaListFilterStyle|Regenerating|tooltip]
+>仅显示随时间自我恢复生命值的单位。
+Only include units that self-regenerate health over time.
+* [UnitEncyclopediaListFilterStyle|Transforming|display_name]
+>变形
+Transforming
+* [UnitEncyclopediaListFilterStyle|Transforming|tooltip]
+>仅包含可变形为其他形态的单位。
+Only include units that transform into other forms.
+* [UnitEncyclopediaListFilterStyle|DroneSpawner|display_name]
+>无人机生成器
+Drone Spawner
+* [UnitEncyclopediaListFilterStyle|DroneSpawner|tooltip]
+>仅包含会生成无人机的单位。不包括“无人机炮”类单位，那类请查看武器分类。
+Only include units that spawn drones.  This does not include 'drone gun' type units.  See the weapon category for that.
+* [UnitEncyclopediaListFilterStyle|Res_Metal|display_name]
+>资源 - 金属
+Res - Metal
+* [UnitEncyclopediaListFilterStyle|Res_Metal|tooltip]
+>仅包含产生金属的单位。
+Only include units that generate metal.
+* [UnitEncyclopediaListFilterStyle|Res_Energy|display_name]
+>资源 - 能量
+Res - Energy
+* [UnitEncyclopediaListFilterStyle|Res_Energy|tooltip]
+>仅包含产生能量的单位。
+Only include units that generate energy.
+* [UnitEncyclopediaListFilterStyle|Res_FuelArgon|display_name]
+>资源 - 氩燃料
+Res - Argon Fuel
+* [UnitEncyclopediaListFilterStyle|Res_FuelArgon|tooltip]
+>仅包含生成氩燃料的单位。
+Only include units that generate argon fuel.
+* [UnitEncyclopediaListFilterStyle|Res_FuelRadon|display_name]
+>资源 - 氡燃料
+Res - Radon Fuel
+* [UnitEncyclopediaListFilterStyle|Res_FuelRadon|tooltip]
+>仅包含产生氡燃料的单位。
+Only include units that generate radon fuel.
+* [UnitEncyclopediaListFilterStyle|Res_FuelXenon|display_name]
+>资源 - 氙燃料
+Res - Xenon Fuel
+* [UnitEncyclopediaListFilterStyle|Res_FuelXenon|tooltip]
+>仅包含产生氙燃料的单位。
+Only include units that generate xenon fuel.
+* [UnitEncyclopediaListFilterStyle|Res_Multiplier|display_name]
+>资源 - 倍率
+Res - Multiplier
+* [UnitEncyclopediaListFilterStyle|Res_Multiplier|tooltip]
+>仅包含能提高其他资源产量的单位。
+Only include units that multiply the production of other resources.
+* [UnitEncyclopediaListFilterStyle|Hackable|display_name]
+>可破解
+Hackable
+* [UnitEncyclopediaListFilterStyle|Hackable|tooltip]
+>仅包含可被入侵的单位。
+Only include units that can be hacked.
+* [UnitEncyclopediaListFilterStyle|WormholeAcceleration|display_name]
+>虫洞加速
+Wormhole Acceleration
+* [UnitEncyclopediaListFilterStyle|WormholeAcceleration|tooltip]
+>仅显示离开虫洞时会获得加速的单位。
+Only include units that are accelerated when exiting wormholes.
+* [UnitEncyclopediaListFilterStyle|VonNeumann|display_name]
+>冯·诺依曼
+Von Neumann
+* [UnitEncyclopediaListFilterStyle|VonNeumann|tooltip]
+>仅显示行为类似“冯·诺依曼”机器的单位，它们在造成伤害时会制造更多自身的复制体。
+Only include units that act like a 'Von Neumann' machine, creating further copies of themselves as they deal damage.
+* [UnitEncyclopediaListFilterStyle|BlackHole|display_name]
+>黑洞
+Black Hole
+* [UnitEncyclopediaListFilterStyle|BlackHole|tooltip]
+>仅包含拥有黑洞效果的单位，可阻止引擎较弱的敌方舰船离开其所在星球。
+Only include units that have a black hole effect, preventing enemy ships with weaker engines from leaving their planet.
+* [UnitEncyclopediaListFilterStyle|AggroInvisible|display_name]
+>仇恨不可见
+Aggro Invisible
+* [UnitEncyclopediaListFilterStyle|AggroInvisible|tooltip]
+>仅包含无法攻击会引发敌意回应的敌方舰船的单位。
+Only include units that are unable to target enemy ships that would cause an angry response.
+* [UnitEncyclopediaListFilterStyle|AIAccelerator|display_name]
+>AI 加速器
+AI Accelerator
+* [UnitEncyclopediaListFilterStyle|AIAccelerator|tooltip]
+>仅显示会使增援以更快速度抵达 AI 星球的单位。
+Only include units that cause reinforcements to arrive at an accelerated rate at AI planets.
+* [UnitEncyclopediaListFilterStyle|PeriodicSpawns|display_name]
+>周期性生成
+Periodic Spawns
+* [UnitEncyclopediaListFilterStyle|PeriodicSpawns|tooltip]
+>仅显示会以某种方式周期性生成其他单位的单位。
+Only include units that cause periodic spawns of other units in some fashion.
+* [UnitEncyclopediaListFilterStyle|GuardFreer|display_name]
+>Guard Freer
+Guard Freer
+* [UnitEncyclopediaListFilterStyle|GuardFreer|tooltip]
+>仅包含能以某种方式解放守卫的单位。
+Only include units that cause guards to be freed in some fashion.
+* [UnitEncyclopediaListFilterStyle|Recon|display_name]
+>侦察
+Recon
+* [UnitEncyclopediaListFilterStyle|Recon|tooltip]
+>仅显示侦察邻近行星的单位。
+Only include units that watch nearby planets.
+* [UnitEncyclopediaListFilterStyle|NorrisEffect|display_name]
+>诺里斯效应
+Norris Effect
+* [UnitEncyclopediaListFilterStyle|NorrisEffect|tooltip]
+>仅包含 Chuck Norris 单位，且能推开敌方力场的单位。
+Only include units that are Chuck Norris, and can push enemy forcefields.
+* [UnitEncyclopediaListFilterStyle|Orbit_GravWell|display_name]
+>轨道 - 重力井
+Orbit - GravWell
+* [UnitEncyclopediaListFilterStyle|Orbit_GravWell|tooltip]
+>仅包含绕其行星引力井运行的单位。
+Only include units that orbit the gravity well of their planet.
+* [UnitEncyclopediaListFilterStyle|Orbit_Ancestor|display_name]
+>轨道 - Ancestor
+Orbit - Ancestor
+* [UnitEncyclopediaListFilterStyle|Orbit_Ancestor|tooltip]
+>仅包含环绕其祖源单位运行的单位。
+Only include units that orbit their progenitor unit.
+* [UnitEncyclopediaListFilterStyle|Orbit_Flagship|display_name]
+>轨道 - 旗舰
+Orbit - Flagship
+* [UnitEncyclopediaListFilterStyle|Orbit_Flagship|tooltip]
+>仅包含环绕其舰队旗舰运行的单位。
+Only include units that orbit the flagship of their fleet.
+* [UnitEncyclopediaListFilterStyle|Forcefield|display_name]
+>力场
+Forcefield
+* [UnitEncyclopediaListFilterStyle|Forcefield|tooltip]
+>仅包含能生成泡状力场的单位。
+Only include units that generate bubble forcefields.
+* [UnitEncyclopediaListFilterStyle|Electrotoxic|display_name]
+>电毒
+Electrotoxic
+* [UnitEncyclopediaListFilterStyle|Electrotoxic|tooltip]
+>仅显示拥有“电击”效果（将自身受到的部分伤害返还给攻击者）的单位。
+Only include units that have an 'electrotoxic' effect that returns part of the damage they are dealt to their attacker.
+* [UnitEncyclopediaListFilterStyle|PlanetaryAttackMultiplier|display_name]
+>星球攻击倍率
+Planetary Attack Multipliers
+* [UnitEncyclopediaListFilterStyle|PlanetaryAttackMultiplier|tooltip]
+>仅显示会影响其所在星球上其他单位攻击强度的单位。
+Only include units that have an effect on the attack strength of other units at their planet.
+* [UnitEncyclopediaListFilterStyle|PlanetarySpeedMultiplier|display_name]
+>星球速度倍率
+Planetary Speed Multipliers
+* [UnitEncyclopediaListFilterStyle|PlanetarySpeedMultiplier|tooltip]
+>仅显示会影响其所在星球上其他单位速度的单位。
+Only include units that have an effect on the speed of other units at their planet.
+* [UnitEncyclopediaListFilterStyle|Attritioner|display_name]
+>消耗者
+Attritioner
+* [UnitEncyclopediaListFilterStyle|Attritioner|tooltip]
+>仅显示会对所在星球上的其他单位造成损耗伤害的单位。
+Only include units that cause attrition damage to other units on their planet.
+* [UnitEncyclopediaListFilterStyle|Hardened|display_name]
+>硬化
+Hardened
+* [UnitEncyclopediaListFilterStyle|Hardened|tooltip]
+>仅包含对单次打击所受伤害设有上限的单位。
+Only include units that have a cap on how much damage they can take from any one impact.
+* [UnitEncyclopediaListFilterStyle|Ceasefire|display_name]
+>停火
+Ceasefire
+* [UnitEncyclopediaListFilterStyle|Ceasefire|tooltip]
+>仅显示可在行星上创建或阻止停火的单位。
+Only include units that create or block ceasefires on planets.
+* [UnitEncyclopediaListFilterStyle|Harmonic|display_name]
+>谐波
+Harmonic
+* [UnitEncyclopediaListFilterStyle|Harmonic|tooltip]
+>仅包含在行星上因同类型单位的数量倍数而获得谐波伤害加成的单位。
+Only include units that get harmonic damage boosts from multiples of their same type on a planet.
+* [UnitEncyclopediaListFilterStyle|FleetWideBonuses|display_name]
+>全舰队加成
+Fleet-Wide Bonuses
+* [UnitEncyclopediaListFilterStyle|FleetWideBonuses|tooltip]
+>仅包含能为舰队中其他舰船提供全舰队加成的单位。（专家模式下不适用）
+Only include units that give fleet-wide bonuses to other ships in their fleet. (This does not apply in expert mode).
+* [UnitEncyclopediaListFilterStyle|DeathSpawn|display_name]
+>死亡时生成
+Death Spawn
+* [UnitEncyclopediaListFilterStyle|DeathSpawn|tooltip]
+>仅显示死亡时会生成其他单位的单位。
+Only include units that spawn another unit when they die.
+* [UnitEncyclopediaListFilterStyle|Invulnerability|display_name]
+>无敌
+Invulnerability
+* [UnitEncyclopediaListFilterStyle|Invulnerability|tooltip]
+>仅包含拥有条件性无敌的单位。
+Only include units that have conditional invulnerability.
+* [UnitEncyclopediaListFilterStyle|IncomingDamageModifiers|display_name]
+>承受伤害修正
+Incoming Dmg Modifiers
+* [UnitEncyclopediaListFilterStyle|IncomingDamageModifiers|tooltip]
+>仅显示对承受伤害有修正的单位。
+Only include units that have modifiers on incoming damage.
+* [UnitEncyclopediaListFilterStyle|AIPOnDeath|display_name]
+>死亡时 AIP
+AIP On Death
+* [UnitEncyclopediaListFilterStyle|AIPOnDeath|tooltip]
+>仅包含死亡时会增加或减少 AI 进度的单位。
+Only include units that increase or reduce AI Progress when they die.
+* [UnitEncyclopediaListFilterStyle|AIPOnClaim|display_name]
+>AIP 占领时
+AIP On Claim
+* [UnitEncyclopediaListFilterStyle|AIPOnClaim|tooltip]
+>仅显示被占领时会增加或减少 AI 进度的单位。
+Only include units that increase or reduce AI Progress when they are claimed.
+* [UnitEncyclopediaListFilterStyle|BonusOnDeath|display_name]
+>死亡加成
+Bonus On Death
+* [UnitEncyclopediaListFilterStyle|BonusOnDeath|tooltip]
+>仅显示死亡时能为你提供增益的单位。
+Only include units that give you something good when they die.
+* [UnitEncyclopediaListFilterStyle|Progenitor|display_name]
+>始祖
+Progenitor
+* [UnitEncyclopediaListFilterStyle|Progenitor|tooltip]
+>仅包含会生成环绕其运行的其他单位，或具有类似功能的单位。
+Only include units that spawn other units that orbit them or do something else along those lines.
+* [UnitEncyclopediaListFilterStyle|Elite|display_name]
+>精英
+Elite
+* [UnitEncyclopediaListFilterStyle|Elite|tooltip]
+>仅包含被视为精英的单位，它们会占用舰队中的该槽位。
+Only include units that are considered Elites, and take up that slot in your fleets.
+* [UnitEncyclopediaListFilterStyle|AIWarpPoint|display_name]
+>AI 跃迁点
+AI Warp Point
+* [UnitEncyclopediaListFilterStyle|AIWarpPoint|tooltip]
+>仅包含能为 AI 提供跃迁入场点的单位。
+Only include units that provide a place for AIs to warp in.
+* [UnitEncyclopediaListFilterStyle|WormholeBlocked|display_name]
+>虫洞受阻
+Wormhole Blocked
+* [UnitEncyclopediaListFilterStyle|WormholeBlocked|tooltip]
+>仅包含无法穿越虫洞的单位。
+Only include units that cannot traverse wormholes.
+* [UnitEncyclopediaListFilterStyle|Attritions|display_name]
+>损耗（自身）
+Attritions (Self)
+* [UnitEncyclopediaListFilterStyle|Attritions|tooltip]
+>仅包含生成后会随时间缓慢死亡的单位。
+Only include units that slowly die over time after they are spawned.
+* [UnitEncyclopediaListFilterStyle|FFImmune|display_name]
+>友军火力免疫
+FF Immune
+* [UnitEncyclopediaListFilterStyle|FFImmune|tooltip]
+>仅包含无法被力场保护的单位。
+Only include units that cannot be protected by forcefields.
+* [UnitEncyclopediaListFilterStyle|FFHarmonics|display_name]
+>FF Harmonics
+FF Harmonics
+* [UnitEncyclopediaListFilterStyle|FFHarmonics|tooltip]
+>仅包含可穿过敌方力场的单位。
+Only include units that can pass through enemy forcefields.
+* [UnitEncyclopediaListFilterStyle|Phasing|display_name]
+>相位
+Phasing
+* [UnitEncyclopediaListFilterStyle|Phasing|tooltip]
+>仅包含能在物质状态间发生相变的单位
+Only include units that phase between states of matter.
+
+

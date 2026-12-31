@@ -1,0 +1,1352 @@
+* [DarkZenithResourceConversion|Make Green|display_name]
+>制造 Thaumite
+Make Thaumite
+* [DarkZenithResourceConversion|Make White|display_name]
+>制造炼金溶剂
+Make Alkahest
+* [DarkZenithResourceConversion|Make Blue|display_name]
+>制造 Chelonium
+Make Chelonium
+* [DarkZenithResourceConversion|Make Red|display_name]
+>制造 Izumite
+Make Izumite
+* [DarkZenithResourceConversion|Make Black|display_name]
+>制造 Skrith
+Make Skrith
+* [DarkZenithResourceConversion|Build Transport|display_name]
+>建造运输舰
+Build Transport
+* [DarkZenithResourceConversion|Build Harvester|display_name]
+>建造采集器
+Build Harvester
+* [DarkZenithResourceConversion|Build Epistyle|display_name]
+>建造 Epistyle
+Build Epistyle
+* [DarkZenithResourceConversion|Build Metal Terminus|display_name]
+>建造 Octiron Terminus
+Build Octiron Terminus
+* [DarkZenithResourceConversion|Build White Terminus|display_name]
+>建造 Alkahest Terminus
+Build Alkahest Terminus
+* [DarkZenithResourceConversion|Build Blue Terminus|display_name]
+>建造 Chelonium Terminus
+Build Chelonium Terminus
+* [DarkZenithResourceConversion|Build Green Terminus|display_name]
+>建造 Thaumite Terminus
+Build Thaumite Terminus
+* [DarkZenithResourceConversion|Build Red Terminus|display_name]
+>建造 Izumite Terminus
+Build Izumite Terminus
+* [DarkZenithResourceConversion|Build Black Terminus|display_name]
+>建造 Skrith Terminus
+Build Skrith Terminus
+* [DarkZenithResourceConversion|Build Strikecraft Tier|display_name]
+>建造攻击机等级
+Build Strikecraft Tier
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Mark 2)|display_name]
+>建造攻击机等级 (Mark 2)
+Build Strikecraft Tier (Mark 2)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Fortified)|display_name]
+>建造攻击机等级（强化）
+Build Strikecraft Tier (Fortified)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Stout)|display_name]
+>建造攻击舰等级（坚固）
+Build Strikecraft Tier (Stout)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Sinister)|display_name]
+>建造攻击机等级 (Sinister)
+Build Strikecraft Tier (Sinister)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Enraged)|display_name]
+>建造攻击机等级（狂暴）
+Build Strikecraft Tier (Enraged)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Spirited)|display_name]
+>建造突击舰层级 (Spirited)
+Build Strikecraft Tier (Spirited)
+* [DarkZenithResourceConversion|Build Guardian Tier|display_name]
+>建造守护者层级
+Build Guardian Tier
+* [DarkZenithResourceConversion|Build Guardian Tier (Mark 3)|display_name]
+>建造 Guardian 等级 (Mark 3)
+Build Guardian Tier (Mark 3)
+* [DarkZenithResourceConversion|Build Guardian Tier (Fortified)|display_name]
+>建造 Guardian 级（加固型）
+Build Guardian Tier (Fortified)
+* [DarkZenithResourceConversion|Build Guardian Tier (Stout)|display_name]
+>建造守护者层级（坚固型）
+Build Guardian Tier (Stout)
+* [DarkZenithResourceConversion|Build Guardian Tier (Sinister)|display_name]
+>建造守护者等级(Sinister)
+Build Guardian Tier (Sinister)
+* [DarkZenithResourceConversion|Build Guardian Tier (Enraged)|display_name]
+>建造守护者等级（狂怒）
+Build Guardian Tier (Enraged)
+* [DarkZenithResourceConversion|Build Guardian Tier (Spirited)|display_name]
+>建造守护者级（Spirited）
+Build Guardian Tier (Spirited)
+* [DarkZenithResourceConversion|Build Dire Tier|display_name]
+>建造 Dire 层级
+Build Dire Tier
+* [DarkZenithResourceConversion|Build Dire Tier (Mark 4)|display_name]
+>建造 Dire 级 (Mark 4)
+Build Dire Tier (Mark 4)
+* [DarkZenithResourceConversion|Build Dire Tier (Fortified)|display_name]
+>建造 Dire 级（加固）
+Build Dire Tier (Fortified)
+* [DarkZenithResourceConversion|Build Dire Tier (Stout)|display_name]
+>建造 Dire 级（Stout）
+Build Dire Tier (Stout)
+* [DarkZenithResourceConversion|Build Dire Tier (Sinister)|display_name]
+>建造 Dire 级 (Sinister)
+Build Dire Tier (Sinister)
+* [DarkZenithResourceConversion|Build Dire Tier (Enraged)|display_name]
+>建造 Dire 级 (狂怒)
+Build Dire Tier (Enraged)
+* [DarkZenithResourceConversion|Build Dire Tier (Spirited)|display_name]
+>建造 Dire 级 (Spirited)
+Build Dire Tier (Spirited)
+* [DarkZenithResourceConversion|Build Pirate Tier 1|display_name]
+>建造海盗守护者
+Build Pirate Guardian
+* [DarkZenithResourceConversion|Build Pirate Tier 2|display_name]
+>建造海盗 Dire
+Build Pirate Dire
+* [DarkZenithResourceConversion|Build Tier Three|display_name]
+>建造 Exo
+Build Exo
+* [DarkZenithResourceConversion|Build Tier Three (Mark 7)|display_name]
+>建造 Exo (Mark 7)
+Build Exo (Mark 7)
+* [DarkZenithResourceConversion|Build Tier Three (Fortified)|display_name]
+>建造 Exo（强化）
+Build Exo (Fortified)
+* [DarkZenithResourceConversion|Build Tier Three (Stout)|display_name]
+>建造 Exo（Stout）
+Build Exo (Stout)
+* [DarkZenithResourceConversion|Build Tier Three (Sinister)|display_name]
+>建造 Exo (Sinister)
+Build Exo (Sinister)
+* [DarkZenithResourceConversion|Build Tier Three (Enraged)|display_name]
+>建造 Exo（狂暴）
+Build Exo (Enraged)
+* [DarkZenithResourceConversion|Build Tier Three (Spirited)|display_name]
+>建造 Exo（精神）
+Build Exo (Spirited)
+* [DarkZenithResourceConversion|Build Weak Defensive Structure|display_name]
+>建造弱效防御建筑
+Build Weak Defensive Structure
+* [DarkZenithResourceConversion|Build Strong Defensive Structure|display_name]
+>建造强大的防御建筑
+Build Strong Defensive Structure
+* [DarkZenithResourceConversion|Build Cheap Utility Structure|display_name]
+>建造廉价实用结构
+Build Cheap Utility Structure
+* [DarkZenithResourceConversion|Build Medium Utility Structure|display_name]
+>建造中型实用结构
+Build Medium Utility Structure
+* [DarkZenithResourceConversion|Upgrade Green Production For Epistyles|display_name]
+>升级 Epistyle 的 Thaumite 生产系统
+Upgrade Thaumite Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Blue Production For Epistyles|display_name]
+>为 Epistyles 升级 Chelonium 生产系统
+Upgrade Chelonium Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade White Production For Epistyles|display_name]
+>为 Epistyles 升级 Alhahest 生产系统
+Upgrade Alhahest Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Red Production For Epistyles|display_name]
+>升级 Epistyles 的 Izumite 生产系统
+Upgrade Izumite Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Black Production For Epistyles|display_name]
+>为 Epistyles 升级 Skrith 生产系统
+Upgrade Skrith Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Metal Production For Epistyles|display_name]
+>升级 Epistyles 的 Octiron 生产系统
+Upgrade Octiron Production For Epistyles
+* [DarkZenithResourceConversion|Allow More Terminii To Be Built|display_name]
+>允许建造更多 Terminii
+Allow More Terminii To Be Built
+* [DarkZenithResourceConversion|Allow More Epistyles To Be Built|display_name]
+>允许建造更多 Epistyles
+Allow More Epistyles To Be Built
+* [DarkZenithResourceConversion|Build Additional Utility Per Planet|display_name]
+>每个星球额外建造 Utility
+Build Additional Utility Per Planet
+* [DarkZenithResourceConversion|Unlock Guardian Tier Units|display_name]
+>解锁守卫者层级单位
+Unlock Guardian Tier Units
+* [DarkZenithResourceConversion|Unlock Dire Tier Units|display_name]
+>解锁 Dire 级单位
+Unlock Dire Tier Units
+* [DarkZenithResourceConversion|Unlock Tier Three Units|display_name]
+>解锁三级单位
+Unlock Tier Three Units
+* [DarkZenithResourceConversion|Unlock Enraged Strikecraft Tier|display_name]
+>解锁狂怒攻击艇等级
+Unlock Enraged Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Stout Strikecraft Tier|display_name]
+>解锁 Stout 突击舰等级
+Unlock Stout Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Foritied Strikecraft Tier|display_name]
+>解锁强化攻击舰等级
+Unlock Fortified Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Spirited Strikecraft Tier|display_name]
+>解锁 Spirited Strikecraft 层级
+Unlock Spirited Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Sinister Strikecraft Tier|display_name]
+>解锁邪恶突击舰等级
+Unlock Sinister Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Enraged Guardian Tier|display_name]
+>解锁狂怒守卫者层级
+Unlock Enraged Guardian Tier
+* [DarkZenithResourceConversion|Unlock Stout Guardian Tier|display_name]
+>解锁 Stout Guardian 等级
+Unlock Stout Guardian Tier
+* [DarkZenithResourceConversion|Unlock Foritied Guardian Tier|display_name]
+>解锁强化守护者等级
+Unlock Fortified Guardian Tier
+* [DarkZenithResourceConversion|Unlock Spirited Guardian Tier|display_name]
+>解锁 Spirited Guardian 层级
+Unlock Spirited Guardian Tier
+* [DarkZenithResourceConversion|Unlock Sinister Guardian Tier|display_name]
+>解锁 Sinister Guardian 层级
+Unlock Sinister Guardian Tier
+* [DarkZenithResourceConversion|Unlock Enraged Dire Tier|display_name]
+>解锁狂怒 Dire 层级
+Unlock Enraged Dire Tier
+* [DarkZenithResourceConversion|Unlock Stout Dire Tier|display_name]
+>解锁 Stout Dire 层级
+Unlock Stout Dire Tier
+* [DarkZenithResourceConversion|Unlock Foritied Dire Tier|display_name]
+>解锁强化 Dire 级
+Unlock Fortified Dire Tier
+* [DarkZenithResourceConversion|Unlock Spirited Dire Tier|display_name]
+>解锁 Spirited Dire 层级
+Unlock Spirited Dire Tier
+* [DarkZenithResourceConversion|Unlock Sinister Dire Tier|display_name]
+>解锁邪恶凶险层级
+Unlock Sinister Dire Tier
+* [DarkZenithResourceConversion|Unlock Enraged Tier Three|display_name]
+>解锁狂怒 Exo 层级
+Unlock Enraged Exo Tier
+* [DarkZenithResourceConversion|Unlock Stout Tier Three|display_name]
+>解锁 Stout Exo 层级
+Unlock Stout Exo Tier
+* [DarkZenithResourceConversion|Unlock Foritied Tier Three|display_name]
+>解锁强化 Exo 层级
+Unlock Fortified Exo Tier
+* [DarkZenithResourceConversion|Unlock Spirited Tier Three|display_name]
+>解锁 Spirited Exo 层级
+Unlock Spirited Exo Tier
+* [DarkZenithResourceConversion|Unlock Sinister Tier Three|display_name]
+>解锁邪恶 Exo 层级
+Unlock Sinister Exo Tier
+* [DarkZenithResourceConversion|Unlock Mark Two|display_name]
+>解锁 Mark Two
+Unlock Mark Two
+* [DarkZenithResourceConversion|Unlock Mark Three|display_name]
+>解锁 Mark Three
+Unlock Mark Three
+* [DarkZenithResourceConversion|Unlock Mark Four|display_name]
+>解锁 Mark Four
+Unlock Mark Four
+* [DarkZenithResourceConversion|Unlock Mark Five|display_name]
+>解锁 Mark Five
+Unlock Mark Five
+* [DarkZenithResourceConversion|Unlock Mark Six|display_name]
+>解锁 Mark Six
+Unlock Mark Six
+* [DarkZenithResourceConversion|Unlock Mark Seven|display_name]
+>解锁 Mark Seven
+Unlock Mark Seven
+* [DarkZenithResourceConversion|Make Green (aiallied)|display_name]
+>制造 Thaumite
+Make Thaumite
+* [DarkZenithResourceConversion|Make White (aiallied)|display_name]
+>制造 Alkahest
+Make Alkahest
+* [DarkZenithResourceConversion|Make Blue (aiallied)|display_name]
+>制造 Chelonium
+Make Chelonium
+* [DarkZenithResourceConversion|Make Red (aiallied)|display_name]
+>制造 Izumite
+Make Izumite
+* [DarkZenithResourceConversion|Make Black (aiallied)|display_name]
+>制造 Skrith
+Make Skrith
+* [DarkZenithResourceConversion|Build Transport (aiallied)|display_name]
+>建造运输舰
+Build Transport
+* [DarkZenithResourceConversion|Build Harvester (aiallied)|display_name]
+>建造采集器
+Build Harvester
+* [DarkZenithResourceConversion|Build Epistyle (aiallied)|display_name]
+>建造 Epistyle
+Build Epistyle
+* [DarkZenithResourceConversion|Build Metal Terminus (aiallied)|display_name]
+>建造 Octiron Terminus
+Build Octiron Terminus
+* [DarkZenithResourceConversion|Build White Terminus (aiallied)|display_name]
+>建造 White Terminus
+Build White Terminus
+* [DarkZenithResourceConversion|Build Blue Terminus (aiallied)|display_name]
+>建造蓝色 Terminus
+Build Blue Terminus
+* [DarkZenithResourceConversion|Build Green Terminus (aiallied)|display_name]
+>建造 Thaumite Terminus
+Build Thaumite Terminus
+* [DarkZenithResourceConversion|Build Red Terminus (aiallied)|display_name]
+>建造 Izumite Terminus
+Build Izumite Terminus
+* [DarkZenithResourceConversion|Build Black Terminus (aiallied)|display_name]
+>建造 Skrith Terminus
+Build Skrith Terminus
+* [DarkZenithResourceConversion|Build Strikecraft Tier (aiallied)|display_name]
+>建造攻击机等级
+Build Strikecraft Tier
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Mark 2) (aiallied)|display_name]
+>建造攻击机等级 (Mark 2)
+Build Strikecraft Tier (Mark 2)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Fortified) (aiallied)|display_name]
+>建造攻击机层级（强化）
+Build Strikecraft Tier (Fortified)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Stout) (aiallied)|display_name]
+>建造攻击舰（坚固型）
+Build Strikecraft Tier (Stout)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Sinister) (aiallied)|display_name]
+>建造突击舰 (Sinister)
+Build Strikecraft Tier (Sinister)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Enraged) (aiallied)|display_name]
+>建造突击机层级（狂怒）
+Build Strikecraft Tier (Enraged)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Spirited) (aiallied)|display_name]
+>建造攻击机层级 (Spirited)
+Build Strikecraft Tier (Spirited)
+* [DarkZenithResourceConversion|Build Guardian Tier (aiallied)|display_name]
+>建造守护者等级
+Build Guardian Tier
+* [DarkZenithResourceConversion|Build Guardian Tier (Mark 3) (aiallied)|display_name]
+>建造守护者层级 (Mark 3)
+Build Guardian Tier (Mark 3)
+* [DarkZenithResourceConversion|Build Guardian Tier (Fortified) (aiallied)|display_name]
+>建造守护者层级（强化）
+Build Guardian Tier (Fortified)
+* [DarkZenithResourceConversion|Build Guardian Tier (Stout) (aiallied)|display_name]
+>建造守护者层级（坚固）
+Build Guardian Tier (Stout)
+* [DarkZenithResourceConversion|Build Guardian Tier (Sinister) (aiallied)|display_name]
+>建造守护者层级 (Sinister)
+Build Guardian Tier (Sinister)
+* [DarkZenithResourceConversion|Build Guardian Tier (Enraged) (aiallied)|display_name]
+>建造守卫者层级（狂怒）
+Build Guardian Tier (Enraged)
+* [DarkZenithResourceConversion|Build Guardian Tier (Spirited) (aiallied)|display_name]
+>建造守护者等级（激昂）
+Build Guardian Tier (Spirited)
+* [DarkZenithResourceConversion|Build Dire Tier (aiallied)|display_name]
+>建造 Dire 级
+Build Dire Tier
+* [DarkZenithResourceConversion|Build Dire Tier (Mark 4) (aiallied)|display_name]
+>建造 Dire 级 (Mark 4)
+Build Dire Tier (Mark 4)
+* [DarkZenithResourceConversion|Build Dire Tier (Fortified) (aiallied)|display_name]
+>建造 Dire 级（强化型）
+Build Dire Tier (Fortified)
+* [DarkZenithResourceConversion|Build Dire Tier (Stout) (aiallied)|display_name]
+>建造 Dire 级（Stout）
+Build Dire Tier (Stout)
+* [DarkZenithResourceConversion|Build Dire Tier (Sinister) (aiallied)|display_name]
+>建造 Dire 级 (Sinister)
+Build Dire Tier (Sinister)
+* [DarkZenithResourceConversion|Build Dire Tier (Enraged) (aiallied)|display_name]
+>建造 Dire 级 (狂怒)
+Build Dire Tier (Enraged)
+* [DarkZenithResourceConversion|Build Dire Tier (Spirited) (aiallied)|display_name]
+>建造 Dire 级 (Spirited)
+Build Dire Tier (Spirited)
+* [DarkZenithResourceConversion|Build Pirate Tier 1 (aiallied)|display_name]
+>建造海盗守护者
+Build Pirate Guardian
+* [DarkZenithResourceConversion|Build Pirate Tier 2 (aiallied)|display_name]
+>建造海盗 Dire
+Build Pirate Dire
+* [DarkZenithResourceConversion|Build Exo Tier (aiallied)|display_name]
+>建造 Exo 等级
+Build Exo Tier
+* [DarkZenithResourceConversion|Build Exo Tier (Mark 7) (aiallied)|display_name]
+>建造 Exo 层级 (Mark 7)
+Build Exo Tier (Mark 7)
+* [DarkZenithResourceConversion|Build Exo Tier (Fortified) (aiallied)|display_name]
+>建造 Exo 层级（强化）
+Build Exo Tier (Fortified)
+* [DarkZenithResourceConversion|Build Exo Tier (Stout) (aiallied)|display_name]
+>建造 Exo 级（Stout）
+Build Exo Tier (Stout)
+* [DarkZenithResourceConversion|Build Exo Tier (Sinister) (aiallied)|display_name]
+>建造 Exo 层级 (Sinister)
+Build Exo Tier (Sinister)
+* [DarkZenithResourceConversion|Build Exo Tier (Enraged) (aiallied)|display_name]
+>建造 Exo 层级 (狂暴)
+Build Exo Tier (Enraged)
+* [DarkZenithResourceConversion|Build Exo Tier (Spirited) (aiallied)|display_name]
+>建造 Exo 等级（Spirited）
+Build Exo Tier (Spirited)
+* [DarkZenithResourceConversion|Build Weak Defensive Structure (aiallied)|display_name]
+>建造弱效防御建筑
+Build Weak Defensive Structure
+* [DarkZenithResourceConversion|Build Strong Defensive Structure (aiallied)|display_name]
+>建造强力防御建筑
+Build Strong Defensive Structure
+* [DarkZenithResourceConversion|Build Cheap Utility Structure (aiallied)|display_name]
+>建造廉价实用结构
+Build Cheap Utility Structure
+* [DarkZenithResourceConversion|Build Medium Utility Structure (aiallied)|display_name]
+>建造中型辅助结构
+Build Medium Utility Structure
+* [DarkZenithResourceConversion|Upgrade Green Production For Epistyles (aiallied)|display_name]
+>升级 Epistyles 的 Thaumite 生产系统
+Upgrade Thaumite Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Blue Production For Epistyles (aiallied)|display_name]
+>升级 Epistyles 的 Chelonium 生产系统
+Upgrade Chelonium Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade White Production For Epistyles (aiallied)|display_name]
+>升级 Epistyles 的 Alkahest 生产系统
+Upgrade Alkahest Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Red Production For Epistyles (aiallied)|display_name]
+>为 Epistyles 升级 Izumite 生产系统
+Upgrade Izumite Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Black Production For Epistyles (aiallied)|display_name]
+>为 Epistyles 升级 Skrith 生产系统
+Upgrade Skrith Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Metal Production For Epistyles (aiallied)|display_name]
+>升级 Epistyles 的金属生产
+Upgrade Metal Production For Epistyles
+* [DarkZenithResourceConversion|Allow More Terminii To Be Built (aiallied)|display_name]
+>允许建造更多 Terminii
+Allow More Terminii To Be Built
+* [DarkZenithResourceConversion|Allow More Epistyles To Be Built (aiallied)|display_name]
+>允许建造更多 Epistyles
+Allow More Epistyles To Be Built
+* [DarkZenithResourceConversion|Build Additional Utility Per Planet (aiallied)|display_name]
+>每个星球额外建造 Utility
+Build Additional Utility Per Planet
+* [DarkZenithResourceConversion|Unlock Guardian Tier Units (aiallied)|display_name]
+>解锁守卫者层级单位
+Unlock Guardian Tier Units
+* [DarkZenithResourceConversion|Unlock Dire Tier Units (aiallied)|display_name]
+>解锁 Dire 级单位
+Unlock Dire Tier Units
+* [DarkZenithResourceConversion|Unlock Exo Tier Units (aiallied)|display_name]
+>解锁 Exo 层级单位
+Unlock Exo Tier Units
+* [DarkZenithResourceConversion|Unlock Enraged Strikecraft Tier (aiallied)|display_name]
+>解锁狂怒突击艇等级
+Unlock Enraged Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Stout Strikecraft Tier (aiallied)|display_name]
+>解锁 Stout 攻击机等级
+Unlock Stout Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Foritied Strikecraft Tier (aiallied)|display_name]
+>解锁强化突击舰等级
+Unlock Fortified Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Spirited Strikecraft Tier (aiallied)|display_name]
+>解锁 Spirited Strikecraft 层级
+Unlock Spirited Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Sinister Strikecraft Tier (aiallied)|display_name]
+>解锁 Sinister Strikecraft 层级
+Unlock Sinister Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Enraged Guardian Tier (aiallied)|display_name]
+>解锁狂怒守护者层级
+Unlock Enraged Guardian Tier
+* [DarkZenithResourceConversion|Unlock Stout Guardian Tier (aiallied)|display_name]
+>解锁 Stout Guardian 层级
+Unlock Stout Guardian Tier
+* [DarkZenithResourceConversion|Unlock Foritied Guardian Tier (aiallied)|display_name]
+>解锁强化守卫者层级
+Unlock Fortified Guardian Tier
+* [DarkZenithResourceConversion|Unlock Spirited Guardian Tier (aiallied)|display_name]
+>解锁 Spirited Guardian 阶级
+Unlock Spirited Guardian Tier
+* [DarkZenithResourceConversion|Unlock Sinister Guardian Tier (aiallied)|display_name]
+>解锁邪恶守卫者等级
+Unlock Sinister Guardian Tier
+* [DarkZenithResourceConversion|Unlock Enraged Dire Tier (aiallied)|display_name]
+>解锁狂怒 Dire 级
+Unlock Enraged Dire Tier
+* [DarkZenithResourceConversion|Unlock Stout Dire Tier (aiallied)|display_name]
+>解锁 Stout Dire 级
+Unlock Stout Dire Tier
+* [DarkZenithResourceConversion|Unlock Foritied Dire Tier (aiallied)|display_name]
+>解锁强化 Dire 级
+Unlock Fortified Dire Tier
+* [DarkZenithResourceConversion|Unlock Spirited Dire Tier (aiallied)|display_name]
+>解锁 Spirited Dire 层级
+Unlock Spirited Dire Tier
+* [DarkZenithResourceConversion|Unlock Sinister Dire Tier (aiallied)|display_name]
+>解锁 Sinister Dire 级
+Unlock Sinister Dire Tier
+* [DarkZenithResourceConversion|Unlock Enraged Exo Tier (aiallied)|display_name]
+>解锁狂怒 Exo 层级
+Unlock Enraged Exo Tier
+* [DarkZenithResourceConversion|Unlock Stout Exo Tier (aiallied)|display_name]
+>解锁 Stout Exo 三级
+Unlock Stout Exo Three
+* [DarkZenithResourceConversion|Unlock Foritied Exo Tier (aiallied)|display_name]
+>解锁强化 Exo 三级
+Unlock Fortified Exo Three
+* [DarkZenithResourceConversion|Unlock Spirited Exo Tier (aiallied)|display_name]
+>解锁 Spirited Exo 三级
+Unlock Spirited Exo Three
+* [DarkZenithResourceConversion|Unlock Sinister Exo Tier (aiallied)|display_name]
+>解锁 Sinister Exo 层级
+Unlock Sinister Exo Tier
+* [DarkZenithResourceConversion|Unlock Mark Two (aiallied)|display_name]
+>解锁 Mark Two
+Unlock Mark Two
+* [DarkZenithResourceConversion|Unlock Mark Three (aiallied)|display_name]
+>解锁 Mark Three
+Unlock Mark Three
+* [DarkZenithResourceConversion|Unlock Mark Four (aiallied)|display_name]
+>解锁 Mark Four
+Unlock Mark Four
+* [DarkZenithResourceConversion|Unlock Mark Five (aiallied)|display_name]
+>解锁 Mark Five
+Unlock Mark Five
+* [DarkZenithResourceConversion|Unlock Mark Six (aiallied)|display_name]
+>解锁 Mark Six
+Unlock Mark Six
+* [DarkZenithResourceConversion|Unlock Mark Seven (aiallied)|display_name]
+>解锁 Mark Seven
+Unlock Mark Seven
+* [DarkZenithResourceConversion|Make Green (human)|display_name]
+>生产 Thaumite
+Make Thaumite
+* [DarkZenithResourceConversion|Make White (human)|display_name]
+>制造 Alkahest
+Make Alkahest
+* [DarkZenithResourceConversion|Make Blue (human)|display_name]
+>制造 Chelonium
+Make Chelonium
+* [DarkZenithResourceConversion|Make Red (human)|display_name]
+>制造 Izumite
+Make Izumite
+* [DarkZenithResourceConversion|Make Black (human)|display_name]
+>制造 Skrith
+Make Skrith
+* [DarkZenithResourceConversion|Build Transport (human)|display_name]
+>建造运输舰
+Build Transport
+* [DarkZenithResourceConversion|Build Harvester (human)|display_name]
+>建造采集器
+Build Harvester
+* [DarkZenithResourceConversion|Build Epistyle (human)|display_name]
+>建造 Epistyle
+Build Epistyle
+* [DarkZenithResourceConversion|Build Metal Terminus (human)|display_name]
+>建造 Octiron Terminus
+Build Octiron Terminus
+* [DarkZenithResourceConversion|Build White Terminus (human)|display_name]
+>建造 Alkahest Terminus
+Build Alkahest Terminus
+* [DarkZenithResourceConversion|Build Blue Terminus (human)|display_name]
+>建造 Chelonium Terminus
+Build Chelonium Terminus
+* [DarkZenithResourceConversion|Build Green Terminus (human)|display_name]
+>建造 Thaumite Terminus
+Build Thaumite Terminus
+* [DarkZenithResourceConversion|Build Red Terminus (human)|display_name]
+>建造 Izumite Terminus
+Build Izumite Terminus
+* [DarkZenithResourceConversion|Build Black Terminus (human)|display_name]
+>建造 Skrith Terminus
+Build Skrith Terminus
+* [DarkZenithResourceConversion|Build Tier Zero (human)|display_name]
+>建造突击机
+Build Strikecraft
+* [DarkZenithResourceConversion|Build Tier Zero (Mark 2) (human)|display_name]
+>建造突击舰（Mark 2）
+Build Strikecraft (Mark 2)
+* [DarkZenithResourceConversion|Build Tier Zero (Fortified) (human)|display_name]
+>建造突击舰（强化）
+Build Strikecraft (Fortified)
+* [DarkZenithResourceConversion|Build Tier Zero (Stout) (human)|display_name]
+>建造突击舰（坚固）
+Build Strikecraft (Stout)
+* [DarkZenithResourceConversion|Build Tier Zero (Sinister) (human)|display_name]
+>建造攻击机 (Sinister)
+Build Strikecraft (Sinister)
+* [DarkZenithResourceConversion|Build Tier Zero (Enraged) (human)|display_name]
+>建造攻击机（狂怒）
+Build Strikecraft (Enraged)
+* [DarkZenithResourceConversion|Build Tier Zero (Spirited) (human)|display_name]
+>建造攻击机（士气高昂）
+Build Strikecraft (Spirited)
+* [DarkZenithResourceConversion|Build Tier One (human)|display_name]
+>建造守护者
+Build Guardian
+* [DarkZenithResourceConversion|Build Tier One (Mark 3) (human)|display_name]
+>建造守护者（Mark 3）
+Build Guardian (Mark 3)
+* [DarkZenithResourceConversion|Build Tier One (Fortified) (human)|display_name]
+>建造守卫者（强化）
+Build Guardian (Fortified)
+* [DarkZenithResourceConversion|Build Tier One (Stout) (human)|display_name]
+>建造守卫者（坚固型）
+Build Guardian (Stout)
+* [DarkZenithResourceConversion|Build Tier One (Sinister) (human)|display_name]
+>建造守卫者（Sinister）
+Build Guardian (Sinister)
+* [DarkZenithResourceConversion|Build Tier One (Enraged) (human)|display_name]
+>建造守护者（狂暴）
+Build Guardian (Enraged)
+* [DarkZenithResourceConversion|Build Tier One (Spirited) (human)|display_name]
+>建造守卫者（士气高昂）
+Build Guardian (Spirited)
+* [DarkZenithResourceConversion|Build Tier Two (human)|display_name]
+>建造 Dire
+Build Dire
+* [DarkZenithResourceConversion|Build Tier Two (Mark 4) (human)|display_name]
+>建造 Dire（Mark 4）
+Build Dire (Mark 4)
+* [DarkZenithResourceConversion|Build Tier Two (Fortified) (human)|display_name]
+>建造 Dire（加固型）
+Build Dire (Fortified)
+* [DarkZenithResourceConversion|Build Tier Two (Stout) (human)|display_name]
+>建造 Dire（坚固）
+Build Dire (Stout)
+* [DarkZenithResourceConversion|Build Tier Two (Sinister) (human)|display_name]
+>建造 Dire (Sinister)
+Build Dire (Sinister)
+* [DarkZenithResourceConversion|Build Tier Two (Enraged) (human)|display_name]
+>建造 Dire（狂暴）
+Build Dire (Enraged)
+* [DarkZenithResourceConversion|Build Tier Two (Spirited) (human)|display_name]
+>建造 Dire（Spirited）
+Build Dire (Spirited)
+* [DarkZenithResourceConversion|Build Pirate Tier 1 (human)|display_name]
+>建造海盗守护者
+Build Pirate Guardian
+* [DarkZenithResourceConversion|Build Pirate Tier 2 (human)|display_name]
+>建造海盗 Dire
+Build Pirate Dire
+* [DarkZenithResourceConversion|Build Tier Three (human)|display_name]
+>建造 Exo
+Build Exo
+* [DarkZenithResourceConversion|Build Tier Three (Mark 7) (human)|display_name]
+>建造 Exo (Mark 7)
+Build Exo (Mark 7)
+* [DarkZenithResourceConversion|Build Tier Three (Fortified) (human)|display_name]
+>建造 Exo (强化型)
+Build Exo (Fortified)
+* [DarkZenithResourceConversion|Build Tier Three (Stout) (human)|display_name]
+>建造 Exo（Stout）
+Build Exo (Stout)
+* [DarkZenithResourceConversion|Build Tier Three (Sinister) (human)|display_name]
+>建造 Exo (Sinister)
+Build Exo (Sinister)
+* [DarkZenithResourceConversion|Build Tier Three (Enraged) (human)|display_name]
+>建造 Exo（狂暴）
+Build Exo (Enraged)
+* [DarkZenithResourceConversion|Build Tier Three (Spirited) (human)|display_name]
+>建造 Exo（激昂）
+Build Exo (Spirited)
+* [DarkZenithResourceConversion|Build Weak Defensive Structure (human)|display_name]
+>建造弱效防御建筑
+Build Weak Defensive Structure
+* [DarkZenithResourceConversion|Build Strong Defensive Structure (human)|display_name]
+>建造强力防御建筑
+Build Strong Defensive Structure
+* [DarkZenithResourceConversion|Build Cheap Utility Structure (human)|display_name]
+>建造廉价功能结构
+Build Cheap Utility Structure
+* [DarkZenithResourceConversion|Build Medium Utility Structure (human)|display_name]
+>建造中型实用结构
+Build Medium Utility Structure
+* [DarkZenithResourceConversion|Upgrade Green Production For Epistyles (human)|display_name]
+>升级 Epistyles 的 Thaumite 生产系统
+Upgrade Thaumite Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Blue Production For Epistyles (human)|display_name]
+>为 Epistyles 升级 Chelonium 生产系统
+Upgrade Chelonium Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade White Production For Epistyles (human)|display_name]
+>升级 Epistyles 的 Alkahest 生产系统
+Upgrade Alkahest Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Red Production For Epistyles (human)|display_name]
+>为 Epistyles 升级 Izumite 生产系统
+Upgrade Izumite Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Black Production For Epistyles (human)|display_name]
+>为对抗 Epistyles 升级 Skrith 生产系统
+Upgrade Skrith Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Metal Production For Epistyles (human)|display_name]
+>升级 Epistyles 的 Octiron 生产系统
+Upgrade Octiron Production For Epistyles
+* [DarkZenithResourceConversion|Allow More Terminii To Be Built (human)|display_name]
+>允许建造更多 Terminii
+Allow More Terminii To Be Built
+* [DarkZenithResourceConversion|Allow More Epistyles To Be Built (human)|display_name]
+>允许建造更多 Epistyle
+Allow More Epistyles To Be Built
+* [DarkZenithResourceConversion|Build Additional Utility Per Planet (human)|display_name]
+>每个星球额外建造 Utility
+Build Additional Utility Per Planet
+* [DarkZenithResourceConversion|Unlock Guardian Tier Units (human)|display_name]
+>解锁守护级单位
+Unlock Guardian Tier Units
+* [DarkZenithResourceConversion|Unlock Dire Tier Units (human)|display_name]
+>解锁 Dire 级单位
+Unlock Dire Tier Units
+* [DarkZenithResourceConversion|Unlock Exo Tier Units (human)|display_name]
+>解锁 Exo 级单位
+Unlock Exo Tier Units
+* [DarkZenithResourceConversion|Unlock Enraged Strikecraft Tier (human)|display_name]
+>解锁狂怒攻击舰等级
+Unlock Enraged Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Stout Strikecraft Tier (human)|display_name]
+>解锁坚固型攻击机等级
+Unlock Stout Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Foritied Strikecraft Tier (human)|display_name]
+>解锁强化攻击舰等级
+Unlock Fortified Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Spirited Strikecraft Tier (human)|display_name]
+>解锁 Spirited Strikecraft 层级
+Unlock Spirited Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Sinister Strikecraft Tier (human)|display_name]
+>解锁 Sinister 攻击机等级
+Unlock Sinister Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Enraged Guardian Tier (human)|display_name]
+>解锁暴怒守卫层级
+Unlock Enraged Guardian Tier
+* [DarkZenithResourceConversion|Unlock Stout Guardian Tier (human)|display_name]
+>解锁 Stout Guardian 级
+Unlock Stout Guardian Tier
+* [DarkZenithResourceConversion|Unlock Foritied Guardian Tier (human)|display_name]
+>解锁强化守护者等级
+Unlock Fortified Guardian Tier
+* [DarkZenithResourceConversion|Unlock Spirited Guardian Tier (human)|display_name]
+>解锁 Spirited Guardian 阶级
+Unlock Spirited Guardian Tier
+* [DarkZenithResourceConversion|Unlock Sinister Guardian Tier (human)|display_name]
+>解锁 Sinister Guardian 层级
+Unlock Sinister Guardian Tier
+* [DarkZenithResourceConversion|Unlock Enraged Dire Tier (human)|display_name]
+>解锁狂怒 Dire 级
+Unlock Enraged Dire Tier
+* [DarkZenithResourceConversion|Unlock Stout Dire Tier (human)|display_name]
+>解锁 Stout Dire 级
+Unlock Stout Dire Tier
+* [DarkZenithResourceConversion|Unlock Foritied Dire Tier (human)|display_name]
+>解锁强化 Dire 级
+Unlock Fortified Dire Tier
+* [DarkZenithResourceConversion|Unlock Spirited Dire Tier (human)|display_name]
+>解锁 Spirited Dire 级
+Unlock Spirited Dire Tier
+* [DarkZenithResourceConversion|Unlock Sinister Dire Tier (human)|display_name]
+>解锁 Sinister Dire 级
+Unlock Sinister Dire Tier
+* [DarkZenithResourceConversion|Unlock Enraged Exo Tier (human)|display_name]
+>解锁狂怒 Exo 层级
+Unlock Enraged Exo Tier
+* [DarkZenithResourceConversion|Unlock Stout Exo Tier (human)|display_name]
+>解锁 Stout 三级
+Unlock Stout Tier Three
+* [DarkZenithResourceConversion|Unlock Foritied Exo Tier (human)|display_name]
+>解锁强化型三级
+Unlock Fortified Tier Three
+* [DarkZenithResourceConversion|Unlock Spirited Exo Tier (human)|display_name]
+>解锁三级 Spirited
+Unlock Spirited Tier Three
+* [DarkZenithResourceConversion|Unlock Sinister Exo Tier (human)|display_name]
+>解锁 Sinister Exo 层级
+Unlock Sinister Exo Tier
+* [DarkZenithResourceConversion|Unlock Mark Two (human)|display_name]
+>解锁 Mark Two
+Unlock Mark Two
+* [DarkZenithResourceConversion|Unlock Mark Three (human)|display_name]
+>解锁 Mark Three
+Unlock Mark Three
+* [DarkZenithResourceConversion|Unlock Mark Four (human)|display_name]
+>解锁 Mark Four
+Unlock Mark Four
+* [DarkZenithResourceConversion|Unlock Mark Five (human)|display_name]
+>解锁 Mark Five
+Unlock Mark Five
+* [DarkZenithResourceConversion|Unlock Mark Six (human)|display_name]
+>解锁 Mark Six
+Unlock Mark Six
+* [DarkZenithResourceConversion|Unlock Mark Seven (human)|display_name]
+>解锁 Mark Seven
+Unlock Mark Seven
+* [DarkZenithResourceConversion|Make Green (minorfaction)|display_name]
+>制造 Thaumite
+Make Thaumite
+* [DarkZenithResourceConversion|Make White (minorfaction)|display_name]
+>制造 Alkahest
+Make Alkahest
+* [DarkZenithResourceConversion|Make Blue (minorfaction)|display_name]
+>制造 Chelonium
+Make Chelonium
+* [DarkZenithResourceConversion|Make Red (minorfaction)|display_name]
+>制造 Izumite
+Make Izumite
+* [DarkZenithResourceConversion|Make Black (minorfaction)|display_name]
+>制造 Skrith
+Make Skrith
+* [DarkZenithResourceConversion|Build Transport (minorfaction)|display_name]
+>建造运输船
+Build Transport
+* [DarkZenithResourceConversion|Build Harvester (minorfaction)|display_name]
+>建造采集器
+Build Harvester
+* [DarkZenithResourceConversion|Build Epistyle (minorfaction)|display_name]
+>建造 Epistyle
+Build Epistyle
+* [DarkZenithResourceConversion|Build Metal Terminus (minorfaction)|display_name]
+>建造 Octiron Terminus
+Build Octiron Terminus
+* [DarkZenithResourceConversion|Build White Terminus (minorfaction)|display_name]
+>建造 White Terminus
+Build White Terminus
+* [DarkZenithResourceConversion|Build Blue Terminus (minorfaction)|display_name]
+>建造蓝色 Terminus
+Build Blue Terminus
+* [DarkZenithResourceConversion|Build Green Terminus (minorfaction)|display_name]
+>建造 Thaumite Terminus
+Build Thaumite Terminus
+* [DarkZenithResourceConversion|Build Red Terminus (minorfaction)|display_name]
+>建造 Izumite Terminus
+Build Izumite Terminus
+* [DarkZenithResourceConversion|Build Black Terminus (minorfaction)|display_name]
+>建造 Skrith 终端
+Build Skrith Terminus
+* [DarkZenithResourceConversion|Build Strikecraft Tier (minorfaction)|display_name]
+>建造攻击艇层级
+Build Strikecraft Tier
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Mark 2) (minorfaction)|display_name]
+>建造攻击机等级 (Mark 2)
+Build Strikecraft Tier (Mark 2)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Fortified) (minorfaction)|display_name]
+>建造攻击艇等级 (强化)
+Build Strikecraft Tier (Fortified)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Stout) (minorfaction)|display_name]
+>建造攻击舰 等级 (Stout)
+Build Strikecraft Tier (Stout)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Sinister) (minorfaction)|display_name]
+>建造 Strikecraft 等级 (Sinister)
+Build Strikecraft Tier (Sinister)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Enraged) (minorfaction)|display_name]
+>建造攻击机等级（狂暴）
+Build Strikecraft Tier (Enraged)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Spirited) (minorfaction)|display_name]
+>建造攻击机层级 (Spirited)
+Build Strikecraft Tier (Spirited)
+* [DarkZenithResourceConversion|Build Guardian Tier (minorfaction)|display_name]
+>建造守护者级
+Build Guardian Tier
+* [DarkZenithResourceConversion|Build Guardian Tier (Mark 3) (minorfaction)|display_name]
+>建造守护者级（Mark 3）
+Build Guardian Tier (Mark 3)
+* [DarkZenithResourceConversion|Build Guardian Tier (Fortified) (minorfaction)|display_name]
+>建造守护者级（强化）
+Build Guardian Tier (Fortified)
+* [DarkZenithResourceConversion|Build Guardian Tier (Stout) (minorfaction)|display_name]
+>建造守护者等级（Stout）
+Build Guardian Tier (Stout)
+* [DarkZenithResourceConversion|Build Guardian Tier (Sinister) (minorfaction)|display_name]
+>建造守护者层级 (Sinister)
+Build Guardian Tier (Sinister)
+* [DarkZenithResourceConversion|Build Guardian Tier (Enraged) (minorfaction)|display_name]
+>建造守卫者层级（狂怒）
+Build Guardian Tier (Enraged)
+* [DarkZenithResourceConversion|Build Guardian Tier (Spirited) (minorfaction)|display_name]
+>建造守护者层级 (Spirited)
+Build Guardian Tier (Spirited)
+* [DarkZenithResourceConversion|Build Dire Tier (minorfaction)|display_name]
+>建造 Dire 级
+Build Dire Tier
+* [DarkZenithResourceConversion|Build Dire Tier (Mark 4) (minorfaction)|display_name]
+>建造 Dire 级 (Mark 4)
+Build Dire Tier (Mark 4)
+* [DarkZenithResourceConversion|Build Dire Tier (Fortified) (minorfaction)|display_name]
+>建造 Dire 层级（加固）
+Build Dire Tier (Fortified)
+* [DarkZenithResourceConversion|Build Dire Tier (Stout) (minorfaction)|display_name]
+>建造 Dire 级 (Stout)
+Build Dire Tier (Stout)
+* [DarkZenithResourceConversion|Build Dire Tier (Sinister) (minorfaction)|display_name]
+>建造 Dire 级 (Sinister)
+Build Dire Tier (Sinister)
+* [DarkZenithResourceConversion|Build Dire Tier (Enraged) (minorfaction)|display_name]
+>建造 Dire 级 (狂怒)
+Build Dire Tier (Enraged)
+* [DarkZenithResourceConversion|Build Dire Tier (Spirited) (minorfaction)|display_name]
+>建造 Dire 级 (Spirited)
+Build Dire Tier (Spirited)
+* [DarkZenithResourceConversion|Build Pirate Tier 1 (minorfaction)|display_name]
+>建造海盗守护者
+Build Pirate Guardian
+* [DarkZenithResourceConversion|Build Pirate Tier 2 (minorfaction)|display_name]
+>建造海盗 Dire
+Build Pirate Dire
+* [DarkZenithResourceConversion|Build Exo Tier (minorfaction)|display_name]
+>建造 Exo 层级
+Build Exo Tier
+* [DarkZenithResourceConversion|Build Exo Tier (Mark 7) (minorfaction)|display_name]
+>建造 Exo 等级 (Mark 7)
+Build Exo Tier (Mark 7)
+* [DarkZenithResourceConversion|Build Exo Tier (Fortified) (minorfaction)|display_name]
+>建造 Exo Tier（加固）
+Build Exo Tier (Fortified)
+* [DarkZenithResourceConversion|Build Exo Tier (Stout) (minorfaction)|display_name]
+>建造 Exo Tier (Stout)
+Build Exo Tier (Stout)
+* [DarkZenithResourceConversion|Build Exo Tier (Sinister) (minorfaction)|display_name]
+>建造 Exo 层级 (Sinister)
+Build Exo Tier (Sinister)
+* [DarkZenithResourceConversion|Build Exo Tier (Enraged) (minorfaction)|display_name]
+>建造 Exo 层级 (狂怒)
+Build Exo Tier (Enraged)
+* [DarkZenithResourceConversion|Build Exo Tier (Spirited) (minorfaction)|display_name]
+>建造 Exo 层级 (Spirited)
+Build Exo Tier (Spirited)
+* [DarkZenithResourceConversion|Build Weak Defensive Structure (minorfaction)|display_name]
+>建造薄弱防御建筑
+Build Weak Defensive Structure
+* [DarkZenithResourceConversion|Build Strong Defensive Structure (minorfaction)|display_name]
+>建造强力防御建筑
+Build Strong Defensive Structure
+* [DarkZenithResourceConversion|Build Cheap Utility Structure (minorfaction)|display_name]
+>建造廉价实用结构
+Build Cheap Utility Structure
+* [DarkZenithResourceConversion|Build Medium Utility Structure (minorfaction)|display_name]
+>建造中型辅助结构
+Build Medium Utility Structure
+* [DarkZenithResourceConversion|Upgrade Green Production For Epistyles (minorfaction)|display_name]
+>升级 Epistyles 的 Thaumite 生产系统
+Upgrade Thaumite Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Blue Production For Epistyles (minorfaction)|display_name]
+>为 Epistyles 升级 Chelonium 生产系统
+Upgrade Chelonium Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade White Production For Epistyles (minorfaction)|display_name]
+>为 Epistyles 升级 Alkahest 生产系统
+Upgrade Alkahest Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Red Production For Epistyles (minorfaction)|display_name]
+>为 Epistyles 升级 Izumite 生产系统
+Upgrade Izumite Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Black Production For Epistyles (minorfaction)|display_name]
+>为 Epistyles 升级 Skrith 生产系统
+Upgrade Skrith Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Metal Production For Epistyles (minorfaction)|display_name]
+>为 Epistyles 升级金属生产
+Upgrade Metal Production For Epistyles
+* [DarkZenithResourceConversion|Allow More Terminii To Be Built (minorfaction)|display_name]
+>允许建造更多 Terminii
+Allow More Terminii To Be Built
+* [DarkZenithResourceConversion|Allow More Epistyles To Be Built (minorfaction)|display_name]
+>允许建造更多 Epistyles
+Allow More Epistyles To Be Built
+* [DarkZenithResourceConversion|Build Additional Utility Per Planet (minorfaction)|display_name]
+>每个星球额外建造实用设施
+Build Additional Utility Per Planet
+* [DarkZenithResourceConversion|Unlock Guardian Tier Units (minorfaction)|display_name]
+>解锁守卫者级单位
+Unlock Guardian Tier Units
+* [DarkZenithResourceConversion|Unlock Dire Tier Units (minorfaction)|display_name]
+>解锁 Dire 级单位
+Unlock Dire Tier Units
+* [DarkZenithResourceConversion|Unlock Exo Tier Units (minorfaction)|display_name]
+>解锁 Exo 层级单位
+Unlock Exo Tier Units
+* [DarkZenithResourceConversion|Unlock Enraged Strikecraft Tier (minorfaction)|display_name]
+>解锁狂怒攻击艇层级
+Unlock Enraged Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Stout Strikecraft Tier (minorfaction)|display_name]
+>解锁 Stout Strikecraft 等级
+Unlock Stout Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Foritied Strikecraft Tier (minorfaction)|display_name]
+>解锁强化攻击机等级
+Unlock Fortified Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Spirited Strikecraft Tier (minorfaction)|display_name]
+>解锁 Spirited Strikecraft 等级
+Unlock Spirited Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Sinister Strikecraft Tier (minorfaction)|display_name]
+>解锁 Sinister Strikecraft 等级
+Unlock Sinister Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Enraged Guardian Tier (minorfaction)|display_name]
+>解锁狂怒守卫者层级
+Unlock Enraged Guardian Tier
+* [DarkZenithResourceConversion|Unlock Stout Guardian Tier (minorfaction)|display_name]
+>解锁 Stout Guardian 层级
+Unlock Stout Guardian Tier
+* [DarkZenithResourceConversion|Unlock Foritied Guardian Tier (minorfaction)|display_name]
+>解锁设防守护者等级
+Unlock Fortified Guardian Tier
+* [DarkZenithResourceConversion|Unlock Spirited Guardian Tier (minorfaction)|display_name]
+>解锁 Spirited Guardian 等级
+Unlock Spirited Guardian Tier
+* [DarkZenithResourceConversion|Unlock Sinister Guardian Tier (minorfaction)|display_name]
+>解锁 Sinister Guardian 等级
+Unlock Sinister Guardian Tier
+* [DarkZenithResourceConversion|Unlock Enraged Dire Tier (minorfaction)|display_name]
+>解锁狂怒 Dire 级
+Unlock Enraged Dire Tier
+* [DarkZenithResourceConversion|Unlock Stout Dire Tier (minorfaction)|display_name]
+>解锁 Stout Dire 层级
+Unlock Stout Dire Tier
+* [DarkZenithResourceConversion|Unlock Foritied Dire Tier (minorfaction)|display_name]
+>解锁强化 Dire 级
+Unlock Fortified Dire Tier
+* [DarkZenithResourceConversion|Unlock Spirited Dire Tier (minorfaction)|display_name]
+>解锁 Spirited Dire 层级
+Unlock Spirited Dire Tier
+* [DarkZenithResourceConversion|Unlock Sinister Dire Tier (minorfaction)|display_name]
+>解锁 Sinister Dire 级
+Unlock Sinister Dire Tier
+* [DarkZenithResourceConversion|Unlock Enraged Exo Tier (minorfaction)|display_name]
+>解锁狂怒 Exo 阶级
+Unlock Enraged Exo Tier
+* [DarkZenithResourceConversion|Unlock Stout Exo Tier (minorfaction)|display_name]
+>解锁 Stout Exo 三级
+Unlock Stout Exo Three
+* [DarkZenithResourceConversion|Unlock Foritied Exo Tier (minorfaction)|display_name]
+>解锁强化 Exo 三级
+Unlock Fortified Exo Three
+* [DarkZenithResourceConversion|Unlock Spirited Exo Tier (minorfaction)|display_name]
+>解锁 Spirited Exo 三级
+Unlock Spirited Exo Three
+* [DarkZenithResourceConversion|Unlock Sinister Exo Tier (minorfaction)|display_name]
+>解锁 Sinister Exo 等级
+Unlock Sinister Exo Tier
+* [DarkZenithResourceConversion|Unlock Mark Two (minorfaction)|display_name]
+>解锁 Mark Two
+Unlock Mark Two
+* [DarkZenithResourceConversion|Unlock Mark Three (minorfaction)|display_name]
+>解锁 Mark Three
+Unlock Mark Three
+* [DarkZenithResourceConversion|Unlock Mark Four (minorfaction)|display_name]
+>解锁 Mark Four
+Unlock Mark Four
+* [DarkZenithResourceConversion|Unlock Mark Five (minorfaction)|display_name]
+>解锁第五型
+Unlock Mark Five
+* [DarkZenithResourceConversion|Unlock Mark Six (minorfaction)|display_name]
+>解锁 Mark Six
+Unlock Mark Six
+* [DarkZenithResourceConversion|Unlock Mark Seven (minorfaction)|display_name]
+>解锁 Mark Seven
+Unlock Mark Seven
+* [DarkZenithResourceConversion|Make Green (player)|display_name]
+>制造 Thaumite
+Make Thaumite
+* [DarkZenithResourceConversion|Make White (player)|display_name]
+>制造 Alkahest
+Make Alkahest
+* [DarkZenithResourceConversion|Make Blue (player)|display_name]
+>制造 Chelonium
+Make Chelonium
+* [DarkZenithResourceConversion|Make Red (player)|display_name]
+>制造 Izumite
+Make Izumite
+* [DarkZenithResourceConversion|Make Black (player)|display_name]
+>制造 Skrith
+Make Skrith
+* [DarkZenithResourceConversion|Build Transport (player)|display_name]
+>建造运输舰
+Build Transport
+* [DarkZenithResourceConversion|Build Harvester (player)|display_name]
+>建造采集器
+Build Harvester
+* [DarkZenithResourceConversion|Build Epistyle (player)|display_name]
+>建造 Epistyle
+Build Epistyle
+* [DarkZenithResourceConversion|Build Metal Terminus (player)|display_name]
+>建造 Octiron Terminus
+Build Octiron Terminus
+* [DarkZenithResourceConversion|Build White Terminus (player)|display_name]
+>建造 Alkahest（白色）Terminus
+Build Alkahest (White) Terminus
+* [DarkZenithResourceConversion|Build Blue Terminus (player)|display_name]
+>建造 Chelonium（蓝）Terminus
+Build Chelonium (Blue) Terminus
+* [DarkZenithResourceConversion|Build Green Terminus (player)|display_name]
+>建造 Thaumite (绿色) Terminus
+Build Thaumite (Green) Terminus
+* [DarkZenithResourceConversion|Build Red Terminus (player)|display_name]
+>建造 Izumite (红) 终端站
+Build Izumite (Red) Terminus
+* [DarkZenithResourceConversion|Build Black Terminus (player)|display_name]
+>建造 Skrith (黑) Terminus
+Build Skrith (Black) Terminus
+* [DarkZenithResourceConversion|Build Strikecraft Tier (player)|display_name]
+>建造 Strikecraft 等级
+Build Strikecraft Tier
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Mark 2) (player)|display_name]
+>建造攻击机等级 (Mark 2)
+Build Strikecraft Tier (Mark 2)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Fortified) (player)|display_name]
+>建造突击舰层级（强化）
+Build Strikecraft Tier (Fortified)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Fortified) (player)|Description]
+>强化型舰船消耗 Chelonium，并拥有额外的防御系统
+Fortified ships cost Chelonium and have additional defensive systems
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Stout) (player)|display_name]
+>建造突击舰层级（坚固）
+Build Strikecraft Tier (Stout)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Stout) (player)|Description]
+>Stout 级飞船消耗 Thaumite，但更加耐打
+Stout ships cost Thaumite and are more tanky
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Sinister) (player)|display_name]
+>建造攻击艇等级 (Sinister)
+Build Strikecraft Tier (Sinister)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Sinister) (player)|Description]
+>Sinister 舰船消耗 Skrith，并具备群体控制效果。
+Sinister ships cost Skrith, and have crowd control.
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Enraged) (player)|display_name]
+>建造攻击机层级（狂怒）
+Build Strikecraft Tier (Enraged)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Enraged) (player)|Description]
+>狂暴舰船需消耗 Izumite，并拥有额外武器
+Enraged ships cost Izumite and have have extra weapons
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Spirited) (player)|display_name]
+>建造攻击机等级 (Spirited)
+Build Strikecraft Tier (Spirited)
+* [DarkZenithResourceConversion|Build Strikecraft Tier (Spirited) (player)|Description]
+>Spirited 舰船消耗 Alkahest，并具备隐形与高速特性
+Spirited ships cost Alkahest and are cloaked and fast
+* [DarkZenithResourceConversion|Build Guardian Tier (player)|display_name]
+>建造 Guardian 级
+Build Guardian Tier
+* [DarkZenithResourceConversion|Build Guardian Tier (Mark 3) (player)|display_name]
+>建造守护者（Mark 3）
+Build Guardian Tier (Mark 3)
+* [DarkZenithResourceConversion|Build Guardian Tier (Fortified) (player)|display_name]
+>建造守护者级（加固）
+Build Guardian Tier (Fortified)
+* [DarkZenithResourceConversion|Build Guardian Tier (Fortified) (player)|Description]
+>加固型舰船消耗 Chelonium，并拥有额外的防御系统
+Fortified ships cost Chelonium and have additional defensive systems
+* [DarkZenithResourceConversion|Build Guardian Tier (Stout) (player)|display_name]
+>建造守护者级（坚固）
+Build Guardian Tier (Stout)
+* [DarkZenithResourceConversion|Build Guardian Tier (Stout) (player)|Description]
+>Stout 级飞船消耗 Thaumite，但更加耐打
+Stout ships cost Thaumite and are more tanky
+* [DarkZenithResourceConversion|Build Guardian Tier (Sinister) (player)|display_name]
+>建造守护者等级（Sinister）
+Build Guardian Tier (Sinister)
+* [DarkZenithResourceConversion|Build Guardian Tier (Sinister) (player)|Description]
+>Sinister 级飞船消耗 Skrith，并具备群体控制能力。
+Sinister ships cost Skrith, and have crowd control.
+* [DarkZenithResourceConversion|Build Guardian Tier (Enraged) (player)|display_name]
+>建造守护者等级（狂怒）
+Build Guardian Tier (Enraged)
+* [DarkZenithResourceConversion|Build Guardian Tier (Enraged) (player)|Description]
+>狂暴舰船消耗 Izumite，并拥有额外武器
+Enraged ships cost Izumite and have have extra weapons
+* [DarkZenithResourceConversion|Build Guardian Tier (Spirited) (player)|display_name]
+>建造 Guardian 级 (Spirited)
+Build Guardian Tier (Spirited)
+* [DarkZenithResourceConversion|Build Guardian Tier (Spirited) (player)|Description]
+>Spirited 舰船消耗 Alkahest，并具有隐形和高速特性
+Spirited ships cost Alkahest and are cloaked and fast
+* [DarkZenithResourceConversion|Build Dire Tier (player)|display_name]
+>建造 Dire 层级
+Build Dire Tier
+* [DarkZenithResourceConversion|Build Dire Tier (Mark 4) (player)|display_name]
+>建造 Dire 级 (Mark 4)
+Build Dire Tier (Mark 4)
+* [DarkZenithResourceConversion|Build Dire Tier (Fortified) (player)|display_name]
+>建造 Dire 级（加固型）
+Build Dire Tier (Fortified)
+* [DarkZenithResourceConversion|Build Dire Tier (Fortified) (player)|Description]
+>强化型舰船消耗 Chelonium，并拥有额外的防御系统
+Fortified ships cost Chelonium and have additional defensive systems
+* [DarkZenithResourceConversion|Build Dire Tier (Stout) (player)|display_name]
+>建造 Dire 级 (Stout)
+Build Dire Tier (Stout)
+* [DarkZenithResourceConversion|Build Dire Tier (Stout) (player)|Description]
+>Stout 舰船消耗 Thaumite，但更加耐打
+Stout ships cost Thaumite and are more tanky
+* [DarkZenithResourceConversion|Build Dire Tier (Sinister) (player)|display_name]
+>建造 Dire 级 (Sinister)
+Build Dire Tier (Sinister)
+* [DarkZenithResourceConversion|Build Dire Tier (Sinister) (player)|Description]
+>Sinister 舰船消耗 Skrith，并具备群体控制能力。
+Sinister ships cost Skrith, and have crowd control.
+* [DarkZenithResourceConversion|Build Dire Tier (Enraged) (player)|display_name]
+>建造 Dire 级（狂怒）
+Build Dire Tier (Enraged)
+* [DarkZenithResourceConversion|Build Dire Tier (Enraged) (player)|Description]
+>狂暴舰船消耗 Izumite，并拥有额外武器
+Enraged ships cost Izumite and have have extra weapons
+* [DarkZenithResourceConversion|Build Dire Tier (Spirited) (player)|display_name]
+>建造 Dire 级（Spirited）
+Build Dire Tier (Spirited)
+* [DarkZenithResourceConversion|Build Dire Tier (Spirited) (player)|Description]
+>Spirited 舰船消耗 Alkahest，并具备隐形与高速特性
+Spirited ships cost Alkahest and are cloaked and fast
+* [DarkZenithResourceConversion|Build Pirate Tier 1 (player)|display_name]
+>建造海盗守护者
+Build Pirate Guardian
+* [DarkZenithResourceConversion|Build Pirate Tier 2 (player)|display_name]
+>建造海盗 Dire
+Build Pirate Dire
+* [DarkZenithResourceConversion|Build Exo Tier (player)|display_name]
+>建造 Exo 层级
+Build Exo Tier
+* [DarkZenithResourceConversion|Build Exo Tier (Mark 7) (player)|display_name]
+>建造 Exo 层级 (Mark 7)
+Build Exo Tier (Mark 7)
+* [DarkZenithResourceConversion|Build Exo Tier (Fortified) (player)|display_name]
+>建造 Exo 层级（加固）
+Build Exo Tier (Fortified)
+* [DarkZenithResourceConversion|Build Exo Tier (Fortified) (player)|Description]
+>强化型舰船消耗 Chelonium，并拥有额外的防御系统
+Fortified ships cost Chelonium and have additional defensive systems
+* [DarkZenithResourceConversion|Build Exo Tier (Stout) (player)|display_name]
+>建造 Exo 层级（Stout）
+Build Exo Tier (Stout)
+* [DarkZenithResourceConversion|Build Exo Tier (Stout) (player)|Description]
+>Stout 舰船消耗 Thaumite，但更加耐打
+Stout ships cost Thaumite and are more tanky
+* [DarkZenithResourceConversion|Build Exo Tier (Sinister) (player)|display_name]
+>建造 Exo 层级 (Sinister)
+Build Exo Tier (Sinister)
+* [DarkZenithResourceConversion|Build Exo Tier (Sinister) (player)|Description]
+>Sinister 舰船需要消耗 Skrith，并具备群体控制能力。
+Sinister ships cost Skrith, and have crowd control.
+* [DarkZenithResourceConversion|Build Exo Tier (Enraged) (player)|display_name]
+>建造 Exo 层级 (狂暴)
+Build Exo Tier (Enraged)
+* [DarkZenithResourceConversion|Build Exo Tier (Enraged) (player)|Description]
+>狂暴舰船消耗 Izumite，并拥有额外武器
+Enraged ships cost Izumite and have have extra weapons
+* [DarkZenithResourceConversion|Build Exo Tier (Spirited) (player)|display_name]
+>建造 Exo 层级 (Spirited)
+Build Exo Tier (Spirited)
+* [DarkZenithResourceConversion|Build Exo Tier (Spirited) (player)|Description]
+>Spirited 舰船消耗 Alkahest，并具备隐形与高速特性
+Spirited ships cost Alkahest and are cloaked and fast
+* [DarkZenithResourceConversion|Build Weak Defensive Structure (player)|display_name]
+>建造弱效防御建筑
+Build Weak Defensive Structure
+* [DarkZenithResourceConversion|Build Strong Defensive Structure (player)|display_name]
+>建造强力防御建筑
+Build Strong Defensive Structure
+* [DarkZenithResourceConversion|Build Cheap Utility Structure (player)|display_name]
+>建造廉价实用结构
+Build Cheap Utility Structure
+* [DarkZenithResourceConversion|Build Medium Utility Structure (player)|display_name]
+>建造中型辅助结构
+Build Medium Utility Structure
+* [DarkZenithResourceConversion|Upgrade Green Production For Epistyles (player)|display_name]
+>升级 Epistyles 的 Thaumite 生产系统
+Upgrade Thaumite Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Blue Production For Epistyles (player)|display_name]
+>升级 Epistyles 的 Chelonium 生产系统
+Upgrade Chelonium Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade White Production For Epistyles (player)|display_name]
+>升级 Epistyles 的 Alkahest 生产系统
+Upgrade Alkahest Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Red Production For Epistyles (player)|display_name]
+>为 Epistyles 升级 Izumite 生产系统
+Upgrade Izumite Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Black Production For Epistyles (player)|display_name]
+>升级 Skrith 的 Epistyles 生产系统
+Upgrade Skrith Production For Epistyles
+* [DarkZenithResourceConversion|Upgrade Metal Production For Epistyles (player)|display_name]
+>为 Epistyles 升级金属生产
+Upgrade Metal Production For Epistyles
+* [DarkZenithResourceConversion|Allow More Terminii To Be Built (player)|display_name]
+>允许建造更多 Terminii
+Allow More Terminii To Be Built
+* [DarkZenithResourceConversion|Allow More Epistyles To Be Built (player)|display_name]
+>允许建造更多 Epistyle
+Allow More Epistyles To Be Built
+* [DarkZenithResourceConversion|Build Additional Utility Per Planet (player)|display_name]
+>每颗星球额外建造效用
+Build Additional Utility Per Planet
+* [DarkZenithResourceConversion|Unlock Guardian Tier Units (player)|display_name]
+>解锁守护者层级单位
+Unlock Guardian Tier Units
+* [DarkZenithResourceConversion|Unlock Dire Tier Units (player)|display_name]
+>解锁 Dire 级单位
+Unlock Dire Tier Units
+* [DarkZenithResourceConversion|Unlock Exo Tier Units (player)|display_name]
+>解锁 Exo 层级单位
+Unlock Exo Tier Units
+* [DarkZenithResourceConversion|Unlock Enraged Strikecraft Tier (player)|display_name]
+>解锁狂怒攻击艇等级
+Unlock Enraged Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Stout Strikecraft Tier (player)|display_name]
+>解锁 Stout 攻击舰等级
+Unlock Stout Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Foritied Strikecraft Tier (player)|display_name]
+>解锁强化攻击舰等级
+Unlock Fortified Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Spirited Strikecraft Tier (player)|display_name]
+>解锁 Spirited Strikecraft 层级
+Unlock Spirited Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Sinister Strikecraft Tier (player)|display_name]
+>解锁 Sinister 突击舰层级
+Unlock Sinister Strikecraft Tier
+* [DarkZenithResourceConversion|Unlock Enraged Guardian Tier (player)|display_name]
+>解锁狂怒守卫者层级
+Unlock Enraged Guardian Tier
+* [DarkZenithResourceConversion|Unlock Stout Guardian Tier (player)|display_name]
+>解锁 Stout Guardian 级别
+Unlock Stout Guardian Tier
+* [DarkZenithResourceConversion|Unlock Foritied Guardian Tier (player)|display_name]
+>解锁强化守卫者层级
+Unlock Fortified Guardian Tier
+* [DarkZenithResourceConversion|Unlock Spirited Guardian Tier (player)|display_name]
+>解锁 Spirited Guardian 阶级
+Unlock Spirited Guardian Tier
+* [DarkZenithResourceConversion|Unlock Sinister Guardian Tier (player)|display_name]
+>解锁邪恶守卫者层级
+Unlock Sinister Guardian Tier
+* [DarkZenithResourceConversion|Unlock Enraged Dire Tier (player)|display_name]
+>解锁狂怒 Dire 层级
+Unlock Enraged Dire Tier
+* [DarkZenithResourceConversion|Unlock Stout Dire Tier (player)|display_name]
+>解锁 Stout Dire Tier
+Unlock Stout Dire Tier
+* [DarkZenithResourceConversion|Unlock Foritied Dire Tier (player)|display_name]
+>解锁强化 Dire 层级
+Unlock Fortified Dire Tier
+* [DarkZenithResourceConversion|Unlock Spirited Dire Tier (player)|display_name]
+>解锁 Spirited Dire 级
+Unlock Spirited Dire Tier
+* [DarkZenithResourceConversion|Unlock Sinister Dire Tier (player)|display_name]
+>解锁 Sinister Dire 级
+Unlock Sinister Dire Tier
+* [DarkZenithResourceConversion|Unlock Enraged Exo Tier (player)|display_name]
+>解锁狂怒 Exo 层级
+Unlock Enraged Exo Tier
+* [DarkZenithResourceConversion|Unlock Stout Exo Tier (player)|display_name]
+>解锁 Stout Exo 三级
+Unlock Stout Exo Three
+* [DarkZenithResourceConversion|Unlock Foritied Exo Tier (player)|display_name]
+>解锁三级强化 Exo
+Unlock Fortified Exo Three
+* [DarkZenithResourceConversion|Unlock Spirited Exo Tier (player)|display_name]
+>解锁 Spirited Exo Three
+Unlock Spirited Exo Three
+* [DarkZenithResourceConversion|Unlock Sinister Exo Tier (player)|display_name]
+>解锁 Sinister Exo 层级
+Unlock Sinister Exo Tier
+* [DarkZenithResourceConversion|Unlock Mark Two (player)|display_name]
+>解锁 Mark Two
+Unlock Mark Two
+* [DarkZenithResourceConversion|Unlock Mark Three (player)|display_name]
+>解锁 Mark Three
+Unlock Mark Three
+* [DarkZenithResourceConversion|Unlock Mark Four (player)|display_name]
+>解锁 Mark Four
+Unlock Mark Four
+* [DarkZenithResourceConversion|Unlock Mark Five (player)|display_name]
+>解锁 Mark Five
+Unlock Mark Five
+* [DarkZenithResourceConversion|Unlock Mark Six (player)|display_name]
+>解锁 Mark Six
+Unlock Mark Six
+* [DarkZenithResourceConversion|Unlock Mark Seven (player)|display_name]
+>解锁 Mark Seven
+Unlock Mark Seven
+
+

@@ -1,0 +1,2045 @@
+* [Setting|ShowTooltipProgressBars|display_name]
+>显示提示框进度条
+Show Tooltip Progress Bars
+* [Setting|ShowTooltipProgressBars|description]
+>在多种提示框中，于百分比旁显示小型图形进度条（船体生命值、护盾生命值、建造进度等）。
+Show small graphical progress bars alongside percentages in various tooltips (hull health, shield health, build progress, etc).
+* [Setting|ShowResourceBarMetalFlowBar|display_name]
+>显示金属流量条
+Show Metal Flow Bar
+* [Setting|ShowResourceBarMetalFlowBar|description]
+>在资源栏的金属区域显示金属流量条
+Show metal flow bar in the metal section of the resource bar
+* [Setting|EnhancedBattleVisuals|display_name]
+>增强战斗视觉效果
+Enhanced Battle Visuals
+* [Setting|EnhancedBattleVisuals|description]
+>显示战斗的增强视觉效果。命中时的视觉表现更好，大型舰船会显示受损，死亡动画更加精彩，等等。所有改动均仅为视觉效果。
+Show improved visuals for battles. Hits will land better visually, large ships visually take damage, more interesting death animations, and more. All of these are purely visual changes.
+* [Setting|ShipsAtVaryingHeights|display_name]
+>不同高度的舰船
+Ships At Varying Heights
+* [Setting|ShipsAtVaryingHeights|description]
+>以不同的垂直高度显示舰船；小型舰船在上方，大型舰船在下方。禁用此项可将所有舰船显示在同一平面上。需要"增强战斗视觉效果"。
+Show ships at varying vertical heights; small ships at the top and large ships at the bottom.  Disable this to show all ships on a flat plane.  Needs Enhanced Battle Visuals.
+* [Setting|ShipHoverBobbing|display_name]
+>舰船悬浮浮动
+Ship Hover Bob
+* [Setting|ShipHoverBobbing|description]
+>启用“舰船高度各异”时，开启此项可让每艘舰船在其高度上缓慢上下浮动。默认关闭：舰船在各自高度上保持静止（分层与舰船间距不变），这样可避免缆线、翼片和发光线条等纤细细节在舰船移动时闪烁。需要“增强战斗视觉效果”和“舰船高度各异”。
+While Ships At Varying Heights is on, turn this on to have each ship drift slowly up and down at its height.  Off by default: ships hold still at their heights (the layers and the spread between ships stay), which keeps thin details like cables, fins and glowing lines from shimmering as ships move.  Needs Enhanced Battle Visuals and Ships At Varying Heights.
+* [Setting|BattleVisualsDeathExplosions|display_name]
+>死亡爆炸
+Death Explosions
+* [Setting|BattleVisualsDeathExplosions|description]
+>指挥站、守卫哨站和大型舰船现在死亡时会产生大型爆炸。也可以在“性能”下的“绘制 AOE 爆炸”选项中禁用这些效果。需要增强战斗视觉效果。
+Command stations, guard posts and large ships now die with a large explosion. These can also be disabled with the 'Draw AOE Explosions' option under Performance.  Needs Enhanced Battle Visuals.
+* [Setting|BattleVisualsColoredBurns|display_name]
+>彩色灼烧
+Colored Burns
+* [Setting|BattleVisualsColoredBurns|description]
+>大型舰船在低生命值时会以多种颜色燃烧（火焰色、红色、蓝色、绿色和紫色），爆炸颜色与之相同。需要启用 Enhanced Battle Visuals。
+Large ships will burn at low health in a variety of colors (fire, red, blue, green and purple), and the explosion will match the color.  Needs Enhanced Battle Visuals.
+* [Setting|BattleVisualsHitFlashes|display_name]
+>受击闪光
+Hit Flashes
+* [Setting|BattleVisualsHitFlashes|description]
+>舰船被击中时，会出现小闪光来指示击中护盾还是船体。需要“增强战斗视觉效果”。
+When a ship is hit, small flashes will indicate a shield or hull hit.  Needs Enhanced Battle Visuals.
+* [Setting|BattleVisualsWarpTransitions|display_name]
+>跃迁进出
+Warp In And Out
+* [Setting|BattleVisualsWarpTransitions|description]
+>舰船拥有跃入和跃出动画。需要启用增强战斗视觉效果。
+Ships have a warp in and warp out animation.  Needs Enhanced Battle Visuals.
+* [Setting|ShowAdvancedSettings|display_name]
+>显示高级设置
+Show Advanced Settings
+* [Setting|ShowAdvancedSettings|description]
+>这些设置数量非常多，朋友。除非你已经对游戏有了深入了解，或者正遇到某个具体问题，否则建议不要碰这些。99% 的情况下，默认设置都很棒。
+There are a whole lot of these, friend.  If you're not already super into the game or having a specific problem, it's a good idea to steer clear of these.  The defaults are awesome 99% of the time.
+* [Setting|NoIronman|display_name]
+>无铁人模式
+No Ironman
+* [Setting|NoIronman|description]
+>如果某个战役通常会是 Ironman 模式，此项将强制其变为非 Ironman 模式。非常适合测试，但任何通常为 Ironman 模式的存档都会将自身标记为处于作弊模式（因此无法获得成就等）。在多人游戏中，此项仅对主机生效。
+If a campaign would normally be ironman, this will force it to NOT be ironman.  Great for testing, but does make any save that would normally be ironman flag itself as being in cheat mode (so no achievements, etc).  In multiplayer, this only matters on the host.
+* [Setting|EasyModeShipClicking|display_name]
+>简单模式舰船点击
+Easy-Mode Ship Clicking
+* [Setting|EasyModeShipClicking|description]
+>这是一项实验性改进，用于优化光标下方实体的检测方式。常规算法基于舰船下方的一个平面进行判定，因此在远距离或斜向角度下很难点中目标。启用此项后，系统会将舰船的圆形半径视为球体，使其与舰船的视觉位置精确对应。
+This is an experimental improvement to how we detect what entity is under the cursor. The normal algorithm gets quite hard to click anything from a distance or from an angle as it occurs on a plane underneath the visible ship. If this is enabled then instead the circular radius of the ship is considered a sphere and lines up exactly with where the ship visually is.
+* [Setting|DisablePlayerShipOrderInheritance|display_name]
+>禁用玩家舰船命令继承
+Disable Player-Ship Order Inheritance
+* [Setting|DisablePlayerShipOrderInheritance|description]
+>通常，当你卸载一艘旗舰，或以其他方式（如 necromancy、常规舰队生产等）生成新舰船时，生成的舰船会继承生成它的那艘舰船的指令。不过，对于需要手动操作的旗舰来说，这往往并不合适（例如：旗舰血量降低时你把军官撤走，而由它生产的自动轰炸舰却会冲向你点击的那个位置）。
+>
+>启用此设置将禁用该行为，改为让生成的舰船自行选择目标。当然，选中整个舰队并下达指令时，指令仍会作用于所有存活的舰船。
+>
+>在多人游戏中，此设置仅对开启它的玩家生效。
+Normally when you unload a flagship or it spawns a new ship in some other way (like necromancy, normal fleet production, etc)--the spawned ship is assigned the same orders as the ship spawning it. However, that is often inappropriate for flagships that require micro (ie. you pull back your officer as it gets low and the auto-bomb line being produced from it charge away from the battle, to the clicked point).
+
+Enabling this setting will disable this behavior and instead leave the spawned ships to choose their own targets. Selecting the whole fleet and issuing an order will still go to all living ships, of course. 
+
+In multiplayer situations, this setting applies to the player with it on.
+* [Setting|BeginnerJournals|display_name]
+>辅助提示
+Helper Tips
+* [Setting|BeginnerJournals|description]
+>对于新玩家，游戏会尝试在游戏中生成一些有用的提示。
+For new players, the game will try to produce some helpful reminders in game.
+* [Setting|AdvancedHelperTips|display_name]
+>高级模式帮助提示
+Advanced Mode Helper Tips
+* [Setting|AdvancedHelperTips|description]
+>为初次接触高级模式的新玩家提供一些额外提示。即使你对 Humanity Ascendant 游戏模式已经非常熟悉，也强烈推荐阅读本文。
+For players new to advanced game modes, this gives some extra tips.  Highly recommended reading even if you're extremely experienced in the Humanity Ascendant game mode.
+* [Setting|CenterScreenBannerForTips|display_name]
+>屏幕中央提示横幅
+Center Screen Banner For Tips
+* [Setting|CenterScreenBannerForTips|description]
+>当有新的提示时，在屏幕中央横向显示一条横幅，持续三秒。
+When a new tip is available, show a banner across the center of the screen for three seconds.
+* [Setting|UpgradeShipPrompt|display_name]
+>升级科技时显示是/否确认提示
+Display Yes/No Prompt when Upgrading Techs
+* [Setting|UpgradeShipPrompt|description]
+>开启此项后，在科技菜单中尝试升级科技时会弹出提示；关闭此项则会禁用该提示。
+Setting this to ON will enable a prompt when you attempt to upgrade technologies from the tech menu. Setting this to OFF will disable that prompt.
+* [Setting|AutosaveInterval|display_name]
+>每 X 分钟自动保存
+Autosave Every X minutes
+* [Setting|AutosaveInterval|description]
+>每隔 X 分钟进行一次自动保存。设为 0 可禁用自动保存。
+Autosaves are done every X minutes. Set this to 0 to disable autosaves.
+* [Setting|AutosavesToTrack|display_name]
+>保留的自动存档数量
+Keep this many autosaves
+* [Setting|AutosavesToTrack|description]
+>保留最近的 X 个自动存档。若已有存档数量超过 X，调低此数值将自动删除最旧的存档。
+Keeps the past X autosaves. Decreasing this number will automatically delete the oldest if you already have more than X.
+* [Setting|AutosaveAtCampaignStart|display_name]
+>战役模式开始时生成存档
+Generate Save at Campaign Start 
+* [Setting|AutosaveAtCampaignStart|description]
+>开始战役后会立即生成一次存档；此选项旨在方便玩家快速开局。
+Makes a save game immediately after you start a campaign; this is intended to make it easier for players to make quick starts.
+* [Setting|PauseGameEnteringEscMenu_SP|display_name]
+>在单人模式下打开 Esc 菜单时暂停游戏
+Pause Game When Opening Esc Menu In SP
+* [Setting|PauseGameEnteringEscMenu_SP|description]
+>将此选项设为开启后，按 Escape 打开主菜单时会自动暂停游戏。默认为开启。仅影响单人游戏。
+Setting this to ON will pause the game automatically when opening the main menu with Escape.  Default is on.  Only affects single-player games.
+* [Setting|PauseGameEnteringEscMenu_MP|display_name]
+>多人游戏中打开 Esc 菜单时暂停游戏
+Pause Game When Opening Esc Menu In MP
+* [Setting|PauseGameEnteringEscMenu_MP|description]
+>将此选项设为开启后，按 Escape 打开主菜单时会自动暂停游戏。默认为关闭。仅影响多人游戏。
+Setting this to ON will pause the game automatically when opening the main menu with Escape.  Default is off.  Only affects multi-player games.
+* [Setting|StartPaused|display_name]
+>启动时暂停
+Start Paused
+* [Setting|StartPaused|description]
+>将此选项设为开启后，游戏会在开始后不久自动暂停。
+Setting this to ON will pause games shortly after they start.
+* [Setting|EnergyWarningThreshold|display_name]
+>能量警告阈值
+Energy Warning Threshold
+* [Setting|EnergyWarningThreshold|description]
+>当你的能量低于此数值时发出警告。
+Warn when your Energy goes below this value.
+* [Setting|MetalWarningThreshold|display_name]
+>金属警告阈值
+Metal Warning Threshold
+* [Setting|MetalWarningThreshold|description]
+>当你的金属低于此数值时发出警告。
+Warn when your Metal goes below this value.
+* [Setting|AlertIfEnemyAttackersOverpowerByRatio|display_name]
+>敌方进攻部队比例压制时发出警报
+Alert If Enemy Attackers Overpower By Ratio
+* [Setting|AlertIfEnemyAttackersOverpowerByRatio|description]
+>仅当星球上的敌方兵力达到友军兵力的该倍数时才会发出音频警报。例如，若选择默认值 1.2，则敌方兵力必须达到我方兵力的 1.2:1（即当地敌方强度为我方的 1.2 倍）。这样可以避免那些你并不担心的威胁触发过多语音警报。
+Give an audio warning only if enemy forces outnumber friendly forces on the planet by this ratio to one.  So for instance, if you select the default of 1.2, then the enemy must outnumber your forces 1.2:1 (they must locally be 1.2x stronger than you).  This prevents you from getting too many voice alerts about threats that you aren't worried about.
+* [Setting|EnemyAttackersOverpowerByRatioForMajorAttackWarning|display_name]
+>敌方进攻兵力压倒比例（大规模进攻）
+Enemy Attackers Overpower By Ratio For Major Attack
+* [Setting|EnemyAttackersOverpowerByRatioForMajorAttackWarning|description]
+>仅当敌方兵力达到某颗星球上友军兵力的该倍数时，才会针对该星球的“大规模”攻击发出音频警告。举例来说，如果你选择默认的 2.5，那么敌方兵力必须达到你方的 2.5:1（即当地兵力为你方的 2.5 倍）。这样可以避免你为那些并不担心的威胁收到过多的语音警报。
+Give an audio warning about 'major' attacks against your planets only if enemy forces outnumber friendly forces on the planet by this ratio to one.  So for instance, if you select the default of 2.5, then the enemy must outnumber your forces 2.5:1 (they must locally be 2.5x stronger than you).  This prevents you from getting too many voice alerts about threats that you aren't worried about.
+* [Setting|MinEnemyStrengthRequiredForMajorAttackWarning|display_name]
+>触发大规模进攻警告所需的最低敌方实力
+Min Enemy Strength Required For Major Attack Warning
+* [Setting|MinEnemyStrengthRequiredForMajorAttackWarning|description]
+>仅当敌方进攻总强度至少达到此数值时，才会针对你星球的“大规模”进攻发出音频警告。默认为 20。
+Only give audio warnings about 'major' attacks against your planets if the total enemy attacker strength is at least this.  Default is 20.
+* [Setting|MinSecondsBetweenAttackAlertsOnSamePlanet|display_name]
+>同一星球攻击警报的最小间隔秒数
+Min Seconds Between Attack Alerts On Same Planet
+* [Setting|MinSecondsBetweenAttackAlertsOnSamePlanet|description]
+>对同一星球的遇袭发出音频警报的最小间隔秒数。默认 300。
+Do not give audio warnings about attacks on a given planet more frequently than this number of seconds.  Default 300.
+* [Setting|MinSecondsBetweenAttackAlertsOnHomeCommandStation|display_name]
+>本土指挥站遇袭警报的最小间隔秒数
+Min Seconds Between Attack Alerts On Home Command Station
+* [Setting|MinSecondsBetweenAttackAlertsOnHomeCommandStation|description]
+>未受保护的人类母星指挥站遭到攻击时，两次音频警报之间的最小间隔（秒）。默认 30。请注意：该指挥站一旦失守即判定游戏失败（多人游戏中若所有此类指挥站全部失守则判定失败）。
+Do not give audio warnings about attacks on an unprotected human home command station more frequently than this.  Default 30.  Bear in mind you lose the game if this is lost (or if all of these are lost if you are in multiplayer).
+* [Setting|MinSecondsBetweenAttackAlertsOnShieldedHomeCommandStation|display_name]
+>护盾母星指挥站遇袭警报的最小间隔秒数
+Min Seconds Between Attack Alerts On Shielded Home Command
+* [Setting|MinSecondsBetweenAttackAlertsOnShieldedHomeCommandStation|description]
+>对于处于泡状力场中的人类母星指挥站，发出攻击警报的最小间隔秒数。默认 60。
+Do not give audio warnings about attacks on a human home command station that is under a bubble forcefield more frequently than this.  Default 60.
+* [Setting|AlertIfYourShieldedHomeCommandOverpoweredByRatio|display_name]
+>当己方带盾的主基地指挥所被比例压制时发出警报
+Alert If Your Shielded Home Command Overpowered By Ratio
+* [Setting|AlertIfYourShieldedHomeCommandOverpoweredByRatio|description]
+>如果你的母星指挥站处于气泡护盾之下且正在遭到攻击，则仅当该星球上的敌方兵力达到友军兵力的这一倍数时才发出声音警报。举例来说，如果你选择默认值 2，那么敌方兵力必须达到 2:1（即当地兵力必须达到你的 200%，并且正在射击保护你母星指挥站的力场护盾）。这样可以避免为你并不担心的威胁发出过多语音警报。
+If your home command station is under a bubble shield and getting shot, then only give an audio warning only if enemy forces outnumber friendly forces on the planet by this ratio to one.  So for instance, if you select the default of 2, then the enemy must outnumber your forces 2:1 (they must locally be 200% stronger than you AND shooting the forcefield protecting your home command station).  This prevents you from getting too many voice alerts about threats that you aren't worried about.
+* [Setting|ShowRandomAIType|display_name]
+>显示随机或自适应 AI 类型
+Show Random or Adaptive AI Type
+* [Setting|ShowRandomAIType|description]
+>如果选择了随机的或自适应的 AI 类型，则显示实际的类型，而不仅仅是“随机”或“自适应”
+If you picked a random or adaptive AI Type, show the actual Type and not just 'Random' or 'Adaptive'
+* [Setting|DrawShipModelsCutoff|display_name]
+>绘制舰船模型
+Draw Ship Models
+* [Setting|DrawShipModelsCutoff|description]
+>如果你愿意，游戏完全可以只用图标来玩。对于配置极低的机器，关闭舰船模型可以大幅减轻 GPU 的负担。你也可以只关闭部分模型、保留其他模型，从而获得一些性能提升。
+>           
+>如果你的机器低于最低配置要求，这一设置实际上能让你以全速游玩。在启用该选项后重启程序，这些舰船根本不会被载入内存，从而进一步降低配置要求（在非常老旧的机器上还能加快加载速度）。
+The game is completely playable in an icon-only format, if you wish to do so.  For ultra low-specs machines, turning off ship models is a way to take most of the load off the GPU.  You can also gain some performance by turning off certain models but not others.
+           
+If you are below the minimum system requirements, this can actually let you play the game at full speed.  If you restart the program with this enabled, then it won't even bother loading these ships into RAM, thus even further lowering the requirements (and making loading faster if you're on a really old machine).
+* [Setting|AreHeavyModelsDisabled|display_name]
+>是否禁用重型模型？
+Are Heavy Models Disabled
+* [Setting|AreHeavyModelsDisabled|description]
+>某些模型（例如 flenser）异常沉重。此选项允许你禁用它们。
+Some models, like the flenser, are unusually heavy.  This option allows you to disable those.
+* [Setting|ProcGenModelDetailDistance|display_name]
+>模型细节距离
+Model Detail Distance
+* [Setting|ProcGenModelDetailDistance|description]
+>较新的舰船与建筑模型在多远范围内保持完整细节，之后随着视角拉远会切换为更简单的版本。1 为默认值。数值越低，同屏舰船较多时旧显卡的帧率越高，但模型会更早变得粗糙。数值越高，模型能在更远的距离上保持最佳外观，前提是你拥有非常强大的显卡。
+How far out the newer ship and structure models keep their full detail, before swapping to simpler versions as you zoom out.  1 is the default.  Lower values raise frame rates on older graphics cards when a lot of ships are on screen, at the cost of models looking rougher sooner.  Higher values keep models looking their best further out, if you have a very strong graphics card.
+* [Setting|ShipLODCrossfadeSeconds|display_name]
+>模型细节过渡
+Model Detail Crossfade
+* [Setting|ShipLODCrossfadeSeconds|description]
+>缩放时，较新的舰船与建筑模型在细节层级之间过渡所需的秒数，而非一次性切换。设为 0 即关闭过渡。只有正处于过渡中的舰船会被绘制两次（每个细节层级各一次，各自绘制一部分像素），因此在大型战役中缩放时会略微增加开销，镜头静止时则没有额外开销。
+How many seconds the newer ship and structure models take to blend from one level of detail to the next as you zoom, instead of switching all at once.  0 turns the blend off.  Only ships in the middle of a blend are drawn twice (once per detail level, each drawing its share of the pixels), so this costs a little more while zooming through a big battle and nothing while the camera is still.
+* [Setting|ShipLODHysteresis|display_name]
+>模型细节切换余量
+Model Detail Switch Margin
+* [Setting|ShipLODHysteresis|description]
+>启用“模型细节交叉淡入”时：模型需要超出切换距离多远才会改变细节等级（以该距离的比例表示），以及需要回退多远才会切换回来。这可防止恰好停在切换距离上的飞船反复来回混合。默认值为 0.05。
+While Model Detail Crossfade is on: how far past a switch distance a model has to go before it changes detail level, as a fraction of that distance, and how far back before it changes back.  This keeps a ship sitting right at a switch distance from blending back and forth.  0.05 is the default.
+* [Setting|ShipLODCrossfadeMaxShips|display_name]
+>模型细节交叉淡入上限
+Model Detail Crossfade Limit
+* [Setting|ShipLODCrossfadeMaxShips|description]
+>启用模型细节交叉淡入时：同一时刻在细节层级之间过渡的舰船数量上限。在大型战役中快速缩放时，可能同时有数千艘舰船处于过渡状态，过渡期间每艘都会被绘制两次；超过此数量后，其余舰船会像启用过渡之前那样直接切换细节层级。若在大型战役中缩放时出现卡顿，请调低此值。
+While Model Detail Crossfade is on: the most ships blending between detail levels at any one moment.  Zooming quickly through a very big battle can set thousands of ships blending at once, each drawn twice while it does; past this many, the rest switch detail level at once, as they did before the blend.  Lower this if zooming through big battles stutters.
+* [Setting|DrawMainMenuHangarScene|display_name]
+>绘制主菜单机库场景
+Draw Main Menu Hangar Scene
+* [Setting|DrawMainMenuHangarScene|description]
+>这个主菜单场景实际上是整个游戏中最耗费视觉资源的部分之一。如果你的机器配置低于要求，或在运行其他方面感到吃力，关闭此项能让你的主菜单体验舒适许多。请注意：如果你的电脑在主菜单中无法维持 35fps 达到 4 秒，游戏会自动为你关闭此项，并且在你重新加载游戏之前不会再次启用。
+This main menu scene is actually one of the most visually-taxing in the entire game.  If your machine is below-spec or otherwise struggling to keep up, then disabling this can make your main menu experience much more pleasant.  Please note that if your computer is failing to maintain 35fps on the main menu for 4 seconds, it will automatically disable this for you and will not re-enable it until you reload the game.
+* [Setting|CutsceneDisablesAtFPS|display_name]
+>主菜单机库场景自动禁用帧率
+Main Menu Hangar Scene Self-Disables At
+* [Setting|CutsceneDisablesAtFPS|description]
+>如果主菜单机库场景导致帧率低于此数值，该场景将自动关闭。
+If the main menu hangar scene is causing performance below this FPS level, then it will turn itself off.
+* [Setting|DrawTachyonBeams|display_name]
+>绘制快子束
+Draw Tachyon Beams
+* [Setting|DrawTachyonBeams|description]
+>如果你遇到远超常规的超大规格战斗，且场上有过多快子发射器，可能会导致严重的性能下降。此外，这个效果总体上其实并不需要。此选项默认关闭。对于遇到这种情况的玩家，或硬件配置较低的玩家来说，这是一个几乎没什么缺点就能提升性能的好方法。如果你喜欢这个视觉效果，随时可以开启。
+If you have absolutely giant battles beyond the norm, and there are too many tachyon emitters in play, it can cause serious performance degradation.  Plus, it really just doesn't feel needed in general.  This is off by default.  For the people who run into that, or are on lower-end hardware, this is a great way to get more performance at basically very little drawback.  If you like the visual effect, feel free to turn it on.
+* [Setting|DrawTractorBeams|display_name]
+>绘制牵引光束
+Draw Tractor Beams
+* [Setting|DrawTractorBeams|description]
+>如果你进行规模远超常规的超大战斗，且有太多牵引光束正在牵引舰船，可能会拖慢游戏速度。这个问题出现的可能性比快子光束低得多，但在某些情况下会很有帮助。
+If you have absolutely giant battles beyond the norm, and there are too many tractor beams grabbing ships, it can slow things down.  This is a lot less likely to be a problem than tachyon beams, but can be helpful in some cases.
+* [Setting|DrawBeamWeaponVisuals|display_name]
+>绘制光束武器
+Draw Beam Weapons
+* [Setting|DrawBeamWeaponVisuals|description]
+>如果你遇到我们根本无法想象的超大规格战斗，而且全是光束武器，那么由此产生的负载会比其他射击更高。这种情况基本不可能发生，但如果它真的给你带来了什么问题，这个选项可以让你把它们关掉。不过这样做会在游戏过程中丢失大量信息。
+If you have absolutely giant battles that we can't fathom, all with beam weapons, then the load of that is higher than that of other shots.  This should basically never happen, but this lets you turn them off if it's ever a problem for you for some problem.  This would be missing a lot of info during play, though.
+* [Setting|BeamWeaponsLowCost|display_name]
+>低成本光束武器效果
+Low-Cost Beam Weapon Effects
+* [Setting|BeamWeaponsLowCost|description]
+>某些光束武器（例如 Spire 的）会绘制精细的光束：编织的束线、柔和光晕中的火花与碎屑。在集成显卡或较老的显卡上，满是这种光束的大战会明显掉帧。开启此项后，这些光束会以相同的颜色绘制成更细、更简单的线条，开销与普通光束相当。默认关闭。
+Some beam weapons (the Spire's, for instance) draw a detailed beam: braided strands, sparks and splinters inside a soft glow.  On integrated graphics or an older card, a big battle full of them can cost noticeable framerate.  Turning this on draws those beams as narrower, simpler lines in the same colours, at about the cost of ordinary beams.  Off by default.
+* [Setting|DrawBullets|display_name]
+>绘制子弹
+Draw Bullets
+* [Setting|DrawBullets|description]
+>通常开启，控制子弹及其他武器效果的视觉表现。关闭此项可略微提升性能，或让画面看起来不那么杂乱
+Normally on, and is based around the visual effects of bullets and other weapon effects. Turning this off can slightly improve performance, or make the screen look less busy
+* [Setting|DrawAOEExplosions|display_name]
+>绘制 AOE 爆炸效果
+Draw AOE Explosions
+* [Setting|DrawAOEExplosions|description]
+>默认开启，与 AOE 爆炸/闪电攻击的视觉效果相关。关闭此项可略微提升性能，或让画面看起来不那么杂乱
+Normally on, and is based around the visual effects of AOE explosion/lightning attacks. Turning this off can slightly improve performance, or make the screen look less busy
+* [Setting|AllowHigherPlanetCounts|display_name]
+>允许更高的星球数量
+Allow Higher Planet Counts
+* [Setting|AllowHigherPlanetCounts|description]
+>游戏通常会将星球数量限制为 120 个。如果你想使用更多星球，可以启用此选项。但请注意，即使在配置极强的机器上，性能表现也可能相当糟糕。
+>
+>存在一些吞吐量限制，导致在 2021 年最新硬件上，180 个星球的模拟在中期的表现依然很差。如果你打算把游戏推进到更遥远的后期，那……不妨试试看会怎样？
+>
+>说实话，游戏的主要体验本来就是围绕 80-100 个星球构建的，即便派系数量较多或多人游戏人数较多，这个规模也已经有足够的空间了。
+The game is going to normally restrict you to 120 planets.  If you want to use a higher count, you can enable this option.  However, the performance is likely to be quite poor, even on very strong machines.
+             
+There are some throughput limitations that make this simulation run badly in the midgame at 180 planets even on the latest hardware as of 2021.  It's possible that you're running this much further into the future, in which case... see what happens?
+
+Honestly, the primary game experience is based around 80-100 planets anyhow, and there should be enough room even if you have quite a number of factions or a lot of people in multiplayer.
+* [Setting|UseUnrestricteUIUpdateSpeeds|display_name]
+>使用无限制的 UI 更新速度
+Use Unrestricted UI Update Speeds
+* [Setting|UseUnrestricteUIUpdateSpeeds|description]
+>通常，大多数 UI 窗口每 50-100 毫秒才更新一次内容。但如果你的帧率远高于这一数值，你可能会更希望 UI 按实际帧率更新。
+>           
+>此选项很可能会降低你的帧率，甚至可能大幅降低，但能带来极致的响应速度。在 2.633 版本之前，也就是从该游戏 alpha 阶段的某个时间点起，所有 UI 都运行在不受限制的更新速度下。
+Normally, most UI windows only update their contents every 50-100 milliseconds.  If your framerate is much higher than this, however, you may prefer that the UI update at whatever your actual framerate is.
+           
+This will likely reduce your framerate, potentially substantially, but it leads to the ultimate in responsiveness.  Prior to version 2.633, and since sometime in the game's alpha, the UIs were all running on unrestricted update speeds.
+* [Setting|IgnoreShipIconPriority|display_name]
+>忽略舰船图标优先级
+Ignore Ship Icon Priority
+* [Setting|IgnoreShipIconPriority|description]
+>通常，更重要的舰船其图标会略微靠近摄像机，以便更容易看清并选中旗舰之类的舰船。这会带来一些性能开销，如果在非常繁忙的星球场景中帧数较低，可以尝试禁用此选项。
+Normally more important ships have their icons moved slightly closer to the camera to make seeing things like your flagships and selecting them easier. There is a slight expense to doing this, and if your performance is low in very busy planet scenes you can try disabling it.
+* [Setting|BehaviorIfNotFocused|display_name]
+>未聚焦时的行为
+Behavior if Not Focused
+* [Setting|BehaviorIfNotFocused|description]
+>当应用窗口未获得焦点时，它仍会以正常速度全速运行。此外，许多重复执行的任务在暂停与未暂停时是相同的（并且是更新 UI 所必需的）。不过，假设你并未处于多人游戏中，你可以在这里调整该行为。Throttled（节流）会在应用既已暂停又失去焦点时停止运行许多任务。Suspend（挂起）将停止更新整个应用（包括音乐）。
+When the App window is not focused, it still runs at full speed normally. Also many of the repeated tasks done are the same while paused or not (and are necessary to update the ui). However, assuming you aren't in a multiplayer game, you can adjust that behavior here. Throttled will stop running many of the tasks, if the App is both paused and unfocused. Suspend will stop updating the entire App (including music).
+* [Setting|EnablePerformanceLogging|display_name]
+>启用性能日志记录
+Enable Performance Logging
+* [Setting|EnablePerformanceLogging|description]
+>开启此项可能会略微影响性能，但大多数情况下影响不大。开启后，你可以右键点击主游戏视图左下角的计时器，查看大量关于游戏如何分配 CPU 时间的信息。默认关闭，因为除此之外它没有其他用途。
+Turning this on may hurt performance a bit, but not hugely so in most cases.  It lets you then see a lot of information about how the game is spending its CPU time by right-clicking the timer in the bottom left of the main game view.  Off by default, as it has no other purpose than that.
+* [Setting|AutoFRDEngineers|display_name]
+>将工程师设为自动工作
+Set Engineers To Auto-Work
+* [Setting|AutoFRDEngineers|description]
+>让工程师自动执行工作。此选项非常有用，大概不应该关闭——你仍然可以给工程师下达命令，这些命令会覆盖此设置！
+Set engineers to automatically do work.  This is super useful and probably should not be turned off -- you can still give engineers orders that will override this!
+* [Setting|WaitForStragglers|display_name]
+>旗舰等待掉队者（安全星球）
+Flagships Wait for Stragglers (safe planets)
+* [Setting|WaitForStragglers|description]
+>当你在人类拥有的星球（或没有敌人的中立星球）上装载旗舰时，处于装载模式的运输船会等待星球上与它们同属的所有舰船装载完毕后，才前往下一个星球。
+If you are loading a flagship on a human owned (or on a neutral planet without enemies), transports in load mode will wait for all of their ships on the planet with them to load before moving to the next planet.
+* [Setting|WaitForStragglersFull|display_name]
+>旗舰等待掉队舰船（所有星球）
+Flagships Wait for Stragglers (all planets)
+* [Setting|WaitForStragglersFull|description]
+>如果你在任何行星上装载旗舰，处于装载模式的运输船会等待与它们同在行星上的所有己方舰船完成装载后，再前往下一颗行星。
+If you are loading a flagship on any planet, transports in load mode will wait for all of their ships on the planet with them to load before moving to the next planet.
+* [Setting|AutoBuildEngineers|display_name]
+>自动建造工程师
+Auto Build Engineers
+* [Setting|AutoBuildEngineers|description]
+>自动为指挥站建造工程师。
+Automatically build Engineers for Command Stations.
+* [Setting|AutoBuildFactories|display_name]
+>自动建造工厂
+Auto Build Factories
+* [Setting|AutoBuildFactories|description]
+>随指挥站自动建造工厂。
+Automatically build factories along with Command Stations.
+* [Setting|AutoBuildForcefields|display_name]
+>自动建造力场
+Auto Build Forcefields
+* [Setting|AutoBuildForcefields|description]
+>在建造指挥站时自动建造力场。
+Automatically build forcefields along with Command Stations.
+* [Setting|AutoBuildWatchmenFrigates|display_name]
+>自动建造 Watchman 护卫舰
+Auto Build Watchman Frigates
+* [Setting|AutoBuildWatchmenFrigates|description]
+>尽可能自动建造 Watchman 护卫舰。
+Automatically build Watchman Frigates wherever possible.
+* [Setting|AutoBuildAssaultFrigates|display_name]
+>自动建造突击护卫舰
+Auto Build Assault Frigates
+* [Setting|AutoBuildAssaultFrigates|description]
+>在你的行星上自动建造尽可能多的所指定防御型突击护卫舰。注意这会消耗大量能量，请谨慎使用。
+Automatically builds as many of the requested defensive Assault Frigates as possible on your planets. Note that this will consume a ton of energy, so use it very carefully.
+* [Setting|AutoBuildSniperTurretsRings|display_name]
+>实验性：自动建造狙击环
+Experimental: Auto Build Sniper Rings
+* [Setting|AutoBuildSniperTurretsRings|description]
+>自动检测指挥站是否可建造狙击炮塔，并在靠近引力井处按环形建造，同时与虫洞保持距离。
+Automatically detects when a command station has access to sniper turrets and constructs them in a ring close to the gravity well while keeping distance to wormholes.
+* [Setting|AutoKite|display_name]
+>所有单位自动放风筝
+All units auto kite
+* [Setting|AutoKite|description]
+>只要你的单位处于追击/自由漫游防御者模式（默认快捷键：V），它们就会始终尽力与目标保持最大射程。此功能非常实用，建议不要关闭！
+Your personal units will try to stay at their max firing range from their target at all times IF they are in Pursuit/Free-Roaming-Defender mode (default hotkey: V).  This is super useful and probably should not be turned off!
+* [Setting|DisableAutoFleetKeybindings|display_name]
+>禁用舰队的自动按键绑定
+Disable Auto-Keybindings for Fleets
+* [Setting|DisableAutoFleetKeybindings|description]
+>如果你更倾向于自行分配，则不会将任何舰队自动绑定到按键上。
+No fleets will be auto bound to any keys, if you prefer to assign them yourself.
+* [Setting|LowestDefaultKeybindingForSupport|display_name]
+>支援旗舰的默认按键绑定
+Default Keybinding for Support Flagship
+* [Setting|LowestDefaultKeybindingForSupport|description]
+>部分玩家喜欢为支援旗舰指定特定的数字键。当一艘支援旗舰被新占领时（或游戏开始时），它的初始快捷键绑定将是所选的数字（或更高的数字）。
+Some players prefer to use specific numbers for support flagships. When a support flagship is newly claimed (or at game start), it's starting keybinding will be this chosen number (or a higher number).
+* [Setting|LowestDefaultKeybindingForBattlestation|display_name]
+>战斗站默认按键绑定
+Default Keybinding for Battlestation
+* [Setting|LowestDefaultKeybindingForBattlestation|description]
+>部分玩家希望为战斗站旗舰使用特定的编号。当战斗站被新占领时（或游戏开始时），其初始快捷键绑定将为此处所选的编号（或更高的编号）。
+>
+>若设为 -1，则此设置将被禁用
+Some players prefer to use specific numbers for battlestations flagships. When a battlestation is newly claimed (or at game start), it's starting keybinding will be this chosen number (or a higher number).
+
+If set to -1, this setting is disabled
+* [Setting|UseTitlesForCombatFleets|display_name]
+>为战斗舰队使用称号
+Use Titles For Combat Fleets
+* [Setting|UseTitlesForCombatFleets|description]
+>启用此项后，作战舰队（即常规运输舰队和军官舰队）会拥有类似“打击 X”“孤军 X”或“军官 X”的名称。禁用此项后，这些名称将被默认移除。
+With this enabled, combat fleets (aka regular transports and officers) have a title like 'Strike X', 'Lone X' or 'Officer X'. Disabling this removes those titles by default
+* [Setting|ChainRightClickOrders|display_name]
+>实验性：链式维修/攻击命令
+Experimental: Chain Repair/Attack Orders
+* [Setting|ChainRightClickOrders|description]
+>现在在 At-Local-Planet 中显示的舰队组上点击右键，会在所有舰队组上连锁执行该任务，而不再只对其中一个执行。
+Right clicking on a ship-group displayed in At-Local-Planet will now chain perform the task on all, rather than only one of them.
+* [Setting|MusicPlayClassicTracks|display_name]
+>音乐：播放《AI 战争 经典版》中的曲目
+Music: Play Tracks from AI War Classic
+* [Setting|MusicPlayClassicTracks|description]
+>这里有超过四个半小时的轻度重制音乐，几乎包含了初代游戏及其六个扩展包的所有曲目，只跳过了少数我们觉得不够水准的。此选项默认开启，因为以往玩家通常不知道有这个选项，只能听到本作的新曲目，听多了可能会觉得单调。不过如果你是从初代游戏过来的，只想听新内容，也可以将它关闭。
+There is over FOUR AND A HALF HOURS of lightly-remastered music available here, almost all the tracks from the first game and its six expansions, just skipping some we didn't feel were up to snuff.  This is on by default since people weren't aware usually of this option, and were just hearing the new tracks for this game, which could get repetitive. If you came from the first game though, and want to just hear the new stuff, you can turn this off.
+* [Setting|AdaptiveMusic|display_name]
+>音乐：根据游戏状态调整音乐
+Music: Adapt Music To Game State
+* [Setting|AdaptiveMusic|description]
+>当你处于战斗中时，游戏会尝试播放更激昂、节奏更快的曲目，其他时候则播放更平静的曲目。此选项最好与 Classic 曲目一同使用，否则你可能会只剩下有限的音乐可选。
+The game will attempt to play more exciting, up-tempo tracks when you are in a battle, and more peaceful tracks otherwise. This is best used when also playing Classic tracks, since otherwise you may wind up with a limited set of music.
+* [Setting|EnableSound|display_name]
+>声音
+Sound
+* [Setting|EnableSound|description]
+>如果禁用，将不会播放任何音效。
+If disabled, no sound effects play.
+* [Setting|EnableMusic|display_name]
+>音乐
+Music
+* [Setting|EnableMusic|description]
+>如果禁用，将不会播放任何音乐。
+If disabled, no music plays.
+* [Setting|EnableVoice|display_name]
+>语音
+Voice
+* [Setting|EnableVoice|description]
+>若禁用，则不会播放任何语音。
+If disabled, no spoken voice audio plays.
+* [Setting|MasterVolume|display_name]
+>主音量
+Master Volume
+* [Setting|MasterVolume|description]
+>所有声音的总体音量，包括音乐、音效等。调整此项时，各子声道的相对音量保持不变。取值范围为 0 到 200。该值相对于混音器中的初始值，因此默认始终为 100。
+Volume of all sound in general, music and sound effects and so on.  Adjusting this keeps the relative volumes of sub-channels as they are.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.
+* [Setting|MusicVolume|display_name]
+>音乐音量
+Music Volume
+* [Setting|MusicVolume|description]
+>音乐音量，相对于所有非音乐音效而言。取值范围为 0 到 200。此数值相对于混音器中的初始值，因此默认始终为 100。
+Volume of the music, relative to all non-music sound.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.
+* [Setting|SoundVolume|display_name]
+>音效音量
+Sound Volume
+* [Setting|SoundVolume|description]
+>所有音效的总体音量（相对于音乐）。取值范围为 0 到 200。此数值相对于混音器中的初始值，因此默认始终为 100。
+Volume of all sound effects in general, relative to the music.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.
+* [Setting|SFXMuteShipExplosions|display_name]
+>音效：静音舰船爆炸
+SFX: Mute Ship Explosions
+* [Setting|SFXMuteShipExplosions|description]
+>启用后，所有飞船爆炸的音效将被关闭。
+If enabled, then the sounds of all ship explosions are turned off.
+* [Setting|SFXMuteShotsFiring|display_name]
+>音效：静音开火声
+SFX: Mute Shots Firing
+* [Setting|SFXMuteShotsFiring|description]
+>启用后，所有舰船开火时的音效将被关闭。
+If enabled, then the sounds of all ships firing their weapons are turned off.
+* [Setting|SFXMuteShotsHitting|display_name]
+>音效：静音击中声
+SFX: Mute Shots Hitting
+* [Setting|SFXMuteShotsHitting|description]
+>启用后，所有射弹命中目标时的音效将被关闭。
+If enabled, then the sounds of all projectiles impacting their targets are turned off.
+* [Setting|AllowFunnyVoiceClips|display_name]
+>允许搞笑语音片段
+Allow Funny Voice Clips
+* [Setting|AllowFunnyVoiceClips|description]
+>幽默感因人而异，在这款关乎银河命运的游戏中，对某些人来说甚至可能破坏气氛。部分 AI 语音嘲讽可能过于出戏，因此默认已禁用。如果你心情轻松、想听听这些内容，可以随时开启此项。
+Humor is subjective, and for some folks can even be a mood-killer in a game like this about galactic stakes.  Some of the AI voice taunts err on the possibly-mood-breaking side, and those are disabled by default.  If you're in a lighter mood and would like to have those included, feel free to turn this on.
+* [Setting|CombatVolume|display_name]
+>战斗音量
+Combat Volume
+* [Setting|CombatVolume|description]
+>战斗的总体音量，相对于界面音效和音乐而言。调整此项时，各子声道的相对音量保持不变。取值范围为 0 到 200。默认值为 60，因为否则它有时会显得过大。
+Volume of combat in general, relative to the interface and music.  Adjusting this keeps the relative volumes of sub-channels as they are.  Can range from 0 to 200.  The default is 60, because it's a bit overpowering sometimes, otherwise.
+* [Setting|DeathsRoutineVolume|display_name]
+>死亡（常规）音量
+Deaths (Routine) Volume
+* [Setting|DeathsRoutineVolume|description]
+>当你处于同一星球上时，大多数舰船/建筑爆炸的音量。范围从 0 到 200。此数值相对于混音器中的初始值，因此默认始终为 100。
+Volume of the explosions of most ships/structures when you're on the same planet.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.
+* [Setting|DeathsSubstantialVolume|display_name]
+>死亡（Substantial）数量
+Deaths (Substantial) Volume
+* [Setting|DeathsSubstantialVolume|description]
+>当你在同一颗行星上时，大型舰船/建筑爆炸的音量。取值范围为 0 到 200。此数值相对于混音器中的初始值，因此默认始终为 100。
+Volume of the explosions of larger ships/structures when you're on the same planet.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.
+* [Setting|DeathsCriticalVolume|display_name]
+>死亡（关键）音量
+Deaths (Critical) Volume
+* [Setting|DeathsCriticalVolume|description]
+>当你在同一颗行星上时，重要舰船/建筑爆炸的音量。范围 0 到 200。此数值相对于混音器中的初始值，因此默认始终为 100。
+Volume of the explosions of really important ships/structures when you're on the same planet.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.
+* [Setting|WeaponsFiringVolume|display_name]
+>武器开火音量
+Weapons Firing Volume
+* [Setting|WeaponsFiringVolume|description]
+>在星球上观看战斗时，武器开火音效的音量。范围 0 到 200。默认值为 40，因为否则有时会显得过于响亮。
+Volume of the sound of shots being fired when you're viewing combat on a planet.  Can range from 0 to 200.  The default is 40, because it's a bit overpowering sometimes, otherwise.
+* [Setting|WeaponsHittingVolume|display_name]
+>武器命中体积
+Weapons Hitting Volume
+* [Setting|WeaponsHittingVolume|description]
+>在星球上观看战斗时，武器命中目标的音效音量。取值范围为 0 到 200。该数值相对于混音器中的初始值，因此默认始终为 100。
+Volume of the sound of shots hitting their targets when you're viewing combat on a planet.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.
+* [Setting|OtherCombatSoundsVolume|display_name]
+>其他战斗音效音量
+Other Combat Sounds Volume
+* [Setting|OtherCombatSoundsVolume|description]
+>主要是在同一星球上时虫洞穿越之类的音效音量。取值范围为 0 到 200。该数值是相对于混音器中的初始值而言的，我们认为初始值偏小，因此默认设为 140。
+Volume of mainly things like wormhole traversals when you're on the same planet.  Can range from 0 to 200.  This is relative to its starting value in the mixer, which we felt was on the quiet side, so the default is 140.
+* [Setting|DeathsOtherPlanetsMinorVolume|display_name]
+>死亡（其他星球 - 次要）音量
+Deaths (Other Planets - Minor) Volume
+* [Setting|DeathsOtherPlanetsMinorVolume|description]
+>你的小型飞船在其他星球上被摧毁时的音量，这样你就能在远处听到银河系其他地方的战斗。取值范围为 0 到 200。此数值相对于混音器中的初始值，因此默认始终为 100。
+Volume of minor ships of yours dying on other planets, so you can hear when combat is happening somewhere else in the galaxy at a distance.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.
+* [Setting|DeathsOtherPlanetsVolume|display_name]
+>死亡（其他星球 - 较大）音量
+Deaths (Other Planets - Larger) Volume
+* [Setting|DeathsOtherPlanetsVolume|description]
+>你的大型飞船在其它星球上损毁时的音量，让你能听到银河系远处正在进行的战斗。取值范围 0 到 200。此值相对于混音器中的初始值，因此默认始终为 100。
+Volume of larger ships of yours dying on other planets, so you can hear when combat is happening somewhere else in the galaxy at a distance.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.
+* [Setting|InterfaceVolume|display_name]
+>界面音量
+Interface Volume
+* [Setting|InterfaceVolume|description]
+>点击音效及其他界面反馈的音量。取值范围为 0 到 200。该数值为相对于混音器中初始值的比例，因此默认始终为 100。
+Volume of click sound effects and other interface feedback.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.
+* [Setting|VoiceRoutineVolume|display_name]
+>语音音量（常规）
+Voice Volume (Routine)
+* [Setting|VoiceRoutineVolume|description]
+>配音演员的音量，主要是对舰船下达命令时的应答语音。取值范围为 0 到 200。此值相对于混音器中的起始值，因此默认始终为 100。
+Volume of voice actors, mainly those responding to orders to ships.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.
+* [Setting|VoiceAIVolume|display_name]
+>语音音量（AI）
+Voice Volume (AI)
+* [Setting|VoiceAIVolume|description]
+>AI 敌方的音量。取值范围为 0 到 200。该值相对于混音器中的初始值，因此默认始终为 100。
+Volume of the AI enemy.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.
+* [Setting|AlertVolume|display_name]
+>警报音量
+Alert Volume
+* [Setting|AlertVolume|description]
+>高重要性语音及非语音警报的音量。取值范围为 0 到 200。此数值相对于混音器中的初始值，因此默认始终为 100。默认值高于平均水平。
+Volume of voice and nonverbal alerts of high importance.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.  Default is louder than average.
+* [Setting|VoiceAndInterfaceMasterVolume|display_name]
+>语音与界面主音量
+Voice And Interface Parent Volume
+* [Setting|VoiceAndInterfaceMasterVolume|description]
+>所有非战斗音效的总体音量，相对于战斗音效而言。调整此项会保持各子声道之间的相对音量不变。取值范围为 0 到 200。此数值相对于混音器中的初始值，因此默认始终为 100。
+Volume of all non-combat sound effects in general, relative to the combat sound effects.  Adjusting this keeps the relative volumes of sub-channels as they are.  Can range from 0 to 200.  This is relative to its starting value in the mixer, so the default is always 100.
+* [Setting|UseFullscreen|display_name]
+>使用全屏
+Use Fullscreen
+* [Setting|UseFullscreen|description]
+>以全屏模式运行，还是以窗口模式运行？
+Run in fullscreen mode, or windowed mode?
+* [Setting|Language|display_name]
+>语言
+Language
+* [Setting|Language|description]
+>其中的语言为已有翻译的语言：包括游戏自带的语言，以及你所启用的翻译模组对应的语言。更改将在下次启动游戏时生效。
+>
+>“自动”会在有对应翻译时使用你的商店或电脑系统语言，否则使用你所启用的翻译模组的语言。
+The languages there are translations for: the game's own, and those of the translation mods you have on. A change is used from the next time you start the game.
+
+Automatic is the language of your store or computer if there is a translation for it, and otherwise the language of a translation mod you have on.
+* [Setting|FramerateType|display_name]
+>帧率
+Framerate
+* [Setting|FramerateType|description]
+>请注意，这与在显示器上设置刷新率并不相同。大概吧。
+> <size=9>       
+>如果你设置了垂直同步（VSync）或半垂直同步（Half-VSync），那么它确实会限制到对应的帧率，而且你很可能会看到糟糕的性能表现。使用垂直同步是个非常糟糕的主意，因为它会真正引发可变长度帧的问题，并让游戏更加卡顿。
+>
+>假设你使用此列表中的其他任意选项，它是在告诉游戏"尽量以大约该帧率运行"。这并不意味着游戏一定会以该帧率运行，但意味着游戏会尽量避免平均帧率高于该数值。举个例子，你没必要无缘无故让游戏以 300fps 运行，把 GPU 风扇转得跟疯了一样。另一方面，如果你在较旧的机器上超过 60fps 时游戏反而会变卡，那你可能想把它限制在 60fps。如果你希望将其设置为与显示器刷新率一致，那也没问题，但请记住，非垂直同步版本的选项非常非常"只是对最大帧率的一个弱建议"，而不是任何形式的硬性限制器。
+> <size=10>     
+>在寻找能在不牺牲游戏性能的前提下消除画面撕裂的优秀技术吗？值得了解的是 GSync 和 FreeSync。
+<![CDATA[Please note that this is NOT the same as setting a refresh rate on your monitor.  Mostly.
+ <size=9>       
+If you set VSync or Half-VSync, then indeed it will limit to those and you will likely see terrible performance.  Using vsync is a really bad idea, in that it really causes issues with variable-length frames, and will make your game choppier.
+
+Assuming that you are using any other options in this list, it is telling the game to 'try to run at about that framerate.'  That won't actually mean the game runs at that framerate, but it will mean that the game tries to not run on average MORE than that framerate.  For one example, you don't need the game running at 300fps for no reason and having your GPU fan going nuts.  On the other hand, if the game gets choppy when above 60fps for you on an older machine, you might want to cap it at 60fps.  If you wish to set this to match your monitor refresh rate, that is fine, but please bear in mind that the non-vsync versions of this are very very much 'weak suggestions for maximum framerate,' and not any sort of hard limiter.
+ <size=10>     
+Looking for excellent technology to eliminate screen tearing without eliminating game performance?  The things to look into are GSync and FreeSync.]]>
+* [Setting|WindowWidth|display_name]
+>窗口宽度
+Window Width
+* [Setting|WindowWidth|description]
+>仅在窗口模式下生效的屏幕宽度。可为 600 到 9000 之间的任意数值。默认为 1000。你可能想要设得更大一些。
+Width of the screen when in windowed mode ONLY.  Can be any number between 600 and 9000.  Defaults to 1000.  You probably want it larger.
+* [Setting|WindowHeight|display_name]
+>窗口高度
+Window Height
+* [Setting|WindowHeight|description]
+>仅在窗口模式下生效的屏幕高度。可以是 400 到 7000 之间的任意数值。默认为 600。你大概会想把它调大一些。
+Height of the screen when in windowed mode ONLY.  Can be any number between 400 and 7000.  Defaults to 600.  You probably want it larger.
+* [Setting|FullscreenResolution|display_name]
+>全屏分辨率
+Fullscreen Resolution
+* [Setting|FullscreenResolution|description]
+>以下全屏分辨率选项可供选择，它们由显示器报告的可支持分辨率与常见分辨率组合而成。
+The following options are available for fullscreen resolutions, based on a combination of what your monitor reports as possible and what are common resolutions.
+* [Setting|DisplaySaturation|display_name]
+>显示饱和度
+Display Saturation
+* [Setting|DisplaySaturation|description]
+>根据你在此处的选择，整个游戏的饱和度会相应升高或降低，这会影响游戏给人"色彩缤纷"还是"严肃"的感觉。请在 0.1 到 1 之间按个人喜好调整；新的默认值为 0.8。点击保存即可查看新的饱和度效果。
+The entire game will become more or less saturated based on your choice here, which can have an effect on how 'colorful' or 'serious' the game feels.  Tune to taste between 0.1 and 1; the new default is 0.8.  Hit save to see how the new saturation looks.
+* [Setting|DisplayBrightness|display_name]
+>显示亮度
+Display Brightness
+* [Setting|DisplayBrightness|description]
+>整个游戏的亮度会根据你在此处的选择变亮或变暗，这既会影响游戏氛围，也可用于补偿你的显示器比平均水平更亮或更暗。建议在 0.6 到 2 之间按个人喜好调节，默认值为 1。点击保存即可查看新的亮度效果。
+The entire game will become more or less bright based on your choice here, which can affect the mood of the game OR compensate for your monitor being brighter or darker than average.  Tune to taste between 0.6 and 2, with the default being 1.  Hit save to see how the new brightness looks.
+* [Setting|GalaxyMap_HexagonIntensity|display_name]
+>银河地图：额外背景六边形强度
+Galaxy Map: Extra Background Hexagon Intensity
+* [Setting|GalaxyMap_HexagonIntensity|description]
+>如果你希望背景呈现更风格化的六边形，可以将此项调高。
+If you would like the background to be more stylized hexagons, then you can turn this up.
+* [Setting|FullscreenWidth|display_name]
+>全屏宽度
+Fullscreen Width
+* [Setting|FullscreenHeight|display_name]
+>全屏高度
+Fullscreen Height
+* [Setting|HaveDefaultResolutionsBeenSet|display_name]
+>是否已设置默认分辨率
+Have Default Resolutions Been Set
+* [Setting|ShowPlanetNamesAboveWormholesByDefault|display_name]
+>默认在虫洞上方显示星球名称
+Show Planet Names Above Wormholes By Default
+* [Setting|ShowPlanetNamesAboveWormholesByDefault|description]
+>是否始终在通往这些行星的虫洞上方显示行星名称？若希望必须按住 Ctrl 才能看到，请禁用此项。
+Do you want to always see the names of planets above the wormholes leading to them?  Disable this if you want to have to hold Ctrl in order to see them.
+* [Setting|ShowMarkLevelsOnShipIcons|display_name]
+>在舰船图标上显示等级标记
+Show Mark Levels On Ship Icons
+* [Setting|ShowMarkLevelsOnShipIcons|description]
+>想看到舰船图标上的等级标记吗？关闭此项即可将其隐藏……不过这似乎有点傻。但如果你更喜欢，这样确实更清爽！
+Want to see the mark level indicators on ship icons?  Disable this to hide that... although that seems kinda foolish.  But it's cleaner, if you prefer that!
+* [Setting|ShipOwnershipMarkers|display_name]
+>舰船归属标记
+Ship Ownership Markers
+* [Setting|ShipOwnershipMarkers|description]
+>当缩放超过舰船图标消失的程度后，如何判断一艘舰船属于哪个阵营（参见"相机低于此高度时图标消失"）。
+>阵营标记点：每艘舰船上方以该阵营图标配色显示的小符号——你和盟友为地图图钉，敌人为带倒钩的箭头，中立为圆点，中型和大型舰船内部再加一个点或圆环。成群的小型舰船共用一个标记。干扰最小，为默认选项。
+>阵营边框：每艘舰船的轮廓以其阵营颜色绘制，小型舰船整体着色。归属直接体现在舰船本身。
+>阵营圆环：经典的舰船下方彩色圆圈，任何缩放级别均可见。
+>无：不显示归属标记。
+How you tell which faction owns a ship once you zoom in past the point where the ship icons disappear (see Icons Disappear When Camera Lower Than).
+
+Faction Pips: a small symbol in the faction's icon colours above each ship: a map pin for you and your allies, a barbed arrowhead for foes, a dot for neutrals, with a dot or ring inside for medium and large ships.  A crowd of small ships shares one marker.  The least intrusive, and the default.
+Faction Rims: each ship's outline drawn in its faction's colour, with small ships tinted all over.  Ownership reads on the ship itself.
+Faction Rings: the classic coloured circle under each ship, at any zoom.
+None: no ownership marker.
+* [Setting|FactionPipsShowInHideGUIMode|display_name]
+>所有权标记：GUI 隐藏时显示
+Ownership Markers: Show While GUI Is Hidden
+* [Setting|FactionPipsShowInHideGUIMode|description]
+>通常隐藏 UI 时，阵营标记点或边框也会一并隐藏。开启此项可将其保留，例如在战斗截图或视频中仍想看清归属时。
+Normally hiding the GUI hides the faction pips or rims too.  Turn this on to keep them, for example for screenshots or video of a battle where you still want ownership to read.
+* [Setting|FactionPipSize|display_name]
+>阵营标记点：大小
+Faction Pips: Size
+* [Setting|FactionPipSize|description]
+>派系标记点在屏幕上的大小，以像素为单位。无论缩放级别如何，标记都保持此大小；对于屏幕上较大的舰船，标记最多会放大至三倍。默认值为 19。
+How big the faction pips are on screen, in pixels.  They stay this size at any zoom, growing up to three times for ships that are big on screen.  Default is 19.
+* [Setting|FactionPipOpacity|display_name]
+>阵营标记点：不透明度
+Faction Pips: Opacity
+* [Setting|FactionPipOpacity|description]
+>派系标记的不透明度，范围为 10 到 100。默认为 85。
+How solid the faction pips are, from 10 to 100.  Default is 85.
+* [Setting|FactionPipFadeWhenShipLargerThan|display_name]
+>阵营标记点：舰船大于以下尺寸时淡出
+Faction Pips: Fade When Ship Larger Than
+* [Setting|FactionPipFadeWhenShipLargerThan|description]
+>屏幕上很大的舰船本身就已经很容易看清，因此当舰船的屏幕半径超过此像素值时，其 pip 会逐渐淡出。0 表示 pip 不会以此方式淡出。默认值为 60。
+A ship that is big on screen is easy to see already, so its pip fades as the ship's on-screen radius grows past this many pixels.  0 means pips never fade this way.  Default is 60.
+* [Setting|FactionRimStrength|display_name]
+>阵营边缘：强度
+Faction Rims: Strength
+* [Setting|FactionRimStrength|description]
+>派系边框显示的强度，范围为 0 到 100。默认为 100。
+How strongly the faction rims show, from 0 to 100.  Default is 100.
+* [Setting|ShowFlairsOnShipIcons|display_name]
+>在舰船图标上显示装饰
+Show Flairs On Ship Icons
+* [Setting|ShowFlairsOnShipIcons|description]
+>想看到飞船图标上的状态标记吗？例如追击模式、停止开火或瘫痪。禁用此项即可隐藏这些标记，但这可能带来问题：此后若想知晓某个单位处于何种模式，就只能选中它并查看右下角的激活模式。不过，如果你更喜欢简洁的界面，这样也更清爽！
+Want to see the flairs on ship icons, such as Pursuit Mode, Hold Fire, or Paralysed?  Disable this to hide that, which may cause problems, and the only way to know what mode a unit is in is by having it selected and checking the active modes in the bottom right.  But it's cleaner, if you prefer that!
+* [Setting|Fleets_ShowPercentLoadByColor|display_name]
+>按颜色显示舰队负载百分比
+Show Fleet Load Percent By Color
+* [Setting|Fleets_ShowPercentLoadByColor|description]
+>在舰船侧边栏的“观察/本地舰队”区域中，处于运输模式的旗舰的 (T) 会以不同颜色显示，用以表示已装载舰船的比例。
+In the Watched/Local fleets section of the Ships sidebar, the (T) for flagships in Transport mode will be a different colour to indicate what percentage of your ships are loaded.
+* [Setting|MousewheelUIScrollSpeed|display_name]
+>鼠标滚轮 UI 滚动速度
+Mousewheel UI Scroll Speed
+* [Setting|MousewheelUIScrollSpeed|description]
+>滚动鼠标滚轮时，UI 滚动条的移动速度应该有多快？默认值为 30，对大多数人来说应该很舒适。但如果你的系统设置不太寻常，觉得游戏内界面滚动得太慢，那就调高这个数值。如果太快，就调低一些。
+How fast should the scroll wheel move UI scrollbars when you spin it?  The default value is 30, which should be comfortable for most folks.  But if your OS has unusual settings, and the in-game interface feels like it scrolls to slowly, then go for a higher number.  If it's too fast, go for a lower number.
+* [Setting|InvertMouseWheelUIScrolling|display_name]
+>反转鼠标滚轮 UI 滚动
+Invert Mousewheel UI Scrolling
+* [Setting|InvertMouseWheelUIScrolling|description]
+>通常情况下，向前滚动鼠标滚轮时，UI 中光标所指的滚动区域会向上滚动；向后滚动则向下。此选项可反转该行为。或者，如果你的硬件或系统因某种原因方向相反，此选项可将其修正为与大多数人一致。
+>
+>注意：如果你还想/需要反转鼠标滚轮在缩放游戏视图时的方向，请确保同时在 All Cameras 部分中设置 'Invert Mouse Zoom' 选项。
+Normally when you spin the mouse wheel forward, any scrollable areas you are hovering over in the UI go up; spinning backwards goes down.  This lets you flip that functionality.  OR, in the case that your hardware or OS is inverted for whatever reason, this lets you correct it to work like everyone else.
+
+Note: if you also want/need to invert how your mouse wheel works when zooming the game view, then be sure to also set the 'Invert Mouse Zoom' option in the All Cameras section.
+* [Setting|SortBuildMenuByUnitTypeBeforeFleetType|display_name]
+>建造菜单按单位类型优先于舰队类型排序
+Sort Build Menu By Unit Type Before Fleet Type
+* [Setting|SortBuildMenuByUnitTypeBeforeFleetType|description]
+>通常游戏会按舰队类型、舰队、再按单位类型的顺序排列建造侧边栏。若你希望优先按单位类型排序（即把同一种类的炮塔归到一起），请启用此项。
+Normally the game sorts the build sidebar by fleet type, then fleet, then by unit type.  Enable this if you would prefer it sort by unit type first (aka grouping all turrets of a specific sort together).
+* [Setting|SidebarKeybindingsAreToggles|display_name]
+>侧边栏快捷键为切换式
+Sidebar Keybindings are Toggles
+* [Setting|SidebarKeybindingsAreToggles|description]
+>默认情况下，若侧边栏面板已经打开，再按对应的快捷键不会有任何效果。如果你希望此时按下快捷键会完全关闭侧边栏，请启用本选项。
+Normally pressing the key to open a sidebar panel does nothing if it is already open.  Enable this if you would prefer it to close the sidebar entirely.
+* [Setting|EscapeClosesSidebar|display_name]
+>Esc 键关闭侧边栏
+Escape Closes Sidebar
+* [Setting|EscapeClosesSidebar|description]
+>通常按 Esc 会打开暂停/菜单界面，即使当前有侧边栏显示也是如此，且退出暂停/菜单界面后侧边栏仍处于打开状态。但如果你不想让侧边栏保持打开，启用此设置后关闭它会方便得多。
+Normally escape opens the paused/escape menu, even if a sidebar is shown, and the sidebar will still be open when leaving the pause/escape menu. But if you like not having the sidebar open, its much easier to close by enabling this setting.
+* [Setting|MaxLinesToShowForSelectedShipsBeforeScrolling|display_name]
+>滚动前显示的选中舰船最大行数
+Max Lines To Show For Selected Ships Before Scrolling
+* [Setting|MaxLinesToShowForSelectedShipsBeforeScrolling|description]
+>当你选中了大量舰队或舰船时，列表最终需要滚动，以免超出屏幕顶部。不过，根据 HUD 缩放比例和显示器尺寸的不同，你可能希望为这部分留出更多或更少的空间。在此设置出现之前，旧默认值为 8，而新默认值为 16。
+When you have a lot of fleets or ships selected, eventually it needs to scroll so that it doesn't go off the top of your screen.  But depending on your HUD scale, and your monitor size in general, you may feel like you have more or less room that you want to use for this.  The old default was 8 prior to this setting existing, but the new default is 16.
+* [Setting|IncludeSelectedShipsThatAreSelectedByFleet|display_name]
+>包含舰队所选中的舰船
+Include Selected Ships That Are Selected By Fleet
+* [Setting|IncludeSelectedShipsThatAreSelectedByFleet|description]
+>通常，已选飞船与舰队列表只显示被直接选中的飞船，以及被整体选中的舰队。启用此设置后，当你整体选中一支舰队时，其中的全部飞船仍会被列入下方的大列表中。
+Normally the selected ships and fleets list only shows directly-selected ships, and fleets which are selected as a whole.  With this setting on, if you select a fleet as a whole, it will still include all of the full list of ships from it down in the big list under the rest.
+* [Setting|GeneralTooltipScale|display_name]
+>通用提示框缩放
+General Tooltip Scale
+* [Setting|GeneralTooltipScale|description]
+>游戏中各种“标准文本提示框”（例如本条）的文字应该有多大？如果你的显示器较大，默认值可能显得偏大。点击保存即可查看新字号的效果。
+For the various 'standard text tooltips' in the game, such as this one, how large should the text in them be?  If your monitor is large, then the default may feel oversized.  Hit save to see how the new sizing looks.
+* [Setting|ShipTooltipScale|display_name]
+>舰船/小队提示框缩放
+Ship/Squad Tooltip Scale
+* [Setting|ShipTooltipScale|description]
+>对于显示舰船或小队信息、以及舰船或小队类型的各种提示框，其中的文字应该有多大？如果你的显示器较大，默认值可能显得偏大。点击保存即可查看新的字号效果。
+For the various tooltips that show information about a ship or squad, or type of ship or squad, how large should the text in them be?  If your monitor is large, then the default may feel oversized.  Hit save to see how the new sizing looks.
+* [Setting|PlanetTooltipScale|display_name]
+>星球提示框缩放
+Planet Tooltip Scale
+* [Setting|PlanetTooltipScale|description]
+>星系地图上显示星球信息的提示框，其中的文字应该有多大？如果你的显示器较大，默认尺寸可能显得偏大。点击保存即可查看新的尺寸效果。
+For the tooltips on the galaxy map that show information about a planet, how large should the text in them be?  If your monitor is large, then the default may feel oversized.  Hit save to see how the new sizing looks.
+* [Setting|ShipIconScale|display_name]
+>舰船图标缩放
+Ship Icon Scale
+* [Setting|ShipIconScale|description]
+>主显示区域中的图标（不含侧边栏）应以多大尺寸绘制？默认为 2.2。设置过大时，图标重叠过多，可能导致难以看清；设置过小时，会因切换到更低等级的 mipmap 而变得非常模糊。屏幕 DPI 越高，越可以在不损失清晰度的情况下调小。
+For the icons in the main display area (not the sidebar), how large should they draw?  Default is 2.2.  If you go too large, it can be hard to see things because they overlap too much.  If you go too small, they can get extremely blurry because of flipping to a lower mipmap.  The larger your screen DPI, the smaller you can go without losing clarity.
+* [Setting|WormholeTextScale|display_name]
+>虫洞文字缩放
+Wormhole Text Scale
+* [Setting|WormholeTextScale|description]
+>行星显示区域中的虫洞文本（非星系地图）应以多大尺寸绘制？默认值为 1。
+For the wormhole text in the planet display area (not the galaxy map), how large should the text draw?  Default is 1.
+* [Setting|SidebarScale|display_name]
+>侧边栏缩放
+Sidebar Scale
+* [Setting|SidebarScale|description]
+>侧边栏应有多大？默认值为 0.8。
+How large should the sidebar be?  Default is 0.8.
+* [Setting|NotificationsScale|display_name]
+>通知缩放
+Notifications Scale
+* [Setting|NotificationsScale|description]
+>屏幕顶部的小通知应有多大？默认值为 0.8。
+How large should the little notifications up at the top of the screen be?  Default is 0.8.
+* [Setting|ResourceBarScale|display_name]
+>资源条缩放
+Resource Bar Scale
+* [Setting|ResourceBarScale|description]
+>屏幕顶部的标题栏应该设置为多大？默认值为 0.6。
+How large should the header bar at the top of the screen be?  Default is 0.6.
+* [Setting|CentralPopupTextScale|display_name]
+>中央弹窗文字缩放
+Central Popup Text Scale
+* [Setting|CentralPopupTextScale|description]
+>任意屏幕中央弹窗内的文字应为多大？这不会影响窗口本身的大小，只影响其中的文字（这样就能少滚动很多。默认为 0.9。
+How large should the text inside of any center-screen popups be?  This doesn't affect the size of the window itself, just the text inside it (so you have a lot less scrolling to do.  Default is 0.9.
+* [Setting|GUI_EnableGlow|display_name]
+>UI：发光效果
+GUI: Glow Effect
+* [Setting|GUI_EnableGlow|description]
+>如果你想去掉主游戏 UI 中按钮的发光效果，此选项即可实现。通常只有在需要略微提升性能，或存在硬件不兼容问题时才需要开启。
+If you would like to remove glowy buttons in the main game UI, this lets you do so.  Generally only needed if you need a minor amount of extra performance, or if you have a hardware incompatibility.
+* [Setting|Fulllscreen_EnableBeautify2|display_name]
+>全游戏：Beautify 2
+Entire Game: Beautify 2
+* [Setting|Fulllscreen_EnableBeautify2|description]
+>Beautify 2 用于进行非常轻微的色彩校正，并锐化因抗锯齿而略微模糊的部分。它通常能以极低的 GPU/CPU 开销提升画面质量。如果你遇到问题，或不喜欢这个效果，可以将其关闭。
+Beautify 2 is used to do a very minor bit of color correction, as well as to sharpen things that got slightly blurry from antialiasing.  It generally improves image quality at very low GPU/CPU cost.  If you have problems, or don't like the effect, you can turn it off.
+* [Setting|PlanetView_EnableBloom|display_name]
+>星球视图：泛光效果
+Planet View: Bloom Effect
+* [Setting|PlanetView_EnableBloom|description]
+>如果你希望完全移除让战斗画面中部分元素发光的辉光效果（武器开火、引擎等），这是最有效、最彻底的方式。但这样做之后，许多东西看起来会非常苍白、扁平。
+If you would like to entirely remove the bloom effect that makes elements of the battle screen glow (weapons fire, engines, etc), this is the most efficient and complete way to do it.  Many things will look very pale and flat if you do this.
+* [Setting|PlanetView_BloomIntensity|display_name]
+>星球视图：泛光强度
+Planet View: Bloom Intensity
+* [Setting|PlanetView_BloomIntensity|description]
+>战斗中的泛光效果正是让射击和引擎看起来像射击和引擎、让戴森球看起来内部真有一颗恒星的原因。不过，它可能会让光敏感的眼睛感到不适，或在黑暗环境中过于干扰视线，因此能够按个人喜好进行调节是很不错的。默认值为 0.45。
+The bloom effect during battle is what makes shots and engines look like shots and engines, or a Dyson sphere look like it truly has a sun inside it.  However, it can be overly distracting to photosensitive eyes, or in a dark room, so being able to tune this to taste is nice.  Default is 0.45.
+* [Setting|GalaxyMap_ShowHexagons|display_name]
+>银河地图：显示背景六边形
+Galaxy Map: Show Background Hexagons
+* [Setting|GalaxyMap_ShowHexagons|description]
+>如果您希望背景的装饰性六边形消失，可以关闭此设置。
+If you would like the background stylized hexagons to disappear, you can turn off this setting.
+* [Setting|GalaxyMap_EnableBloom|display_name]
+>银河地图：泛光效果
+Galaxy Map: Bloom Effect
+* [Setting|GalaxyMap_EnableBloom|description]
+>如果你想彻底移除让银河地图部分元素看起来发光的泛光效果，这是最有效、最彻底的方法。
+If you would like to entirely remove the bloom effect that makes elements of the galaxy map seem to glow, this is the most efficient and complete way to do it.
+* [Setting|GalaxyMap_BloomIntensity|display_name]
+>银河地图：泛光强度
+Galaxy Map: Bloom Intensity
+* [Setting|GalaxyMap_BloomIntensity|description]
+>你希望星图看起来有多亮？数值越高越有电脑屏幕感，但根据你的显示器对比度设置，可能会让人分心。默认值为 1.4。
+How glowy would you like the galaxy map to appear?  More looks more computer-screeny, but can be distracting depending on your contrast settings on your monitor.  Default is 1.4.
+* [Setting|ShowStaleIntelCameraEffect|display_name]
+>显示“情报过时”镜头效果
+Show 'Stale Intel' Camera Effect
+* [Setting|ShowStaleIntelCameraEffect|description]
+>当你身处一个情报已过时的星球时，显示全屏噪点效果。默认开启。请注意：若关闭此效果，可能很难看出你正在查看的是过时情报。不过侧边栏的星球标签页顶部会显示"旧情报"，这也是另一个提示。
+When you are on a planet where your intel is out of date, show a full-screen fuzz effect.  Defaults to on.  Beware that it may be hard to tell if you're looking at outdated intel without this effect on.  However, it does say 'Old Intel' at the top of the planet tab of the sidebar, so there is that other cue.
+* [Setting|ShowUnexploredCameraEffect|display_name]
+>显示“未探索”镜头效果
+Show 'Unexplored' Camera Effect
+* [Setting|ShowUnexploredCameraEffect|description]
+>当你身处一个从未探索过的星球上时，会显示如同老式电视机一般的强烈波纹扭曲效果。默认关闭。如今这个选项几乎不可能被触发，因为你无法点击切换到未探索的星球。
+When you are on a planet where you have never even explored it at all, it shows a really severe wave distortion pattern like an old TV.  Defaults to off.  This would have been unlikely to actually ever be triggered these days, as you cannot click through into unexplored planets.
+* [Setting|LossScene_EnableBloom|display_name]
+>战败场景：泛光效果
+Loss Scene: Bloom Effect
+* [Setting|LossScene_EnableBloom|description]
+>没有它，失败画面会显得非常平淡；但如果你在显示上遇到问题，可以用它来禁用该效果。
+The loss scene will look very flat without this, but if you are having trouble with it, this is a way to disable it.
+* [Setting|LossScene_EnableColorGrading|display_name]
+>失败场景：色彩分级
+Loss Scene: Color Grading
+* [Setting|VictoryScene_EnableBloom|display_name]
+>胜利场景：泛光效果
+Victory Scene: Bloom Effect
+* [Setting|VictoryScene_EnableBloom|description]
+>没有这个效果，胜利场景看起来会有些平淡，但如果你在使用它时遇到问题，可以用它来关闭该效果。
+The victory scene will look a bit flat without this, but if you are having trouble with it, this is a way to disable it.
+* [Setting|VictoryScene_EnableColorGrading|display_name]
+>胜利场景：色彩分级
+Victory Scene: Color Grading
+* [Setting|MSAALevel|display_name]
+>多重采样抗锯齿 (MSAA)
+Multisample Anti-Aliasing (MSAA)
+* [Setting|MSAALevel|description]
+>通过在多个采样点绘制每个像素的边缘，平滑舰船、建筑以及它们之间线条的锯齿，使移动舰船上的细小细节不再抖动。  自动（默认）：若显卡显存足以支撑当前屏幕分辨率，则使用 8x，否则使用 4x，并会显示当前所用的倍率；更换显卡或分辨率时会重新检测。  也可自行选择倍率。  近十年内的任何显卡都能以不高的开销获得比旧版 2x 好得多的 4x 效果。  8x 更加平滑，但在高分辨率下会消耗更多显存和填充率；关闭最省资源，适用于很旧的显卡或集成显卡。  若显卡无法支持所选倍率，游戏会自动使用其能支持的最高倍率。  这与下方的后处理抗锯齿配合使用：MSAA 处理模型边缘，后处理负责剩下的部分（闪烁的高光、细线）。
+Smooths the jagged edges of ships, structures and the lines between them by drawing each pixel's edges at several sample points, so small details on moving ships stop crawling.  Auto (the default) uses 8x if your graphics card has plenty of video memory for your screen resolution, and 4x otherwise, and shows which it is using; it checks again if you change graphics card or resolution.  Or pick a level yourself.  4x looks much better than the old 2x for a modest cost on any graphics card from the last ten years.  8x is smoother again and costs more video memory and fill rate at high resolutions; Off is cheapest, for very old or integrated graphics.  If your graphics card can't do the level you pick, the game quietly uses the highest level it can.  This works alongside the post-processing anti-aliasing below: MSAA handles the edges of models, the post-process catches what's left (shimmering highlights, thin lines).
+* [Setting|PlanetView_PostAA|display_name]
+>星球视图：后处理抗锯齿
+Planet View: Post-Process Anti-Aliasing
+* [Setting|PlanetView_PostAA|description]
+>对最终画面再做一次处理，平滑 MSAA 之后残留的锯齿：小部件上闪烁的高光、细线、辉光的边缘。
+>
+>SMAA（默认）会检测边缘并仅在边缘处混合，因此舰船和星空保持锐利。FXAA 开销略低，但会让整个画面轻微变模糊，并使背景恒星变暗。关闭最省。这三项在过去十年的任何显卡上开销都很小。
+A final pass over the finished picture that smooths whatever jagged edges are left after MSAA: shimmering highlights on small parts, thin lines, the edges of glows.
+
+SMAA (the default) finds edges and blends just across them, so ships and the starfield stay sharp.  FXAA is a little cheaper but softens the whole picture slightly and dims the background stars.  Off is cheapest.  All three cost very little on any graphics card from the last ten years.
+* [Setting|PlanetView_EnableFXAA|display_name]
+>星球视图：FXAA
+Planet View: FXAA
+* [Setting|PlanetView_EnableFXAA|description]
+>FXAA 是一种后处理效果，可减少物体边缘的锯齿。鉴于本游戏发生在外太空，通常只有在大幅放大视角时才会派上用场。不过该效果对性能消耗不大，因此我们默认启用。需要注意的是，它会明显削弱背景中恒星的亮度，但总体而言这样似乎更好。
+FXAA is a post-processing effect that reduces pixelation at the edges of objects.  Given that this game takes place in outer space, this is usually only relevant when you zoom in a fair amount.  However, it is not a very taxing process, so we use it by default.  It’s worth noting that it subdues the stars in the background quite a bit, but overall that seems for the best.
+* [Setting|GalaxyMap_EnableFXAA|display_name]
+>银河地图：FXAA
+Galaxy Map: FXAA
+* [Setting|GalaxyMap_EnableFXAA|description]
+>FXAA 是一种后处理效果，可减少物体边缘的像素化。对于星系地图而言，它主要用于平滑行星之间的连线等元素。该处理对性能消耗不大，因此我们默认启用。需要注意的是，它会在很大程度上削弱背景中恒星的亮度。
+FXAA is a post-processing effect that reduces pixelation at the edges of objects.  For the galaxy map, this mainly means smoothing things like the lines between planets.  This is not a very taxing process, so we use it by default.  It’s worth noting that it subdues the stars in the background quite a bit.
+* [Setting|ZoomInMovesTowardsCursor|display_name]
+>缩放时朝光标移动
+Zoom In Moves Towards Cursor
+* [Setting|ZoomInMovesTowardsCursor|description]
+>缩放时，画面将以鼠标光标为中心进行聚焦。这是过去 10 年间各类 RTS 游戏（以及生产力软件）中一项很棒的创新。
+>
+>但有些人更希望镜头直接朝原处放大，而不管鼠标光标在哪里，因此提供了此选项。
+When you zoom in, the screen will focus on your mouse cursor.  This is a cool innovation in various RTS games (and productivity software, too) from the last 10 years.
+           
+But some folks prefer that the camera instead zoom straight in regardless of where their mouse cursor is, hence this option.
+* [Setting|CameraMain_SmoothZoom|display_name]
+>平滑缩放
+Smooth Zoom
+* [Setting|CameraMain_SmoothZoom|description]
+>在星球视图中，无论当前缩放得多远或多近，鼠标滚轮每滚动一格的缩放比例都相同，镜头会在几分之一秒内平滑移动到目标位置，而不是直接跳过去。从最远处缩放到你舰船正上方所需的滚轮次数比过去少得多。
+>
+>如果你更喜欢旧的缩放方式（瞬间缩放，越靠近目标每格的缩放幅度越小），请关闭此项。无论开启或关闭，银河系地图都不会受影响。
+On the planet view, each click of the mouse wheel zooms by the same proportion no matter how far in or out you are, and the camera glides there over a fraction of a second instead of jumping.  Getting from far out to right on top of your ships takes far fewer clicks than it used to.
+           
+If you preferred the older style of zoom (instant steps that get much smaller the closer in you are), turn this off.  The galaxy map is not affected either way.
+* [Setting|CameraMain_SmoothZoomSpeed|display_name]
+>平滑缩放速度
+Smooth Zoom Speed
+* [Setting|CameraMain_SmoothZoomSpeed|description]
+>启用平滑缩放后，鼠标滚轮每滚动一格在星球视图中缩放的幅度。1 为默认值；数值越低，缩放步长越小（最小约为默认值的 60%），数值越高，步长越大（最大约为 160%）。
+With Smooth Zoom on, how far each click of the mouse wheel zooms on the planet view.  1 is the default; lower takes smaller steps (down to about 60% of the default), higher takes bigger ones (up to about 160%).
+* [Setting|CameraMain_SmoothZoomGlide|display_name]
+>平滑缩放滑行速度
+Smooth Zoom Glide Speed
+* [Setting|CameraMain_SmoothZoomGlide|description]
+>启用平滑缩放后，摄像机滑向缩放位置的速度。1 为默认值（约四分之一秒内稳定到位）；数值越低越飘，越高越干脆（2 约在十分之一秒内稳定到位）。
+With Smooth Zoom on, how quickly the camera glides to where you've zoomed.  1 is the default (it settles in about a quarter of a second); lower is floatier, higher is snappier (2 settles in about a tenth of a second).
+* [Setting|InvertMouseZoom|display_name]
+>反转鼠标缩放
+Invert Mouse Zoom
+* [Setting|InvertMouseZoom|description]
+>通常向前滚动鼠标滚轮会拉近视角，向后滚动则会拉远视角。此选项可以反转该功能。或者，如果你的硬件或系统因某种原因方向是相反的，此选项可以让它恢复正常，与大多数人一致。
+>           
+>注意：如果你还想反转鼠标滚轮在 UI 中的滚动方向，请务必同时在 HUD 部分中设置“反转鼠标滚轮 UI 滚动”选项。
+Normally when you spin the mouse wheel forward, you zoom closer; backwards zooms you away.  This lets you flip that functionality.  OR, in the case that your hardware or OS is inverted for whatever reason, this lets you correct it to work like everyone else.
+           
+Note: if you also want/need to invert how your mouse wheel works in the UI, then be sure to also set the 'Invert Mousewheel UI Scrolling' option in the HUD section.
+* [Setting|CameraMain_AllowScreenEdgePanning|display_name]
+>主星球视图：屏幕边缘平移
+Main Planet View: Screen Edge Panning
+* [Setting|CameraMain_AllowScreenEdgePanning|description]
+>默认情况下，当光标移到屏幕边缘时，画面会朝光标方向平移。不过有些人觉得这点很烦人，因此你可以将其关闭。
+By default, the screen will pan in the direction of your cursor when you place your cursor at the edge of the screen.  However, some folks find this annoying; so you can turn it off.
+* [Setting|CameraGalaxy_AllowScreenEdgePanning|display_name]
+>银河地图：屏幕边缘平移
+Galaxy Map: Screen Edge Panning
+* [Setting|CameraMain_IconsDisappearWhenCameraLowerThan|display_name]
+>相机低于此值时图标消失
+Icons Disappear When Camera Lower Than
+* [Setting|CameraMain_IconsDisappearWhenCameraLowerThan|description]
+>为了在视角拉得很近时获得清爽的视野，可以设置当主摄像机低于此高度时，让所有图标、虫洞名称等都消失。默认值为 200。
+>
+>注意：如果在“性能”部分开启了“跳过绘制舰船模型”，此设置将不起作用（图标将始终绘制）。
+To have an uncluttered view when you zoom far in, you can make it so that all the icons and wormhole names and so forth all disappear once your main camera gets below this height.  Default is 200.
+           
+Note: this setting does nothing (icons always draw) if you have 'Skip Drawing Ship Models' turned on in the Performance section.
+* [Setting|CameraRotationAndTiltSensitivity|display_name]
+>摄像机旋转与俯仰灵敏度
+Camera Rotation And Tilt Sensitivity
+* [Setting|CameraRotationAndTiltSensitivity|description]
+>当你按住用于倾斜和旋转摄像机的按钮时，鼠标的移动会按此处设定的灵敏度执行相应操作。
+When you are holding down the buttons that let you tilt and rotate the camera, the movements of your mouse will do those actions based on the sensitivity defined here.
+* [Setting|CameraMain_PanSpeedMultiplierFast|display_name]
+>快速平移速度倍率
+Pan Fast Speed Multiplier
+* [Setting|CameraMain_PanSpeedMultiplierFast|description]
+>按住加速镜头移动的按钮时，镜头平移速度将乘以该数值。
+If you are holding down the button that speeds up camera movements, then it will multiply camera panning by this amount.
+* [Setting|CameraMain_ZoomSpeedMultiplierFast|display_name]
+>快速缩放速度倍率
+Zoom Fast Speed Multiplier
+* [Setting|CameraMain_ZoomSpeedMultiplierFast|description]
+>按住加速镜头移动的按钮时，镜头缩放速度将乘以该数值。
+If you are holding down the button that speeds up camera movements, then it will multiply camera zooming by this amount.
+* [Setting|CameraMain_RotateSpeedMultiplierFast|display_name]
+>快速旋转速度倍率
+Rotate Fast Speed Multiplier
+* [Setting|CameraMain_RotateSpeedMultiplierFast|description]
+>默认摄像机不使用此项。
+Not used by the default cameras.
+* [Setting|CameraMain_SpeedMultiplierSlow|display_name]
+>慢速倍率
+Slow Speed Multiplier
+* [Setting|CameraMain_SpeedMultiplierSlow|description]
+>如果你按住用于减缓镜头移动的按钮，镜头平移速度将乘以该数值。
+If you are holding down the button that slows down camera movements, then it will multiply camera panning by this amount.
+* [Setting|CameraMain_KeyboardMoveSpeed|display_name]
+>键盘移动速度
+Keyboard Move Speed
+* [Setting|CameraMain_KeyboardMoveSpeed|description]
+>提高或降低使用键盘按键平移镜头时镜头的移动速度。
+Increases or decreases how fast your camera moves when you use the keyboard keys to pan the camera.
+* [Setting|CameraMain_MouseEdgeMoveSpeed|display_name]
+>鼠标边缘移动速度
+Mouse Edge Move Speed
+* [Setting|CameraMain_MouseEdgeMoveSpeed|description]
+>提高或降低将鼠标移至屏幕边缘时镜头平移的速度。~
+Increases or decreases how fast your camera moves when you put the mouse at the edge of the screen to pan the camera.~
+* [Setting|CameraMain_MouseGrabDragSpeed|display_name]
+>鼠标抓取拖动速度
+Mouse Grab Drag Speed
+* [Setting|CameraMain_MouseGrabDragSpeed|description]
+>增加或减少用（通常是鼠标中键）“抓取”屏幕并平移镜头时镜头移动的速度。
+Increases or decreases how fast your camera moves when you have used (typically the middle mouse button) to 'grab' the screen with the mouse and pan the camera.
+* [Setting|CameraMain_KeyboardRotateSpeed|display_name]
+>键盘旋转速度
+Keyboard Rotate Speed
+* [Setting|CameraMain_KeyboardZoomSpeed|display_name]
+>键盘缩放速度
+Keyboard Zoom Speed
+* [Setting|CameraMain_KeyboardZoomSpeed|description]
+>使用键盘按键触发缩放时，摄像机缩放的快慢。
+How fast the camera zooms in and out when you are using the keyboard keys to trigger zoom.
+* [Setting|CameraMain_MouseZoomSpeed|display_name]
+>鼠标缩放速度
+Mouse Zoom Speed
+* [Setting|CameraMain_MouseZoomSpeed|description]
+>使用鼠标滚轮触发缩放时，摄像机缩放的快慢（平滑缩放有单独的速度设置）。
+How fast the camera zooms in and out when you are using the mouse wheel to trigger zoom, when Smooth Zoom is off (Smooth Zoom has its own speed setting).
+* [Setting|CameraMain_MovementLerpSpeed|display_name]
+>移动插值速度
+Movement Lerp Speed
+* [Setting|CameraMain_RotationLerpSpeed|display_name]
+>旋转插值速度
+Rotation Lerp Speed
+* [Setting|CameraMain_ZoomLerpSpeed|display_name]
+>缩放插值速度
+Zoom Lerp Speed
+* [Setting|CameraMain_DebugIfZoomAbove|display_name]
+>缩放超过时调试
+Debug Zoom If Above
+* [Setting|CameraMain_DebugIfZoomAbove|description]
+>此项纯粹用于为特定用户搭配特定鼠标调试摄像机。请将此值设为实际鼠标输入量的 100 倍。通常鼠标“滚动一格”为 15 个增量，但这取决于系统设置，且并非所有鼠标滚轮都有段落感（我目前在用的就没有）。
+>
+>无论如何，如果你把它设为 300 或 800 之类的值，之后就应该能看到超出范围的数值。默认值 0 表示禁用此项。
+This is purely for debugging the camera with a specific mouse for a specific user.  Set this value to be 100x whatever the actual mouse input should be.  Usually, 'one tick' of the mouse is 15 increments, but it depends on OS settings, and not all mouse wheels have ticks (my current one does not).
+			 
+Anyhow, if you set this to be something like 300 or 800, you should see outliers after that.  The default of 0 disables this.
+* [Setting|GalaxyMapShowPlanetNames|display_name]
+>始终显示星球名称
+Always Show Planet Names
+* [Setting|GalaxyMapShowPlanetNames|description]
+>启用后，星系地图上会始终显示行星名称。有些人非常喜欢这一选项，但对另一些人来说可能会显得过于杂乱，因此默认关闭。
+If this is set, planet names are always visible on the galaxy map.  Some people really love this, but it can be overwhelmingly cluttered-feeling to others, so we don't have it on by default.
+* [Setting|GalaxyMapPlanetLinkGradient|display_name]
+>星球链接颜色渐变
+Planet Link Color Gradients
+* [Setting|GalaxyMapPlanetLinkGradient|description]
+>启用后，行星之间的连接线会以行星所有者之间的颜色渐变着色。禁用后，与敌对邻居相连的行星将使用红色连接线，与盟友邻居相连的行星将显示蓝色连接线。
+If this is set, the links between planets are coloured with a color gradient between the owners of the planets. Disabling this causes planets with hostile neighbors to use red links and allied neighbors to show blue links.
+* [Setting|GalaxyMapPlanetOmitDottedStyle|display_name]
+>星球连线：为已失效的曲速门省略圆点
+Planet Link Omit Dots For Dead Warp Gates
+* [Setting|GalaxyMapPlanetOmitDottedStyle|description]
+>启用此项后，玩家星球与缺少跃迁门的 AI 星球之间的连接将不再显示任何额外的连线。
+Enabling this will mean that links between player planets and AI planets lacking warp gates no longer have any additional lines.
+* [Setting|GalaxyMapScaleIconsScale|display_name]
+>银河地图图标缩放
+Icon Scale On Galaxy Map
+* [Setting|GalaxyMapScaleIconsScale|description]
+>根据你的显示器尺寸，你可能希望银河系地图上的图标（行星及其他图标）更大或更小。默认值为 1.5，因为对于非超大尺寸的显示器来说，比这更小的图标会显得有点太小。
+Depending on the size of your monitor, you may prefer the icons on the galaxy map (planets and otherwise) to be larger or smaller.  The default is 1.5 since smaller than that was feeling a bit too tiny for anyone not on huge monitors.
+* [Setting|GalaxyMapTextHidesAt|display_name]
+>星球文字隐藏距离
+Text By Planets Hides At Distance
+* [Setting|GalaxyMapTextHidesAt|description]
+>当你在星系地图上缩小到一定程度时，每个星球旁边的小字会让画面变得过于拥挤。这里的数值越低，文字消失得越早；数值越高，则要在缩小得更多之后才会消失。
+>
+>目前该值设得非常高（10），因此实际上永远不会停止显示这些文字。旧的默认值为 1.5。
+At some point when you zoom out far enough on the galaxy map, things get too crowded with all the little text next to each planet.  Lower numbers here make the text disappear sooner, higher numbers make them disappear after you zoom out more.
+
+This is set very high (10) right now so that it won't actually ever stop showing them.  The old default was 1.5.
+* [Setting|GalaxyMapIconsHideAt|display_name]
+>星球图标隐藏距离
+Icons By Planets Hides At Distance
+* [Setting|GalaxyMapIconsHideAt|description]
+>当你在银河地图上缩放到足够远时，每个星球旁的飞船/建筑小图标会挤在一起，显得过于拥挤。这里的数值越低，图标消失得越早；数值越高，图标会在你缩放得更远之后才消失。
+>
+>目前该值设得非常高（10），因此实际上永远不会停止显示它们。旧版默认值为 1.5。
+At some point when you zoom out far enough on the galaxy map, things get too crowded with all the little icons for ships/structures next to each planet.  Lower numbers here make the icons disappear sooner, higher numbers make them disappear after you zoom out more.
+           
+This is set very high (10) right now so that it won't actually ever stop showing them.  The old default was 1.5.
+* [Setting|CameraGalaxy_PanSpeedMultiplierFast|display_name]
+>快速平移速度倍率
+Pan Fast Speed Multiplier
+* [Setting|CameraGalaxy_ZoomSpeedMultiplierFast|display_name]
+>快速缩放速度倍率
+Zoom Fast Speed Multiplier
+* [Setting|CameraGalaxy_RotateSpeedMultiplierFast|display_name]
+>快速旋转速度倍率
+Rotate Fast Speed Multiplier
+* [Setting|CameraGalaxy_RotateSpeedMultiplierFast|description]
+>银河系地图摄像机完全不使用此项。
+Not used by the galaxy map camera at all.
+* [Setting|CameraGalaxy_SpeedMultiplierSlow|display_name]
+>慢速倍率
+Slow Speed Multiplier
+* [Setting|CameraGalaxy_KeyboardMoveSpeed|display_name]
+>键盘移动速度
+Keyboard Move Speed
+* [Setting|CameraGalaxy_MouseEdgeMoveSpeed|display_name]
+>鼠标边缘移动速度
+Mouse Edge Move Speed
+* [Setting|CameraGalaxy_MouseEdgeMoveSpeed|description]
+>提高或降低将鼠标移至屏幕边缘平移镜头时镜头的移动速度。
+Increases or decreases how fast your camera moves when you put the mouse at the edge of the screen to pan the camera.
+* [Setting|CameraGalaxy_MouseGrabDragSpeed|display_name]
+>鼠标抓取拖动速度
+Mouse Grab Drag Speed
+* [Setting|CameraGalaxy_KeyboardRotateSpeed|display_name]
+>键盘旋转速度
+Keyboard Rotate Speed
+* [Setting|CameraGalaxy_KeyboardZoomSpeed|display_name]
+>键盘缩放速度
+Keyboard Zoom Speed
+* [Setting|CameraGalaxy_MouseZoomSpeed|display_name]
+>鼠标缩放速度
+Mouse Zoom Speed
+* [Setting|CameraGalaxy_MouseZoomSpeed|description]
+>使用鼠标滚轮缩放时，镜头缩放的快慢。
+How fast the camera zooms in and out when you are using the mouse wheel to trigger zoom.
+* [Setting|CameraGalaxy_MovementLerpSpeed|display_name]
+>移动插值速度
+Movement Lerp Speed
+* [Setting|CameraGalaxy_RotationLerpSpeed|display_name]
+>旋转插值速度
+Rotation Lerp Speed
+* [Setting|CameraGalaxy_ZoomLerpSpeed|display_name]
+>缩放插值速度
+Zoom Lerp Speed
+* [Setting|NetworkSyncInterval|display_name]
+>仅限主机：强制同步间隔
+Host Only: Force Sync Interval
+* [Setting|NetworkSyncInterval|description]
+>按此间隔强制多人游戏完全同步所有内容。这是在游戏自动进行的额外同步之外的同步，旨在作为一项便利功能，供那些想通过 Esc -> 调试菜单选项强制定期同步的玩家使用。
+>
+>当此同步发生时，游戏可能会短暂暂停，客户端可能会出现一些无害的错误。此设置仅在主机上生效。此设置以分钟为单位
+On this interval, force a MP game to fully sync everything. This is on top of the additional syncing that the game does automatically, and is intended as a conveneince function for people who might want to force regular syncs using the Esc -> Debug menu option.
+
+When this sync happens the game may briefly pause, and clients may experience some harmless errors. This setting is only functional on the host machine. This setting is measured in minutes
+* [Setting|NetworkSoftSyncInterval|display_name]
+>仅主机：软同步间隔
+Host Only: Soft Sync Interval
+* [Setting|NetworkSoftSyncInterval|description]
+>在此间隔内，强制所有已部署的舰船向客户端重新同步其位置、生命值和护盾。与“强制同步间隔”不同，此项不会暂停游戏，也不会重置客户端视图。当完整同步干扰过大时，可将此项作为更轻量的替代方案。仅主机有效；在单人游戏中无效果。以分钟为单位。0 = 禁用。默认值为 5；玩家发现间隔为 10 分钟或更长时，失同步会再次累积。
+On this interval, force all deployed ships to resync their position, health, and shields to clients. Unlike Force Sync Interval, this does NOT pause the game or reset client views. Use this as a lighter-weight alternative when full syncs are too disruptive. Host only; has no effect in single-player. Measured in minutes. 0 = disabled. Default is 5; players found that intervals of 10 or more minutes let desyncs build up again.
+* [Setting|Network_HostAdaptiveFrameBudget|display_name]
+>仅主机：负载下的自适应帧预算
+Host Only: Adaptive Frame Budget Under Load
+* [Setting|Network_HostAdaptiveFrameBudget|description]
+>实验性。仅在主机（或单人游戏）中才会产生效果。当持续负载使模拟步骤耗时超过通常的约 100 毫秒时，主机会自动减少模拟步骤数量、增大每步规模（并拉大步骤间隔），让每一步有更多时间进行计算，同时保持游戏以你选择的相同速度运行。负载下降后会自动恢复正常。这能让高负载下的多人或单人游戏以预期速度流畅运行而不拖慢进度，代价是在该功能生效期间模拟略显粗糙。关闭时，行为与之前完全相同。
+EXPERIMENTAL. Only does anything on the host (or in single-player). When sustained load makes simulation steps take longer than the usual ~100ms, the host automatically does fewer, BIGGER simulation steps (and spaces them further apart) so each step has more time to compute, while keeping the game running at the same speed you chose. It eases back to normal once the load passes. This can keep a heavily-loaded multiplayer or single-player game running smoothly at its intended speed instead of falling behind, at the cost of slightly coarser simulation while it is engaged. When off, behavior is exactly as before.
+* [Setting|Debug_ShowNetworkSyncDetailsInEscapeMenu|display_name]
+>帮助：在 Esc 菜单中显示网络同步详细信息
+Helpful: Show Network Sync Details In Escape Menu
+* [Setting|Debug_ShowNetworkSyncDetailsInEscapeMenu|description]
+>仅在多人游戏中生效，且主机与客户端显示的内容不同。  提供统计数据，显示游戏为修正客户端与主机之间的分歧数据所做的修正量。
+>
+>注意：PKID 和小队实际上会进行分歧检查，客户端显示的细节比主机更多。  其他所有内容都以周期性覆盖的方式发送，不做分歧检查，因为由此产生的带宽占用（开启此设置即可看到）比进行分歧检查所需的 CPU 周期影响更小。
+Only applies when you are in multiplayer, and has different outputs on the host versus clients.  Gives statistics on how much the game has had to correct in terms of divergent data between the client and the host.
+            
+Note: The PKIDs and squads are actually checked for divergences, and those are shown in more detail on the client than the host.  All the other things are sent in a periodic overwriting fashion, without checking for divergences, as the bandwidth used (which you can see with this setting on) is less disruptive than the CPU cycles required to do divergence checks.
+* [Setting|Debug_ShowNetworkStatsInUpperRight|display_name]
+>在右上角显示网络统计
+Show Network Stats In Upper Right
+* [Setting|Debug_ShowNetworkStatsInUpperRight|description]
+>仅在多人游戏中生效，且主机端与客户端显示的内容不同。它会从各个角度显示客户端落后于主机的程度，以及客户端落后了多少回合。
+>
+>这里还会显示从客户端到主机的网络往返时间，它有点像 ping 时间，但包含了软件解码时间，因此比 ping 更精确一些（它表示发送内容并收到已完全解码的响应所需的有效时间，而不仅仅是两块网卡之间的传输时间），而且与网络类型无关。请注意，如果你在其他地方单独测量 ping，有效往返时间可能会比 ping 更大，这不是 bug。
+Only applies when you are in multiplayer, and has different outputs on the host versus clients.  Gives statistics on how far the client is behind the host from each point of view, and how many turns the client is running behind.
+            
+This also shows a network round trip time from the client to the host, which is sort of like a ping time but does include software decoding time, so it's a bit more accurate than a ping (for telling effective time to transmit something and get a response that is fully decoded, not just transit time between the two network cards), as well as being networking-agnostic.  Just note that the effective round trip time would potentially be larger than the ping, if you separately measure that somewhere, and that's not a bug.
+* [Setting|NetworkPort|display_name]
+>网络端口
+Network Port
+* [Setting|NetworkPort|description]
+>这是某位玩家主机所开放的联网“端口”，其他玩家将尝试连接到此端口。默认为 32340。
+This is the networking 'port' that one player is hosting on and that other players will try to connect to.  Default is 32340.
+* [Setting|HideIPAddressInLobbyAndEscMenu|display_name]
+>在大厅和 Esc 菜单中隐藏 IP 地址
+Hide IP Address In Lobby And Esc Menu
+* [Setting|HideIPAddressInLobbyAndEscMenu|description]
+>通常我们会在那些窗口中显示你的 IP 地址，以备你需要时使用。但如果你打算直播这款游戏，这些信息并不适合出现在直播画面中，因此该选项可以让你将其关闭。
+>
+>请注意，你仍然需要用直播软件遮挡实际的网络连接界面，因为我们无法在隐藏该 IP 的同时让这个界面继续对你保持有用。
+Normally we show your IP Address in those windows in case you need them.  However, if you are planning to stream the game, this is not information you would want visible in your stream, so this lets you turn it off.
+            
+Please note that you would still need to obscure the actual connection screen with your streaming software, because we can't really hide that IP while still making the screen useful to you.
+* [Setting|Client_DivergenceCheckPerPlanetLevel|display_name]
+>客户端：基于星球减少网络流量
+Client: Reduce Network Traffic Based On Planets
+* [Setting|Client_DivergenceCheckPerPlanetLevel|description]
+>在客户端启用此项可减少发送的数据量，但会降低舰船信息/位置的准确性。数值越高，发送的数据越少。推荐给在大型银河系/较高 AIP 等级下遇到问题的客户端使用。
+>
+>详细说明：
+>等级 1：对于玩家没有舰船/未查看的星球，我们不会要求服务器重新发送舰船位置数据。
+>等级 2：等级 1，并且对于玩家没有舰船/未查看的星球，我们也不会要求服务器重新发送舰船船体/护盾的不一致数据。
+>等级 3：如果玩家未查看该星球，我们不会要求服务器重新发送船体、护盾或位置的不一致数据。
+Enabling this on the client will decrease the amount of data sent at the cost of decreasing ship information/location accuracy. The higher the number the less data is sent. Recommended for clients who are experiencing problems in larger galaxies/higher AIP levels.
+
+Detailed Description:
+Level 1: We don't ask the server to resend ship location data for planets that the player doesn't have ships on/isn't looking at.
+Level 2: Level 1, and we also don't ask the server to resend ship hull/shield mismatches for planets the player doesn't have ships on/isn't looking at
+Level 3: We don't ask the server to send resend hull, shield or location data for mismatches if the player isn't looking at the planet.
+* [Setting|Client_DivergenceStrictness|display_name]
+>客户端：分歧严格度
+Client: Divergence Strictness
+* [Setting|Client_DivergenceStrictness|description]
+>启用此项后，我们会严格限制客户端上舰船的生命值/护盾/位置可以偏移的程度，一旦超出即请求同步。禁用此项将允许更大的偏移，但可减少网络流量。
+With this enabled, we are strict on the clients about how far a ship's health/shield/location are allowed to drift before we request a sync. Disabling this will allow more drift, but reduce network traffic.
+* [Setting|Client_DivergenceOmission|display_name]
+>客户端：实验性：跳过舰船分歧检查。
+Client: Experimental: Skip Ship Divergence Checks.
+* [Setting|Client_DivergenceOmission|description]
+>在客户端启用此项将禁用客户端上非关键的舰船偏差检查。这将允许主机与客户端之间出现一些重大偏差。
+Enabling this on the client will disable non-critical ship divergence checks on the client. This will allow some major divergences between host and client.
+* [Setting|Debug_SendFullMetadata|display_name]
+>重度：发送完整元数据
+Heavy: Send Full Metadata
+* [Setting|Debug_SendFullMetadata|description]
+>如果你想启用此项，主机或任意客户端都可以随时开启，游戏会自动作出调整。
+>
+>此设置会使通过网络传输的数据量大幅增加（约 50 倍，你可以在退出菜单中查看数据量），因为它不仅发送数据本身，还会发送每条数据的元数据。
+>
+>通常你不会想启用这个设置，但如果你遇到任何网络发送错误，特别是触发了“金丝雀”（canary）时，你可以让所有人断开连接，开启此设置，然后重新连接。这样你应该会得到一个信息量大得多（对我们而言）的错误提示，说明是哪部分数据出现了格式错误。
+>
+>金丝雀是我们用来发现某个大致区域内存在错误的手段，而这个元数据设置则能精确定位到有问题的具体一行，以便我们修复。
+>
+>如果某个客户端在其一端出现错误，那么主机需要开启此设置，使其发送出去的数据包含元数据。如果主机在其一端出现错误，那么发送错误的客户端需要开启此字段，使其数据中包含元数据。
+>
+>务必注意：一旦游戏变得“足够复杂”，客户端可能会因为需要传输的数据量过大而出现超时/连接失败。
+If you want to turn this on, the host or a client can do so at will, and the game will adjust automatically.
+            
+This setting causes a vast increase (about 50x) in the amount of data being sent across the network (you can see the amounts in the escape menu), because it will send the metadata about each piece of data, and not just the data itself.
+
+This is not normally a setting you'd want to turn on, but if you get any sort of network send errors, or in particular a 'canary' is hit, then you can have everyone disconnect, turn this setting on, and reconnect.  Shortly you should get a much more informative (to us) error about what data was malformed.
+
+Canaries are our way of finding that there is an error in a general area, but this metadata setting is the way to pinpoint an exact problematic line so that we can fix it.
+
+If a client is getting errors on their end, then the host needs to turn this on so that their data being sent out has the metadata in it.  If a host is getting errors on their end, then the client sending the errors needs to turn on this field so that their data has metadata inside it.
+
+NOTA BENE: Once your game gets 'sufficiently complicated', clients may experience timeouts/connection failures due to the volume of data that needs to be transmitted.
+* [Setting|Host_NumberOfSkipsInRollingSync|display_name]
+>主机：滚动同步中的跳过次数
+Host: Number Of Skips In Rolling Sync
+* [Setting|Host_NumberOfSkipsInRollingSync|description]
+>数字越大，网络主机在向客户端发送行星、派系、舰队等更新数据时，两次批量传输之间的间隔就越长。这可以大幅降低游戏的带宽需求，但也可能让错误自我修正所需的时间变长。
+>
+>           
+>这其实不会对单位本身产生影响，单位是在并行进程中同步的，所以大部分内容都不会有问题。默认值为 2，如果你的带宽足够高，可以适当调高一些，也不会有太多问题。
+The larger the number, the more of a break the network host takes between giving bulk data about updated planets, factions, fleets, etc to clients.  This can dramatically lower the bandwidth requirements of the game, but can also make it take longer for errors to self-correct.
+           
+This doesn't really have an effect on units themselves, which are synced in a parallel process, so the bulk of things will be fine.  Default is 2, but you can push it a bit higher without many issues if your bandwidth is that high.
+* [Setting|Host_NumberOfSkipsInUltraFrequentSync|display_name]
+>主机：超高频同步中的跳过次数
+Host: Number Of Skips In Ultra-Frequent Sync
+* [Setting|Host_NumberOfSkipsInUltraFrequentSync|description]
+>数值越大，网络主机在发送派系数据等每模拟帧同步数据之间的间隔就越长。这可以适度降低游戏的带宽需求，但也可能让玩家看到的某些核心数值出现轻微延迟。
+>
+>           
+>这对单位本身其实没有太大影响，单位是在并行进程中同步的，所以大部分内容都不会有问题。默认值为 4，如果确实有必要，调高一些应该也可以。当它“跳过”其中一个周期时，仍会发送人类玩家派系的信息，所以这一关键部分无论如何都会照常发送。
+The larger the number, the more of a break the network host takes between giving every-sim-frame sync data about things like faction data.  This can moderately lower the bandwidth requirements of the game, but can also make the client see a slightly delayed view of certain central numbers.
+           
+This doesn't really have an effect on units themselves, which are synced in a parallel process, so the bulk of things will be fine.  Default is 4, and it's probably okay to go a bit higher if you must.  When it 'skips' one of these cycles, it still sends the human-player faction info, so that critical part happens no matter what.
+* [Setting|Debug_ShowDebugDetailsButtonInLobby|display_name]
+>在大厅中显示调试详情按钮
+Show Debug Details Button In Lobby
+* [Setting|Debug_ShowDebugDetailsButtonInLobby|description]
+>启用后，大厅中会出现一个“调试详情”按钮，点击后将以极为底层的调试风格弹出当前设置的所有相关信息。
+When enabled, a 'Debug Details' button appears in the lobby, which you can click to have it pop up all the relevant information about the current setup from a very low-level debugging style.
+* [Setting|ShowFireteamHistory|display_name]
+>显示特遣队历史
+Show Fireteam Histories
+* [Setting|ShowFireteamHistory|description]
+>仅供调试使用，在显示中展示每艘舰船的火力小组历史记录
+For debug purposes only, display the history of each ship's fireteam in the display
+* [Setting|ShowEntityIDInHovertext|display_name]
+>显示内部实体 ID 编号
+Show Internal Entity ID Number
+* [Setting|ShowEntityIDInHovertext|description]
+>仅供调试使用，但可让你查看悬停到的任意实体的全局唯一 ID。
+For debugging purposes only, but lets you see the globally unique ID for any entity you hover over.
+* [Setting|ShowEntityLocationInHovertext|display_name]
+>显示实体位置坐标
+Show Entity Location Coordinates
+* [Setting|ShowEntityLocationInHovertext|description]
+>主要用于调试，但会显示你悬停在其上的任意实体的坐标。注意：引力井的中心通常为 400k x 400k，但在此显示中我们将其偏移为 0,0。
+Mainly for debugging, but shows the coordinates for any entity you hover over.  Note that the center of a gravity well is normally 400k by 400k, but we are offsetting that to 0,0 for this display.
+* [Setting|Debug_Tooltip|display_name]
+>在单位提示框中显示调试数据
+Show debug data in unit tooltips
+* [Setting|Debug_Tooltip|description]
+>在提示框中显示详尽的调试级单位数据。
+Shows extensive debug-level per-unit data in tooltip.
+* [Setting|Debug_Tooltip_TextRegions|display_name]
+>在工具提示中显示文本区域
+Show Text-Regions in Tooltips
+* [Setting|Debug_Tooltip_TextRegions|description]
+>用于调试提示框格式，显示提示框中不同文本区域的起始与结束位置。
+For tooltip format debugging, show the start and end of differen text-regions in tooltips.
+* [Setting|Debug_WriteFleetIDInTooltips|display_name]
+>在工具提示中写入舰队 ID
+Write Fleet ID In Tooltips
+* [Setting|Debug_WriteFleetIDInTooltips|description]
+>如果舰队出现异常，比如某颗行星上的单位数量比显示的要多，那么可以用这个选项来判断是否是舰队处理不当造成的。
+If something seems off with the fleets, such as a planet having more units than reported, then this is a way to see if it's a matter of the fleets being improperly handled.
+* [Setting|Debug_WriteCounterattackInfoInPlanetTooltips|display_name]
+>在星球工具提示中写入反击信息
+Write Counterattack Info In Planet Tooltips
+* [Setting|Debug_WriteAIBudgetInfoInPlanetTooltips|display_name]
+>在星球提示框中写入 AI 预算信息
+Write AI Budget Info In Planet Tooltips
+* [Setting|Debug_WriteAIBudgetInfoInPlanetTooltips|description]
+>如果行星的强度和增援看起来有问题，这个选项可以帮你查看底层到底发生了什么。
+If something seems off with the planet strengths and reinforcements, then this is a way to see what is going on under the hood.
+* [Setting|Debug_ShowConstructionBlockedReason|display_name]
+>在提示框中显示建造受阻的原因。
+Show reason for blocked construction in tooltip.
+* [Setting|Debug_ShowConstructionBlockedReason|description]
+>启用后，将鼠标悬停在重建被阻止的飞船上会显示原因。
+When enabled, hovering over a ship that is blocked from rebuilding will tell you the reason.
+* [Setting|Debug_ShowShipCoordinates|display_name]
+>在工具提示中显示舰船坐标
+Show Ship coordinates in Tooltip
+* [Setting|Debug_ShowShipCoordinates|description]
+>启用后，将鼠标悬停在飞船上会显示其在游戏内坐标中的位置。
+When enabled, hovering over a ship will tell you its location in in-game coordinates.
+* [Setting|Debug_ShowFleetShipLineNumbers|display_name]
+>显示舰队舰船行号
+Show Fleet Ship Line Numbers
+* [Setting|Debug_ShowFleetShipLineNumbers|description]
+>启用后，舰队中的所有舰船编队都会显示其底层唯一的编队编号。
+When enabled, any ship lines in fleets will show what their underlying unique line numbers are.
+* [Setting|Debug_ShowLODInfoInShipTooltips|display_name]
+>在舰船工具提示中显示 LOD 信息
+Show LOD Info In Ship Tooltips
+* [Setting|Debug_ShowLODInfoInShipTooltips|description]
+>启用后，将鼠标悬停在飞船上时，其提示框会显示该飞船的 LOD 数量、每级 LOD 的多边形数量、LOD 之间的切换距离，以及当前与摄像机的距离。
+When enabled, hovering over a ship will make its tooltip show you info about its number of LODs, its poly count per LOD, at what distance it transfers between LODs, and what its current distance from the camera is.
+* [Setting|Debug_ShowPlanetLocations|display_name]
+>在悬停文本中显示星球位置
+Show Planet Locations in hovertext
+* [Setting|Debug_ShowPlanetLocations|description]
+>启用后，星球的悬停提示将显示该星球的 X,Y 坐标。
+When enabled, the planet hovertext will show the planets X,Y coordinates.
+* [Setting|Debug_WeaponAbortCode|display_name]
+>显示武器中止代码（仅限实验性提示）
+Show Weapon Abort Code (Experimental Tooltip only)
+* [Setting|Debug_WeaponAbortCode|description]
+>启用后将显示武器系统当前的中止代码。此设置仅在使用实验性提示框时生效。
+If enabled shows the current abort code of a weapon system. This setting only works with the experimental tooltip.
+* [Setting|Debug_WeaponTargetInfo|display_name]
+>显示武器目标信息（仅限实验性工具提示）
+Show Weapon Target Info (Experimental Tooltip only)
+* [Setting|Debug_WeaponTargetInfo|description]
+>启用后将显示武器系统所瞄准目标的额外信息。此设置仅在启用实验性提示框时生效。
+If enabled shows additional information about a weapon system's targeted entities. This setting only works with the experimental tooltip.
+* [Setting|Debug_WeaponTargetInfoCount|display_name]
+>武器目标列表数量（仅限实验性工具提示）
+Weapon Target List Count (Experimental Tooltip only)
+* [Setting|Debug_WeaponTargetInfoCount|description]
+>如果启用了“显示武器目标信息”设置，则会显示当前目标列表和潜在目标列表。此设置控制最多可显示的条目数量。
+If the Show Weapon Target Info setting is enabled the current and potential target lists are displayed. This setting controls how many entries may be displayed at most.
+* [Setting|Debug_FleetMetricsScoreBreakdown|display_name]
+>显示舰队指标分数明细
+Show Fleet Metrics Score Breakdown
+* [Setting|Debug_FleetMetricsScoreBreakdown|description]
+>在 Fleet Metrics 提示框中，每艘船的条目下方增加一行，显示其效能得分的构成方式（伤害、承伤、击杀、控场、窃取等），并将 Fleet Metrics 无法归属到任何条目的转换记录到调试日志中。
+Adds a line under each ship line in the Fleet Metrics tooltip showing how its effectiveness score adds up (damage, tanking, kills, crowd control, stealing, and so on), and logs conversions Fleet Metrics couldn't credit to any line to the debug log.
+* [Setting|HackingDebug|display_name]
+>黑客调试日志记录
+Hacking Debug Logging
+* [Setting|HackingDebug|description]
+>将黑客响应的详细信息记录到 ArcenDebugLog 中。仅供开发者使用。
+Log details about hacking responses in the ArcenDebugLog. Intended for developer use.
+* [Setting|PerformanceTicksDebug|display_name]
+>性能计时器监控
+Performance Ticks Monitoring
+* [Setting|PerformanceTicksDebug|description]
+>在 Esc 菜单中记录每个派系使用了多少 tick 的详细信息。仅供开发者使用。
+Log details about how many ticks are used per-fraction in the Esc Menu. Intended for developer use.
+* [Setting|AchievementDebug|display_name]
+>成就调试日志
+Achievement Debug Logging
+* [Setting|AchievementDebug|description]
+>在 ArcenDebugLog 中记录成就解锁的详细信息。仅供开发者使用。
+Log details about achievement unlocks in the ArcenDebugLog. Intended for developer use.
+* [Setting|AllegianceDebug|display_name]
+>阵营调试日志记录
+Allegiance Debug Logging
+* [Setting|AllegianceDebug|description]
+>记录各派系与其他派系的结盟详情。仅供开发者使用
+Log details which factions are allied with which other factions. Intended for developer use
+* [Setting|Debug_WriteMapgenLog|display_name]
+>写入地图生成日志
+Write Mapgen Log
+* [Setting|Debug_WriteMapgenLog|description]
+>在大厅中生成新地图时，将 MapGen.txt 写入 PlayerData 文件夹。开启此项的唯一实际原因是：出于某种原因，地图生成器的表现与你的预期不符，或者你只是想详细了解发生了什么以及发生的顺序。
+When generating a new map in the lobby, write MapGen.txt in the PlayerData folder.  The only real reason to turn this on is if mapgen isn't really doing what you expect for some reason, or you just want some detailed insight into what is happening and in what order.
+* [Setting|Debug_WriteLogOfFactionAndMapChanges|display_name]
+>写入阵营与地图变更日志
+Write Log Of Faction And Map Changes
+* [Setting|Debug_WriteLogOfFactionAndMapChanges|description]
+>在大厅中生成新地图、加载存档或开始快速游戏时，此选项会将派系及其他核心地图数据被添加或移除的时间和位置详情写入主调试日志。开启此选项的唯一实际用途是：你发现缺少了某些派系，或对它们的排列顺序感到意外，等等。
+When generating a new map in the lobby, or loading a save game, or starting a quickstart, this will write details of when and where factions and other central mapdata is being added or removed into the main debug log.  The only real reason to turn this on is you're missing a bunch of factions or you're surprised by the order they are in or something like that.
+* [Setting|Debug_WriteFleetCenterpieceRepairsInLog|display_name]
+>在日志中写入舰队 Centerpiece 修复
+Write Fleet Centerpiece Repairs In Log
+* [Setting|Debug_WriteFleetCenterpieceRepairsInLog|description]
+>游戏中经常需要重新连接舰队的中心舰，在某些有限的情况下，查看底层实际发生了什么可能会很有用。不过大多数时候这些都是按预期进行的，所以我们不需要用这些信息来塞满调试日志。如果感觉有什么不对劲，可以开启此项来进一步检查。
+Quite often the game needs to re-link the centerpieces of fleets, and it might be useful to see what is happening there under the hood in some limited cases.  For the most part this is all just happening as expected, though, so we don't need to clutter up the debug log with this info.  If something seems awry, we can turn this on to check it out more.
+* [Setting|Debug_WriteLobbySetupChangesToLog|display_name]
+>将大厅设置更改写入日志
+Write Lobby Setup Changes To Log
+* [Setting|Debug_WriteLobbySetupChangesToLog|description]
+>如果大厅出现异常（无论是多人游戏还是其他情况），此选项可让日志记录各种数据，包括请求了哪些改动以及改动发生的时间。
+If something strange is going on with the lobby, in multiplayer or otherwise, this is a way for the log to have a variety of data sent about what changes are being requested, and when.
+* [Setting|Debug_LogVictoryBlocking|display_name]
+>写入胜利阻挡日志
+Write Victory Blocking Log
+* [Setting|Debug_LogVictoryBlocking|description]
+>如果游戏看起来本应已经结束，但由于某种原因胜利画面没有出现，此项可帮助你检查是谁或什么在阻止游戏判定胜利。
+If it appears as if the game should have been won, but for some reason the victory screen does not appear this can help to check who or what is blocking the game being from being won.
+* [Setting|ThreatDebug|display_name]
+>威胁调试日志
+Threat Debug Logging
+* [Setting|ThreatDebug|description]
+>记录 AI 舰船转为威胁时的详细信息。作用与追踪类似，但让追踪来做这件事会很烦人。
+Log details about when AI ships turn to threat. Works like tracing, but making tracing do this would be obnoxious.
+* [Setting|Debug_ThreatRaidsUseChunkTarget|display_name]
+>威胁突袭使用区块目标
+Threat Raids use chunk target
+* [Setting|Debug_ThreatRaidsUseChunkTarget|description]
+>启用后，AI 威胁突袭将使用威胁区块的目标派系，而非当前行为。
+When enabled, AI threat raids will use the threat chunck target faction instead of the current behavior.
+* [Setting|EnableReinforcementLogging|display_name]
+>启用增援日志记录
+Enable Reinforcement Logging
+* [Setting|EnableReinforcementLogging|description]
+>增援是 AI 根据随时间累积的预算，向其每颗行星获得的舰船/建筑。如果你发现有什么不对劲的地方，可以启用此项并将结果发送给我们查看。
+Reinforcements are ships/structures that the AI gets to each of its planets based on budgets that accumulate over time.  If you think something is amiss, you can enable this and send us the result to look at.
+* [Setting|Debug_TargettingDebugShipID|display_name]
+>显示该单位的瞄准调试日志
+Show debug log for targeting for this unit
+* [Setting|Debug_TargettingDebugShipID|description]
+>仅供调试使用，此项会记录大量目标选择数据。仅限开发使用，需要修改源代码
+For debug purposes, this will log a bunch of targeting data. Development only, requires source editing
+* [Setting|Debug_LogReinforcementEventDetails|display_name]
+>记录增援事件详情
+Log Reinforcement Event Details
+* [Setting|Debug_LogReinforcementEventDetails|description]
+>将每个 AI 哨兵增援事件的详细信息写入主日志。如果你怀疑预算的支出或分配方式有问题，可以用它来核查。
+Writes the details of each AI Sentinels reinforcement event into your main log.  If you suspect something is off with how budgets are being spent or allocated, then this is a way to check up on that.
+* [Setting|Debug_TrackGuardPostContentDetails|display_name]
+>追踪守卫哨站内容详情
+Track Guard Post Content Details
+* [Setting|Debug_TrackGuardPostContentDetails|description]
+>每当有舰船因任何原因被添加到守卫哨站时，系统都会在哨站上记录一个"原因代码"，说明它们为何被加入。这对于排查行星守卫哨站过多的问题很有用。不建议长期开启或常规游戏时开启，因为这会大幅增大存档文件体积。不过对游戏速度没有影响。将鼠标悬停在你感兴趣的守卫哨站上，即可查看这些追踪数据的结果。
+Any time ships are added to a guard post for any reason, it will log a 'reason code' on the guard post with why they were added.  Useful for hunting down problems with planets with too many guard posts.  Not a great thing to leave on long-term or for general play, as this will substantially bloat savegame files.  No impact on game speed, however.  You can see the results of this tracking data by hovering over the guard post you are curious about.
+* [Setting|Debug_ShowPoolCountsInEscapeMenu|display_name]
+>在菜单中显示池数量
+Show Pool Counts In Escape Menu
+* [Setting|Debug_ShowPoolCountsInEscapeMenu|description]
+>用于查找内存泄漏，尤其是在反复读取存档时。如果每次读取存档后池计数持续上升，说明有对象未被正确放回池中，而是作为内存泄漏一直残留。
+Used for searching for memory leaks, particularly between loads of a savegame.  If pool counts keep rising after each load, then something isn't getting put back in the pool properly and is instead persisting lost in memory.
+* [Setting|Debug_ShowDetailsOfTimeBasedPoolsInEscapeMenu|display_name]
+>在菜单中显示基于时间的池的详细信息
+Show Details Of Time-Based Pools In Escape Menu
+* [Setting|Debug_ShowDetailsOfTimeBasedPoolsInEscapeMenu|description]
+>用于在某个周转率极高的对象池系列中查找内存泄漏或其他异常行为。如果池计数持续上升，或其他数值看起来不对劲，就说明存在内存泄漏或性能问题。
+Used for searching for memory leaks or other bad behavior on a certain very high-turnover series of pooled objects.  If pool counts keep rising, or other numbers seem off, then we know we have a memory leak or a performance problem.
+* [Setting|Debug_ExportAllDataTablesAfterLoad|display_name]
+>加载后导出所有数据表
+Export All Data Tables After Load
+* [Setting|Debug_ExportAllDataTablesAfterLoad|description]
+>程序加载时，会为每个数据表在 PlayerData 文件夹下的 DataTableExports 子文件夹中写入一个文本文件。
+>
+>这样做的主要目的是配合差异对比工具，比较游戏的两次运行结果，查看发生了哪些数据变化。如果你在做模组，修改了某些舰船并想看看这些改动产生了怎样的连锁影响，这就是其中一种方法。这也是我们在内部进行结构性改动时用来验证正确性的一种方式。
+>
+>它同样可以方便地用来查看数据本身的内容，尤其是像 ArcenRandomDrawBags 这种由多个来源填充的数据表，比如舰队构成等等。
+When the program is loaded, write a text file for each one into a DataTableExports subfolder in the PlayerData folder.  
+
+The purpose of this is mainly to use with diffing tools between one run of the game and another, to see what sort of data changes happened.  If you are modding and made changes to some ships and want to see how those changes cascaded, this would be one way to do that.  This is also a way for us to verify correctness when we make structural changes internally.
+
+This can also be a handy way just to look at what the data is, especially in ArcenRandomDrawBags that are filled from multiple sources, like fleet makeups, etc
+* [Setting|Debug_ExportDataTablesAsLoadedAndReloaded|display_name]
+>导出加载与重载后的数据表（跳过 GamEntity）
+Export Data Tables As Loaded And Reloaded (Skip GamEntity)
+* [Setting|Debug_ExportDataTablesAsLoadedAndReloaded|description]
+>在 xml 文件首次被加载后，或被重新加载进内存数据表时（例如因更改启用的 Mod 或扩展包），会将每个文件以文本形式写入 PlayerData 文件夹下的 DataTablesAfterInitial 和 DataTablesAfterReload 子文件夹中。
+>
+>这样做的主要目的，是便于使用差异对比工具，将此副本与主加载时的副本进行比对，从而查看重新加载过程中是否出现了问题。如果你正在制作 Mod，修改了一些舰船并想查看这些改动产生了哪些连锁影响，这就是其中一种方法。这也是我们在内部进行结构性改动时用来验证正确性的一种方式。
+After the xml files are initially loaded, or are reloaded into the in-memory data tables (from changing active mods or expansions), write a text file for each one into a DataTablesAfterInitial and DataTablesAfterReload subfolders in the PlayerData folder.  
+
+The purpose of this is mainly to use with diffing tools between this copy and the on-main-load copy and see if something went wrong during the reload.  If you are modding and made changes to some ships and want to see how those changes cascaded, this would be one way to do that.  This is also a way for us to verify correctness when we make structural changes internally.
+* [Setting|Debug_IncludeGameEntityInDataTablesAsLoadedAndReloaded|display_name]
+>加载和重载时将游戏实体包含在数据表中
+Include GamEntity In Data Tables As Loaded And Reloaded
+* [Setting|Debug_IncludeGameEntityInDataTablesAsLoadedAndReloaded|description]
+>此项导出速度极慢，所以如果你只是要检查其他内容，可以关闭此项，让测试速度大幅提升。
+This one is super slow to export, so if you're just checking other things, you can leave this off to make it much faster to test.
+* [Setting|Debug_ExportAllEntityTagData|display_name]
+>导出所有实体标签数据
+Export All Entity Tag Data
+* [Setting|Debug_ExportAllEntityTagData|description]
+>程序加载时，或在将 xml 文件重新载入内存数据表后，会在 PlayerData 文件夹中写入 EntityTagDataDumps.txt。
+>
+>其目的是当你使用标签修改内容时，帮助排查出现意外结果的原因。
+When the program is loaded, or after the xml files are reloaded into the in-memory data tables, write EntityTagDataDumps.txt in the PlayerData folder.  
+
+The purpose of this is to figure out what might be wrong if you are getting unexpected results as you mod things with tags.
+* [Setting|Debug_WriteSerializationLogs|display_name]
+>写入存档序列化日志
+Write Savegame Serialization Logs
+* [Setting|Debug_WriteSerializationLogs|description]
+>保存游戏时会写入 WorldSerialization.txt，读取游戏时会写入 WorldDeserialization.txt —— 两者都位于 PlayerData 文件夹中。开启此项的唯一实际用途是：某个存档因故无法读取时，我们可以对比这两个文件，找出它们在哪里出现了分歧。
+>
+>注意：这对于已经损坏的存档没有作用。只有在创建预期会损坏的存档之前开启此项，它才会有帮助。这基本上是我们测试存档创建与读取流程的一种方式，否则该过程可能极其不透明，排查起来非常耗时。
+When saving a game, write WorldSerialization.txt, and when loading it write WorldDeserialization.txt -- both in the PlayerData folder.  The only real reason to turn this on is if a savegame won't load for some reason; this lets us do a diff of the two files and figure out where they are diverging.
+
+Note that this won't help with an existing broken savegame.  This will only help if you have it turned on prior to creating a savegame you expect to be broken.  This is basically a way for us to test the savegame creation and load process, which otherwise can be incredibly opaque and take a lot of time to hunt down.
+* [Setting|Debug_WriteDeserializationDataSizes|display_name]
+>写入反序列化数据大小
+Write Deserialization Data Sizes
+* [Setting|Debug_WriteDeserializationDataSizes|description]
+>加载游戏时，在 PlayerData 文件夹中写入 WorldDeserializationDataSizes.txt。当存档非常大时，开启此项可帮助我们找出哪些数据占用了过多空间，从而有可能进行一些优化。
+When loading a game, write WorldDeserializationDataSizes.txt in the PlayerData folder.  When a savegame is really large, turning this on lets us figure out what is taking up so much space so that we can potentially make some optimizations.
+* [Setting|Debug_WriteDeserializationFireteamData|display_name]
+>写入反序列化小队数据
+Write Deserialization Fireteam Data
+* [Setting|Debug_WriteDeserializationFireteamData|description]
+>加载游戏时，将正在加载的所有火力小队信息写入磁盘。当某个存档中有大量火力小队，而你不知道原因、不知道它们归谁所有或在做什么时，这会有助于调试。
+When loading a game, write information about all the fireteams you're loading to disk.  When a savegame has a ton of fireteams and you don't know why, or who owns them or what they are doing, this helps debug.
+* [Setting|SaveGameData_Debug|display_name]
+>保存游戏数据调试
+SaveGameData Debug
+* [Setting|SaveGameData_Debug|description]
+>启用与 .save 和 .savemet 文件加载和保存相关的日志记录。
+Enable logging associated with .save and .savemet file loading and saving.
+* [Setting|SaveMissingSaveMeta|display_name]
+>重新保存缺失的 .Savemet
+Resave Missing .Savemet
+* [Setting|SaveMissingSaveMeta|description]
+>在 UI 中查看任意快速开始存档或已保存的游戏时，如果它没有 .savemet 文件，则根据源 .save 文件创建一个。
+When viewing any quickstart or saved game in the UI, if it has no .savemet create one from the source .save file.
+* [Setting|ResaveAllSaveMeta|display_name]
+>重新保存所有 .Savemet
+Resave All .Savemet
+* [Setting|ResaveAllSaveMeta|description]
+>在 UI 中查看任意快速开始游戏或存档时，从源 .save 文件重新保存其 .savemet。
+When viewing any quickstart or saved game in the UI, resave its .savemet from the source .save file.
+* [Setting|Debug_ShowGameCommandStatsInUpperRight|display_name]
+>在右上角显示命令统计
+Show Command Stats In Upper Right
+* [Setting|Debug_ShowGameCommandStatsInUpperRight|description]
+>显示已执行的游戏命令数量、等待执行的命令数量等相关统计数据。如果你感觉出现了输入丢失的情况，可以开启此项来核实实际发生了什么。
+Gives statistics on how many game commands have been executed, how many are waiting to be executed, and things of that nature.  If you feel like you're having dropped inputs, this would be a thing to turn on to verify what is happening.
+* [Setting|DoDeepLoggingOnObjectHistories|display_name]
+>对对象历史记录进行深度日志记录
+Deep Logging On Object Histories
+* [Setting|DoDeepLoggingOnObjectHistories|description]
+>记录对象进入和离开对象池、单位在舰队、行星等之间移动的情况。有助于追查那些 "yikes" 错误，仅在需要时才会显示。
+Log when objects go into and out of pools, and when units are moved between fleets, planets, and so on.  Useful for chasing the 'yikes' errors, and shows up only in those if needed.
+* [Setting|ThreadDebugLog|display_name]
+>线程调试日志
+Thread Debug Log
+* [Setting|ThreadDebugLog|description]
+>记录每个线程的启动与停止时间。仅在遇到游戏卡死时短时间启用此项，尤其是在启用多个模组的情况下。
+Log when each thread kicks on and off.  Only use this for short periods if you are experiencing a game lockup, particularly with multiple mods on.
+* [Setting|PerSecondSimStageDebugLog|display_name]
+>每秒模拟阶段调试日志
+Per-Second-Sim-Stage Debug Log
+* [Setting|PerSecondSimStageDebugLog|description]
+>记录每秒模拟阶段各部分开始与结束处理的时间。仅在遇到游戏卡死时短时间启用，尤其是在启用多个模组的情况下。
+Log when each part of the per-second sim stages process on and off.  Only use this for short periods if you are experiencing a game lockup, particularly with multiple mods on.
+* [Setting|NetworkCodeBranchesDebugLog|display_name]
+>网络代码分支调试日志
+Network Code Branches Debug Log
+* [Setting|NetworkCodeBranchesDebugLog|description]
+>记录网络代码各部分何时启用与停用。仅在遇到游戏卡死时短时间开启此项，尤其是在启用多个模组的情况下。
+Log when various parts of the networking code kick on and off.  Only use this for short periods if you are experiencing a game lockup, particularly with multiple mods on.
+* [Setting|Debug_CheckForErrorsOnShipModelsDuringLoad|display_name]
+>加载时检查舰船模型错误
+Check For Errors On Ship Models During Load
+* [Setting|Debug_CheckForErrorsOnShipModelsDuringLoad|description]
+>如果你正在制作带有自定义舰船图形的模组，可以开启此项。我们在添加新的舰船模型时，开启此项也很有用。除此之外，大多数用户可以忽略此项。
+If you are creating a mod with custom ship graphics, you may want to turn this on.  When we are adding new ship models, it's also useful for us to turn this on.  But otherwise this is something that most users can skip.
+* [Setting|ShortTermPlanningDebugLog|display_name]
+>短期规划调试日志
+Short-Term Planning Debug Log
+* [Setting|ShortTermPlanningDebugLog|description]
+>记录短期规划线程各部分所耗费的时间。仅在游戏出现速度下降时短时间启用此项，多人游戏客户端或启用多个模组时尤其如此。
+Log how long the various parts of the short-term planning threads take.  Only use this for short periods if you are experiencing a game slowdown, particularly on multiplayer clients or with multiple mods on.
+* [Setting|PlanetViewMouseHandlingDebugLog|display_name]
+>星球视图悬停/点击性能日志
+PlanetView Hover/Click Performance Log
+* [Setting|PlanetViewMouseHandlingDebugLog|description]
+>记录在星球界面时各种鼠标点击操作所耗费的时间。仅在遇到游戏卡顿期间短暂启用此项，多人游戏客户端或启用多个模组时尤其如此。
+Log how long the various clicking the mouse takes when at a planet.  Only use this for short periods if you are experiencing a game slowdown, particularly on multiplayer clients or with multiple mods on.
+* [Setting|Debug_DrawAllRadiiAtAllTimes|display_name]
+>始终绘制所有半径
+Draw All Radii At All Times
+* [Setting|Debug_DrawAllRadiiAtAllTimes|description]
+>在每艘飞船、每发弹丸等周围显示一个小圆圈。仅用于调试。
+Shows a little circle around each ship, shot, etc.  Only for debugging.
+* [Setting|Debug_DrawTrueLocationOfShotsInsteadOfLerps|display_name]
+>绘制射弹的真实位置而非插值位置
+Draw True Location Of Shots Instead Of Lerps
+* [Setting|Debug_DrawTrueLocationOfShotsInsteadOfLerps|description]
+>这款游戏的情况比较复杂。底层模拟以单一的低帧率在多个线程上运行，而你在视觉上看到的只是基于该模拟的插值效果。如果你怀疑插值出了问题，可以启用此项，届时你会看到射弹以跳跃的方式在其基于模拟的真实位置之间移动。
+This game is complicated.  The underlying simulation runs at one coarse framerate on multiple threads, and what you're shown visually is an interpolated visualization of that.  If you suspect something is going on with the interpolation, then you can enable this and you'll see shots moving around in a jumpy fashion between their sim-based actual locations.
+* [Setting|Debug_DrawTrueLocationOfSquadsInsteadOfLerps|display_name]
+>绘制小队的真实位置而非插值位置
+Draw True Location Of Squads Instead Of Lerps
+* [Setting|Debug_DrawTrueLocationOfSquadsInsteadOfLerps|description]
+>同上，关于射击插值的说明。但这次它会以与底层模拟一致的顿挫方式显示舰船/小队的真实位置。趣味提示：'lerp' 意为'线性插值'。
+Same notes for the shot lerps, above.  But this time it will show the true location of the ships/squads in a jerky fashion matching the underlying sim.  Fun note: 'lerp' means 'linear interpolation.'
+* [Setting|Debug_DrawShotDebuggingData|display_name]
+>绘制射击调试数据
+Draw Shot Debugging Data
+* [Setting|Debug_DrawShotDebuggingData|description]
+>为每一次射击绘制大量调试用的小线段，显示它正飞向何处、模拟层认为它在哪里、视觉层认为它曾在哪里等等。
+For each shot, this draws a ton of little debugging lines showing where it's heading, where the sim thinks it is, where the vis layer thinks it was, etc, etc.
+* [Setting|Debug_ShowNPCShipOrders|display_name]
+>显示 NPC 舰船命令
+Show NPC Ship Orders
+* [Setting|Debug_ShowNPCShipOrders|description]
+>按住指定给 控制 > 覆盖层 > 显示舰船命令（仅玩家）的按键时，同时显示 NPC 舰船的命令。
+When holding the key assigned to Controls > Overlays > Show Ship Orders (Players Only) also show ship orders for NPC ships.
+* [Setting|Debug_LogGimbalIconMaterialCreation|display_name]
+>记录 Gimbal 图标材质创建
+Log Gimbal Icon Material Creation
+* [Setting|Debug_LogGimbalIconMaterialCreation|description]
+>启用后，所有“gimbal 图标”材质创建事件都会被记录，包括创建了何种材质以及所花费的时间。
+When this is on, any 'gimbal icon' material creation events will be logged as to what was created and how long it took to do so.
+* [Setting|Debug_LogCoilbeamMath|display_name]
+>记录多目标直线运算
+Log Multi-Target Line Math
+* [Setting|Debug_LogCoilbeamMath|description]
+>启用后，任何多目标直线光束武器的开火都会记录其详细信息，以便进行检查和/或调试。
+When this is on, any multi-target line beam weapons fire will log its details so that it can be examined and/or debugged.
+* [Setting|Debug_LogAOEMath|display_name]
+>记录范围效果计算日志
+Log Area Of Effect Math
+* [Setting|Debug_LogAOEMath|description]
+>启用后，任何范围效果武器的开火都会记录其详细信息，以便进行检查和/或调试。
+When this is on, any area of effect weapons fire will log its details so that it can be examined and/or debugged.
+* [Setting|Debug_IncludeIDsOnTargetsInMetalFlowsWindow|display_name]
+>在金属流量窗口中为目标包含 ID
+Include IDs On Targets In Metal Flows Window
+* [Setting|Debug_IncludeIDsOnTargetsInMetalFlowsWindow|description]
+>启用后，金属流的所有目标（左键点击 HUD 中的金属指示器）都会附带 ID，方便你判断它们指向的是同一单位还是不同单位。
+When this is on, any targets of metal flows (left click the metal indicator in your HUD) will include the IDs so that you can tell when there are referrals to the same unit versus different ones.
+* [Setting|Debug_LogFleetSetupsForCustomARSTypes|display_name]
+>记录自定义 ARS 类型的舰队配置
+Log Fleet Setups For Custom ARS Types
+* [Setting|Debug_LogFleetSetupsForCustomARSTypes|description]
+>启用后，游戏启动时会将有关 AddedToFleet_MinorFactionStrikecraft 和 AddedToFleet_MinorFactionFrigate 的所有信息记录到调试日志中。如果你在使用某个可像 ARS 一样被修改的自定义阵营结构时遇到错误，此项可让你查看 xml 中哪里出了问题。
+When this is on, during startup it will log to the debug log any information about AddedToFleet_MinorFactionStrikecraft and AddedToFleet_MinorFactionFrigate.  If you are getting an error with some custom faction structure that lets you hack it like an ARS, this will let you see what is wrong with your xml.
+* [Setting|LogNetworkSyncDataToDisk|display_name]
+>将所有已解码的网络同步数据记录到磁盘
+Log All Decoded Network Sync Data To Disk
+* [Setting|LogNetworkSyncDataToDisk|description]
+>会大幅拖慢游戏速度，但会将解码后的同步消息转储到 PlayerData/NetworkSyncMessages 文件夹中的文件里。此功能仅涵盖同步类数据，但如果在客户端和主机端都启用此日志记录，就能很好地看出序列化为何失败（如果确实失败了）。
+>
+>请谨慎启用！由于这些数据在写入时会同时进行解码，其体积远大于实际通过网络发送的数据（并且为纯文本格式）。典型的比例可能是：500kb 的实际网络流量对应 40MB 的解码数据。仅以这种方式让游戏运行几分钟，磁盘上就可能出现几个 GB 的数据。
+>
+>警告：请勿在启用 'Log All Decoded Network Data To Disk' 的情况下使用此项，否则会出现错误。
+Will majorly slow the game down, but dumps decoded sync messages to the disk in files inside the PlayerData/NetworkSyncMessages folder.  This only covers sync-style data, but with this logging enabled on both the client and host, this is a great way to see why serialization is failing, if it is.  
+           
+Enable with care!  Since this data is being actively decoded as it is written, it is far larger (and in plain text) than the actual data being sent across the network.  A typical ratio might be 40MB of decoded data for 500kb of actual network traffic.  You can have a few GB of data on your disk after just a few minutes of letting the game run in this fashion.
+
+Warning: do not use with 'Log All Decoded Network Data To Disk' also turned on, or you'll get errors.
+* [Setting|LogShipOnlyNetworkSyncDataToDisk|display_name]
+>将解码后的网络舰船同步数据记录到磁盘
+Log Decoded Network Ship Sync Data To Disk
+* [Setting|LogShipOnlyNetworkSyncDataToDisk|description]
+>与“将所有已解码的网络同步数据记录到磁盘”设置相同，但只写入实际出现分歧的飞船修正数据。由于这是同步中较容易出错的环节之一，而它只占实际传输数据的约十五分之一，因此能将其单独隔离出来会很有帮助。
+>
+>警告：请勿在同时开启“将所有已解码的网络数据记录到磁盘”的情况下使用此项，否则会出现错误。
+Same as the 'Log All Decoded Network Sync Data To Disk' setting, but only writes data for actual divergent ship fixes.  Since that is one of the more-likely-to-break areas of sync, but only something like 1/15th of the actual data being passed around, being able to isolate it to this is helpful.
+           
+Warning: do not use with 'Log All Decoded Network Data To Disk' also turned on, or you'll get errors.
+* [Setting|LogFactionBasicsOnlyNetworkSyncDataToDisk|display_name]
+>将解码后的网络阵营基础同步数据记录到磁盘
+Log Decoded Network Faction Basics Sync Data To Disk
+* [Setting|LogFactionBasicsOnlyNetworkSyncDataToDisk|description]
+>与“将所有已解码的网络同步数据记录到磁盘”设置相同，但只写入定期同步的派系基础数据。如果这些数据出了问题，可以用它来查明差异产生的原因。
+>
+>警告：请勿在同时启用“将所有已解码的网络数据记录到磁盘”的情况下使用，否则会出现错误。
+Same as the 'Log All Decoded Network Sync Data To Disk' setting, but only writes data for the faction basics that are periodically synced.  If something gets awry with that data, this is a way to figure out why there's a discrepancy.
+           
+Warning: do not use with 'Log All Decoded Network Data To Disk' also turned on, or you'll get errors.
+* [Setting|LogFastBlastNetworkSyncDataToDisk|display_name]
+>将解码后的网络“Fast Blast”同步数据记录到磁盘
+Log Decoded Network 'Fast Blast' Sync Data To Disk
+* [Setting|LogFastBlastNetworkSyncDataToDisk|description]
+>与“将所有已解码的网络同步数据记录到磁盘”设置相同，但只写入“快速爆炸”相关的数据，即主机在客户端的模拟帧激活之前告知客户端要创建的内容。如果这些数据出了问题，可以用它来查明差异产生的原因。
+>
+>警告：不要与“将所有已解码的网络数据记录到磁盘”同时开启，否则会出现错误。
+Same as the 'Log All Decoded Network Sync Data To Disk' setting, but only writes data for the 'fast blast' data where the host is telling the clients things to create before their sim frames come active.  If something gets awry with that data, this is a way to figure out why there's a discrepancy.
+           
+Warning: do not use with 'Log All Decoded Network Data To Disk' also turned on, or you'll get errors.
+* [Setting|LogOmniBlastNetworkSyncDataToDisk|display_name]
+>将解码后的网络 "Omni Blast" 同步数据记录到磁盘
+Log Decoded Network 'Omni Blast' Sync Data To Disk
+* [Setting|LogOmniBlastNetworkSyncDataToDisk|description]
+>与 'Log All Decoded Network Sync Data To Disk' 设置相同，但只写入 'omni blast' 数据，即主机在客户端的模拟帧激活之前告知客户端要创建的内容。如果这类数据出了问题，可以用它来查明差异产生的原因。
+>
+>警告：请勿与 'Log All Decoded Network Data To Disk' 同时开启，否则会出现错误。
+Same as the 'Log All Decoded Network Sync Data To Disk' setting, but only writes data for the 'omni blast' data where the host is telling the clients things to create before their sim frames come active.  If something gets awry with that data, this is a way to figure out why there's a discrepancy.
+           
+Warning: do not use with 'Log All Decoded Network Data To Disk' also turned on, or you'll get errors.
+* [Setting|LogNetworkDecodedDataToDisk|display_name]
+>将所有解码后的网络数据记录到磁盘
+Log All Decoded Network Data To Disk
+* [Setting|LogNetworkDecodedDataToDisk|description]
+>会大幅拖慢游戏速度，但它会将所有消息在编码或解码时原样转储到磁盘上，存放在 PlayerData/NetworkSentDecodedData 和 PlayerData/NetworkReceivedDecodedData 文件夹中的文件里。这涵盖了全部数据，包括其他形式的已解码数据日志所不包含的消息头。如果在客户端和主机上都启用此日志记录，你可以对比输出结果，查看是否存在序列化问题。
+>           
+>这是一个用于调试的终极手段！由于所有数据在写入时都会被主动解码，它比实际通过网络发送的数据要大得多（而且是纯文本格式）。典型的比例可能是：500kb 的实际网络流量对应 40MB 的已解码数据。只需让游戏以这种方式运行半分钟，你的磁盘上就会多出几个 GB 的数据。
+>
+>警告：请勿在启用 'Log All Decoded Network Sync Data To Disk' 或其任何子选项的情况下使用此项，否则会出现错误。
+Will massively slow the game down, but dumps ALL messages as they are encored or decoded to the disk in files inside the PlayerData/NetworkSentDecodedData and PlayerData/NetworkReceivedDecodedData folders.  This covers absolutely all data, and includes message headers that other forms of decoded-data logging do not.  With this logging enabled on both the client and host, you can compare the output and see what serialization problems are happening, if there are any.
+           
+This is a last resort sort of debug option!  Since ALL data is being actively decoded as it is written, it is far larger (and in plain text) than the actual data being sent across the network.  A typical ratio might be 40MB of decoded data for 500kb of actual network traffic.  You can have a few GB of data on your disk after just part of a minute of letting the game run in this fashion.
+
+Warning: do not use with 'Log All Decoded Network Sync Data To Disk' or any of its sub-options also turned on, or you'll get errors.
+* [Setting|NetworkDebuggingMode|display_name]
+>网络调试模式
+Network Debugging Mode
+* [Setting|NetworkDebuggingMode|description]
+>会大幅拖慢游戏速度，但会将大量网络信息转储到磁盘上，作为 PlayerData 文件夹中 ArcenDebugLogging.txt 文件的一部分。数据内容很简短，但会在游戏接收或发送数据时即时写入。
+Will majorly slow the game down, but dumps a bunch of networking info to the disk as part of the ArcenDebugLogging.txt file in the PlayerData folder.  Data is brief, but written as it comes in or goes out for the game.
+* [Setting|LogNetworkTrafficToDisk|display_name]
+>将网络流量记录到磁盘
+Log Network Traffic To Disk
+* [Setting|LogNetworkTrafficToDisk|description]
+>会大幅拖慢游戏速度，但会将大量网络信息转储到 PlayerData 文件夹中的 NetworkTrafficLog.txt 文件里。数据详尽完整，每 100 条消息批量写入一次。
+Will majorly slow the game down, but dumps a huge amount of networking info to the disk in the NetworkTrafficLog.txt file in the PlayerData folder.  The data is exhaustively complete, and written in batches after every 100 messages.
+* [Setting|NetworkLoggingIncludesFrameAuths|display_name]
+>网络日志包含帧授权
+Network Logging Includes Frame Auths
+* [Setting|NetworkLoggingIncludesFrameAuths|description]
+>在大厅中和游戏过程中，网络会每隔约 100 毫秒发送消息以保持各方同步；如果将这些消息也包含进来，它们往往会挤占其余已发送消息的位置。因此默认情况下这些是被禁用的。
+In the lobby and during gameplay, there are messages sent by the network every 100ms or so to keep themselves in sync, and if you have them included they will tend to crowd out the rest of the messages that are sent.  So by default these are disabled.
+* [Setting|NetworkLoggingIncludesCommandBatches|display_name]
+>网络日志包含命令批次
+Network Logging Includes Command Batches
+* [Setting|NetworkLoggingIncludesCommandBatches|description]
+>在大厅中和游戏过程中，网络会以每 100 毫秒一次的频率发送消息，有时还会更频繁地出现该间隔的若干倍。各派系正是通过这种方式告知所有人它们希望舰船做什么，人类玩家也是如此。在网络日志级别中，我们几乎无法对这些内容做出有意义的说明，而且同样地，它们往往会把其他消息挤掉。因此默认情况下这些消息是被禁用的，但请注意，玩家实际触发的绝大多数事件都是通过这类批量消息实现的。
+In the lobby and during gameplay, there are messages sent by the network as frequently as every 100ms, but more often some sporadic multiple of that.  This is how factions tell everyone what they want their ships to do, and how human players say the same.  There's very little that we can say about this in a meaningful way in the networking log level, and again this will tend to crowd out the other messages that happen.  So by default these are disabled, but bear in mind that most things that players actually cause to happen are being caused through these batch messages.
+* [Setting|NetworkLoggingIncludesSyncChecks|display_name]
+>网络日志包含同步检查
+Network Logging Includes Sync Checks
+* [Setting|NetworkLoggingIncludesSyncChecks|description]
+>在游戏过程中，网络会以高达每 100 毫秒数条的频率发送消息，这些消息是数据流量的最大来源之一。如果你认为在联机环境中可能是它们拖慢了游戏，此项设置可让你查看这些消息的发送时机和负载大小。
+During gameplay there are messages sent by the network as frequently as several every 100ms, and these are one of the largest sources of data usage.  This lets you see the timing and payload size of those messages, if you think that potentially they are what is slowing things down in a networked environment.
+* [Setting|LogNetworkHumanReadableShipSyncsToDisk|display_name]
+>将人类可读的舰船网络同步记录到磁盘
+Log Human-Readable Ship Network Syncs To Disk
+* [Setting|LogNetworkHumanReadableShipSyncsToDisk|description]
+>仅在多人游戏客户端上有效，主机端无效。会大幅拖慢游戏速度，但会将大量网络信息转储到 PlayerData 文件夹中的 NetworkHumanReadablyShipSyncLog.txt 文件里。文件中会为每个被更改或删除的舰船记录一条消息，说明更改或删除的原因，以及该舰船所在的行星和归属方。当同步出现异常时，可通过此文件手动排查原因。
+Only relevant on multiplayer clients, not the host.  Will majorly slow the game down, but dumps a huge amount of networking info to the disk in the NetworkHumanReadablyShipSyncLog.txt file in the PlayerData folder.  This gives a message for each ship that was changed or deleted and why that was done, as well as what planet it was on and who owned it.  When syncs are doing funky things, this is a way to manually review it and find out why.
+* [Setting|Debug_WriteNetworkWorldSerializationLogs|display_name]
+>写入网络世界序列化日志
+Write Network World Serialization Logs
+* [Setting|Debug_WriteNetworkWorldSerializationLogs|description]
+>向客户端通过网络发送游戏世界时，会写入 NetworkWorldSerialization.txt；从主机接收游戏世界时，会写入 NetworkWorldDeserialization.txt —— 两者都位于 PlayerData 文件夹中（但在两台不同的电脑上）。开启此项的唯一实际用途是：当某个客户端无法加入主机并抛出异常时；这样我们就能对这两个文件做差异对比，找出主机试图发送的内容与客户端试图读取的内容之间有何不同。
+>
+>注意这些日志通常非常大，有时每个可达数百 MB。建议将它们压缩为 zip 或 tarball，然后上传到某个我们可以下载的地方，以便查明问题所在。希望作为玩家你永远不需要用到它，但这基本上是我们测试网络世界同步流程的一种方式，否则该流程可能极其不透明，排查起来非常耗时。
+When sending a game world across the network to a client, write NetworkWorldSerialization.txt, and when getting one from a host write NetworkWorldDeserialization.txt -- both in the PlayerData folder (but on two different computers).  The only real reason to turn this on is if a client is unable to join a host and gets an exception; this lets us do a diff of the two files and figure out what is different about what the host is trying to send and the client is trying to read.
+
+Note these logs are often huge, sometimes hundreds of MB each.  Compressing them into a zip or tarball and then uploading them somewhere we can download them to find out what is happening is a good idea.  Hopefully as a player you will never need this, but this is basically a way for us to test the network world sync process, which otherwise can be incredibly opaque and take a lot of time to hunt down.
+* [Setting|NetworkLogFragments|display_name]
+>记录碎片化消息
+Log Fragmented Messages
+* [Setting|NetworkLogFragments|description]
+>根据你所使用的网络框架，可能根本不存在任何分片消息（或者说是存在的，但它们在比我们的代码更底层的层面就被处理掉了）。在某些情况下，例如通过 Steam 发送超过 500KB 的数据时，我们必须自行进行分片。
+>
+>           
+>这种分片基本上仅限于通过网络发送异常庞大的存档文件时。启用此选项后，任何被发送或重组的分片消息都会被写入 PlayerData/NetworkFragmentedMessages 文件夹。如果出现了某种问题，在所有相关计算机上都启用此选项，然后对比同名的文件，就能帮助我们弄清问题所在。
+Depending on the networking framework you are using, there may not even BE any fragmented messages (or rather, there are, but they are handled well below our code).  In certain cases, such as anything over 500KB being sent on Steam, we have to do our own fragmentation.
+           
+This fragmentation is pretty much limited to just the initial sending of exceptionally large save games across the network.  When this option is on, then any fragmented messages that are sent or reconstituted will be written into the PlayerData/NetworkFragmentedMessages folder.  If there is some sort of problem, then by enabling this on all the involved computers and then comparing the files with the same names helps us figure out what is going on.
+* [Setting|MainViewTooltipDelay|display_name]
+>主视图工具提示延迟
+Main View Tooltip Delay
+* [Setting|MainViewTooltipDelay|description]
+>在主视图中移动鼠标时，悬停到行星、单位或虫洞上后，应等待多久才显示提示信息？默认为无延迟。
+When you are moving your mouse around the main view, how long should it wait before it shows a tooltip for the planet or unit or wormhole you are hovering over?  Default is no delay.
+* [Setting|UseTooltipWriter|display_name]
+>Tooltip 写入器
+Tooltip Writer
+* [Setting|UseTooltipWriter|description]
+>Vanilla（原生）为标准提示框，其他任何选项均视为实验性内容，不属于游戏本体。
+>
+>第二个选项“Experimental（实验性）”做了一些改进，能更好地展示舰船等级，并在提示框中为实体属性和内嵌舰船图标使用更多图标。
+>第三个选项“Formatted（格式化）”是对所有实体提示框的更大规模重写，包括更多图标、颜色、行距，以及更清晰简洁的措辞。
+Vanilla is the standard tooltips, any other option is considered experimental and not part of the base game.
+
+The second option, 'Experimental' does some work to show ship-class better and to use more icons within the tooltip for entity stats and inline-ship icons.
+The third option, 'Formatted' is a larger rewrite of all entity tooltips, including more icons, colors, line spacing, and rewording for clarity/brevity.
+* [Setting|ShowShipAndPlanetMediumModeByDefault|display_name]
+>将细节提升至“中等”
+Increase Detail to 'Medium'
+* [Setting|ShowShipAndPlanetMediumModeByDefault|description]
+>通常，飞船和行星的提示信息中只显示非常精简的内容。不过，你可以按住某个按键（显示在这些提示信息的底部）来查看稍多一些或大量额外的信息。如果你希望默认就显示中等程度的信息，可以启用本选项。
+Normally ships and planets show a very condensed amount of information about themselves in their tooltips.  However, you can hold a key (shown at the bottom of those tooltips) to make them show a little more info or a whole lot more info.  If you prefer to see the medium level of info by default, then you can enable this option.
+* [Setting|ShowShipAndPlanetDetailModeByDefault|display_name]
+>将细节提升至“详细”
+Increase Detail to 'Detailed'
+* [Setting|ShowShipAndPlanetDetailModeByDefault|description]
+>通常，飞船和行星的提示框中只显示非常精简的信息。不过，你可以按住某个按键（该按键显示在这些提示框的底部）来显示更多信息，甚至显示全部信息。如果你希望默认就显示完整信息，可以启用本选项。
+Normally ships and planets show a very condensed amount of information about themselves in their tooltips.  However, you can hold a key (shown at the bottom of those tooltips) to make them show a little more info or a whole lot more info.  If you prefer to see the complete info by default, then you can enable this option.
+* [Setting|ShowWeaponActivityDetails|display_name]
+>显示武器活动详情
+Show Weapon Activity Details
+* [Setting|ShowWeaponActivityDetails|description]
+>启用后，你的提示框中每件武器都会显示大量信息，例如距离完成装填还需多久、上一次为何没有开火等等。
+If enabled, then each weapon in your tooltips shows you a bunch of info about how long until it reloads, why it didn't fire most recently, and other such info.
+* [Setting|Tooltip_WeaponActivityDetails|display_name]
+>武器活动详情
+Weapon Activity Details
+* [Setting|Tooltip_WeaponActivityDetails|description]
+>启用后，在武器提示框（单个舰船的）中显示剩余装填时间和/或上次射击的伤害。
+If enabled show the time left reloading and/or the last shots damage, for weapon tooltips (of single ships).
+* [Setting|MaxDisplayedOrdersInTooltips|display_name]
+>完整提示框中显示的最大命令数
+Maximum Displayed Orders In Full Tooltips
+* [Setting|MaxDisplayedOrdersInTooltips|description]
+>若舰船拥有活跃指令，此设置控制完整提示框中显示的指令数量。注意：指令过多会使提示框显得杂乱。
+If a ship has active orders this setting controls how many are shown in full tooltip mode. Note that high amounts of orders can easily clutter tooltips.
+* [Setting|DisplayBuiltDefenseStength|display_name]
+>防御强度仅包含已建造的
+Defense Strength Only Includes Built.
+* [Setting|DisplayBuiltDefenseStength|description]
+>显示现有强度值以及科技升满后的提升值时，通常是所有炮台等的满编上限，即使尚未建造。但如果你真正在意的是实际强度提升，这个数值就有些误导性了。
+The shown strength value for existing and increases for marking up a tech normally is the full line cap of all turrets/etc even if not built. But this value is somewhat misleading if you really care about actual real strength increase.
+* [Setting|Tooltip_ShowIndividualFleetMemberships|display_name]
+>分开显示重复的条目
+Show Duplicate Lines Separately
+* [Setting|Tooltip_ShowIndividualFleetMemberships|description]
+>查看带有重复舰船行的 centerpieces 时（即同一舰队中出现两次或更多相同舰船类型），将它们合并为单个条目并显示更大的数量（在工具提示中）可节省大量空间；如果你想逐个查看它们，可以禁用此选项。
+When looking at centerpieces with duplicate ship lines (i.e. having the same ship type twice or more in the same fleet) it saves a lot of space to combine these into a single item with a larger count (in tooltips) but you can disable this if you want to seem them individually.
+* [Setting|Tooltip_FleetMembershipSortPriority|display_name]
+>舰队条目排序优先级
+Fleet Entry Sorting Priority
+* [Setting|Tooltip_FleetMembershipSortPriority|description]
+>查看 centerpieces 时，舰船序列通常按强度排序显示，但有时按其他属性排序更为重要。此处定义这些属性的应用顺序，若全部相等则继续按以下顺序：Mark 等级 > 当前单位数量 > 最大单位数量 > 运输中数量。
+When looking at centerpieces the ship lines are usually displayed based on strength, when it may be more important to sort by other properties. This defines in which order these apply, if all are equal the list continues: Mark Level > Current Unit Count > Max Unit Count > Transporting Count.
+* [Setting|Tooltip_UseIcons_Short|display_name]
+>在简短工具提示中使用图标
+Use Icons on Short Tooltips
+* [Setting|Tooltip_UseIcons_Short|description]
+>启用后，简短（低细节）提示框将用图标而非文字显示许多参数，例如船体、护盾、金属/能量/护盾消耗等。
+If enabled the short (lower-detail) tooltip will show icons instead of text for many parameters such as hull, shield, metal/energy/shield costs, etc.
+* [Setting|Tooltip_UseIcons_Medium|display_name]
+>在中型提示框中使用图标
+Use Icons on Medium Tooltips
+* [Setting|Tooltip_UseIcons_Medium|description]
+>启用后，中等（高细节）提示框将用图标代替文字来显示许多参数，例如船体、护盾、金属/能量/护盾消耗等。
+If enabled the medium (high-detail) tooltip will show icons instead of text for many parameters such as hull, shield, metal/energy/shield costs, etc.
+* [Setting|Tooltip_UseIcons_Full|display_name]
+>在完整提示框中使用图标
+Use Icons on Full Tooltips
+* [Setting|Tooltip_UseIcons_Full|description]
+>启用后，许多参数（如船体、护盾、金属/能量/护盾消耗等）的完整（高细节与说明）提示将显示图标而非文字。
+If enabled the full (high-detail and explanation) tooltip will show icons instead of text for many parameters such as hull, shield, metal/energy/shield costs, etc.
+* [Setting|Tooltip_ShipNames_Full|display_name]
+>在完整提示框中使用带图标的舰船名称
+Use Ship Names with Icon on Full Tooltips
+* [Setting|Tooltip_ShipNames_Full|description]
+>启用后，完整（高细节与说明）提示框将同时显示飞船的文字和图标。
+If enabled the full (high-detail and explanation) tooltip will show BOTH text and icon for ships.
+* [Setting|AutomaticallyCheckForUpdates|display_name]
+>自动检查更新
+Automatically Check For Updates
+* [Setting|SaveLoadSortType|display_name]
+>N/A
+N/A
+* [Setting|ReduceVisualStimulation|display_name]
+>减少视觉刺激
+Reduce Visual Stimulation
+* [Setting|ReduceVisualStimulation|description]
+>当前尚未实装。
+Not currently implemented.
+* [Setting|Performance_ShotRemovalChecksToAttemptPerSecond|display_name]
+>每秒尝试的弹丸移除检查次数
+Shot Removal Checks To Attempt Per Second
+* [Setting|Performance_ShotRemovalChecksMinPerFrame|display_name]
+>每帧弹丸移除检查最小值
+Shot Removal Checks Min Per Frame
+* [Setting|ShowSidebarUnityStuff|display_name]
+>显示侧边栏 Unity 内容
+Show Sidebar Unity Stuff
+* [Setting|HasBeenShownTutorialPrompt|display_name]
+>已显示教程提示
+Has Been Shown Tutorial Prompt
+* [Setting|PlanetSidebar_Option_ShipsGroupBy|display_name]
+>不适用
+N/A
+* [Setting|PlanetSidebar_Option_ShowLocalFleets|display_name]
+>不适用
+N/A
+* [Setting|PlanetSidebar_Option_ShowWatchedFleets|display_name]
+>不适用
+N/A
+* [Setting|PlanetSidebar_Option_ShowShipsAsText|display_name]
+>不适用
+N/A
+* [Setting|PlanetSidebar_Option_ShowAlliedFleets|display_name]
+>不适用
+N/A
+* [Setting|LastIPTriedToConnectTo|display_name]
+>上次尝试连接的 IP
+Last IP Tried To Connect To
+* [Setting|LastIPTriedToConnectTo|description]
+>已隐藏
+HIDDEN
+* [Setting|LastChosenNetworkType|display_name]
+>最后尝试连接的 IP
+Last IP Tried To Connect To
+* [Setting|CameraMain_CameraTypeClass|display_name]
+>主相机类型
+Main Camera Type
+* [Setting|CameraGalaxy_CameraTypeClass|display_name]
+>银河相机类型
+Galaxy Camera Type
+* [Setting|GodMode|display_name]
+>上帝模式
+God Mode
+* [Setting|GodMode|description]
+>所有伤害都会被免除，但舰船仍会表现得仿佛能够受到伤害。
+All damage is prevented though ships still behave as if they are capable of damage.
+* [Setting|TurboMode|display_name]
+>涡轮模式
+Turbo Mode
+* [Setting|TurboMode|description]
+>允许模拟速度倍率最高提升至 100 倍（正常为 5 倍）。若想要更精准的控制，可将按键绑定到 Controls > Debug > Increase Speed x10、Decrease Speed x10 和 Increase Speed x50 While Held。
+Allow the sim speed multiplier to go as high as 100x (normal would be 5x). To have better control bind something to Controls > Debug > Increase Speed x10, Decrease Speed x10, and Increase Speed x50 While Held.
+* [Setting|AutoBuildCoreHangar|display_name]
+>自动建造 V-Wing 无人机机库
+Auto Build V-Wing Drone Hangars
+* [Setting|AutoBuildCoreHangar|description]
+>与指挥站一同自动建造 V-Wing 无人机机库。
+Automatically build V-Wing Drone Hangars along with Command Stations.
+* [Setting|AutoBuildExoticHangar|display_name]
+>自动建造 Shrike 拦截无人机机库
+Auto Build Shrike Interceptor Drone Hangars
+* [Setting|AutoBuildExoticHangar|description]
+>在建造指挥中心的同时自动建造 Shrike 拦截无人机机库。
+Automatically build Shrike Interceptor Drone Hangars along with Command Stations.
+* [Setting|AutoBuildPiercingHangar|display_name]
+>自动建造轰炸机无人机机库
+Auto Build Bomber Drone Hangars
+* [Setting|AutoBuildPiercingHangar|description]
+>在建造指挥站的同时自动建造轰炸机无人机机库。
+Automatically build Bomber Drone Hangars along with Command Stations.
+* [Setting|AutoBuildMeleeHangar|display_name]
+>自动建造代谢型链锯无人机机库
+Auto Build Metabolizing Gangsaw Drone Hangars
+* [Setting|AutoBuildMeleeHangar|description]
+>在建造指挥站的同时自动建造 Metabolizing Gangsaw 无人机机库。
+Automatically build Metabolizing Gangsaw Drone Hangars along with Command Stations.
+* [Setting|HideRandomFactionType|display_name]
+>隐藏随机阵营类型
+Hide Random Faction Types
+* [Setting|HideRandomFactionType|description]
+>对于随机派系，在你遭遇它们之前，它们会在 Esc 菜单中显示为“随机”。
+For random factions, they will show as 'random' in the Escape menu until you encounter them.
+* [Setting|HideRandomFactions|display_name]
+>隐藏未发现的随机阵营
+Hide Undiscovered Random Factions
+* [Setting|HideRandomFactions|description]
+>如果你选择了随机阵营，此项会在你遭遇它们之前将其从 ESC 菜单中隐藏。旨在实现 roguelike 风格。
+>
+>打开“编辑阵营”菜单时，你仍然可以查看所有阵营。此选项是“隐藏未发现阵营”选项的子集。
+If you picked random factions, this will hide them from the Escape menu until you encounter them. Intended for a roguelike style.
+
+You will still be able see all the factions if you open the Edit Factions menu. This is a subset of the 'Hide Undiscovered Factions' option.
+* [Setting|TakeQuitSave|display_name]
+>退出时保存
+Save on Quit
+* [Setting|TakeQuitSave|description]
+>退出游戏时始终额外保存一份存档。
+Always take a spare save whenever quitting the game.
+* [Setting|NecromancerTipReminders|display_name]
+>死灵法师提示提醒
+Necromancer Tips Reminder
+* [Setting|NecromancerTipReminders|description]
+>对于 Necromancer 新手玩家，游戏会提醒你查看 Tips 侧边栏。
+For new Necromancer players, the game will remind you to examine the Tips sidebar.
+* [Setting|ShowMalwareBreachFinishedPopup|display_name]
+>显示入侵完成弹窗
+Show Breach Finished Popup
+* [Setting|ShowMalwareBreachFinishedPopup|description]
+>当恶意软件入侵完成时，弹出提示窗口。
+When a Malware Breach finishes, show a popup on completion.
+* [Setting|DysonTipReminders|display_name]
+>戴森提示提醒
+Dyson Tips Reminder
+* [Setting|DysonTipReminders|description]
+>对于 Dyson 新手玩家，游戏会提醒你查看 Tips 侧边栏
+For new Dyson players, the game will remind you to examine the Tips sidebar.
+
+

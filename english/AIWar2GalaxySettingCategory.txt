@@ -1,0 +1,92 @@
+* [AIWar2GalaxySettingCategory|General|display_name]
+>常规
+General
+* [AIWar2GalaxySettingCategory|General|description]
+>最基本的设置。
+The most basic settings.
+* [AIWar2GalaxySettingCategory|MapGen|display_name]
+>地图人口
+Map Population
+* [AIWar2GalaxySettingCategory|MapGen|description]
+>与开始新战役时地图生成相关的设置
+Settings related to how the map is populated when start a new campaign.
+* [AIWar2GalaxySettingCategory|AI Waves|display_name]
+>AI波次
+AI Waves
+* [AIWar2GalaxySettingCategory|AI Waves|description]
+>与游戏中AI向你发送周期性波次相关的设置。
+Settings related to how AIs send periodic waves against you during the game.
+* [AIWar2GalaxySettingCategory|AI Behavior|display_name]
+>AI行为
+AI Behavior
+* [AIWar2GalaxySettingCategory|AI Behavior|description]
+>与游戏过程中AI行为相关的设置。
+Settings related to how AIs behave during the game.
+* [AIWar2GalaxySettingCategory|UnitBehavior|display_name]
+>单位行为
+Unit Behavior
+* [AIWar2GalaxySettingCategory|UnitBehavior|description]
+>与各个单位（通常适用于任何阵营）在游戏中的行为相关的设置。
+Settings related to how individual units (on any faction, generally) behave during the game.
+* [AIWar2GalaxySettingCategory|Allies|display_name]
+>盟友
+Allies
+* [AIWar2GalaxySettingCategory|Allies|description]
+>与盟友以及其他人类阵营的关系设置
+Settings related to how human factions relate to allies, and each other.
+* [AIWar2GalaxySettingCategory|Balance|display_name]
+>平衡
+Balance
+* [AIWar2GalaxySettingCategory|Balance|description]
+>与战斗及其他模拟部分的进行方式相关的设置
+Settings related to how combat and other parts of the simulation play out.
+* [AIWar2GalaxySettingCategory|Performance|display_name]
+>性能
+Performance
+* [AIWar2GalaxySettingCategory|Performance|description]
+>设置与模拟处理方式相关，从而影响模拟对您的CPU造成的负载。
+Settings related to how the simulation is processed, and thus how much load the simulation puts on your CPU.
+* [AIWar2GalaxySettingCategory|Hidden|display_name]
+>隐藏
+Hidden
+* [AIWar2GalaxySettingCategory|Hidden|description]
+>不可见设置，不用于常规操作，但存在于游戏中供模组作者等在他们的模组、完全转换等中使用。
+Invisible settings that aren't intended to be used normally, but are in the game for modders and such to use in their mods, total conversions, etc.
+* [AIWar2GalaxySettingCategory|Spire|display_name]
+>尖塔
+Spire
+* [AIWar2GalaxySettingCategory|Spire|description]
+>与Fallen Spire或Spire浸染的帝国相关的设置。
+Settings related to the Fallen Spire or Spire Infused Empire.
+* [AIWar2GalaxySettingCategory|Extended|display_name]
+>扩展 /
+Extended
+* [AIWar2GalaxySettingCategory|Extended|description]
+>影响游戏多个方面的特殊设置。这些设置大多会对游戏平衡性产生重大影响，因此在更困难的战役类型中会被锁定。
+Special settings that affect large portions of the game. Most of these have major balance impacts, and thus are locked on more difficult campaign types.
+* [AIWar2GalaxySettingCategory|Necromancer|display_name]
+>亡灵法师
+Necromancer
+* [AIWar2GalaxySettingCategory|Necromancer|description]
+>与Necromancer阵营相关的设置
+Settings related to Necromancer factions.
+* [AIWar2GalaxySettingCategory|DysonSidekick|display_name]
+>戴森 /
+Dyson
+* [AIWar2GalaxySettingCategory|DysonSidekick|description]
+>与 Dyson Sidekick 和 戴森帝国 相关的设置。
+Settings related to the Dyson Sidekick and Dyson Empire.
+* [AIWar2GalaxySettingCategory|DarkZenith|display_name]
+>暗顶帝国
+Dark Zenith Empire
+* [AIWar2GalaxySettingCategory|DarkZenith|description]
+>与 Dark Zenith 帝国在游戏中的行为相关的设置。
+Settings related to how the Dark Zenith Empire behaves during the game.
+* [AIWar2GalaxySettingCategory|ArmadaEmpire|display_name]
+>舰队帝国
+Armada Empire
+* [AIWar2GalaxySettingCategory|ArmadaEmpire|description]
+>与舰队帝国在游戏中的行为相关的设置
+Settings related to how the Armada Empire behaves during the game.
+
+

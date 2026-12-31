@@ -1,0 +1,166 @@
+* [GalaxyMapDisplayMode|Reducers|display_name]
+>AIP Reducers /
+AIP Reducers
+* [GalaxyMapDisplayMode|Reducers|tooltip]
+>忽略您在左侧下拉菜单中选择的阵营。显示任何能够减少AI进度（AIP）的单位。
+Ignores what factions you select on the left dropdown.  Shows any unit that is able to reduce the AI Progress (AIP) of the AIs.
+* [GalaxyMapDisplayMode|AIDefenses|display_name]
+>AI 防御
+AI Defenses
+* [GalaxyMapDisplayMode|AIDefenses|tooltip]
+>忽略左侧下拉菜单中选择的阵营。在每个星球上以图标形式显示所有主要的AI防御结构。以文本形式显示每个星球上所有敌对单位的强度。如果比当前选择的舰船更强，则显示为橙色文本。如果比当前选择的舰船强两倍以上，则显示为更深的橙色。如果强度不足当前选择舰船的一半，则显示为浅蓝色。
+Ignores what factions you select on the left dropdown.  Shows all major AI defensive structures at each planet as icons.  In text, shows the strength of all hostile units at each planet.  If it's stronger than your current selected ships, then it's orange text.  If it's more than 2x as strong as your current selected ships, then a deeper orange.  If it's less than half as strong, then it shows as a light blue.
+* [GalaxyMapDisplayMode|Capturables|display_name]
+><color=#5affce>可捕获目标</color>
+<![CDATA[<color=#5affce>Capturables</color>]]>
+* [GalaxyMapDisplayMode|Capturables|tooltip]
+>忽略左侧下拉菜单中选择的阵营。显示任何被视为可捕获的单位，或者虽然可能无法捕获但纯粹为了被骇入以获取新物品而存在的单位。
+Ignores what factions you select on the left dropdown.  Shows any unit that is considered to be a capturable, or that maybe are not capturable but exist purely to be hacked to gain new stuff.
+* [GalaxyMapDisplayMode|ShowNetMetal|display_name]
+><color=#33ffcc>净金属</color>
+<![CDATA[<color=#33ffcc>Net Metal</color>]]>
+* [GalaxyMapDisplayMode|ShowNetMetal|tooltip]
+>显示每个星球的净金属变化\n{}
+Shows the net metal change for each planet.
+* [GalaxyMapDisplayMode|ShowEnergyMetal|display_name]
+><color=#bd8811>净能量</color>
+<![CDATA[<color=#bd8811>Net Energy</color>]]>
+* [GalaxyMapDisplayMode|ShowEnergyMetal|tooltip]
+>显示每个星球的净能量变化
+Shows the net energy change for each planet.
+* [GalaxyMapDisplayMode|Normal|display_name]
+><color=#ffb22c>普通难度</color>
+<![CDATA[<color=#ffb22c>Normal</color>]]>
+* [GalaxyMapDisplayMode|Normal|tooltip]
+>忽略左侧下拉菜单中选择的阵营。在每个星球的右侧显示己方实力，在每个星球的左侧显示敌方实力。星球下方显示的单位图标是高优先级单位的混合。
+Ignores what factions you select on the left dropdown.  Shows your strength on the right of each planet, and enemy strength on the left at each planet.  Unit icons shown below the planet are a general mix of high priority units.
+* [GalaxyMapDisplayMode|MetalProduction|display_name]
+>金属 生产系统
+Metal  Production
+* [GalaxyMapDisplayMode|MetalProduction|tooltip]
+>显示所选阵营在该星球生成的金属量（灰色显示），以及该阵营未使用的可用金属量（红色显示）。星球下方显示的单位图标每个金属生成器类型各一个。
+Shows how much metal the selected faction(s) are generating at this planet in gray, and how much is available but not used by that faction in red.  Unit icons shown under the planet are one per type of metal generator.
+* [GalaxyMapDisplayMode|FuelAvailability|display_name]
+><color=#ff983d>燃料可用性</color>
+<![CDATA[<color=#ff983d>Fuel Availability</color>]]>
+* [GalaxyMapDisplayMode|FuelAvailability|tooltip]
+>显示每个星球上每种燃料的可用量。星球下方显示的单位图标每个代表一个燃料生成器。
+Shows how much fuel is available at each planet, for each type of fuel.  Unit icons shown under the planet are one per fuel generator.
+* [GalaxyMapDisplayMode|EnergyProduction|display_name]
+>能量产量
+Energy Production
+* [GalaxyMapDisplayMode|EnergyProduction|tooltip]
+>显示所选派系在该星球上产生的能量（以金色表示），以及该派系未使用的可用能量（以红色表示）。星球下方显示的单位图标为每种能量生成器一个。
+Shows how much energy the selected faction(s) are generating at this planet in gold, and how much is available but not used by that faction in red.  Unit icons shown under the planet are one per type of energy generator.
+* [GalaxyMapDisplayMode|EnergyConsumption|display_name]
+>能量消耗
+Energy Consumption
+* [GalaxyMapDisplayMode|EnergyConsumption|tooltip]
+>显示所选阵营在该星球上当前使用的能量。\n如果存在两行，第一行表示单位直接消耗的能量，第二行表示其他单位中的单位消耗的能量（通常是运输舰）。\n星球下方显示的单位图标是该星球上能量消耗最高的三个单位。
+Shows how much energy the selected faction(s) are using at this planet.  If there are two lines, then the top line is how much is being used by units directly, and the second line is how much is being used by units contained in other units (usually transported ships).  Unit icons shown under the planet are for the three heaviest energy users at the planet.
+* [GalaxyMapDisplayMode|ScienceAndHacking|display_name]
+>科学与黑客
+Science And Hacking
+* [GalaxyMapDisplayMode|ScienceAndHacking|tooltip]
+>显示每个星球剩余可收集的科学和黑客点数。星球下方仅显示玩家舰队的单位图标。
+Shows how much science and hacking points are left to be gathered on each planet.  The only unit icons shown under planets are player fleets.
+* [GalaxyMapDisplayMode|DeepstrikeDanger|display_name]
+><color=#ff5aea>Deepstrike Danger</color>
+<![CDATA[<color=#ff5aea>Deepstrike Danger</color>]]>
+* [GalaxyMapDisplayMode|DeepstrikeDanger|tooltip]
+>显示哪些星球在您将己方舰船带入并卸载时会触发深空打击。星球的工具提示会提供关于此含义的建议。显示与普通视图相同的图标。
+Shows which planets will trigger a deepstrike if you bring your own ships to them and unload them.  Planet tooltips give advice on what this means.  Shows the same icons as the Normal view.
+* [GalaxyMapDisplayMode|AsteroidCounts|display_name]
+><color=#ffd674>小行星数量</color>
+<![CDATA[<color=#ffd674>Asteroid Counts</color>]]>
+* [GalaxyMapDisplayMode|AsteroidCounts|tooltip]
+>显示哪些行星在现有小行星采矿发电厂数量方面更有价值。在数量较高的行星上，您应强烈考虑使用经济型指挥站。六被认为是行星上小行星数量的平均基准值。显示的图标与普通视图相同。
+Shows which planets are more valuable in terms of how many Asteroid Mining Powerplants are present.  You will want to strongly consider using economy-focused command stations on those with high counts.  Six is considered the average baseline count for asteroid counts at a planet.  Shows the same icons as the Normal view.
+* [GalaxyMapDisplayMode|MetalHarvesterCounts|display_name]
+><color=#ffe6a9>金属采集器数量</color>
+<![CDATA[<color=#ffe6a9>Metal Harvester Counts</color>]]>
+* [GalaxyMapDisplayMode|MetalHarvesterCounts|tooltip]
+>显示哪些行星在金属采集器数量方面更有价值。更多的金属采集器意味着无论放置何种类型的指挥站，金属收入都会增加。六是行星上金属采集器数量的平均基准值。显示的图标与普通视图相同。
+Shows which planets are more valuable in terms of how many Metal Harvester spots are present.  More metal harvesters means more metal income regardless of what kind of command station you put there.  Six is considered the average baseline count for metal harvester counts at a planet.  Shows the same icons as the Normal view.
+* [GalaxyMapDisplayMode|GravityWellSizes|display_name]
+>重力井大小
+Gravity Well Sizes
+* [GalaxyMapDisplayMode|GravityWellSizes|tooltip]
+>显示哪些行星在可建造空间方面更大或更小。较大的行星更容易防守且更难攻击……除非你有狙击手。小型行星非常难以防守，但如果敌方数量足够多，也非常难以攻击。实际上，最终结果是由尺寸和其他因素的综合作用导致的。
+Shows which planets are larger or smaller in terms of buildable space.  Larger planets are easier to defend and harder to attack... unless you have snipers.  Small planets are very hard to defend, but also very hard to attack if the enemy outnumbers you enough.  It's realy the combination of size plus other factors that leads to the end result.
+* [GalaxyMapDisplayMode|SpyNetwork|display_name]
+><color=#38adff>间谍网络</color>
+<![CDATA[<color=#38adff>Spy Network</color>]]>
+* [GalaxyMapDisplayMode|SpyNetwork|tooltip]
+>显示哪些星球上有间谍（以及数量），或哪些星球有间谍纳米机器人，哪些被侦察设施监视，以及因其他原因可见的星球。显示与普通视图相同的图标。
+Shows which planets have spies on them (and how many), or which have spy nanites, which ones are viewed by recon structures, and which ones are visible for other reasons.  Shows the same icons as the Normal view.
+* [GalaxyMapDisplayMode|AISentinelAlertLevels|display_name]
+>AI哨兵警戒等级
+AI Sentinel Alert Levels
+* [GalaxyMapDisplayMode|AISentinelAlertLevels|tooltip]
+>针对每个AI星球，显示该星球的警戒级别。星球工具提示提供关于每个具体星球此含义的建议。显示与普通难度视图相同的图标。
+For each AI planet, shows what the alert level is for that planet.  Planet tooltips give advice on what this means for each specific planet.  Shows the same icons as the Normal view.
+* [GalaxyMapDisplayMode|Threat|display_name]
+><color=#ff5aea>威胁</color>
+<![CDATA[<color=#ff5aea>Threat</color>]]>
+* [GalaxyMapDisplayMode|Threat|tooltip]
+>非常有用！忽略左侧下拉菜单中选择的派系。显示该星球来自任何来源的威胁强度。因此，这主要是属于AI哨兵的threatfleet飞船和AI Hunter飞船。
+Very useful!  Ignores what factions you select on the left dropdown.  Shows how much Threat strength there is at this planet from any source.  So this is threatfleet ships belonging to the AI Sentinels, and AI Hunter ships, mainly.
+* [GalaxyMapDisplayMode|Priorities|display_name]
+>优先级
+Priorities
+* [GalaxyMapDisplayMode|Priorities|tooltip]
+>专注于显示您设置的优先级，仅展示您自己的舰队，不显示其他内容。这些信息在所有视图中均可查看，但此视图使您能够更方便地单独查看这些信息。
+Very focused view that just shows you any priorities that you have set, and nothing else beyond your own fleets.  This information is available in every view, but this view makes it easier to see this information on its own.
+* [GalaxyMapDisplayMode|Strength|display_name]
+><color=#38adff>强度</color>
+<![CDATA[<color=#38adff>Strength</color>]]>
+* [GalaxyMapDisplayMode|Strength|tooltip]
+>最实用的显示模式之一！显示所选阵营在每个星球上的力量。星球下方显示的唯一单位图标是玩家舰队。
+One of the most useful display modes!  Shows how much strength the selected faction(s) have at each planet.  The only unit icons shown under planets are player fleets.
+* [GalaxyMapDisplayMode|StrengthWithTopShips|display_name]
+>舰船实力
+Strength With Top Ships
+* [GalaxyMapDisplayMode|StrengthWithTopShips|tooltip]
+>与力量显示模式基本相同。不过由于每个星球下方会显示相关派系的三个最强单位的图标，因此界面会显得更加杂乱。\n这种模式在整体概览方面不如一般力量显示模式实用，但能同时观察各个星球的主要强单位，非常适合用于此目的。
+Mostly the same as the Strength display mode.  However, this is much more cluttered because of the icons showing the three strongest units of the relevant faction(s) being shown as icons under each planet.  So this is less useful than the general Strength display mode for seeing an overview of everything, but it's great for observing what the big hitters are at various planets all at once.
+* [GalaxyMapDisplayMode|HopsFromHere|display_name]
+>从此处的跳跃次数
+Hops From Here
+* [GalaxyMapDisplayMode|HopsFromHere|tooltip]
+>显示当前选定星球的往返跳跃
+Show the hops to and from the currently selected planet.
+* [GalaxyMapDisplayMode|WildHiveInfestations|display_name]
+><color=#6718c7>野蜂巢入侵</color>
+<![CDATA[<color=#6718c7>Wild Hive Infestations</color>]]>
+* [GalaxyMapDisplayMode|WildHiveInfestations|tooltip]
+>显示任何位于行星下方的高级蜂巢、行星左侧的被感染矿井数量，以及行星右侧任何野蜂巢势力的总强度。
+Shows any Advanced Hives below planets, the number of infested mines to the left of planets, and the total strength of any Wild Hive forces to the right of planets.
+* [GalaxyMapDisplayMode|GalaxyMapDisplayMode_Necromancer|display_name]
+><color=#473004>Necromancer 资源</color>
+<![CDATA[<color=#473004>Necromancer Resources</color>]]>
+* [GalaxyMapDisplayMode|GalaxyMapDisplayMode_Necromancer|tooltip]
+>此视图专为{Necromancer}设计。它展示他们从行星获得的奖励，以及每个行星上重要的舰船和/或建筑。\n
+This view is dedicated for Necromancers. It showcases the rewards they gain from planets as well as many important ships and/or structures located on each planet.
+* [GalaxyMapDisplayMode|ElderlingInformation|display_name]
+><color=#6718c7>长老信息</color>
+<![CDATA[<color=#6718c7>Elderling Information</color>]]>
+* [GalaxyMapDisplayMode|ElderlingInformation|tooltip]
+>一个专门显示Elderling信息的地图。默认情况下，它仅显示您已发现的Elderling以及其蛋的孵化剩余时间。\n\n当您在地图上的Elderling上部署追踪黑客时，此地图将更新更多信息，包括可以点击被入侵的Elderling以查看其Territory。
+A map dedicated to information on the Elderlings. By default, all it shows are Elderlings on the map that you have discovered, and the time left for eggs to hatch.
+
+As you put tracking hacks on Elderlings on the map, this map will be updated with additional information, including the ability to click hacked Elderlings in order to see their Territory.
+* [GalaxyMapDisplayMode|DeepstrikeIntegration|display_name]
+><color=#562f5e>深空打击整合</color>
+<![CDATA[<color=#562f5e>Deepstrike Integration</color>]]>
+* [GalaxyMapDisplayMode|DeepstrikeIntegration|tooltip]
+>主要显示‘标准’信息，同时整合Deepstrike信息。
+Shows primarily 'standard' information, but also integrates Deepstrike Information.
+* [GalaxyMapDisplayMode|CuendillarAmount|display_name]
+>奥里哈鲁姆剩余
+Orichalcum Remaining
+* [GalaxyMapDisplayMode|CuendillarAmount|tooltip]
+>显示每颗行星的orichalcum储量。仅对Dyson Sidekick或Dyson Empire有效。
+Shows how much orichalcum there is per planet. Only meaningful for Dyson Sidekick or Dyson Empire.
+
+

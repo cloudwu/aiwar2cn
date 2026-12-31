@@ -1,0 +1,128 @@
+* [ShipClassData|DefaultShipClass|display_name]
+>舰船类别
+Ship Class
+* [ShipClassData|DefaultShipClass|short_name]
+>默认
+Default
+* [ShipClassData|HorribleShipClass|display_name]
+>糟糕的舰船类别
+Horrible Ship Class
+* [ShipClassData|HorribleShipClass|short_name]
+>恐怖
+Horror
+* [ShipClassData|HeroShip|display_name]
+>英雄舰船
+Hero Ship
+* [ShipClassData|HeroShip|short_name]
+>英雄
+Hero
+* [ShipClassData|ExowarTier1|display_name]
+>外骨骼战争 一级
+Exowar Tier 1
+* [ShipClassData|ExowarTier1|short_name]
+>外骨骼战争 T1
+Exowar T1
+* [ShipClassData|ExowarTier2|display_name]
+>Exowar 2 级
+Exowar Tier 2
+* [ShipClassData|ExowarTier2|short_name]
+>Exowar T2
+Exowar T2
+* [ShipClassData|ExowarTier3|display_name]
+>Exowar 三级
+Exowar Tier 3
+* [ShipClassData|ExowarTier3|short_name]
+>外骨骼战争 T3
+Exowar T3
+* [ShipClassData|ExowarTier4|display_name]
+>Exowar 4 级
+Exowar Tier 4
+* [ShipClassData|ExowarTier4|short_name]
+>Exowar T4
+Exowar T4
+* [ShipClassData|ExowarTier5|display_name]
+>Exowar 5 级
+Exowar Tier 5
+* [ShipClassData|ExowarTier5|short_name]
+>Exowar T5
+Exowar T5
+* [ShipClassData|AIEye|display_name]
+>AI之眼
+AI Eye
+* [ShipClassData|AIEye|short_name]
+>AI之眼
+AI Eye
+* [ShipClassData|Superweapon|display_name]
+>超级武器
+Superweapon
+* [ShipClassData|Superweapon|short_name]
+>超级武器
+Superweapon
+* [ShipClassData|AstroTrain|display_name]
+>星际列车
+Astro Train
+* [ShipClassData|AstroTrain|short_name]
+>星列车
+Astro Train
+* [ShipClassData|MediumAstroTrain|display_name]
+>中型 Astro Train
+Medium Astro Train
+* [ShipClassData|MediumAstroTrain|short_name]
+>太空列车 M
+Astro Train M
+* [ShipClassData|LargeAstroTrain|display_name]
+>大型星际列车
+Large Astro Train
+* [ShipClassData|LargeAstroTrain|short_name]
+>太空列车 L
+Astro Train L
+* [ShipClassData|AstroTrainPrototype|display_name]
+>原型
+Prototype
+* [ShipClassData|AstroTrainPrototype|short_name]
+>原型
+Prototype
+* [ShipClassData|Elderling|display_name]
+>长者
+Elder
+* [ShipClassData|Elderling|short_name]
+>长者
+Elder
+* [ShipClassData|HackedElderling|display_name]
+>长者
+Elder
+* [ShipClassData|HackedElderling|short_name]
+>长者
+Elder
+* [ShipClassData|AIExoElderling|display_name]
+>长者
+Elder
+* [ShipClassData|AIExoElderling|short_name]
+>长者
+Elder
+* [ShipClassData|BrutalGuardianBase|display_name]
+>残暴守卫者
+Brutal Guardian
+* [ShipClassData|BrutalGuardianBase|short_name]
+>残暴守卫
+Brutal Guardian
+* [ShipClassData|BrutalGuardian_AmalgamBeta_Complete|display_name]
+>残酷混合体贝塔守卫者
+Brutal Amalgam Beta Guardian
+* [ShipClassData|BrutalGuardian_AmalgamBeta_Complete|short_name]
+>残酷混合体贝塔守卫者
+Brutal Amalgam Beta Guardian
+* [ShipClassData|BrutalGuardian_AmalgamBeta_Head|display_name]
+>残酷混合体Beta守卫者头部
+Brutal Amalgam Beta Guardian Head
+* [ShipClassData|BrutalGuardian_AmalgamBeta_Head|short_name]
+>残酷混合体贝塔守卫头部
+Brutal Amalgam Beta Guardian Head
+* [ShipClassData|BrutalGuardian_AmalgamBeta_Tail|display_name]
+>残酷混合体贝塔守卫者尾部
+Brutal Amalgam Beta Guardian Tail
+* [ShipClassData|BrutalGuardian_AmalgamBeta_Tail|short_name]
+>残酷混合体β守护者尾
+Brutal Amalgam Beta Guardian Tail
+
+

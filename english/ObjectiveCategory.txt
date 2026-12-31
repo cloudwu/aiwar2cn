@@ -1,0 +1,299 @@
+* [ObjectiveCategory|PrimeObjectives|display_name]
+>首要目标
+Prime Objectives
+* [ObjectiveCategory|PrimeObjectives|description]
+>若你想赢得这场战争，这些就是你的终极目标。你无需全部完成，只要达成其中任意一项即可。
+Your ultimate goals, if you wish to win the war.  You don't have to achieve all of them, just any one of them.
+* [ObjectiveCategory|BeginnerTips|display_name]
+>新手提示
+Beginner Tips
+* [ObjectiveCategory|BeginnerTips|description]
+>专为新晋指挥官提供的实用提示。
+Helpful tips specifically for new commanders.
+* [ObjectiveCategory|CriticalDestructionTargets|display_name]
+>关键目标
+Critical Targets
+* [ObjectiveCategory|CriticalDestructionTargets|description]
+>你不必摧毁或黑客入侵这些单位，但不这样做的话，赢得战争会困难得多。  探索银河系以找到更多这样的单位。
+You don't HAVE to destroy or hack these units, but winning the war without doing so will be much harder.  Explore the galaxy to find more of these.
+* [ObjectiveCategory|CapturableFlagships|display_name]
+>新舰队
+New Fleets
+* [ObjectiveCategory|CapturableFlagships|description]
+>夺取这些舰队将为你带来大量新的进攻型（有时是支援型）单位，供你在地图上指挥使用。
+Capturing these fleets will give you large numbers of new offensive (or sometimes support) units to use on the map.
+* [ObjectiveCategory|MoreTurrets|display_name]
+>更多炮塔
+More Turrets
+* [ObjectiveCategory|MoreTurrets|description]
+>入侵炮塔图纸服务器（TSS）能为你的所有指挥站提供各种额外防御，这一点相当关键。否则你的星球会相当脆弱，很难自卫。
+Hacking Turret Schematic Servers (TSSes) will give you all sorts of extra defenses for ALL of your command stations, which is pretty critical.  Your planets are otherwise quite weak and have a hard time defending themselves.
+* [ObjectiveCategory|CapturableBattlestations|display_name]
+>新的战斗站
+New Battlestations
+* [ObjectiveCategory|CapturableBattlestations|description]
+>恢复这些战斗空间站（或堡垒）能让你更有效地加固你的行星。
+Restoring these Battlestations (or Citadels) will allow you to fortify your planets more effectively.
+* [ObjectiveCategory|CriticalCapturables|display_name]
+>关键占领目标
+Critical Capturables
+* [ObjectiveCategory|CriticalCapturables|description]
+>你并非必须捕获这些单位，但不捕获它们的话，赢得这场战争会困难得多。  探索银河系，寻找更多这样的单位。
+You don't HAVE to capture these units, but winning the war without doing so will be much harder.  Explore the galaxy to find more of these.
+* [ObjectiveCategory|ResourceGathering|display_name]
+>资源采集
+Resource Gathering
+* [ObjectiveCategory|ResourceGathering|description]
+>你可获取但尚未占领的资源。
+Resources available to you that you haven't yet claimed.
+* [ObjectiveCategory|OutguardBeacons|display_name]
+>Outguard 信标
+Outguard Beacons
+* [ObjectiveCategory|OutguardBeacons|description]
+>深入太空并破解 Outguard 信标，以找到新的 Outguard 群体进行交涉。有些群体比其他群体更有用，有些则更难抵达。权衡利弊，去破解那些看似值得花费时间与麻烦的信标。
+Fly deep into space and hack outguard beacons in order to find new outguard groups to talk to.  Some groups are more useful than others, and some are harder to reach than others.  Weigh the pros and cons, and go hack the beacons that seem worth the time and hassle.
+* [ObjectiveCategory|OtherFactions|display_name]
+>其他阵营
+Other Factions
+* [ObjectiveCategory|OtherFactions|description]
+>宇宙中还潜藏着什么？当你遭遇其他派系时，它们可能会带来在此处显示的机会或挑战。
+What else lurks in the cosmos?  As you meet other factions, they may provide opportunities or challenges that show up here.
+* [ObjectiveCategory|OtherCapturables|display_name]
+>其他可捕获目标
+Other Capturables
+* [ObjectiveCategory|OtherCapturables|description]
+>这些单位可以被夺取，若成功夺取，或许能为你扭转战局。从广义上讲，这类单位并不被视为关键目标，但具体到你的战况如何，还需你自己斟酌。
+These are units can be captured, and may wind up turning the tide for you if you do.  In a BROAD sense this type of unit is not considered critical, but for your specific circumstances you'll want to think about that on your own.
+* [ObjectiveCategory|OtherDestructionTargets|display_name]
+>其他可摧毁目标
+Other Destructibles
+* [ObjectiveCategory|OtherDestructionTargets|description]
+>这些单位可以被摧毁，摧毁它们或许能为你扭转战局。从广义上讲，这类单位并不被视为关键目标，但具体到你的战况如何，还需你自己斟酌。
+These are units can be destroyed, and may wind up turning the tide for you if you do.  In a BROAD sense this type of unit is not considered critical, but for your specific circumstances you'll want to think about that on your own.
+* [ObjectiveCategory|CapturablesThatGiveMore_Sniper|display_name]
+>狙击火炮
+Sniper Artillery
+* [ObjectiveCategory|CapturablesThatGiveMore_Sniper|description]
+>可为你提供更多配备无限射程武器的单位。亲近你的朋友，让敌人远在星球的另一端。
+Can give you more units with infinite-range weapons. Keep your friends close, and your enemies on the other side of the planet.
+* [ObjectiveCategory|CapturablesThatGiveMore_Melee|display_name]
+>近战
+Melee
+* [ObjectiveCategory|CapturablesThatGiveMore_Melee|description]
+>可以提供更多近战武器单位。不过，你得自己想办法弄到蓝色颜料。
+Can give you more units with melee-range weapons. You will need to find your own source of blue paint, however.
+* [ObjectiveCategory|CapturablesThatGiveMore_EngineDamage|display_name]
+>引擎瘫痪
+Engine Stun
+* [ObjectiveCategory|CapturablesThatGiveMore_EngineDamage|description]
+>可以为你提供更多能够瘫痪敌方舰船引擎的单位。
+Can give you more units with the ability to stun enemy ship engines.
+* [ObjectiveCategory|CapturablesThatGiveMore_Gravity|display_name]
+>重力
+Gravity
+* [ObjectiveCategory|CapturablesThatGiveMore_Gravity|description]
+>可以为你提供更多能用重力减缓敌方单位的单位。
+Can give you more units with the ability to slow enemy units with gravity.
+* [ObjectiveCategory|CapturablesThatGiveMore_Tractors|display_name]
+>牵引器
+Tractors
+* [ObjectiveCategory|CapturablesThatGiveMore_Tractors|description]
+>可为你提供更多单位，它们能用牵引装置定身敌方单位。
+Can give you more units with the ability to immobilize enemy units with tractors.
+* [ObjectiveCategory|CapturablesThatGiveMore_ParalysisDamage|display_name]
+>瘫痪
+Paralysis
+* [ObjectiveCategory|CapturablesThatGiveMore_ParalysisDamage|description]
+>可以为你提供更多能够瘫痪敌方单位的单位。
+Can give you more units with the ability to paralyze enemy units.
+* [ObjectiveCategory|CapturablesThatGiveMore_Cloaking|display_name]
+>隐形
+Cloaking
+* [ObjectiveCategory|CapturablesThatGiveMore_Cloaking|description]
+>可以为你提供更多能够自行隐形的单位。
+Can give you more units with the ability to cloak themselves.
+* [ObjectiveCategory|CapturablesThatGiveMore_Tachyon|display_name]
+>快子
+Tachyon
+* [ObjectiveCategory|CapturablesThatGiveMore_Tachyon|description]
+>可以为你提供更多具备探测隐形敌方单位能力的单位。
+Can give you more units with the ability to reveal cloaked enemy units.
+* [ObjectiveCategory|CapturablesThatGiveMore_Frigates|display_name]
+>护卫舰
+Frigates
+* [ObjectiveCategory|CapturablesThatGiveMore_Frigates|description]
+>可以为你提供更多护卫舰级单位。
+Can give you more frigate-class units.
+* [ObjectiveCategory|CapturablesThatGiveMore_BubbleShields|display_name]
+>力场屏障
+Forcefields
+* [ObjectiveCategory|CapturablesThatGiveMore_AreaOfEffect|display_name]
+>范围效果
+AOE
+* [ObjectiveCategory|CapturablesThatGiveMore_AreaOfEffect|description]
+>可为你提供更多配备范围效果武器的单位。
+Can give you more units with area-of-effect weapons.
+* [ObjectiveCategory|CapturablesThatGiveMore_DroneLauncher|display_name]
+>无人机
+Drones
+* [ObjectiveCategory|CapturablesThatGiveMore_DroneLauncher|description]
+>可以为你提供更多发射无人机的单位。
+Can give you more units that launch drone units.
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiHighArmor|display_name]
+>反高装甲
+Anti-High-Armor
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiHighArmor|description]
+>可以为你提供更多对高护甲目标有效的单位。
+Can give you more units that are effective against high-armor targets.
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiLowArmor|display_name]
+>反低装甲
+Anti-Low-Armor
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiLowArmor|description]
+>可以为你提供更多对低护甲目标有效的单位。
+Can give you more units that are effective against low-armor targets.
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiHighEnergyUsage|display_name]
+>反高能量
+Anti-High-Energy
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiHighEnergyUsage|description]
+>可以为你提供更多对高能耗目标更有效的单位。
+Can give you more units that are effective against targets with high energy consumption.
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiLowEnergyUsage|display_name]
+>反低能量
+Anti-Low-Energy
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiLowEnergyUsage|description]
+>可以提供更多对低能耗目标有效的单位。
+Can give you more units that are effective against targets with low energy consumption.
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiHighAlbedo|display_name]
+>反高反照率
+Anti-High-Albedo
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiHighAlbedo|description]
+>可以为你提供更多对高反照率目标有效的单位。
+Can give you more units that are effective against high-albedo targets.
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiLowAlbedo|display_name]
+>Anti-Low-Albedo
+Anti-Low-Albedo
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiLowAlbedo|description]
+>可以为你提供更多对低反照率目标有效的单位。
+Can give you more units that are effective against low-albedo targets.
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiHighMass_tX|display_name]
+>反高质量
+Anti-High-Mass
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiHighMass_tX|description]
+>可为你提供更多对大质量目标有效的单位。
+Can give you more units that are effective against high-mass targets.
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiLowMass_tX|display_name]
+>反低质量
+Anti-Low-Mass
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiLowMass_tX|description]
+>可以为你提供更多对低质量目标更有效的单位。
+Can give you more units that are effective against low-mass targets.
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiHighEngine_gx|display_name]
+>反高引擎
+Anti-High-Engine
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiHighEngine_gx|description]
+>可为你提供更多对拥有强力引擎的目标更为有效的单位。
+Can give you more units that are effective against targets with powerful engines.
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiLowEngine_gx|display_name]
+>Anti-Low-Engine
+Anti-Low-Engine
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiLowEngine_gx|description]
+>可以为你提供更多对引擎薄弱的目标更有效的单位。
+Can give you more units that are effective against targets with weak engines.
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiShield|display_name]
+>反盾牌
+Anti-Shield
+* [ObjectiveCategory|CapturablesThatGiveMore_AntiShield|description]
+>可获得更多单位，其武器能大幅绕过个人护盾（而非泡状护盾），因此有助于对付高护盾建筑。
+Can give you more units with weapons that significantly bypass personal shields (not bubble-shields) and are thus helpful in dealing with high-shield structures.
+* [ObjectiveCategory|CapturablesThatGiveMore_Fast|display_name]
+>快速单位
+Fast Units
+* [ObjectiveCategory|CapturablesThatGiveMore_Fast|description]
+>可能为你提供速度高于平均水平的更多单位，因此值得为快速突袭或快速反应舰队等战术加以考虑。
+Can give you more units that are faster than average, and thus worth considering for fast-raiding or rapid-reaction fleets, etc.
+* [ObjectiveCategory|NecromancerRifts|display_name]
+>裂隙
+Rifts
+* [ObjectiveCategory|NecromancerRifts|description]
+>这些裂隙将助力你作为死灵法师的征程。
+These Rifts aid you in your journey as a Necromancer.
+* [ObjectiveCategory|NecromancerAmplifiers|display_name]
+>增幅器
+Amplifiers
+* [ObjectiveCategory|NecromancerAmplifiers|description]
+>占领这些增幅器将增强你的死灵之力。
+Capturing these Amplifiers will enhance your Necromantic power.
+* [ObjectiveCategory|NecromancerStrategy|display_name]
+>亡灵策略
+Necro Strategy
+* [ObjectiveCategory|NecromancerStrategy|description]
+>此类别将标记一些容易得手的目标。
+This category will flag some low hanging fruit.
+* [ObjectiveCategory|DysonDrillables|display_name]
+>可钻探目标
+Drillables
+* [ObjectiveCategory|DysonDrillables|description]
+>钻探这些可获得 Orichalcum。
+Drilling these will give you Orichalcum.
+* [ObjectiveCategory|ArmadaStrategy|display_name]
+>舰队策略
+Armada Strategy
+* [ObjectiveCategory|ArmadaStrategy|description]
+>Armada 的战略目标。
+Strategic objectives for the Armada.
+* [ObjectiveCategory|ScourgeInfusedStrategy|display_name]
+>Scourge 策略
+Scourge Strategy
+* [ObjectiveCategory|ScourgeInfusedStrategy|description]
+>Scourge 浸染帝国的战略目标。
+Strategic objectives for the Scourge Infused Empire.
+* [ObjectiveCategory|DZEmpireStrategy|display_name]
+>Dark Zenith 策略
+Dark Zenith Strategy
+* [ObjectiveCategory|DZEmpireStrategy|description]
+>黑暗天顶帝国的战略目标。
+Strategic objectives for the Dark Zenith Empire.
+* [ObjectiveCategory|DysonStrategy|display_name]
+>戴森策略
+Dyson Strategy
+* [ObjectiveCategory|DysonStrategy|description]
+>戴森帝国的策略目标。
+Strategic objectives for the Dyson Empire.
+* [ObjectiveCategory|MultiphasicConvergence|display_name]
+>多相融合
+Multi-Phasic Convergence
+* [ObjectiveCategory|MultiphasicConvergence|description]
+>Malware 已触发多相融合，向 Apkallu 发动打击。摧毁发生器以削弱此次攻击。
+The Malware have triggered a Multi-Phasic Convergence, to strike against the Apkallu. Destroy the Generators to weaken the attack.
+* [ObjectiveCategory|ApkalluJourney|display_name]
+>Apkallu 之旅
+Apkallu Journey
+* [ObjectiveCategory|ApkalluJourney|description]
+>Apkallu 贤者们必须迎战 Malware；他们必须营救盟友、夺回自己的 Ziggurat，并直面 AI。
+The Apkallu sages must face the Malware; they must rescue their allies, reclaim their Ziggurats, and face the AI.
+* [ObjectiveCategory|Ziggurats|display_name]
+>金字塔神塔
+Ziggurats
+* [ObjectiveCategory|Ziggurats|description]
+>古老的 Apkallu 塔庙是 Apkallu 舰队的锚点，因 Malware 的伏击而四散。每座塔庙都由其 Lamassu 守卫。
+The ancient Apkallu Ziggurats are the anchors of the Apkallu Fleet, scattered by the Malware ambush. A Ziggurat will be defended by its Lamassu.
+* [ObjectiveCategory|ApkalluDives|display_name]
+>Apkallu Dives
+Apkallu Dives
+* [ObjectiveCategory|ApkalluDives|description]
+>Malware 利用核心枢纽和裂隙从阿普苏入侵这个星系。它们利用时空中的弱点，但 Apkallu 可以反向潜入阿普苏，在彼端迎战 Malware 部队。
+The Malware use Nexuses and Fissures to invade this galaxy from the Apsu. They exploit weaknesses in space time, but the Apkallu can strike back by diving through into the Apsu to face the Malware forces on the other side.
+* [ObjectiveCategory|ApkalluInfrastructure|display_name]
+>Apkallu 基础设施
+Apkallu Infrastructure
+* [ObjectiveCategory|ApkalluInfrastructure|description]
+>改善 Apkallu 的舰队与经济。
+Improvements for the Apkallu fleet and economy.
+* [ObjectiveCategory|FlagshipProgression|display_name]
+>旗舰进度
+Flagship Progression
+* [ObjectiveCategory|FlagshipProgression|description]
+>提升你的 Apkallu 旗舰的方法
+Ways to improve your Apkallu flagships.
+
+

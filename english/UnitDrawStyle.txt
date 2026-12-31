@@ -1,0 +1,32 @@
+* [UnitDrawStyle|Draw All Unit Models|display_name]
+>绘制所有单位模型
+Draw All Unit Models
+* [UnitDrawStyle|Draw All Unit Models|tooltip]
+>所有单位模型均按正常方式绘制。
+All unit models are drawn like normal.
+* [UnitDrawStyle|Skip Small|display_name]
+>跳过小型
+Skip Small
+* [UnitDrawStyle|Skip Small|tooltip]
+>非常小的单位会被跳过，需要放大视角才能看到它们。
+Units that are very small, requiring you to zoom in to see them, are skipped.
+* [UnitDrawStyle|Skip Through Medium|display_name]
+>穿越介质
+Skip Through Medium
+* [UnitDrawStyle|Skip Through Medium|tooltip]
+>中等及更小的单位将被跳过。
+Units that are medium size and down are skipped.
+* [UnitDrawStyle|Skip All Except Huge|display_name]
+>跳过除巨型外的所有单位
+Skip All Except Huge
+* [UnitDrawStyle|Skip All Except Huge|tooltip]
+>非巨型单位（舰队领袖除外）将被跳过。
+Units that are not huge (or fleet leaders) are skipped.
+* [UnitDrawStyle|Skip Absolutely All|display_name]
+>绝对跳过一切
+Skip Absolutely All
+* [UnitDrawStyle|Skip Absolutely All|tooltip]
+>跳过所有单位图形，除非它们是行星的替代图形（即戴森球、Zenith Miners）
+All unit graphics are skipped, unless they are stand-in graphics for a planet (aka, Dyson Spheres, Zenith Miners).
+
+

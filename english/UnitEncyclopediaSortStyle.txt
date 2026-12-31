@@ -1,0 +1,116 @@
+* [UnitEncyclopediaSortStyle|ByName|display_name]
+>按名称
+By Name
+* [UnitEncyclopediaSortStyle|ByName|tooltip]
+>按名称排序。
+Sort by name.
+* [UnitEncyclopediaSortStyle|ByShortName|display_name]
+>按简称排序
+By Short Name
+* [UnitEncyclopediaSortStyle|ByShortName|tooltip]
+>按简称排序。
+Sort by short name.
+* [UnitEncyclopediaSortStyle|ByLineStrength|display_name]
+>按战线强度
+By Line Strength
+* [UnitEncyclopediaSortStyle|ByLineStrength|tooltip]
+>舰线强度指一支标准规模的该型舰船编队所具备的强度。
+Line strength is the strength of a standard sized line of this ship.
+* [UnitEncyclopediaSortStyle|ByStrengthValue|display_name]
+>按强度值
+By Strength Value
+* [UnitEncyclopediaSortStyle|ByStrengthValue|tooltip]
+>价值为强度按舰船金属造价归一化后的数值。
+Value is the strength normalized by the ships cost in metal.
+* [UnitEncyclopediaSortStyle|ByArmor|display_name]
+>按装甲
+By Armor
+* [UnitEncyclopediaSortStyle|ByArmor|tooltip]
+>按装甲厚度排序，并在每行显示数值。
+Sort by armor thickness and show the value in each row.
+* [UnitEncyclopediaSortStyle|ByAlbedo|display_name]
+>按反照率
+By Albedo
+* [UnitEncyclopediaSortStyle|ByAlbedo|tooltip]
+>按装甲厚度排序，并在每行显示数值。
+Sort by armor thickness and show the value in each row.
+* [UnitEncyclopediaSortStyle|ByEngine|display_name]
+>按引擎
+By Engine
+* [UnitEncyclopediaSortStyle|ByEngine|tooltip]
+>按引擎功率排序，并在每一行显示该数值。
+Sort by engine power and show the value in each row.
+* [UnitEncyclopediaSortStyle|ByMass|display_name]
+>按质量
+By Mass
+* [UnitEncyclopediaSortStyle|ByMass|tooltip]
+>按质量排序，并在每行显示数值。
+Sort by mass and show the value in each row.
+* [UnitEncyclopediaSortStyle|BySpeed|display_name]
+>按速度
+By Speed
+* [UnitEncyclopediaSortStyle|BySpeed|tooltip]
+>按移动速度排序，并在每行中显示该数值。
+Sort by move speed and show the value in each row.
+* [UnitEncyclopediaSortStyle|ByLineEnergy|display_name]
+>按生产线能量
+By Line Energy
+* [UnitEncyclopediaSortStyle|ByLineEnergy|tooltip]
+>为一条标准规模的该型舰船编队提供动力所需的能量。
+The energy to power a standard sized line of this ship.
+* [UnitEncyclopediaSortStyle|ByLineMetal|display_name]
+>按生产线金属
+By Line Metal
+* [UnitEncyclopediaSortStyle|ByLineMetal|tooltip]
+>该型舰船标准规模编队的金属成本。
+The metal cost of a standard sized line of this ship.
+* [UnitEncyclopediaSortStyle|ByLineHull|display_name]
+>按 Line 舰体
+By Line Hull
+* [UnitEncyclopediaSortStyle|ByLineHull|tooltip]
+>该舰船标准体型编队的船体值。
+The hull points of a standard sized line of this ship.
+* [UnitEncyclopediaSortStyle|ByLineShields|display_name]
+>按系列排列的盾牌
+By Line Shields
+* [UnitEncyclopediaSortStyle|ByLineShields|tooltip]
+>该舰船标准规模编队一列的护盾值
+The shield points of a standard sized line of this ship
+* [UnitEncyclopediaSortStyle|ByLineHealth|display_name]
+>按 Line 生命值
+By Line Health
+* [UnitEncyclopediaSortStyle|ByLineHealth|tooltip]
+>该型舰船标准规模编队的船体与护盾总和。
+The combined hull and shields of a standard sized line of this ship.
+* [UnitEncyclopediaSortStyle|ByHealthValue|display_name]
+>按生命值
+By Health Value
+* [UnitEncyclopediaSortStyle|ByHealthValue|tooltip]
+>船体与护盾之和，按金属成本归一化。
+The combined hull and shields normalized by metal cost.
+* [UnitEncyclopediaSortStyle|ByLineDps|display_name]
+>按 Line DPS
+By Line DPS
+* [UnitEncyclopediaSortStyle|ByLineDps|tooltip]
+>该舰船标准规模编队的每秒伤害。
+The damage per second of a standard sized line of this ship.
+* [UnitEncyclopediaSortStyle|ByDpsValue|display_name]
+>按 DPS 值
+By DPS Value
+* [UnitEncyclopediaSortStyle|ByDpsValue|tooltip]
+>每秒伤害，按金属成本归一化。
+The damage per second, normalized by metal cost.
+* [UnitEncyclopediaSortStyle|ByAICost|display_name]
+>按 AI 花费
+By AI Cost
+* [UnitEncyclopediaSortStyle|ByAICost|tooltip]
+>AI 使用其预算为这艘舰船支付的费用。
+The price the AI pays using its budget, for this ship.
+* [UnitEncyclopediaSortStyle|ByAIValue|display_name]
+>按 AI 价值排序
+By AI Value
+* [UnitEncyclopediaSortStyle|ByAIValue|tooltip]
+>按 AI 成本归一化后的强度
+The strength normalized by the AI cost.
+
+

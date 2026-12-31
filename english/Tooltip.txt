@@ -1,0 +1,1906 @@
+* [Tooltip|QuickStarts2/1-Basic/Difficulty 4 - Single AI]
+>完全不是一个复杂的场景。只有你和 AI，难度设为 4。如果你从未玩过 RTS，这是个不错的入门起点。但请记住，那些炫酷又巧妙的招式，AI 目前还完全不会用。
+>
+>本局使用的是“真实”地图类型，共 80 颗行星。AI 类型为 Simple Ensemble。基础到不能再基础了！你的初始舰队设为“经典”，也就是可用的最基础选项。
+Not a complex scenario at all.  It's just you and the AI, and it's set to difficulty 4.  This is a good place to start if you've never played an RTS before. But bear in mind all the cool and clever tricks aren't remotely here for the AI yet.
+
+This is on the "realistic" map type, with 80 planets.  Simple Ensemble AI type.  Basic as you get!  Your starting fleet is set to "Classic," which has the most basic available options.
+* [Tooltip|QuickStarts2/1-Basic/Difficulty 5 - Double AIs]
+>完全不是一个复杂的场景。只是你和两个 AI，两者都设为难度 5。这比第一个场景稍难一些，适合已经轻松打赢那个场景、或本身已有一定 RTS 经验的玩家。不过 AI 仍然有些受限。
+>
+>本场景使用“真实”地图类型，共 80 颗行星。两者均为 Simple Ensemble AI 类型。你的初始舰队设为“经典”，即提供最基础的选项。
+>
+>两个 AI 比一个稍难对付，因为你要找到并摧毁两个霸主。
+Not a complex scenario at all.  It's just you and two AIs, and both are set to difficulty 5.  This is a bit harder than the first scenario, and is good if you've comfortably beaten that one already, or already have some RTS experience going in. The AI is still a bit limited, though.
+
+This is on the "realistic" map type, with 80 planets.  Simple Ensemble AI type in both cases.  Your starting fleet is set to "Classic," which has the most basic available options.
+
+Two AIs are slightly harder to fight than one, in that you have two Overlords to find and destroy.
+* [Tooltip|QuickStarts2/1-Basic/Difficulty 6 + Human Resistance Fighters]
+>不太复杂。基本上就是你和 AI 的对决，难度设为 6。比上一个场景更难，适合刚开始积累经验的玩家。到了这个阶段，AI 确实会用上一些可能的战术，但还不至于完全掌握。
+>
+>本场景使用"真实"地图类型，共 80 颗行星。AI 类型为 Simple Ensemble。基础到不能再基础了！你的初始舰队设为"经典"，也就是可用的最基础选项。
+>
+>由于难度已经有所提升，你会获得人类抵抗军战斗机作为盟友，它们偶尔会出现在战斗中免费帮你一把，之后便会离开。
+Not too complicated.  It's mostly just you and the AI, and it's set to difficulty 6.  Harder still than the previous scenario, and good if you're starting to get experienced. At this point, the AI is definitely getting some of the possible tricks, but not quite there.
+
+This is on the "realistic" map type, with 80 planets.  Simple Ensemble AI type. Basic as you get!  Your starting fleet is set to "Classic," which has the most basic available options.
+
+Since this is starting to get a bit higher in the difficulty, you have some allies in the form of the Human Resistance Fighters, that will occasionally appear in a battle to help you for free, then leave after.
+* [Tooltip|QuickStarts2/1-Basic/Difficulty 6 - Double AIs + Marauders]
+>稍微复杂一些。基本上是只有你和两个 AI，难度设为 6。大多数玩家只有在熟悉之前的一些开局之后才会想尝试这个。之前的所有技巧都同样适用，但现在有两个 AI，所以执行时会更加危险。
+>
+>本局使用“真实”地图类型，80 个星球。两个 AI 均为 Simple Ensemble AI 类型。你的初始舰队设为“经典”，也就是可用的最基础选项。
+>
+>和之前一样，你有人类抵抗军战斗机帮忙。但除此之外，还有另一个派系以掠夺者的形式带来一些混乱；这些人类海盗也会像抵抗军战斗机一样偶尔出现，但他们攻击所有人，目标是夺取星球作为基地来壮大自己。
+>
+>如果你喜欢经营后方星球，掠夺者可能会相当棘手。这里的强度设置得低于默认值，所以他们不会太强，这样你就能在这里轻松习惯他们；毕竟如果放任不管，他们可能成为银河系中的一大势力。
+A bit more complicated. It's mostly just you and two AIs, and it's set to difficulty 6.  Most players will only want to try this if you're experienced with some of the previous starts. All the same tricks from before, but two AIs now, so it's more dangerous when doing them.
+
+This is on the "realistic" map type, with 80 planets. Simple Ensemble AI type in both cases.  Your starting fleet is set to "Classic," which has the most basic available options.
+
+Just like before, you have Human Resistance Fighters to help out. But in addition, there's another faction that adds a little chaos in the form of Marauders; human pirates that will also occasionally appear just like the Resistance Fighters, but they attack everyone with the goal of capturing the planet to use as a base to strengthen themselves. 
+
+Marauders can be fairly nasty if you like to have backline planets.  They've been set to a lower than default intensity here, so they're not too powerful, just so you can get used to them here without much bother, as they can be a major actor in the galaxy if left alone.
+* [Tooltip|QuickStarts2/1-Basic/Helping Hands]
+>这个剧本适合你想在毫无压力、毫无顾虑的状态下先熟悉游戏环境，并在安全的环境中学会 AI 战争 2 的机制时使用。
+>
+>AI 相当弱小，你拥有大量加成，并且移除了几种可怕的东西。
+>此外，你还会获得两个友方派系。人类抵抗军战斗机将在你对抗 AI 的部分战斗中提供帮助，而你还有一个更强大的盟友——奇特的 Nanocaust。据说这些纳米机器人是某个古代武器计划的残余。它们会主动出击，为你削弱 AI，同时还会将敌方舰船转化为自己的舰船。
+>
+>如果在尝试了这个剧本后你觉得已经上手，或者只想直接进入更正常的设置，那么 Basic 分类中的下两个剧本会是不错的选择。
+>
+>我有朋友帮忙，才撑得过去……
+This scenario is useful if you want to have a look around in the game with very little stress or worry, and just learn the mechanics of AI War 2 in a safe environment.
+
+The AI is fairly weak, you have numerous bonuses and several scary things are removed.  
+Additionally, you are given two allied factions.  The Human Resistance Fighters will help in some of your battles against the AI, and you also have a more powerful ally in the form of the exotic Nanocaust. These nanobots are supposedly remnants of an ancient weapons project. They will go on the offensive and soften up the AI for you, as they also convert enemy ships into their own.  
+ 
+If you feel comfortable after having tried this scenario, or just want to dive into a more normal set up, then one of the next two Scenarios in the Basic category would be a good idea.
+
+I get by with a little help from my friends.....
+* [Tooltip|QuickStarts2/1-Basic/_folder]
+>AI 难度：6 及以下（简单）
+>
+>基础快速开始旨在帮助玩家学习玩法。这组场景最好在不启用任何扩展或模组的情况下进行。许多玩家会受益于将其中一到两个场景玩到通关，比如一个较早的场景和一个较晚的场景，然后再转向其他类别。
+AI Difficulty:  6 and below (Easy)
+
+Basic Quickstarts are intended for learning how to play.  This set of scenarios is best played with no expansions or mods enabled.  Many players will benefit from playing one or two of these to completion, perhaps one of the earlier ones and one of the later ones, and then moving on to other categories.
+* [Tooltip|QuickStarts2/2-Moderate/A Rite of Passage]
+>传统上，击败两个难度 7 的 AI 被视为《AI 战争 2》新手/入门玩家与资深玩家之间的分界线。
+>
+>“入门考验”对阵的正是两个这样的 AI，默认使用 Full Ensemble 类型，地图为 80 颗行星的“真实”星系——这也是默认设置。
+>
+>如果你已完成至少一个基础快速开始，或者你尚未完成但想知道自己能否应对这一“标准”挑战，那么这个场景适合你。
+>
+>建议将战役类型保持为“人类崛起”。
+Traditionally, beating two difficulty-7 AIs has been considered the boundary between a novice/learning AI War 2 player and an experienced one.  
+
+Rite of Passage is played against two such AIs, default Full Ensemble type, on an 80-planet Realistic galaxy - also the default.  
+
+If you've completed at least one Basic quickstart, or even if you haven't and want to know if you measure up to the 'standard' challenge, this scenario is for you.  
+
+Leaving the campaign type on Humanity Ascendant is recommended.
+* [Tooltip|QuickStarts2/2-Moderate/All My Friends]
+>一个相当有趣而奇特的剧本。阵营数量更多，难度设为 7。这个难度适合在 AI 战争 2 中已经有过一段游戏时间的玩家。
+>
+>本剧本使用“网格”地图类型，共有 81 颗行星。AI 类型为僵尸化，会大量使用能将敌人转化为友方僵尸的单位。你的起始舰队类型为“寄生”，它非常擅长将敌人转化为为你而战的僵尸，但除此之外相当弱小。
+>
+>这里的每个阵营都与你结盟！
+>
+>人类抵抗军的战斗机是盟友，它们会偶尔出现在战斗中免费帮助你，之后离开。
+>
+>此外还有友好的劫掠者，这些人类海盗也会偶尔出现并攻击你的敌人，目标是夺取行星作为基地来壮大自己，同时也会强化你的行星。
+>
+>纳米浩劫是一场机械瘟疫，它在行星之间传播，感染飞船后将其送回攻击其原主人。
+>
+>巨噬细胞是巨大的太空虫类采集器，它们会摧毁飞船以获取金属，并将金属运回母星，从而制造新的采集器并扩散到其他行星。
+>
+>吞噬者巨像则有些不同。它始终存在，且不会以任何方式扩张。相反，它漫游银河系，寻找可以吞噬的飞船。它基本上无法被击败，因此 AI 无法阻止它造成大量破坏。
+>
+>这里的形势对 AI 相当不利，但每当这些阵营提升 AI 进度时，进度都会转给你，所以情况仍可能变得相当棘手！
+A rather fun and odd scenario. An increased number of factions, and it's set to difficulty 7.  This difficulty is good for someone who has spent some time in AI War 2.
+
+This is on the "grid" map type, with 81 planets. Zombifyier AI type, which heavily uses units capable of turning enemies into allied Zombies.  Your starting fleet is set to "Parasitic," which is extremely adept at turning enemies into Zombies that will fight for you, but is pretty weak otherwise.
+
+Every faction here is allied to you!
+
+Human Resistance Fighters are allies that will occasionally appear in a battle to help you for free, then leave after.
+
+There are also Friendly Marauders, human pirates that will also occasionally appear and attack your enemies with the goal of capturing the planet to use as a base to strengthen themselves, as well as fortifying your planets.
+
+The Nanocaust is a mechanical plague, spreading from planet to planet infecting ships which it will then send back at their enemies.
+
+Macrophages, which are giant space bug Harvesters that destroy ships for metal, and return it to their homes, creating new Harvesters and spreading to other planets.
+
+The Devourer Golem is a bit different. It's always there, and does not expand in any way. Instead it roams the galaxy, looking for ships to eat. It's essentially undefeatable, so the AI can't stop it from dealing quite the damage.
+
+The odds are rather stacked against the AI here, but each time one of these factions increases AI Progress, it is given to you, so it can get quite nasty nonetheless!
+* [Tooltip|QuickStarts2/2-Moderate/Bug Problem]
+>一个相当有趣而奇特的剧本。聚焦于某一个特定派系，难度设为 7。这个难度适合在 AI 战争 2 中已经有过一段游玩时间的玩家。
+>
+>本剧本使用“漩涡”地图类型，共 83 颗行星。AI 类型为蜂群型（Swarmer），其守卫哨站会不断生成大量弱小无人机。你的初始舰队设为 "Doorkicker"，侧重于突破战术，并配备一些控场与远程火力来收尾。
+>
+>只有两个派系，但重点全在前者：
+>
+>巨噬细胞（Macrophages），巨型太空虫类采集器，会摧毁舰船以获取金属，并将其运回母星，制造新的采集器并向其他行星扩散。
+>
+>Zenith Trader 也作为中立第三方四处游荡，一路向你或 AI 出售大型武器与防御物品。当它出现在你的行星上时，务必查看建造标签页。
+>
+>这个剧本相当简单，但巨噬细胞虫灾会迅速扩张，若不加遏制，可能会吞没银河系的部分地区。如果规模足够严重，它甚至可能替你端掉 AI 的母星！
+A rather fun and odd scenario. A focus on one particular faction, and it's set to difficulty 7.  This difficulty is good for someone who has spent some time in AI War 2.
+
+This is on the "swirl" map type, with 83 planets. Swarmer AI Type, which uses Guard Posts that spawn numerous weak drones constantly.  Your starting fleet is set to "Doorkicker," which is focused a bit on breaching tactics, with some crowd control and long range firepower to finish it off.
+
+Only two factions, but there is a big focus on the first:
+
+Macrophages, which are giant space bug Harvesters that destroy ships for metal, and return it to their homes, creating new Harvesters and spreading to other planets.
+
+The Zenith Trader is also wandering around as a neutral third party, selling big weapons and defensive items to you or the AI as it goes.  Make sure to visit the Build tab when it is on one of your planets.
+
+This is fairly simple, but the Macrophage Infestation can begin to grow rather quickly, and start to overrun parts of the galaxy if not kept in check.  If it gets bad enough, it can potentially take out the AI Homeworld for you!
+* [Tooltip|QuickStarts2/2-Moderate/Buggalactic War]
+>这是一个危险而致命的银河系，已被三股强度 8 的 Macrophage 占据。适合在 AI 战争 2 中投入了大量时间的玩家。
+>
+>本图为“简单”地图类型，共 80 颗行星。Bar Fighter AI 类型会尽力同时抵御你和逼近的 Macrophage 威胁。
+>
+>Macrophage 之间彼此敌对，且各自都有独特的特性。
+>
+>红色 Macrophage 永远不会扩张，但始终怒气冲冲。它们生产采集器的速度比其他种族更快，且绝不会尝试把势力扩张到母星之外。
+>
+>蓝色 Macrophage 以每颗行星 2 个 Telia 的集群生成，扩张要容易得多。
+>
+>绿色 Macrophage 没有先天加成，但它们分布更分散的特性会让它们比其他种族更多地介入战斗。
+>
+>动作要快，迅速驯服一些友好的 Telium，扩张你的势力。虫子来了，它们很饿。
+A dangerous and deadly galaxy, this been taken over by three different groups of Intensity 8 Macrophage. Intended for someone who has spent a good amount of time in AI War 2.
+
+This is on the 'simple' map type, with 80 planets. The Bar Fighter AI Type will do its best to fight off both you and the encroaching Macrophage threat.
+
+The Macrophage are hostile to each other, and all come with their own quirks.
+
+The Red Macrophage will never expand, but are always angry. They will produce harvesters faster than the others, and will never attempt to expand beyond their home planet.
+
+The Blue Macrophage have spawnt in clusters of 2 Telia per planet, and will have a much easier time expanding rapidly.
+
+The Green Macrophage have no inherit bonuses, but their more spread out nature will result in them poking their noses into more fights than the others.
+
+Move fast, Tame some friendly Telium quickly, and expand your influence. The bugs are here, and they're hungry.
+* [Tooltip|QuickStarts2/2-Moderate/Luck of the Draw]
+>这个剧本的难度差异相当大，从比较简单到相当困难都有可能。它旨在展示 AI 战争 2 中部分随机/ roguelike 选项的效果。你将从一个标准的 80 行星 Realistic 星系开始。不过，正常也就到此为止了：
+>
+>- 你将面对两个难度 7 的 AI，其类型可以是任意一种，其中有些比其他类型更具挑战性。
+>- 隐藏星系已开启，这意味着开局时你只能看到自己周围的行星，必须通过探索才能找到其余部分。
+>- 已加入三个随机派系。你可以用多种设置来控制它们的挑战程度；在此剧本中全部设为中等。它们可能是盟友、敌人或中立派系。你需要先探索才能知道这些派系究竟是什么。
+>- 通常母星附近会有一定数量的可占领目标，以保证你能有一个合理的开局，而像 Golems 这类更强大的目标则在更远处。这里已被随机化，任何东西都可能出现在星系的几乎任何位置。
+>- 通常为了给每个星系布局增加一些变数，AI 行星会有少量“标记等级互换”；这里的数量翻了三倍；你可能会在很远的地方发现弱行星，和/或在很近的地方发现强行星。
+>
+>愿好运永远眷顾你，指挥官。
+This scenario can vary quite a bit in difficulty, from pretty easy to fairly difficult.  It is intended to demonstrate some of the random/roguelike options in AI War 2.  You begin with a standard Realistic galaxy of 80 planets.  That's where the normality ends though:
+
+- You'll face two difficulty-7 AIs that can be of any type, and some of them are much more challenging than others.  
+- Hidden Galaxy is on, which means that you will only be able to see the planets immediately around your own at the start and must explore to find the rest.  
+- Three Random factions have been added.  There are a variety of settings you can use to control how challenging these are;  they are all set to Moderate in this case.  They may be allies, enemies, or neutrals.  You'll need to explore to even learn what these factions are.  
+- Typically there are certain capturables close to your homeworld to ensure you get off to a reasonable start, while more powerful ones like Golems are further away.  Here, that's been randomized so anything can be found almost anywhere in the galaxy.  
+- The usual small amount of 'mark level swapping' of AI planets to add a little variance to each galaxy layout has been tripled;  you might find weak planets much further away and/or strong planets much closer.  
+
+May the odds be ever in your favor, Commander.
+* [Tooltip|QuickStarts2/2-Moderate/Marauder Madness]
+>一个相当有趣且奇特的开局设定。阵营数量更多，难度设为 7。
+>这个难度适合已经在 AI 战争 2 中投入过一段时间的玩家。
+>
+>本局使用"蜂巢"地图类型，共 70 颗行星。AI 类型为 Zombifyier，它会大量使用能将敌方单位转化为友方僵尸的单位。
+>你的初始舰队设定为"突袭"，侧重于进攻，并深入敌方领土。
+>
+>不过本局的重点在于 3 个劫掠者阵营，它们的强度均为 7，且对所有人为敌。这些人类海盗会不时出现并攻击所有人，目标是夺取行星作为基地来壮大自己。
+>
+>它们彼此之间同样敌对，因此可能会围绕领土爆发非常有趣而精彩的冲突。
+>
+>Zenith Trader 也会作为中立第三方四处游荡，沿途向你或 AI 出售大型武器和防御物品。
+>当它出现在你的某颗行星上时，务必查看建造标签页。
+A rather fun and odd scenario. An increased number of factions, and it's set to difficulty 7.
+This difficulty is good for someone who has spent some time in AI War 2.
+
+This is on the "honeycomb" map type, with 70 planets. Zombifyier AI type, which heavily uses units capable of turning enemies into allied Zombies.
+Your starting fleet is set to "Raid," which is focused on aggression and getting far into enemy territory.
+
+The main focus here however, are 3 Marauder factions, all at Intensity 7 and hostile to everyone. They are human pirates that will occasionally appear and attack everyone, with the goal of capturing the planet to use as a base to strengthen themselves.
+
+They are hostile to each other as well, so this can lead to very interesting and amusing clashes over territory.
+
+The Zenith Trader is also wandering around as a neutral third party, selling big weapons and defensive items
+to you or the AI as it goes.  Make sure to visit the Build tab when it is on one of your planets.
+* [Tooltip|QuickStarts2/2-Moderate/Security Alert]
+>一个更专业的剧本。主要是你和两个 AI，难度设为 7。这个难度适合在 AI 战争 2 中已经有过一段游戏经历的玩家。
+>
+>本剧本使用“swirl”地图类型，共 100 颗行星。两个 AI 均为特种部队大师（Special Forces Master）类型，它们拥有凶悍得多的 Warden 和 Hunter 舰队，但其他方面则被大幅削弱。
+>
+>你的起始舰队设置为“隐形”，主打潜行：绕过 AI 部队，打击关键目标，并在安全位置开火。
+>
+>与基础开局相比，这里有两个截然不同的派系：
+>
+>黑暗尖塔（Dark Spire）在若干行星上拥有复仇发生器，它会吸收在那里阵亡的单位的能量，并用这些能量跃迁进舰船制造混乱；若不加遏制，它能生成新的发生器，成为极大的隐患。
+>
+>吞噬者傀儡（Devourer Golem）则有所不同。它始终存在，且不会以任何方式扩张。相反，它在银河系中游荡，寻找可以吞噬的舰船。它基本上无法被击败，最好敬而远之。
+>
+>黑暗尖塔和吞噬者傀儡对你和 AI 都是敌对的，这意味着如果操作得当，你可以利用它们。
+A more specialist scenario. Mainly you and two AIs, and it's set to difficulty 7.  This difficulty is good for someone who has spent some time in AI War 2.
+
+This is on the "swirl" map type, with 100 planets. Special Forces Master AI type for both, which have much nastier Warden and Hunter Fleets, at the expense of pretty much everything else.  
+
+Your starting fleet is set to "Cloaked," which is all about being sneaky, bypassing AI forces and hitting vital targets, as well as shooting from safety.
+
+There are two rather different factions in here, compared to the Basic starts:
+
+The Dark Spire have Vengeance Generators on a few planets, which absorb energy from units that die there, and uses it to warp in ships to cause havoc; if left unchecked, it can create new Generators, and be a very large problem.
+
+The Devourer Golem is a bit different. It's always there, and does not expand in any way. Instead it roams the galaxy, looking for ships to eat. It's essentially undefeatable, so best stay away.
+
+Both the Dark Spire and Devourer Golem are hostile to you and the AI, meaning they can be used to your advantage, if done carefully.
+* [Tooltip|QuickStarts2/2-Moderate/Simple Civil War]
+>一个简单（ albeit 有点疯狂）的剧本。场上只有你和两个 AI，且两者难度都设为 6。
+>这个难度适合对 AI 战争 2 稍有经验的玩家。
+>
+>本剧本使用"简单"地图类型，共 80 颗行星。双方均为 Full Ensemble AI 类型。
+>你的初始舰队设为"经典"，即最基础的可用选项。
+>
+>人类抵抗军战斗机是盟友，它们会偶尔出现在战斗中免费协助你，随后离开。
+>
+>这里的主要特色是 AI 内战！从游戏开始的那一刻起，两个 AI 就会在银河系各处互相进攻。战况可能相当混乱，因此你有一些盟友来帮忙。
+>
+>这更像是一个娱乐剧本，而非严肃的对局。
+>推荐在"人类崛起"（Humanity Ascendant）下进行游戏。
+A simple, if slightly crazy scenario. It's just you and two AIs, and both are set to difficulty 6.
+This difficulty is good for someone who is a bit more experienced at AI War 2.
+
+This is on the "simple" map type, with 80 planets. Full Ensemble AI type in both cases.
+Your starting fleet is set to "Classic," which has the most basic available options.
+
+Human Resistance Fighters are allies that will occasionally appear in a battle to help you for free, then leave after.
+
+The main feature here is the AI Civil War! Both AIs will attack each other across the galaxy, from the moment the game starts. This can be pretty hectic, so you have some allies to help out.
+
+This is more of a fun scenario, rather than something serious.
+
+Playing on Humanity Ascendant is recommended.
+* [Tooltip|QuickStarts2/2-Moderate/Time Is Running Out]
+>一个更偏向专门化的场景。仍然是以你和 AI 为主，难度设为 7。
+>
+>这一难度适合在 AI 战争 2 中已经有过一段游玩经验的玩家。
+>
+>本场景使用“真实”地图类型，共有 80 颗行星。AI 类型为二次方型：每发动一波进攻，下一波的最低强度就会翻倍。这最终会导致极其庞大的进攻波次，好在它们需要很长时间才能“充能”完毕。
+>
+>你的初始舰队为“破门者”，略微偏向突破战术，并配备一些控场手段和远程火力来收尾。
+>
+>这里没有真正的派系，只有对 AI 的额外补充：
+>
+>风险分析器：每小时都会提升 AI 进度（但可以被夺取，转而降低进度），并且随着时间推移会引发“银河系外打击”——大规模的 AI 进攻部队，它们会试图夺回丢失的风险分析器，或者直奔你的母星，途中不作任何停留。如果风险分析器位于 AI 行星上，只会带来少量进度；如果位于中立行星上，带来的进度会多出不少；如果该行星归你所有，随时间累积带来的进度会多出许多。
+>
+>此外还有星际列车为其提供支援，这是一个补给网络，会在某个项目完成时触发恶劣效果，例如增大下一波进攻的规模。
+A more specialist scenario. Still mainly you and the AI, and it's set to difficulty 7.
+This difficulty is good for someone who has spent some time in AI War 2.
+
+This is on the "realistic" map type, with 80 planets. Quadratic AI Type, which with every wave it sends, doubles the minimum amount of strength for the next. This eventually leads to very, very large waves, that thankfully take a long time to "charge".
+Your starting fleet is set to "Doorkicker," which is focused a bit on breaching tactics, with some crowd control and long range firepower to finish it off.
+
+There are no real factions here, just additions to the AI:
+
+Risk Analyzers, which every hour increase the AI Progress (but can be captured to instead reduce), and over time will cause an "Exo-Galactic Strike" to occur - large AI assault forces that will try to either recapture lost Analyzers, or head to your Homeworld, stopping for nothing. If an Analyzer is on an AI planet, it only adds a little progress to this. If it's on a neutral planet, it adds a fair bit more. If you own the planet, it adds a LOT more progress over time.
+
+It is also being assisted by Astro Trains, a supply network with nasty effects that trigger upon a projects completion, such as boosting the size of the next wave.
+* [Tooltip|QuickStarts2/2-Moderate/Vengeful Awakening]
+>一个相当有趣又古怪的场景。阵营数量更多，难度设为 7。
+>这个难度适合在 AI 战争 2 中已经有了一定经验的玩家。
+>
+>本场景使用“encapsulated”地图类型，共 90 颗行星。AI 类型为 Full Ensemble。基础难度，再基础不过了！
+>你的起始舰队设为“Cloaked”，主打潜行：绕过 AI 部队、打击关键目标，并在安全位置开火。
+>
+>这里共有三个阵营，但主要焦点是 Dark Spire，其强度高达 8！
+>
+>Dark Spire 在若干行星上建有复仇发生器，它会吸收在那里阵亡单位的能量，并用这些能量传送（warp）出舰船制造混乱；若不加遏制，它还能生成新的发生器，成为极大的隐患。
+>
+>Macrophages 是巨大的太空虫族采集器，它们会摧毁舰船以获取金属，并将金属运回母巢，从而制造新的采集器并向其他行星扩散。
+>
+>Zenith Trader 也作为中立第三方四处游走，一路向你或 AI 出售大型武器和防御物品。当它造访你的行星时，务必查看建造页面。
+>
+>有趣之处在于 Dark Spire 与 Macrophages 之间的相互作用。后者会漫游银河，摧毁沿途的舰船……而这可能触发 Dark Spire 的生成。你完全有可能发现毫无守军的 AI 行星，也会遇到成群游荡、令人胆寒的 Dark Spire。
+>
+>不过它们有时会有点失控！
+A rather fun and odd scenario. An increased number of factions, and it's set to difficulty 7.
+This difficulty is good for someone who has spent some time in AI War 2.
+
+This is on the "encapsulated" map type, with 90 planets. Full Ensemble AI type.  Basic as you get!
+Your starting fleet is set to "Cloaked," which is all about being sneaky, bypassing AI forces and hitting vital targets, as well as shooting from safety.
+
+There are three factions here, but the Dark Spire are the main focus, being at Intensity 8!
+
+The Dark Spire have Vengeance Generators on a few planets, which absorb energy from units that die there, and uses it to warp in ships to cause havoc; if left unchecked, it can create new Generators, and be a very large problem.
+
+Macrophages, which are giant space bug Harvesters that destroy ships for metal, and return it to their homes, creating new Harvesters and spreading to other planets.
+
+The Zenith Trader is also wandering around as a neutral third party, selling big weapons and defensive items to you or the AI as it goes. Make sure to visit the Build tab when it is on one of your planets.
+
+The interesting part is the interaction the Dark Spire have with the Macrophages. The latter will roam the galaxy, destroying ships in their path...which can trigger the Dark Spire to spawn. It's entirely possible to find AI planets devoid of any defenders, as well as terrifying packs of Dark Spire roaming around.
+
+They can get a little out of hand though!
+* [Tooltip|QuickStarts2/2-Moderate/Zany Zenith]
+>Zany Zenith 致敬天顶派系，并引入了几个新的 AI 概念。
+>
+>这是一个封装星系，拥有标准的 80 颗行星配置。
+>
+>这里有两个 AI，难度均为 7。盾牌憎恨者 AI 专门攻击你的力场，所以务必保护好你的指挥站！自适应中等 AI 会每小时在中等类别的 AI 类型之间切换，让你时刻紧绷。
+>
+>至于天顶派系，吞噬者巨像，也就是"饼干怪兽"，会无差别攻击它遇到的任何舰船，最好避开它。
+>
+>天顶商人出售它的货物——既卖给你，也卖给 AI——并在其存在期间强制停火。当它位于你的某颗行星上时，记得查看建造菜单！
+>
+>最后，还有两个天顶戴森球，它们不喜欢被打扰，但如果你操作得当，它们可以成为星系中该区域对抗 AI 的本地盟友……或者你也可以入侵它们，把舰船作为补充舰队的来源，前提是你愿意承受敌对反应。
+>
+>这些天顶派系单独来看都没有特别大的影响，但合在一起应该会让这个星系更加有趣。
+Zany Zenith celebrates the Zenith factions, and introduces a couple of new AI concepts.  
+
+This is an Encapsulated galaxy, with a standard complement of 80 planets.  
+
+There are two AIs, both set to difficulty 7.  The Shield Hater AI specializes in attacking your forcefields, so protect your command stations well!  The Adaptive Moderate will switch between AI types in the Moderate category hourly, keeping you on your toes.
+
+For the Zenith, the Devourer Golem, aka 'Cookie Monster', will indiscriminately attack any ships it runs into and is best avoided.  
+
+The Zenith Trader sells it's wares - both to you and the AI - and enforces a cease-fire while it is around.  Check your build menu when it's on one of your planets!
+
+Finally, there are a pair of Zenith Dyson Spheres, which dislike interference but can be a local ally against the AI in their part of the galaxy if you play your cards right ... or you can hack them as a source for ships to bolster your fleet if you are willing to tolerate a hostile response.  
+
+None of these Zenith factions have a particularly large impact on their own, but collectively they should make the galaxy a bit more interesting.
+* [Tooltip|QuickStarts2/2-Moderate/_folder]
+>AI 难度：通常为 7（中等）
+>
+>中等快速开局大致适合玩过一两局、熟悉基础机制的玩家。与"基础"类别相比，这里的可选范围要广泛得多，使用了更多的派系、玩家舰队和可选设置。
+AI Difficulty:  Typically 7 (Medium)
+
+Moderate Quickstarts are expected to be generally appropriate for players who have played a game or two and are familiar with basic mechanics.  Here you'll find a much broader range of possibilities than in the Basic category, with more factions, player fleets, and optional settings in use.
+* [Tooltip|QuickStarts2/3-Expansions Intro/A Dark Alliance]
+>本剧本展现了黑暗天顶（Dark Zenith）的诸多特性。Ragnarok AI（难度 7）会大量使用 DZ 单位。
+>
+>你开局即拥有 DZ Svikari（强度 5）作为盟友，它需要足够的领土才能蓬勃发展。
+>
+>黑暗联盟是由黑暗尖塔（强度 3）与黑暗天顶（强度 5）组成的阵营。黑暗天顶会在游戏开始约 90 分钟后从其母星入侵银河。这些敌人十分强悍，但胜利并不取决于击败他们。不过，先解决他们或许仍值得考虑，因为他们的母星富含无 AIP 的科学资源与外星科技。可以考虑发动属于自己的反攻：趁 AI 在前线交战之际，以钳形攻势潜入他们的母星。
+This scenario features the many aspects of the Dark Zenith. The Ragnarok AI (diff 7) heavily prefers using DZ units. 
+
+You start with DZ Svikari (intensity 5) as an ally, which needs sufficient territory to flourish.
+
+The Dark Alliance is a team made up of the Dark Spire (intensity 3) and Dark Zenith (intensity 5). The Dark Zenith will invade the galaxy from their own homeworlds roughly 90 minutes into the game. These are formidable adversaries, but winning isn't contingent on their defeat. Nonetheless, it may be worthwhile to deal with them first as their homeworlds are rich in AIP-free science and alien technology. Consider making your own counter-invasion, sneaking into their homeworlds in a pincer movement while the AI fights on the frontlines.
+* [Tooltip|QuickStarts2/3-Expansions Intro/A Twisted Enemy]
+>一个更为专精的场景。主要是你和一家 AI，难度设为 7。
+>
+>本场景使用“经典”地图类型，共 80 颗行星。AI 类型为 Full Ensemble。你的初始舰队设为“经典”，即最基础的可用选项。
+>
+>本场景的主要组成部分是“Scourge”，这是新出现的 AI 造物，由被收集并吸收的各个种族构成，每一个都被改造成形态骇人的模样，其运作方式与主 AI 截然不同。
+>
+>Scourge 与 AI 会联手对付你。
+A more specialist scenario. Mainly you and one AI, and it's set to difficulty 7.
+
+This is on the "classic" map type, with 80 planets. Full Ensemble AI type.  Your starting fleet is set to "Classic," which has the most basic available options.
+
+The main component of this one is the "Scourge", a new AI creation of collected and absorbed races, mutilated into hideous forms for each one, which functions very differently from the main AI.
+
+The Scourge and the AI will be working together against you.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Agents of Chaos]
+>警告：本剧本包含一个令许多玩家极为恼火的阵营。参与与否请自行承担风险。已向你发出警告。
+>
+>混沌特工（Agents of Chaos）引入了颇具争议的 Chromatic Horror。它游走于银河之中，出现时会不分青红皂白地挪走那些通常不可移动的建筑，还会取消 Zenith Trader 可能正在执行的任何局部停火。
+>
+>这个恐魔还会带上一台 Devourer Golem，只为再多添几分“香气”。
+>
+>这里为你提供的是一张标准 80 图规模的 Cyclone Realistic 地图，以及默认的 Classic 舰队。AI 们自己也决定乱上添乱：其中一个是 Random Easier，另一个是 Random Moderate，所以不会过于严峻，但具体如何全看运气。
+>
+>耐心是一种美德。记住这一点。
+Warning:  this scenario contains a faction that is highly annoying to many players.  Partake at your own risk.  You have been warned.  
+
+Agents of Chaos introduces the controversial Chromatic Horror.  It travels the galaxy, indiscriminately relocating even normally immovable structures when it shows up, and also cancelling any local cease-fires that the Zenith Trader may have been enforcing.  
+
+The Horror will be joined by a Devourer Golem, just to add a bit more aromatic flavor.  
+
+A Cyclone Realistic map of standard 80-map size and the default Classic fleet are at your disposal here.  The AIs have decided to be a bit chaotic themselves;  one is Random Easier and another Random Moderate so nothing too severe, but exactly what you get depends on the luck of the draw.  
+
+Patience is a virtue.  Remember that.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Apkallu Introduction (Easy)]
+>以 Apkallu 帝国身份对抗两个简单难度的 AI；Renegade Spire 已主动提出提供帮助。
+Face two Easy AIs as the Apkallu Empire; the Renegade Spire have offered to help you out.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Armada Introduction (Easy)]
+>对抗两个自适应的较简单 AI，学习 Armada 帝国的入门玩法。你的 Malware 盟友会协助你防守。
+Learn the ropes of the Armada Empire against two Adaptive Easier AIs. Your Malware allies will help you defend.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Dark Zenith Empire Introduction (Easy)]
+>在与难度较低的 AI 对战中体验神秘的黑暗天顶帝国，难度 5。在这个学习剧本中，你的部队会比平时更快地壮大。
+Experiment with the mysterious Dark Zenith Empire against an Easier AI, Difficulty 5.  Your forces will build up more quickly than usual in this learning scenario.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Dyson Dynamics]
+>Dyson Dynamics 让你同时对抗三个 AI 对手，以及三座戴森球。这是一个残破蜂窝（Tattered Honeycomb）星系，你将指挥 Broadside 舰队，它需要娴熟的操作技巧，但拥有强大的先发打击能力。
+>
+>AI 的难度被下调，以便让你更容易应付同时作战的任务。Sledge Hammer（难度 6）会用来袭的波次考验你的防线，但其 Warden 和 Hunter 舰队比预想的要弱。Bar Fighter（难度 5）会全力防守，而 Full Ensemble（难度 4）表面上看起来很弱，却拥有难度 6 对手的 Warden 和 Hunter。这类“非标准”的 AI 平衡可以带来一些有趣且出人意料的变数。
+>
+>戴森球包括你可能已经熟悉的 Zenith，以及 Gray 和 Chromatic Spire 变体。它们全都可能无关紧要，也可能相当重要，具体取决于其在星系中的位置；同时，只要你愿意付出代价，它们都能被加以利用。
+Dyson Dynamics pits you against three AI opponents, as well as three Dyson Spheres.  It's a Tattered Honeycomb galaxy, and you'll command the Broadside fleet, which needs a deft hand at the controls but features a strong alpha strike capability.  
+
+The AIs are reduced in difficulty to make tackling all of them a more palatable dask.  Sledge Hammer (difficulty 6) will test your defenses with the waves it sends, but has weaker warden and hunter fleets than you'd expect.  Bar Fighter (difficulty 5) will defend to it's best, while the Full Ensemble (difficulty 4) looks weak on paper, but has the warden and hunter of a difficulty 6 opponent.  These types of 'non-standard' AI balances can provide some interesting and unexpected twists.  
+
+The Dyson Spheres are the Zenith which you are likely already familiar with, as well as the Gray and Chromatic Spire variants.  All of them can be irrelevant or fairly important depending on their placement in the galaxy, and all also provide the opportunity for exploitation if you are willing to pay the price.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Dyson Introduction (Easy)]
+>戴森帝国的简单入门；与你的 Dark Spire Svikari 盟友一同对抗两个低强度 AI。
+A simple introduction to the Dyson Empire; face two low-strength AIs with your Dark Spire Svikari Allies.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Get Off Their Lawns]
+>本剧本包含两个领土型的 Zenith Architrave。你将在章鱼星系中使用 Zenith 主题的 Onslaught 舰队。
+>
+>只有一个 AI——Reservist，它对深入打击比其他 AI 更为敏感，因此请谨慎选择要占领的星球。
+>
+>Architrave 会宣称自己的领土，并对长期入侵者极为恼怒。这些比通常情况略弱，但它们仍能使附近的星系无法被你永久占领。可以考虑采用黑客手段，因为它们的舰船拥有一些奇异能力，不过单纯绕开它们也同样可行。
+This scenario features a twin pack of the territorial Zenith Architrave.  You'll be sporting the Zenith-themeed Onslaught fleet in an Octopus galaxy.  
+
+A single AI, the Reservist, is more sensitive deep-striking than others so choose your planet captures carefully.  
+
+The Architrave claim territory, and take great offense to long-term trespassers.  These are slightly weaker than usual, but they can still render the systems near them off-limits for permanent occupation.  There are hacking options to consider, as their ships have some exotic capabilities, but just working around them is also very viable.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Mobile Interests]
+>Mobile Interests 引入了一个新的玩家类型：方舟帝国。
+>
+>与传统的母星不同，你从游戏一开始就指挥着一艘方舟。请注意：一旦方舟被摧毁，你就会失败！方舟在游戏初期能为你提供更强的舰队能力，并且在首先定居哪颗行星上也有一定的灵活性，但你将无法使用常规的战斗站，也无法获得人类帝国从母星得到的经济加成。
+>
+>建议对方舟进行大量投资。方舟帝国对局允许你选择开局使用哪些舰船线；本预设已为你做出了一套灵活的选择，你也可以前往大厅自定义这些选择。
+>
+>一个“轮形”星系正等待着你，同时还有两个难度为 6 的 AI。Ensnarer 擅长牵引光束，而如果你贸然进攻它们的世界，Overreactive 会以比平常更猛烈的反击回敬你。
+Mobile Interests introduces a new player type, the Ark Empire.  
+
+Rather than a traditional homeworld, you'll command an Ark from the start of the game.  Take care;  you lose if it is ever destroyed!  The Ark gives you a more powerful fleet capability initially as well as a degree of flexibility in what planet to settle first, but you will not have access to the usual battlestations, or the economic boost that a Human Empire gets from the homeworld.  
+
+Investing heavily in your Ark is recommended.  Ark Empire games allow you to choose which ship lines you will start with;  a flexible selection has been made for you in this case, or you can head to the lobby to customize those choices if you prefer.
+
+A 'Wheel' galaxy awaits you, along with a pair of AIs at difficulty 6.  The Ensnarer specializes in tractor beams, while Overreactive will hit you with larger than usual counterattacks if you mount any ill-considered assaults on their worlds.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Noisy Neighbors]
+>这个中等难度的剧本采用先锋 AI 类型（难度 6），它用守护者取代了攻击机。
+>
+>本星系中将遇到大量 Neinzul。两个野生蜂巢会争夺资源，包括你自己的金属采集器。Neinzul 守护者内部正陷入它们自己的争端，但并非所有个体都是敌对的。最后，一支 Neinzul 移民舰队会以能量为报酬，换取我们的护航。
+This moderate scenario features the Vanguard AI type (diff 6) which uses guardians in place of its strikecraft. 
+
+Many Neinzul will be encountered in this galaxy. Two Wild Hives will compete for resources, including your own metal harvesters. The Neinzul Custodians are in the midst of their own dispute but not all will be adversarial. Finally, a Neinzul Migrant fleet will offer us power in exchange for safe escort.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Not the Good Guys]
+>这个较为简单的剧本采用英雄级 AI 类型（难度 5），并使用 Templar 派系的舰船。AI 与一个弱小的 Elderling 派系（难度 2）结盟。
+>
+>Neinzul 工兵已与我们结盟，并将协助加固我们的防御。
+This easier scenario features the Heroic AI type (diff 5) and uses ships from the Templar faction. The AI is allied with a weak Elderling faction (diff 2). 
+
+Neinzul Sappers have allied with us and will help fortify our defenses.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Scourge Empire Introduction (Easy)]
+>了解 Scourge 帝国的基本玩法，对抗单个较易 AI，难度 5。
+Learn the ropes of the Scourge Empire against a single Easier AI, difficulty 5.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Spire A - Infused Friends Arise]
+>一个更为专门的剧本。主要是你和两个 AI，难度设为 7。
+>
+>本剧本采用 Bubbles 地图类型，拥有 80+ 颗行星。两者均为 Full Ensemble AI 类型。
+>你的初始舰队设为“Classic”，即最基础的可用选项。
+>
+>本剧本的主要组成部分是 Infused Spire，这是一种玩家类型，是扮演 Spire 的一种较为简单的方式，可作为其玩法的入门。Spire 的玩法大量聚焦于规模更大的战斗，拥有众多超级单位，以及另一种获胜方式。
+>
+>其玩法可能与常规游戏差异很大，不建议新玩家尝试。
+A more specialist scenario. Mainly you and two AIs, and it's set to difficulty 7.
+
+This is on the Bubbles map type, with 80+ planets. Full Ensemble AI type in both cases.
+Your starting fleet is set to "Classic," which has the most basic available options.
+
+The main component of this one is Infused Spire, a player type which is a somewhat simpler way to play as Spire and will serve as an introduction to its playstyle.  Spire gameplay focuses heavily on much larger battles, with numerous super units, and another way to win the game.
+
+This can play very differently from normal, and is not recommended for new players.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Spire B - Fallen Friends Arise]
+>更偏向专家向的场景。主要是你和两个 AI，难度设为 7。
+>
+>本场景使用 "Clusters" 地图类型，共 80 颗行星。两个 AI 均为 Full Ensemble 类型。
+>你的初始舰队设为 "Classic"，即最基础的可用选项。
+>
+>本场景的主要构成是 Fallen Spire，也就是与 Spire 对战的传统玩法。Spire 玩法大幅侧重于更大规模的战斗，拥有众多超级单位，并提供另一种获胜方式。
+>
+>本场景的玩法可能与常规差异很大，不建议新玩家尝试。
+A more specialist scenario. Mainly you and two AIs, and it's set to difficulty 7.
+
+This is on the "Clusters" map type, with 80 planets. Full Ensemble AI type in both cases.
+Your starting fleet is set to "Classic," which has the most basic available options.
+
+The main component of this one is Fallen Spire, the traditional way to play with Spire.  Spire gameplay focuses heavily on much larger battles, with numerous super units, and another way to win the game.
+
+This can play very differently from normal, and is not recommended for new players.
+* [Tooltip|QuickStarts2/3-Expansions Intro/The Splendid Splinter]
+>除了人类与 AI 之间的战争外，本剧本还引入了一场全新的、可能一触即发的战争。银河系处于混沌状态，共有 90 颗行星。
+>
+>一场强大的黑暗尖塔（Dark Spire）入侵将在一个半小时后遭到灰色球体（Gray Sphere）与彩色球体（Chromatic Sphere）的火力打击。这种局势被称为“尖塔分裂”（Splintering Spire）。
+>
+>你可以选择将其全部入侵，或一个都不入侵，以获取各种资产，其中一些相当奇特而强大。
+>
+>场上还有两个难度 7 的 AI，若不够小心，二者都会相当烦人。Ghost 会部署大量隐形资产，而 Thief 则喜欢用牵引光束把你的舰船拖往未知之地。
+>
+>保持警惕，头脑清醒。
+This scenario presents a new and potentially explosive war in addition to the one between humanity and the AI.  The galaxy is a Chaotic one with 90 planets.
+
+A powerful Dark Spire incursion will, starting at an hour and a half in, come under fire from the Gray and Chromatic Spheres.  This state of affairs is known as the Splintering Spire.
+
+You may wish to hack all or none of them for various assets, some of them quite exotic and powerful.   
+
+Two difficulty 7 AIs are also present, both of which can be annoying if care is not exercised.  The Ghost will deploy a lot of cloaked assets, while the Thief uses ships that like to tractor yours off to parts unknown.  
+
+Stay alert, and keep your wits about you.
+* [Tooltip|QuickStarts2/3-Expansions Intro/Zenith Adventures]
+>本情景是了解部分新 Zenith 派系的绝佳入门。
+>
+>Dark Zenith Svikari 与玩家结盟，并将需要你协助扩展其势力范围。若培养得当，他们能成为极为强大的助力。
+>
+>AI 为难度 5 下随机的一种较“简单”的 AI 类型。
+>
+>银河系中有若干游牧行星在游荡。它们会连接邻近行星，并在距离过远时断开连接。
+>
+>最后，弱小的 Zenith Miners 会定期出现，掠夺或摧毁行星；请自行判断是阻止这些袭击，还是任其进行。
+This scenario is a great introduction to some of the new Zenith factions. 
+
+The Dark Zenith Svikari are allied to the player, and will need your help in expanding their operations.  They can become a very powerful asset indeed when properly nurtured.  
+
+The AI is a random "easier" AI type at difficulty 5. 
+
+There are a couple of nomad planets roaming the galaxy. These will connect to nearby planets and disconnect when too far away. 
+
+Finally, weak Zenith Miners will periodically appear to ravage or destroy a planet;  use your best judgement whether to prevent these assaults, or allow them to proceed.
+* [Tooltip|QuickStarts2/3-Expansions Intro/_folder]
+>AI 难度：7 及以下（简单至中等）
+>
+>此处提供了多种场景，作为了解 AI 战争 2 三款 DLC 扩展包中所引入派系的入门起点：The Spire Rises、Zenith Onslaught 和 Neinzul Abyss。
+AI Difficulty:  7 and below (Easy to Medium)
+
+A variety of scenarios are provided here as starting points for getting to know the factions introduced in the three DLC expansions for AI War 2:  The Spire Rises, Zenith Onslaught, and Neinzul Abyss.
+* [Tooltip|QuickStarts2/5-Moderate (Community)/Basic Fuel Rebalance]
+>本任务旨在帮助玩家逐步理解模组“Fuel Rebalance”的概念，并希望能让燃料玩法对不常玩后勤型战役的玩家来说更加愉快、更容易上手。
+>
+>本任务使用“realistic”（写实）与“rectangular”（矩形）地图类型，共有 120 颗行星。
+>
+>你将拥有一支随机的初始舰队和一支随机的支援舰队。
+>
+>你只需对抗一个难度 7 的 AI，类型为“Random Any”。
+>其他派系有：一个强度 5 的 Zenith Dyson Sphere、一个 Zenith Trader。
+>此外还会有完全随机且实力均衡的奖励派系，让局势更有滋味。
+>
+>已启用分布式资源生成与燃料模式。因此你必须获取燃料，而你的经济将更依赖于行星上小行星采矿器的数量。
+>
+>同时启用了以下模组：
+>Points of Interest
+>Fuel Rebalance
+>Dyson Sphere Leech
+>
+>银河系中还会包含稀有的 Points of Interest，嗯，让局势更加“有趣”。
+>
+>Fuel Rebalance 模组重新平衡了基础炮塔的燃料消耗，使其燃料消耗大幅降低，因此即使你失去了一个 Radon 燃料站，也不会立刻对你的防御以及在银河中的推进造成巨大打击。它仍然没有改动那些昂贵而给力的炮塔的消耗。
+>Zenith Trader 还能以“Zenith Fuel Stations”的形式提供小型燃料站，这是原版游戏中此前已被弃用的物品。
+>作为这一切的代价，所有燃料站都需要较高的能量消耗来维持。这也使能量生成依然重要，而不会被燃料所取代。
+>
+>Dyson Sphere Leech 模组让你能够从戴森球中抽取相当可观的能量，前提是你选择占领其所在的星系。
+This is a mission made to ease the players into the concept of the mod "Fuel Rebalance", and to hopefully make the fuel games more enjoyable and approachable for players who don't normally play Logistician type of campaigns.
+
+This is on a "realistic" and "rectangular" map type, with 120 planets. 
+
+You'll have a random starting fleet and a random support fleet.
+
+You are pitted against only one AI on Difficulty 7, of type "Random Any".
+The other factions are; an Intensity 5 Zenith Dyson Sphere, a Zenith Trader.
+There will also be totally random and balanced bonus factions, to keep things a bit more spicy.
+
+Distributed Resource Generation and Fuel modes are enabled. So you'll have to procure Fuel, and your economy will depend more on the number of asteroid miners on planets.
+
+Also the following mods are enabled:
+Points of Interest
+Fuel Rebalance
+Dyson Sphere Leech
+
+The galaxy will also have uncommon Points of Interest included to, well, keep things more "interesting".
+
+Fuel Rebalance mod rebalances the fuel cost of basic turrets by making them cost significantly less fuel, so if you end up losing a Radon Fuel Station, it won't immediately cause a huge blow to your defenses and to your progression through the galaxy. It still doesn't touch the costs of the expensive and awesome turrets. 
+Zenith Trader will also be able to provide Minor Fuel Stations in the form of "Zenith Fuel Stations", a previously deprecated item in the vanilla game. 
+In exchange of all this, all fuel stations have a somewhat expensive energy consumption to maintain. This also makes it so that the energy generation is still important and it's not superceded by the fuel. 
+
+Dyson Sphere Leech mod makes you be able to draw a considerable amount of energy from a Dyson Sphere, if you choose to capture the system it's in.
+* [Tooltip|QuickStarts2/5-Moderate (Community)/Nuc Plateau]
+>在此剧本中，有两个 7 级 AI（Thief 与 Ensnarer），并启用了 Shark B，这会让你每失去一座基地，Hunter 舰队就会迅速增强。请守住你的领土！你必须依靠盟友人类抵抗军战斗机（强度 8）才能击败这些贪婪的虫群！这些 AI 还受到强度 8 的 Astro Trains 货运支援，因此你无法长期固守防御。
+>
+>Macrophage 也以强度 6 侵入了此区域，并对所有势力充满敌意。
+>
+>玩家在一个 80 星的 Octopus 星区中开局，初始拥有 Doorkicker 舰队、Minelayer 战斗站和 Overloader 战斗工厂。
+In this scenario there are two level 7 AIs (Thief and Ensnarer) with Shark B enabled, which gives the Hunter fleets a quick surge of strength whenever you lose a base. Defend your territory well! You will have to depend on your allies, the Human Resistance Fighters (Intensity 8), to overcome these greedy swarms! The AIs are also supported by shipments from Astro Trains at Intensity 8 so you can't stay on defense for long.
+
+The Macrophage has also infested this zone at Intensity 6 and is hostile to all.
+
+The player starts with the Doorkicker Fleet, the Minelayer Battlestation and the Overloader Combat Factory in an 80-star Octopus zone.
+* [Tooltip|QuickStarts2/5-Moderate (Community)/Nuc Subsidiary]
+>地图：
+>- 真实大圆环，星区内 80 颗行星
+>
+>AI：
+>- 龟缩基地导向/纯防御 难度 777（本剧本中的主要 AI）
+>- 蜂群 风筝/风筝 难度 444（附属 AI #1）
+>- 丧尸化者 预判/神风 难度 444（附属 AI #2）
+>
+>AI 支援：
+>- 风险分析器（星区内 8 个）
+>- 星体列车 强度 8
+>
+>中立阵营：
+>- 吞噬者巨像（星区内 3 个）
+>- 天顶贸易商（星区内 1 个）
+>
+>友好阵营：
+>- 人类抵抗军战斗机 强度 10
+>
+>玩家配置：
+>- 突袭舰队、布雷水雷防御、修复者工厂
+>
+>---
+>
+>本剧本中的主要 AI（7 级龟缩）是主要的防御型敌人。另有两个较弱的附属 AI，一个使用风筝蜂群，另一个使用激进的丧尸化单位。这些 AI 有风险分析器和星体列车的支援，因此你必须迅速行动以夺取目标。人类抵抗军战斗机通常会在战斗中协助你，你需要它们！利用你的突袭能力打击关键目标，阻止 AI 滚雪球。
+Map: 
+- Realistic Big Circle, 80 planets in sector
+
+AIs:
+- Turtle Base Oriented/Defensive Only diff 777 (the main AI in this scenario)
+- Swarmer Kite/Kite diff 444 (subsidiary AI #1)
+- Zombifyier Anticipatory/Kamikaze diff 444 (subsidiary AI #2)
+
+AI Support:
+- Risk Analyzers (8 in sector)
+- Astro Trains strength 8
+
+Neutral Factions:
+- Devourer Golem (3 in sector)
+- Zenith Trader (1 in sector)
+
+Friendly Factions:
+- Human Resistance Fighters strength 10
+
+Player Setup:
+- Raid fleet, Minelayer Defenses, Rejuvenator Factory
+
+---
+
+The main AI in this scenario (7s Turtle) is the primary defensive enemy. There are two weaker subsidiary AIs, one with kiting swarms, another with aggressive zombifier units. The AIs are supported by Risk Analyzers and Astro Trains so it is important that you act quickly to take objectives. Human Resistance Fighters will often assist you in battles, you will need them! Utilize your raiding capabilities to strike critical targets and prevent the AI from snowballing.
+* [Tooltip|QuickStarts2/5-Moderate (Community)/The Invading Badger]
+>指挥官，我们遇到了麻烦。我们一直在纳闷，为什么这片区域的 AI 似乎如此专注于防御。
+>原来，其他派系结成了一个庞大的联盟，正准备入侵这片银河区域！
+>你能抵挡 Elderlings、Nanocaust、Scourge、Marauders、Dark Zenith 等派系的联合大军吗？
+>
+>难度 2，5 个 AI 统治一个星系团银河（隐藏银河模式）。
+>
+>其中还使用了分布式资源生成模式。
+Commander, we have a problem. We were wondering why the AI in this area seemed to be so heavily focused on defense.
+It turns out there is a massive alliance of other factions preparing to invade this region of the galaxy!
+Can you face the combined might of the Elderlings, Nanocaust, Scourge, Marauders, Dark Zenith and more?
+
+2 difficulty 5 AIs rule a Clusters Galaxy (Hidden Galaxy mode).
+
+This also includes the use of Distributed Resource Generation Mode.
+* [Tooltip|QuickStarts2/5-Moderate (Community)/_folder]
+>AI 难度：通常为 7（中等）
+>
+>社区快速开局由游戏爱好者提供；以下是几款适合有一定经验的玩家的开局。
+AI Difficulty:  Typically 7 (Medium)
+
+Community quickstarts are contributed by fans of the game;  these are a few that players with some experience might enjoy.
+* [Tooltip|QuickStarts2/6-Harder/Accept No Imitations]
+>一个难度略高的尖塔（Spire）主题剧本。仍然是以你和 AI 为主，难度设为 8。
+>
+>这个难度适合对 AI 战争 2 已相当熟练、想尝试比 Friends Arise 更难一些的尖塔布局的玩家。
+>
+>本剧本使用 "Clusters" 地图类型，共有 80 颗行星。你的主要敌人是 2 个难度 8 的 Spire Hammer 型 AI，它们使用廉价的尖塔舰船仿制品。不过，廉价的尖塔仿制品依然可能相当强力，尤其是考虑到所有 AI 的共同特长：数量优势。它还会用尖塔科技强化的要塞来加固许多行星。
+>
+>你的初始舰队设定为 "Giantslayer"，适合帮你击杀这些尖塔仿制品，但在游戏前期对抗它们的突击机可能会比较吃力。
+>你的作战站也选择了针对尖塔单位有效的类型，你的 Overloader 工厂的速度加成能在遗物回收任务中大有帮助。
+>这个星系没有军官，但这没关系：你可以依靠尖塔舰船来充当这个角色。
+>
+>被这些尖塔冒牌货激怒后，Dark Spire 可能会突然发难，从尖塔规模的舰队大战中吸取大量能量，跃迁投入自己的庞大兵力。把它们和 AI 一起粉碎吧。世上只能有一个真正的尖塔。
+>
+>提示：你或许应该选择一个容易防守的起始位置。
+A somewhat more difficult Spire focused scenario. Still mainly you and the AI, and it's set to difficulty 8.
+This difficulty is good for someone who is reasonably skilled at AI War 2 and wants to try a Spire setup that's a bit harder than Friends Arise.
+
+This is on the "Clusters" map type, with 80 planets. Your main enemy is 2 Difficulty 8 AI's of the Spire Hammer type, which use cheap knock-offs of Spire craft. However, cheap knock-offs of Spire craft can still be quite powerful, especially with the main speciality of all AI's: Greater numbers. It also fortifies many of it's planets with fortresses boosted by Spire technology.
+
+Your starting fleet is set to "Giantslayer," which is suited to helping you kill these Spire knockoffs, but might struggle more against their strikecraft in the early game.
+Your battlestations are also chosen to be effective against Spire units, and your Overloader factory's speed boost can help a lot with relic retrieval missions.
+This galaxy lacks officers, but that's okay: You can rely on Spire ships for that role.
+
+Irritated by all these Spire pretenders, the Dark Spire may lash out, absorbing large amounts of energy from the Spire-scale fleet battles to warp in large forces of their own. Crush them, and the AI. There can be only one true Spire.
+
+Hint: You may wish to choose a starting location you can easily defend.
+* [Tooltip|QuickStarts2/6-Harder/Backdoor]
+>一个非常困难的场景。仍然是以你和 AI 为主，难度设为 8。
+>这一难度适合精通 AI 战争 2 的玩家。
+>
+>本场景使用“迷宫”地图类型，共有 100 颗行星。AI 类型为虫洞大师，该类型会大量在你后方战线发起攻击。
+>你的初始舰队设为“突袭”，该类型注重进攻性，能深入敌方领土。
+>
+>这里只有一个真正的派系，此外 AI 还有额外增援：
+>
+>掠夺者，人类海盗，会偶尔出现并试图攻击你，目标是夺取行星作为基地来壮大自己。
+>
+>风险分析器，每小时都会提升 AI 进度（但可以被夺取以改为降低进度），并随时间推移引发“银河外打击”——大规模的 AI 进攻部队，它们会试图夺回丢失的风险分析器，或直奔你的母星，不会在任何地方停留。如果风险分析器位于 AI 行星上，只会少量增加进度。若位于中立行星上，增加的进度会多不少。若位于你拥有的行星上，随时间推移增加的进度会多得多。
+A very difficult scenario. Still mainly you and the AI, and it's set to difficulty 8.
+This difficulty is good for someone who is skilled at AI War 2.
+
+This is on the "maze" map type, with 100 planets. Wormhole Master AI type, which focuses heavily on launching attacks behind your lines.
+Your starting fleet is set to "Raid," which is focused on aggression and getting far into enemy territory.
+
+There is only one real faction here, with an extra addition to the AI:
+
+Marauders, human pirates that will occasionally appear and try to attack you, with the goal of capturing the planet to use as a base to strengthen themselves.
+
+Risk Analyzers, which every hour increase the AI Progress (but can be captured to instead reduce), and over time will cause an "Exo-Galactic Strike" to occur - large AI assault forces that will try to either recapture lost Analyzers, or head to your Homeworld, stopping for nothing. If an Analyzer is on an AI planet, it only adds a little progress to this. If it's on a neutral planet, it adds a fair bit more. If you own the planet, it adds a LOT more progress over time.
+* [Tooltip|QuickStarts2/6-Harder/Bar Brawl Bystanders]
+>这是一个相当疯狂的剧本。只有一个派系和两个 AI，两者的难度都设为 7。
+>这个难度适合对 AI 战争 2 稍有一些经验的玩家。
+>
+>本剧本使用“wheel”地图类型，共有 70 颗行星。两个 AI 都是 Bar Fighter AI 类型，这种类型在防守自己的行星时极其好战。
+>你的初始舰队设为“Cloaked”（隐形），主打潜行，绕过 AI 部队去打击关键目标，同时能在安全位置开火。
+>
+>Dark Spire 在若干行星上拥有复仇发生器，它们会吸收在那里阵亡单位的能量，并用这些能量跃迁出舰船制造混乱；若不加遏制，它们能生成新的发生器，成为极大的隐患。
+>
+>与更简单的剧本相比，这个剧本相当混乱。当 AI 们打内战时，Dark Spire 可能被大规模触发，肯定会制造大量混乱。
+>
+>这不是一个理智的剧本，更多是为了娱乐，而非严肃挑战。
+>
+>推荐在 Humanity Ascendant 模式下游戏。
+A rather crazy scenario. There's a single faction and two AIs, and both are set to difficulty 7.
+This difficulty is good for someone who is a bit more experienced at AI War 2.
+
+This is on the "wheel" map type, with 70 planets. Bar Fighter AI type in both cases, which are extremely aggressive when defending their planets.
+Your starting fleet is set to "Cloaked," which is all about being sneaky, bypassing AI forces and hitting vital targets, as well as shooting from safety.
+
+The Dark Spire have Vengeance Generators on a few planets, which absorb energy from units that die there, and uses it to warp in ships to cause havoc; if left unchecked, it can create new Generators, and be a very large problem.
+
+Compared to the simpler scenario, this is pretty messy. As the AIs wage their Civil War, the Dark Spire can be triggered en masse, and can definitely cause a lot of chaos.
+
+This is not a sane scenario, and is more for fun rather than something serious.
+
+Playing on Humanity Ascendant is recommended.
+* [Tooltip|QuickStarts2/6-Harder/Betrayed Hope]
+>一个极为困难的场景。阵营数量更多，难度设为 7。
+>这一难度适合精通 AI 战争 2 的玩家。
+>
+>本场景使用"相连环带"地图类型，共 110 颗行星。AI 类型为幽灵 AI，大量使用隐形力场。
+>你的初始舰队设为"经典"，即最基础的可选配置。
+>
+>此处的所有阵营都与 AI 结盟，唯有 Dark Spire 依然憎恨所有人：
+>
+>Nanocaust 是一场机械瘟疫，从一颗行星蔓延至另一颗，感染舰船后将其反过来派来攻击你。
+>
+>Marauders 是人类海盗，会偶尔出现并试图攻击你，目标是夺取行星作为基地以壮大自身。
+>
+>Macrophages 是巨型太空虫族采集器，它们摧毁舰船以获取金属，并将金属运回母巢，制造新的采集器并向其他行星扩散。
+>
+>Devourer Golem 略有不同。它始终存在，且不会以任何方式扩张。相反，它在银河系中游荡，寻找可吞噬的舰船。它基本上无法被击败，最好敬而远之。
+>
+>Dark Spire 在若干行星上建有复仇发生器，它们吸收在那里阵亡单位的能量，并用其跃迁召唤舰船制造混乱；若不加遏制，它们能生成新的发生器，成为极大的隐患。
+A very difficult scenario. An increased number of factions, and it's set to difficulty 7.
+This difficulty is good for someone who is skilled at AI War 2.
+
+This is on the "linked rings" map type, with 110 planets. Ghost AI type, which heavily uses cloaking forces.
+Your starting fleet is set to "Classic," which has the most basic available options.
+
+Every faction here is allied to the AI, with the exception of the Dark Spire who still hate everyone:
+
+The Nanocaust is a mechanical plague, spreading from planet to planet infecting ships which it will then send back at you.
+
+Marauders, human pirates that will occasionally appear and try to attack you, with the goal of capturing the planet to use as a base to strengthen themselves.
+
+Macrophages, which are giant space bug Harvesters that destroy ships for metal, and return it to their homes, creating new Harvesters and spreading to other planets.
+
+The Devourer Golem is a bit different. It's always there, and does not expand in any way. Instead it roams the galaxy, looking for ships to eat. It's essentially undefeatable, so best stay away.
+
+The Dark Spire have Vengeance Generators on a few planets, which absorb energy from units that die there, and uses it to warp in ships to cause havoc; if left unchecked, it can create new Generators, and be a very large problem.
+* [Tooltip|QuickStarts2/6-Harder/Necromancer Revolution]
+>本剧本是一场原版 Necromancer 对局，对手为 AI 及其盟友 Templar 和 Elderling。星系类型为“Dissonance”，得名于其异质的虫洞连接。
+>
+>轨道 AI（难度 7）拥有大量轨道防御。它的所有路标都会沿重力井绕行，并有可能受到轨道炮台的保护。这些防御可以通过亡灵法术转化。
+>
+>Templar（难度 6）和 Elderling（难度 6）会试图在节奏上压制你。采取进攻行动是你成功的关键。
+>
+>星系中已放置了四台决战装置。占领其中三台即可解锁另一种胜利方式，但这会将 AI 的全部怒火引至你的门前。
+This scenario features a vanilla Necromancer match against the AI and its Templar and Elderling allies. The galaxy type is called “Dissonance” for its heterogeneous wormhole connections.
+
+The Orbital AI (diff 7) features many orbital defenses. All of its guideposts will orbit along the gravity well and they have a chance of being protected by orbital turrets. These defenses can be converted through Necromancy.
+
+The Templar (diff 6) and Elderlings (diff 6) will attempt to out tempo you. Taking offensive action is crucial to your success.  
+
+Four Showdown Devices have been seeded in the galaxy. Capturing three of these will allow an alternative victory, but this will bring the full wrath of the AI to your doorstep.
+* [Tooltip|QuickStarts2/6-Harder/Neinzul Feud]
+>这个高难度场景中，Necromancer 要同时对抗两个 AI 和两个敌对的野生蜂巢。
+>
+>Speedster（难度 8）AI 拥有高速舰船，并使用装置提升其速度。Neinzul Enthusiast（难度 8）主要使用 Neinzul 舰船，并在银河系中散布着巢穴，一旦你在这些星球上逗留，它们就会放出 Neinzul 虫群。
+>
+>野生蜂巢在自己的领地上通常很温顺，但它们会为同一片领土激烈交战。我们有 Neinzul Sappers 作为盟友来支援防御。
+>
+>数小时后将会迎来一场 Nanocaust 入侵。幸运的是，Necromancer 对这种纳米化异常 resistant。
+This hard scenario has the Necromancer facing two AIs along with two rival Wild Hives. 
+
+The Speedster (diff 8) AI features fast ships and uses devices to increase their speed. The Neinzul Enthusiast (diff 8) predominantly uses Neinzul ships and has nests scattered across the galaxy, which will release Neinzul swarms should you stray on these planets.
+
+The Wild Hives are normally docile are their own, but they will fight aggressively over the same territory. We have Neinzul Sappers allies to support our defenses. 
+
+A Nanocaust invasion will arrive after a few hours. Fortunately, the Necromancer is unusually resistant to their nanocaustization.
+* [Tooltip|QuickStarts2/6-Harder/Nomadic Galaxy]
+>本情景展现了流浪星系的原始狂野。除母星之外，每颗行星都会周期性移动，导致虫洞连接不断变化。
+>
+>你的主要对手是复仇型 AI（难度 7），它对基础设施遭到攻击的反应极为激烈，会派出 ExoStrike 进行报复。
+>
+>同时还有若干次要派系需要你应对。
+>
+>如果不及时清除它们的探测器，Zenith Miners 就会前来掠夺或吞噬行星。它们甚至能摧毁戴森球！
+>
+>星系中散布着 Risk Analyzer，它们会影响 AIP。占领拥有这些结构的行星，即可随时间降低 AIP。
+>
+>Macrophage 也零星分布于星系之中，但它们的孢子或许能利用星系地图上不断变化的局势。
+This scenario exhibits the pure wildness of a nomadic galaxy. With the exception of the homeworlds, every planet will periodically move, causing wormhole links to shift constantly. 
+
+Your main opponent is the Vengeful AI type (difficulty 7), which reacts poorly to attacks on its infrastructure and sends exostrikes in retaliation. 
+
+There are several minor factions to contend with as well.
+
+The Zenith Miners will come to ravage or consume worlds if their probes aren't dealt with. These can even destroy the Dyson Sphere!
+
+Scattered throughout the galaxy there are Risk Analyzers, which influence AIP. Capture planets with these structures and these will reduce AIP over time.
+
+The Macrophage also have a scattered presence but their spores may be able to exploit the shifting dynamics of the galaxy map.
+* [Tooltip|QuickStarts2/6-Harder/Royal Pains]
+>增加大量派系或奇异设定只是为游戏增添乐趣的一种方式；另一种方式是直接挑战更具难度的 AI 类型。
+>
+>本预设采用了原版中的两个残酷（Brutal）选项：Golemite 与 Royal。Golemite 会利用魔像来防守部分星球，而 Royal 则拥有威力强大得多的守卫者版本，让你的日子相当不好过。
+>
+>此外，这两个 AI 都为它们的守望者与猎手舰队配备了最智能的协议：Kite Master，确保它们能在可能的情况下从远处狙击。
+<![CDATA[Adding a lot of factions or exotic settings is only one way to spice up a game;  another is to just take on one of the more challenging AI types.  
+
+This scenario does that with the two Brutal options in the vanilla set;  Golemite and Royal.  Golemite utilizes Golems to defend some of their planets, while Royal has access to much more powerful versions of Guardians to make your life miserable.  
+
+Additionally, both AIs use the most intelligent protocols for their Warden & Hunter fleets;  Kite Master, which ensures they will snipe from distance whenever possible.]]>
+* [Tooltip|QuickStarts2/6-Harder/Subversion]
+>一个相当有趣又奇特的场景。阵营数量更多，难度设为 7。
+>这个难度适合在 AI 战争 2 中已经有过一段游玩时间的玩家。
+>
+>本局使用 "clusters microcosm" 地图类型，共 100 颗行星。AI 类型为 Tsunami，它几乎完全专注于向你发动一波接一波的进攻，其他方面基本被舍弃。
+>你的初始舰队设为 "Classic"，也就是最基础的选项。
+>
+>不过，这里的主要看点是 3 个 Nanocaust 阵营，强度均为 7，且对所有阵营都持敌对态度。它们如同一场机械瘟疫，从一颗行星蔓延到另一颗，感染舰船后再将其派回去攻击它们的敌人。它们会在游戏后期才入侵，所以你有时间做准备。
+>
+>它们彼此之间也互相敌对，因此可能围绕领土爆发非常有趣而滑稽的冲突，还会互相抢夺对方的单位。
+A rather fun and odd scenario. An increased number of factions, and it's set to difficulty 7.
+This difficulty is good for someone who has spent some time in AI War 2.
+
+This is on the "clusters microcosm" map type, with 100 planets. Tsunami AI type, which is heavily focused on launching waves at you, at the expense of pretty much anything else.
+Your starting fleet is set to "Classic," which has the most basic available options.
+
+The main focus here however, are 3 Nanocaust factions, all at Intensity 7 and hostile to everyone. They are a mechanical plague, spreading from planet to planet infecting ships which it will then send back at their enemies. They will invade later into the game, so you have some time to prepare.
+
+They are hostile to each other as well, so this can lead to very interesting and amusing clashes over territory, as well as them stealing each others units back and forth.
+* [Tooltip|QuickStarts2/6-Harder/The Hidden Badger]
+>本战役旨在提供与大多数战役截然不同的体验。
+>
+>Squares 地图上有 2 个 AI。
+>
+>这是一场专注于探索的对局，因此采用了隐藏银河模式。
+>
+>外面潜伏着不少敌对派系。祝你好运，找到他们吧。
+This is intended for a very different experience than most campaigns.
+
+There are 2 AIs on the Squares map.
+
+This is a game focused on Exploration, so it uses the Hidden Galaxy mode.
+
+There are a number of hostile factions out there. Good luck finding them.
+* [Tooltip|QuickStarts2/6-Harder/The Iron Badger]
+>这与大多数战役提供的体验截然不同。
+>
+>Cubular 地图上有 2 个 AI。
+>
+>地图上散布着许多随机派系。在你发现它们之前，你不会知道这些派系是什么，因此快速探索是避免遭到突袭的关键。这些派系在每次开始该场景时都会随机选取。
+>
+>最后，本游戏为铁人模式，你必须时刻保持警惕。
+>
+>此举旨在考验玩家应对未知威胁的能力。完美操作是不可能的；生存是必须的。
+This is intended for a very different experience than most campaigns.
+
+There are 2 AIs on the Cubular map.
+
+There are a bunch of random factions on the map. You will not know what these factions are until you find them, so quick exploration is key to not getting blindsided. These factions are randomly selected each time you start the scenario.
+
+Finally, the game is in Ironman mode, so you must be on your toes.
+
+The goal of this is to challenge a player's ability to react to unknown threats. Perfect play is impossible; Survival is imperative.
+* [Tooltip|QuickStarts2/6-Harder/The Swarm]
+>一个非常困难的场景。你独自对抗 3 个 AI（Swarmer、Tsunami 和 Turtle），难度设为 5，并且还有一个难度 8 的 Scourge 在背后支援它们。
+>
+>本场景使用 “Octopus” 地图类型，共有 60 颗行星。
+>
+>你的初始舰队设为 “Classic”，这是可用选项中最基础的。
+>
+>本场景的主要构成是 “Scourge”，一种新的 AI 造物，由被收集并吸收的各个种族组成，每个种族都被扭曲成骇人的形态，其运作方式与主 AI 截然不同。
+>
+>它和这些 AI 都会联手对付你。
+A very difficult scenario. You against 3 AIs (Swarmer, Tsunami, and Turtle) set to difficulty 5 with a difficulty 8 Scourge backing them all up.
+
+This is on the "Octopus" map type, with 60 planets.
+
+Your starting fleet is set to "Classic," which has the most basic available options.
+
+The main component of this one is the "Scourge", a new AI creation of collected and absorbed races, mutilated into hideous forms for each one, which functions very differently from the main AI.
+
+It and the AIs will all be working together against you.
+* [Tooltip|QuickStarts2/6-Harder/The Zenith Arena]
+>本情景展示了 Zenith Architrave 的特性。Gladiator AI（难度 7）已整合 ZA 舰船，并将大幅倾向于使用它们。
+>
+>共有四个 Zenith Architrave 派系（强度均为 5），各自起始于自己的母星。这些 ZA 都会试图控制自己的领地，各 ZA 的领地大小不同（侦察 ZA 可在游戏内菜单中查看其领地行星数量）。
+>
+>通常，ZA 在达成目标后便会满足于停止扩张。但它们偶尔会野心膨胀，派出旨在继续向外扩张的拓荒者。其他 ZA 会强烈敌视越出自己领地的 ZA，并引发大规模内战，直到越界者被击退。这些内战极其危险，最好在其平息之前完全避开。
+This scenario demonstrates the personality of the Zenith Architrave. The Gladiator AI (difficulty 7) has integrated ZA ships and will heavily prefer using them.
+
+There are four Zenith Architrave factions (all intensity 5) that start on their own homeworld. These ZA's will all seek to take control of their territory, the size differing between the ZA (scouting the ZA will let you see their respective territory planet-count in the in-game menu).
+
+The ZA's are normally content with stopping their expansion once they meet their goal. But they will occasionally grow ambitious and announce pioneers that aim to expand beyond. The other ZA's will take great offense to a ZA that expands beyond its allotted territory and spark massive Civil Wars until the transgressor is pushed back. These civil wars are extremely dangerous and best avoided altogether until they settle down.
+* [Tooltip|QuickStarts2/6-Harder/Turf War]
+>这一高难度场景中，Necromancer 将对抗 Skirmisher AI（难度 8），以及 Templar（难度 8）和 Elderlings（难度 8）。若放任不管，AI 会利用 Astro Trains 来建造强大的项目。
+>
+>此外还发现了 Neinzul 的踪迹。迁徙舰队需要护航才能安全抵达，协助它们可获得奖励。一群分裂的 Neinzul Custodians 将我们卷入了它们的冲突，但我们或许会有盟友来支援我们的战斗。
+This challenging scenario has the Necromancer facing the Skirmisher AI (diff 8), along with the Templar (diff 8) and the Elderlings (diff 8). The AI is using Astro Trains to commission powerful projects if they are allowed to complete them. 
+
+Some Neinzul have also been spotted. Migrant Fleets require an escort to safety and offer rewards for assistance. A splintered group of Neinzul Custodians has pulled us into their conflict, but we may have allies to support our fight.
+* [Tooltip|QuickStarts2/6-Harder/Uprising]
+>一个非常困难的场景。仍然是以你和 AI 为主，难度设为 8。
+>这个难度适合精通 AI 战争 2 的玩家。
+>
+>地图类型为“真实”，共有 90 颗行星。AI 类型为 Royal，其守护者极其强大，数量也远超平常。
+>你的初始舰队设为“经典”，即最基础的可用选项。
+>
+>人类抵抗军战斗机是盟友，会偶尔出现在战斗中免费帮助你，之后离开。
+>
+>此外还有友方掠夺者，即人类海盗，他们同样会偶尔出现并攻击你的敌人，目标是夺取行星作为基地来壮大自己，同时也会加固你的行星。
+A very difficult scenario. Still mainly you and the AI, and it's set to difficulty 8.
+This difficulty is good for someone who is skilled at AI War 2.
+
+This is on the "realistic" map type, with 90 planets. Royal AI type, which has extremely powerful Guardians, and it also has far more than normal.
+Your starting fleet is set to "Classic," which has the most basic available options.
+
+Human Resistance Fighters are allies that will occasionally appear in a battle to help you for free, then leave after.
+
+There are also Friendly Marauders, human pirates that will also occasionally appear and attack your enemies with the goal of capturing the planet to use as a base to strengthen themselves, as well as fortifying your planets.
+* [Tooltip|QuickStarts2/6-Harder/Zenith Onslaught]
+>这是一个以 Zenith 为核心的剧本，包含全新的 Zenith 派系以及本体游戏中的派系。游玩体验会因选择而产生极大差异。
+>
+>建议先游玩 "A Dark Alliance"（可接触 Dark Zenith）或 "The Zenith Arena"（可接触 Zenith Architrave），以熟悉这些新的 Zenith 种族。
+>
+>在此剧本中，你将面对 Reservist AI（难度 7），它对空投行为的反应比其他 AI 提前一个星球，且跨星球攻击（CPA）更强。
+>
+>本星系还包含游牧星球，其中一颗会动员戴森球。
+>
+>Dark Zenith 大约会在游戏开始 90 分钟后才入侵本星系。
+This is a Zenith-centric scenario featuring all-new Zenith factions as well as those in the base game. Experiences will greatly vary in consequence.
+
+It is recommended to first play "A Dark Alliance" (for Dark Zenith exposure) or "The Zenith Arena" (for Zenith Architrave exposure) to get familiar with the new Zenith races.
+
+In this scenario, you will face the Reservist AI (difficulty 7), which responds to deepstriking behavior one planet sooner than other AIs, and stronger Cross Planet Attacks (CPA's). 
+
+This galaxy also features nomad planets, one of which mobilizing the Dyson Sphere.
+
+The Dark Zenith won't invade the galaxy until roughly 90 minutes into the game.
+* [Tooltip|QuickStarts2/6-Harder/_folder]
+>AI 难度： 通常为 8 
+>
+>更困难的快速开局含有额外的挑战元素，以考验经验丰富的玩家；更强的 AI 类型、更高难度的 AI 以及更具敌意的派系只是其中几个常见的例子。
+AI Difficulty:  Typically 8 
+
+Harder Quickstarts have additional elements to challenge experienced players;  harder AI types, higher difficulty AIs, and more hostile factions are just a few common examples.
+* [Tooltip|QuickStarts2/7-Harder (Community)/A Scourge Upon All]
+>一个更专门化的场景。主要是你和一家 AI，难度设为 7。
+>
+>这是"蜂巢"地图类型，共 80 颗行星。AI 类型为 Full Ensemble。
+>
+>你的初始舰队设为"Classic"，即最基础的可用选项。
+>
+>这个场景中派系很多，除了你的队伍和 AI 之外，还有两支派系队伍。
+>
+>你有一个友好的 Scourge 派系，AI 也有一个自己的。此外还有一队 Marauder 和一些 Scourge，然后是同样配置的第二支队伍。
+>
+>Marauder 是人类海盗，会偶尔出现并攻击所有人，目标是夺取行星作为基地来壮大自己。
+>
+>Scourge 是由收集并吸收的各种族构成的新造物，每一个都被改造成骇人的形态
+>
+>Zenith Trader 也作为中立第三方四处游荡，一路向你或 AI 出售大型武器和防御物品。当它出现在你的行星上时，务必查看建造标签页。
+A more specialist scenario. Mainly you and one AI, and it's set to difficulty 7.
+
+This is on the "honeycomb" map type, with 80 planets. Full Ensemble AI type.
+Your starting fleet is set to "Classic," which has the most basic available options.
+
+Lots of factions in this one, including two teams of them in addition to your team and the AI.
+
+You have a friendly Scourge faction, the AI has one for itself as well. There is also a team of Marauders and some Scourge, then a second team of the same.
+
+Marauders are human pirates that will occasionally appear and attack everyone, with the goal of capturing the planet to use as a base to strengthen themselves.
+
+The Scourge is a new creation of collected and absorbed races, mutilated into hideous forms for each one
+
+The Zenith Trader is also wandering around as a neutral third party, selling big weapons and defensive items to you or the AI as it goes. Make sure to visit the Build tab when it is on one of your planets.
+* [Tooltip|QuickStarts2/7-Harder (Community)/Babysitters]
+>"人类的第一次远征军几乎把全部兵力都投入了对抗 AI 霸主之战，但由于 AI 出其不意的仆从部队，全军覆没。尽管如此，他们仍对霸主造成了可观的伤害，使其大脑陷入了半额叶切除的状态。
+>
+>如今，我们是第二次远征军，由一艘方舟星舰担任指挥，而 Nanocaust 和 Scourge——AI 的强大仆从——则被留下来照看霸主，直到它恢复。"
+>
+>本剧本为"真实"且"矩形"的地图类型，共有 120 颗行星。
+>
+>玩家是一个方舟帝国，拥有一艘随机的初始方舟以及随机的舰队。
+>
+>你将对抗一个难度 5 的 Quadratic AI，该 AI 拥有一个强度 8 的 Scourge 盟友，以及一个强度 8 的 Nanocaust 盟友，后者从一开始就会入侵星系。
+>
+>最好在 Nanocaust 和 Scourge 坐大之前抓紧行动；穿透 AI 的领土，狙击 AI 的大脑。或者说，是它大脑剩下的部分……
+"First expedition of humanity threw almost all of our forces at the AI Overlord, but all of them were annihilated because of AI's unexpected minions. Still, they were able to do considerable amount of damage to the Overlord and leave the Overlord's brain in a semi-lobotomized state.
+
+Now, we are the second expedition, and we are in the command of a single Ark starship, while Nanocaust and Scourge -AI's powerful minions- are left to babysit him until the overlord recovers."
+
+This is on a "realistic" and "rectangular" map type, with 120 planets.
+
+The player is an Ark Empire with a random starting Ark, and with random fleets.
+
+You are against one Difficulty 5 Quadratic AI, the AI has an Intensity 8 Scourge ally, also an intensity 8 Nanocaust ally, who invades the galaxy right from the start.
+
+It will probably be a good idea to hurry up before Nanocaust and Scourge start to get going; pierce through the AI's territory and snipe the AI's brain. Or what's left of it...
+* [Tooltip|QuickStarts2/7-Harder (Community)/Blast from the Past]
+>有机会夺取 Exodian Blade，而且比之前更好。
+>
+>这是一个"写实"且"矩形"的地图类型，共有 85 颗行星。
+>
+>你拥有一支随机的初始舰队和一支随机的初始支援舰队。
+>你的母星上还有比普通情况更多的低温休眠舱和母星定居点。
+>
+>你要对抗两个难度 7 的 AI，其中一个是 Random Any，另一个是 Adaptive Any。此外还有 5 个 Risk Analyzer 和强度 5 的 Astro Train。
+>
+>由于空间不足以显示所有提示框，我只能做个概括，其余的留给你自己去发现。
+>这个任务有潜力变得相当硬核，因为它开启了钢铁侠、末日和军官永久死亡模式。启用了周期性 AIP。启用了强化霸主和 Showdown Devices。此外还启用了不少 Expert+ 设置。单位残废时会扣除黑客点数。启用了分布式资源生成和燃料。只有当你的母星上没有任何敌对单位时，你才能赢得该任务。
+>
+>阵营：
+>强度 5 的 Splintering Spire
+>强度 5 的 Zenith Dyson Sphere
+>强度 5 的 Fallen Spire，可选择夺取 Exodian Blade
+>Zenith Trader
+>Reclaimers
+>不常见兴趣点
+A chance to claim the Exodian Blade, but better than before.
+
+This is on a "realistic" and "rectangular" map type, with 85 planets. 
+
+You have a random starting fleet and a random starting support fleet.
+You also have more cryogenic pods and home settlements in your home planet than normal.
+
+You are against two Difficulty 7 AI's, one of them is Random Any and the other one is Adaptive Any. There are also 5 Risk Analyzers and Intensity 5 Astro Trains.
+
+Since there isn't enough space for the tooltips to display, I have to summarize things, and the rest will be a surprise to you.
+This has the potential to become a pretty hardcore mission, as it has Ironman, Doomsday and Permadeath for Officers modes on. Periodic AIP is enabled. Enhanced Overlord and Showdown Devices are enabled. Also quite a few Expert+ settings are enabled. You lose Hacking Points for crippled units. Distributed Resource Generation and Fuel are enabled. You can win the mission only if there are no hostiles present in your homeworld.
+
+Factions:
+Intensity 5 Splintering Spire
+Intensity 5 Zenith Dyson Sphere
+Intensity 5 Fallen Spire, with an option to claim the Exodian Blade
+Zenith Trader
+Reclaimers
+Uncommon Points of Interest
+* [Tooltip|QuickStarts2/7-Harder (Community)/Bubble Bloodbath]
+>免责声明——极具挑战性
+>
+>三个强大的 AI——Golemite、Swarmer 和堡垒男爵——盘踞在银河系边缘。Astro 列车为那些将用来对付你的大型项目提供资金；但你可以袭击它们的列车，夺取其中的技术和财富。AIP 缩减器数量众多，前提是你能找到它们。但袭击时务必小心，以免唤醒黑暗尖塔。如果你敢，就去唤醒它们吧。
+Disclaimer--Very Challenging
+Three formidable AI's--The Golemite, the Swarmer, and the Fortress Baron--reside on the fringes of the galaxy. Astro trains fund massive projects that will be used against you; but their trains can be raided for technology and wealth. AIP Reducers are plentiful, if you can find them. But be careful where you raid, lest you wake the Dark Spire. Wake them, if you dare.
+* [Tooltip|QuickStarts2/7-Harder (Community)/Elderling Invasion]
+>"妈妈！看那些可爱的太空鲸鱼！它们是不是在往这边靠，来看我们呀？"
+>—— 13 岁的 Bonny
+>
+>"长官，我从没见过 AI 这么……废物。我们本可以一劳永逸地把它彻底碾碎！呃，除了那面 Elderling 组成的墙。"
+>—— 边境侦察兵报告
+"Mommy! Look at the cute space whales! Are they coming closer to visit?" 
+-- Bonny age 13
+
+"I've never seen the AI so.. pathetic, Sir. We could easily crush it once and for all! Well, except for that wall of Elderlings." 
+-- Frontier Scout Report
+* [Tooltip|QuickStarts2/7-Harder (Community)/I Like Turtles]
+>极速AI找到了它最喜欢的盟友——纳米机器人！
+>
+>叠加行星速度加成，让<i><b>离谱速度</i></b>的AI舰船在数秒内跃迁穿越行星。
+>
+>纳米机器人仅需几分钟就能拿下整个银河系，请拭目以待……最好尽早抢下那个巢穴，趁你的 Zenith Architrave 盟友吸引所有人注意并提供良好的银河视野时动手。
+>
+>话虽如此，这些特定的纳米机器人在你摧毁它们的巢穴后，实际上还会再次入侵！
+>
+>对人类来说这局真是毫无胜算！开玩笑的！你开局就拥有一艘 Nordian Tortoid 作为方舟旗舰，所以 GG EZ 轻松取胜。
+>
+>本游戏包含若干模组：
+>
+>Generator：一个名为 Scatter 的新银河系布局（以及其他布局）。
+>Points of Interest：为增添风味，银河系中（罕见地）散布着一些有趣的独特地点。
+>Outguard Party：你可以在起始行星上免费获得一个 Demeter's Cornucopia，帮助方舟帝国度过经济起步缓慢的阶段。
+>More System Defenders：额外的空间站防御，弥补开局没有战斗站的不足。
+<![CDATA[Speedster AI found his favorite ally - Nanobots! 
+
+Double-Up on planetary speed boosts for <i><b>Ludicrous Speed</i></b> AI ships warping across planets in seconds.
+
+Be amazed as the Nanos take the entire galaxy in mere minutes.. Better get that hive early, while your Zenith Architrave allies distract everyone and provide good galaxy vision.
+
+That said, these PARTICULAR nanos will actually reinvade after you kill their hive!
+
+What a lost cause of a game for humanity! Just kidding! You start with a Nordian Tortoid as your Ark Flagship, so GG EZ Game.
+
+This game features a number of mods:
+
+Generator: a new Galaxy layout (and others) called Scatter.
+Points of Interest: for some flavor, interesting unique locations (rarely) scattered across the galaxy.
+Outguard Party: you can get a free Demeter's Cornucopia at your starting planet to help out the slow econ start of Ark Empire.
+More System Defenders: some extra station defenses to make up for no starting battle stations.]]>
+* [Tooltip|QuickStarts2/7-Harder (Community)/Motherless]
+>你将扮演 Scourge Infused Empire，必须依靠你的 Scourge 盟友来抵御由母舰防守的强大 AI。
+>
+>AI 还拥有 Dark Zenith Svikari 盟友。
+>
+>如果局势不利，你可以向 Fallen Spire 寻求帮助。
+You play as the Scourge Infused Empire, and must use your scourge allies to defend yourself against a powerful AI defended by a Mothership.
+
+The AI also has Dark Zenith Svikari allies.
+
+If things are rough, you can turn to the Fallen Spire for aid
+* [Tooltip|QuickStarts2/7-Harder (Community)/PlanetEater]
+>戴森帝国已经到来！
+>
+>它们面对的是一个强大的、神秘的 AI 类型，其收入极其庞大，代价是它们已经喝了几轮酒。
+>你将不会收到任何波次预警。
+>
+>戴森帝国和它们的收割者敌人都会洗劫行星来供养自己的军队。这意味着强大的 Zenith Miners 将成为所有人的一大难题。
+The Dyson Empire has arrived!
+
+They are facing a powerful, shadowy AI type that has tremendous income balanced by the fact that it's had a few drinks.
+You will get no wave warnings.
+
+The Dyson Empire and their Reaper foes both ravage planets to fuel their forces. Which means that the powerful Zenith Miners will be a real problem for everyone.
+* [Tooltip|QuickStarts2/7-Harder (Community)/Sarnath War]
+>作为人类帝国，你将面对两个强大的 AI；一个有洛夫克拉夫特式的恐怖存在为其效力，另一个的堡垒星球是游牧的。
+>
+>你将与 Dark Zenith Svikari 结盟。你也可以按 "F4" 直接控制 Dark Zenith Svikari，但若不由你控制，它们将按正常方式行动。
+As a Human Empire, you face two powerful AIs; one with Lovecraftian Horrors by its side, the other whose Bastion Planets are Nomadic.
+
+You are joined by the Dark Zenith Svikari. You can also opt to directly control the Dark Zenith Svikari with "F4", but they will play normally if not under your control.
+* [Tooltip|QuickStarts2/7-Harder (Community)/Skinner]
+>扮演 Spire 浸染帝国时，你将面对 2 个 AI 及其 Flenser。
+>
+>AI 们原本有 Scourge 作为盟友，但 Scourge 正陷入内战！也许这份分心正是你需要的突破口。
+Playing as the Spire Infused Empire, you must face 2 AIs and their Flenser.
+
+The AI's had Scourge allies, but the Scourge are in a civil war! Perhaps this distraction will give you the opening you need.
+* [Tooltip|QuickStarts2/7-Harder (Community)/The Blasphemous Badger]
+>AI 已与来自时空之外的可怕洛夫克拉夫特式怪物结成了同盟。
+>
+>你能在这场邪恶同盟以及数个意料之外的敌人的围攻中存活下来吗？Elderlings 将站在你身旁助你一臂之力。
+>
+>除此之外，末日模式已激活，正不断摧毁银河系中的行星。
+>
+>在经典地图上游玩，启用隐藏银河。单个 AI，Miskatonic，强度 7。
+>
+>需要 Dyson Sidekick 模组
+The AI has allied itself with dreadful Lovecraftian monsters from beyond space and time.
+
+Can you survive that unholy alliance, along with several other unexpected foes? By your side are Elderlings to aid you.
+
+On top of all that, Doomsday Mode is active, steadily destroying planets from the galaxy.
+
+Played on a Classic map, with Hidden Galaxy. One AI, a Miskatonic at Intensity 7.
+
+
+Requires the Dyson Sidekick mod
+* [Tooltip|QuickStarts2/7-Harder (Community)/The Elder Badger]
+>你的 Spire 帝国能在两个残酷但低等级的 AI 面前存活吗？光是摸清隐藏星系立方体地图的布局，就可能成为一大挑战。
+>
+>更麻烦的是，AI 还有数个强大的 Neinzul 派系加入，由高强度的 Elderling 统领。
+>
+>Showdown 装置提供了一种潜在的另类胜利条件，但要小心 Dire CPA 和残酷守卫者。
+Can your Spire Empire survive two Brutal but low level AIs? Simply finding your way around a Hidden Galaxy Cubular map may become a challenge.
+
+To complicate matters, the AIs are joined by several powerful Neinzul factions, led by high intensity Elderlings.
+
+Showdown Devices make for a potential alternate win condition, but be wary of the Dire CPAs and Brutal Guardians.
+* [Tooltip|QuickStarts2/7-Harder (Community)/The Full Badger]
+>这是 Badger 最喜欢的剧本之一，即使对技术娴熟、经验丰富的玩家来说也应该是个不错的挑战。
+>
+>在一张 90 颗星球的 Clusters 地图上，有三个 7 级 AI（Royal、Golemite 和 Full Ensemble）。
+>
+>有一些次要阵营想要置你于死地：高强度的 Marauders、Macrophages、Dark Spire 和 Astro Trains。
+>
+>Zenith Trader 就在附近帮忙，而如果你能撑得够久、找到戴森球，他们或许也会帮上一把。
+>
+>祝你好运！你会需要它的。
+This is one of Badger's favourite scenarios, and should prove a good challenge even to skilled and experienced players.
+
+There are Three level 7 AIs (Royal, Golemite and Full Ensemble) on a 90 planet Clusters map.
+
+There are some Minor Factions out to hurt you; High intensity Marauders, Macrophages, the Dark Spire and Astro Trains.
+
+The Zenith Trader is around to help out, and if you can survive long enough to find the Dyson Sphere they might help too.
+
+Good luck! You're going to need it.
+* [Tooltip|QuickStarts2/7-Harder (Community)/The Galaxy Rises]
+>银河系的其他阵营已经厌倦了你与 AI 之间的战斗，想要自己夺取银河系。
+>
+>Devourer 已与若干 Macrophages 以及两支 Marauders 结为盟友，共同对付你和 AI。
+>
+>Dark Spire（一如既往）正试图杀死所有人。
+>
+>你能同时战胜两个 6 级 AI 和小阵营联盟，统治银河系吗？
+The other factions of the galaxy have gotten tired of you and the AI fighting, and want to take the galaxy for themselves.
+
+The Devourer has allied itself with some Macrophages and two sets of Marauders to defeat both you and the AI.
+
+The Dark Spire is (as always) trying to kill everyone.
+
+Can you survive both two level 6 AIs and the Alliance of Minor Factions to rule the galaxy?
+* [Tooltip|QuickStarts2/7-Harder (Community)/The Rogue Badger]
+>这是一款 roguelike 游戏。关键在于：在你遭遇之前，你并不知道存在哪些派系。
+>
+>你必须进行探索，才能知道有什么敌人在等待着你。
+>
+>请不要将此加载到大厅中，否则会剧透。
+>
+>此设置已修改为：开局即有两个随机类型的 7 难度 AI，以及三个纯随机派系（阵营随机），冲击为残酷、困难和中等。你的初始舰队、战斗站和支援舰队也全部随机。
+This is a roguelike game. The key is that you don't know what factions exist until you encounter them.
+
+You must explore in order to know what enemies await you.
+
+Please don't load this into the Lobby or it will spoil the surprise.
+
+This has been modified to start with two Difficulty 7 AIs of a random type, and three pure random factions with random allegiances, and brutal, hard, and moderate impact. Your starting fleet, battlestations and support fleet are also all random.
+* [Tooltip|QuickStarts2/7-Harder (Community)/The Spiralling Badger]
+>你将面对两个强大的 7 级 AI（Heroic 和 Zombifier）。
+>
+>随着 Splintering Spire 在混乱的 Classic Galaxy 中与 Dark Spire 的敌人激战，银河系的其余部分将陷入混乱。鉴于存在 Hidden Galaxy，探索将成为必需。
+>
+>由 Scourge、Marauder 和 Elderlings 组成的强大联盟会利用任何暴露出的弱点。
+>
+>如果局势变得过于疯狂，找到一些 Fallen Spire 盟友可能是必需的
+You are pitted against two powerful level 7 AIs (Heroic and Zombifier).
+
+The rest of the galaxy erupts into chaos as the splintering spire battle their Dark Spire foes through a chaotic Classic Galaxy. Exploration will be a requirement given that the Hidden Galaxy.
+
+A powerful alliance of Scourge, Marauder and Elderlings will take advantage of any weaknesses shown.
+
+If things get too crazy, finding some Fallen Spire allies may be a requirement
+* [Tooltip|QuickStarts2/7-Harder (Community)/The Utmost Badger]
+>你在启用隐藏星系的方形（Squares）地图中，面对以 Zenith 为主题的敌人。
+>
+>首先，有强大但规模狭小的 Ragnarok AI，以及较弱但数量更多的 Gladiator AI。
+>
+>随后，一场大规模的 Dark Zenith 入侵将会到来；他们招募了一些侧重防御的盟友，使他们的帝国更加难以对付。
+>
+>Zenith 贸易商带来和平的承诺，在这个宇宙中注定无法实现。
+You are facing Zenith-themed foes in a Squares map with Hidden Galaxy enabled.
+
+First, there is a powerful but small Ragnarok AI, alongside a weaker but more numerous Gladiator AI.
+
+Then there is a major Dark Zenith invasion; they've recruited some defensively focused allies to make their empire more formidable.
+
+The Zenith Trader's commitment to bringing peace is doomed for this universe.
+* [Tooltip|QuickStarts2/7-Harder (Community)/Zenith Apotheosis]
+>你的黑暗 Zenith 帝国能击败 Jabberwock 的同伴、那只可怕的 Jub Jub Bird 吗？
+>
+>更糟的是，Templar 也加入了他们！
+Can your Dark Zenith Empire defeat the Jabberwock's companion, the terrifying Jub Jub Bird?
+
+To make things worse, the Templar have joined them!
+* [Tooltip|QuickStarts2/7-Harder (Community)/_folder]
+>AI 难度：通常为 8
+>
+>适合资深玩家的社区快速开局。部分开局对电脑性能要求较高，参战派系众多。
+AI Difficulty:  Typically 8 
+
+Community Quickstarts suitable for veteran players.  Some are quite demanding in terms of PC performance, with many factions at play.
+* [Tooltip|QuickStarts2/8-Extreme/Jibber Jabber]
+>Jibber Jabber 是 Royal Pains 剧本的续作。整体设置类似，但 AI 难度更高，各为 8，且 AI 类型中包含了资料片里最难对付的若干种。
+>
+>遭遇战 AI 会让边境侵略更加危险，但更重要的是它使用了 Venators——这类舰船在所有对局中均可用，只是默认不包含。Venators 是强力舰船，大致相当于 Guardians，尤其擅长克制某些类型的舰船，所以切勿把所有鸡蛋放在一个篮子里。
+>
+>至于 Jabberwock，它普遍被认为是游戏中最强的 AI。它能使用其他派系中最危险的舰船，并能构建有效的波次防御，在某些情况下这简直是天方夜谭。
+>
+>将 AI 设为 8 是为了给你一个机会，但请做好心理准备，你的技巧将在这里受到严峻考验。
+>
+>“Brillig 已至，滑行的 toves
+>在 wabe 中 gyring 又 gimble：
+>所有的 borogoves 都 mimsy，
+>mome 的 raths outgrabe。”
+Jibber Jabber is a successor to the Royal Pains scenario.  The setup is similar, but a bit higher AI difficulty at 8 each, and the AI types feature some of the toughest from the expansions.  
+
+Skirmisher AI makes border aggression more dangerous, but more importantly uses Venators which are available in all games but default to not being included.  Venators are powerful ships roughly similar to Guardians that excel in countering certain types of ships, so beware of putting all your eggs in one basket.  
+
+Jabberwock on the other hand is merely generally considered to be the toughest AI in the game.  It has access to all of the most dangerous ships from other factions and can make effective wave defense in particular a pipe dream in some cases.  
+
+The AIs being set to 8 is meant to give you a chance, but expect your skills to be given a stern test here.  
+
+’Twas brillig, and the slithy toves
+Did gyre and gimble in the wabe:
+All mimsy were the borogoves,
+And the mome raths outgrabe.'
+* [Tooltip|QuickStarts2/8-Extreme/Labyrinth]
+>一个难度极高的奖励场景。这次有两个 AI，难度均设为 9。
+>
+>地图类型为 "Maze D"，共有 81 颗行星，与 "Realistic" 截然不同。两个 AI 分别是 Turtle，专注于增援与防御；以及 Vicious Raider，一种极具进攻性的类型，非常喜欢突袭型单位。
+>
+>你的起始舰队均为默认选项。
+>
+>虽然这两个 AI 的难度比以前更低，但这一组合会导致行星以惊人的速度获得额外舰船，并掀起难以抵挡的巨大浪潮。
+>
+>此外，Risk Analyzer 和 Astro Train 都以最大强度激活。该地图类型使得前往任何地方都需要很长时间，因此这些会很难对付。
+>
+>这既不算普通或默认场景，也不是难度 10，但这种 AI 类型与地图类型的组合非常棘手：Turtle 的堡垒世界不断阻挡你的去路，而 Vicious Raider 会派出极其强大的浪潮。
+A highly difficult bonus scenario. Two AIs this time which are set to difficulty 9.
+
+Map type is "Maze D", with 81 planets, very different from "Realistic". The AIs are a Turtle, focusing on reinforcements and defenses, and a Vicious Raider, an extremely offensive orientated type that really likes raiding type units.
+
+Your starting fleets are all the default options.
+
+While the two AIs are a lower difficulty than before, this combination can lead to planets gaining additional ships at a scary rate, and enormous waves that can be hard to repel.
+
+In addition, both Risk Analyzers and Astro Trains are active at maximum intensity. The map type makes it so getting anywhere takes a very long time, so these'll be hard to deal with.
+
+This isn't quite a normal or default scenario, nor is it difficulty 10, but this combination of AI types and map type is nasty, with Turtle fortress worlds constantly blocking your way, and the Vicious Raider sending very powerful waves.
+* [Tooltip|QuickStarts2/8-Extreme/Solo Supercat]
+>极其困难的场景。只有你和一名 AI，且 AI 已设为最高难度 10。
+>
+>地图类型为 "realistic"，拥有 80 颗行星，基本可视为默认设置。AI 仅为 Full Ensemble，并无特殊之处。
+>
+>你的初始舰队均为默认选项。
+>
+>这个场景本就不追求公平。即便只有一名 AI，若能取胜也是一项了不起的成就。
+Extremely difficult scenario. Just you and one AI, which is set to the maximum difficulty of 10.
+
+Map type is "realistic", with 80 planets, pretty much considered the default. The AI is only a Full Ensemble, nothing special.
+
+Your starting fleets are all the default options.
+
+This isn't really meant to be fair.  Even with just a single AI, it's an impressive feat should you manage to succeed.
+* [Tooltip|QuickStarts2/8-Extreme/Ward Showdown]
+>这个高难度剧本包含 2 种 AI。侵略者 AI（难度 7）会定期派遣舰船骚扰我们的边境，而全景监狱 AI（难度 7）到处都建有眼睛，其中还有一些是它自己设计的独特眼睛。
+>
+>银河系中散布着四个决战装置。只要我们控制其中三个，就能启动决战，迫使 AI 主动向我们发起进攻。这非常危险，但也是一条取得胜利的替代途径。
+>
+>若不加以摧毁，各 AI 会建造终极 CPA 掩体，从而增强跨星球攻击的威力。除此之外，各 AI 还会同步它们的 CPA，齐声发动打击。
+>
+>AI 还激活了一些额外的致命威胁。一旦我们进入其一跳范围之内，残酷守护者巢穴就会苏醒，并不断建造致命的残酷守护者。AI 还在银河系的某处建造了一座至高堡垒。
+This hard scenario features 2 AI types. The Aggressor AI (diff 7) will regularly send ships to harass our borders and the Panopticon AI (diff 7) has eyes built everywhere, including some unique ones of its own design.
+
+There are four Showdown devices seeded in the galaxy. If we control three of them, we can start the showdown and force the AI to bring the fight to us. This is very dangerous but is an alternative way to achieve victory.
+
+The AIs will build Dire CPA Bunkers that will increase the strength of Cross Planet Attacks if not neutralized. On top of that, the AIs will sync their CPAs to strike in unison.
+
+The AI has activated some extra deadly threats. Brutal Guardian Lairs will awaken if we approach within one hop away and steadily build deadly Brutal Guardians. The AI has also built an Ultimate Fortress somewhere in the galaxy.
+* [Tooltip|QuickStarts2/8-Extreme/_folder]
+>AI 难度：通常为 9+
+>
+>极端场景通常足以让除最顶尖的专家级玩家之外的所有人难以招架。闯进这里之前，最好拿出你的全部实力……
+AI Difficulty:  Usually 9+
+
+Extreme scenarios will usually be more than a match for all but the best expert players in AI War 2.  Better bring your 'A game' if you wander in here ...
+* [Tooltip|QuickStarts2/9-Extreme (Community)/Adapt Or Perish]
+>你的 AI 敌人是非自然选择的产物，它从对人类与外星种族的实验中领悟到了不可预测的价值。通过冷酷的实验，它征服了外星物种，并创造出了恐怖的盟友：Scourge。
+>
+>然而，即便是 AI 也无法完全控制自己的造物。一次危险的人类远征解放了一部分 Scourge，它们感激重获自由，并发誓向 AI 复仇。
+>
+>然而，这些 opportunist 的掠夺者本身就是人类-Scourge 的混合原型，它们利用 AI 在外星战场上的失误为自己谋利。它们与自己的 Scourge 盟友联手，并从 Zenith Trader 那里学会了如何驯服这种嗜金属的巨噬细胞。
+>
+>这是一个狂野而危险的银河系。我们探测到了零散的 Zenith 与 Spire 能量信号；将军们无法就此达成一致——这究竟是有利还是有害。做好应对意外的准备；适应或灭亡。
+Your AI adversary is a product of unnatural selection and has learned from its experiments with human and alien races alike the value of being unpredictable. Through its heartless experimentations, it has subjugated alien species and has created monstrous allies: the Scourge.
+
+Yet, even the AI was unable to fully control its creations. A risky human expedition has freed a sect of the Scourge who has become grateful for their freedom and has sworn their revenge against the AI. 
+
+However, the opportunistic marauders, themselves a human-Scourge prototype, have exploited the AI’s alien mishaps for themselves. They have teamed up with their own Scourge allies and have learned from the Zenith Trader how to tame the metal-hungry macrophage.
+
+It is a wild and dangerous galaxy. Scattered Zenith and Spire energy signatures have been detected; our generals can’t agree if this helps or hurts our chances. Expect the unexpected; adapt or perish.
+* [Tooltip|QuickStarts2/9-Extreme (Community)/Bend the Knee]
+>屈服 (皇家 9)
+>难度：挑战（高级战术）
+>
+>皇家 AI 企图统治这个封闭星系，但有三座独立的戴森球抗拒着彻底的征服。
+>
+>与戴森结盟可能大有裨益，但若 AI 得出同样的结论，就要当心。
+>
+>对星系的初步探测显示，本星系中废弃舰队稀少，但众多的高级研究站可以帮助壮大你的舰队阵容。
+>
+>星系边缘可能存在强大的旗舰……侦察对于制定长期计划至关重要。
+>
+>提醒一句：皇家守卫者是令人畏惧的敌人，若没有压倒性兵力，务必谨慎接近。
+Bend the Knee (Royal 9)
+Difficulty: Challenging (advanced tactics)
+
+
+The Royal AI seeks dominion of this encapsulated galaxy, but 3 independent Dyson Spheres resist total subjugation.
+
+An allegiance with the Dyson could be fruitful, but beware if the AI comes to the same conclusion.
+
+An initial survey of the galaxy reveals that the galaxy is scarce in derelict fleets, but the many advanced research stations can help boost the line-up of your fleets. 
+
+There may be powerful flagships in the fringes of the galaxy ... scouting will be crucial for making long-term plans.
+
+A word of caution: Royal Guardians are fearsome foes that should be approached cautiously if without overwhelming force.
+* [Tooltip|QuickStarts2/9-Extreme (Community)/Fields of the Fortress King]
+>亡灵法师帝国
+>难度：残酷
+>
+>亡灵法师的终极挑战，献给那些对自己的力量过于自信、想要证明实力的玩家。这里不仅有 D10 的 AI，而是总共 3 个 AI，每一个都有自己独特的狡猾攻击风格。
+>
+>D10 的堡垒之王无处不在，向你展示它真正的防御实力；只要你能打赢，就有大量的舰船可供你转化。
+>
+>D8 的尖塔之锤十分阴险，能在极短的时间内造成惊人的伤害；尽管他的难度低了 2 级，他的舰船却几乎免疫亡灵法术，而他那些较为稀少的星球也很难攻击。
+>
+>D8 的二次方……给个建议——别让他建起太多 CPA 掩体。虽然他本人胆小怯懦，控制的星系也很少，但一旦躲在他那两个强大的兄弟之间，再给他一些时间，他可能成为最大的威胁。
+>
+>不仅如此，外面还有敌对的 Scourge，与 Templar 联手，带来了属于他们自己的时间压力。
+>
+>……说到这个，我提过 Templar 和 Elderling 的难度已经拉满了吗？想要真正的体验，敢的话就用 Challenger+ 来玩吧。
+>
+>可怜的亡灵法师，身处一个无法防守的银河，四面受敌。如果你的技艺真如传闻中那般高超，你敢尝试推翻堡垒之王吗？
+Necromancer Empire
+Difficulty: Brutal
+
+The ultimate challenge for a necromancer, for those who know too much about their power and want to show their skills, featuring not only a D10 ai, but 3 ais in total, each with their own crafty attack style.
+
+The D10 Fortress King is everywhere, showing its true defensive strength, you'll have plenty of ships to convert, provided you can beat them.
+
+The D8 Spire Hammer is sneaky, able to deal incredible damage in a small amount of time, even though he's 2 difficulties lower, his ships are practically immune to necromany, and his somewhat rarer planets are tricky to attack
+
+The D8 Quadratic... word of advice - don't let him get too many CPA bunkers. Though he himself is cowardly and fields few systems, when hiding between his 2 powerful brothers and given time, he can pose the largest threat of all.
+
+Not only that, but there are opposing scourge out there, combined with the templar, they bring their own flavor of time pressure.
+
+... speaking of which, did i mention that the templar and elderlings are maxed out in terms of difficulty?, for the true experience, play on challenger+ if you dare.
+
+Pitiful Necromancer, surrounded in an undefensible galaxy with opposition on all sides. If your skills are truly as great as they say, dare you try to topple the Fortress King?
+* [Tooltip|QuickStarts2/9-Extreme (Community)/Hammer of War]
+>Armada 帝国能否战胜两个强大的憎恨 AI？
+>
+>希望这片银河中不会再出现其他意外……
+Can the Armada Empire triumph against a pair or powerful Hateful AIs?
+
+Hopefully nothing else unexpected happens in this galaxy...
+* [Tooltip|QuickStarts2/9-Extreme (Community)/Marshal Plan]
+>这是一个因种种原因而相当独特的挑战：这张地图的特性不是 1 个、不是 2 个，而是……10 个 AI！但别慌，情况并不像听起来那么艰难，我认为它比“堡垒之王战场”还要简单。这个设置的关键在于潜行、保持冷静的头脑，以及善用亡灵法师派系的一些独特特性，但等待过久也可能带来危险，因为与 Kindness 结盟的 D10 始终是个威胁。
+>
+>这张地图是一个存档文件，如果你愿意，也可以在编辑设置中重新生成地图；但为了获得预期的游戏体验，请将你的母星放置在距离环状地图一角 7-8 个行星的位置（与存档文件相同），其余部分便会按预期生成。
+>
+>……他依然在那里，在遥远星系的尽头再度蓄势待发，一个又一个 AI 挡在你与他之间。要彻底解决这个麻烦，唯一可靠的办法就是刺客的匕首，但你的刀刃能触及银河系最显赫人物的首级吗？
+A fairly unique challenge for many reasons, this map features not 1, not 2, but.... 10 AIs! but don't panic, this isn't as tough as it sounds and I would rate it easier than Fields of the Fortress King. This setup is all about sneaking, keeping a cool head and using some of the more unique traits of the Necromancer faction, but it can be dangerous to wait too long, as a D10 allied with Kindness is always a threat.
+
+This map is a save file, you can regenerate the map in a edit setup if you wish, but for intended gameplay, place your homeplanet 7-8 planets away from one corner of the ring (same as the save file), the rest will generate as intended
+
+...He's still out there, In the furthest reaches of a distant galaxy he prepares once more, AI after AI between you and him. The only sure way to be rid of this problem is the assassin's knife, but can your blade reach the head of the galaxy's most prestigious member?
+* [Tooltip|QuickStarts2/9-Extreme (Community)/The Hunting Badger]
+>猎手来袭！
+>
+>你必须面对一个单一的、极其强大的 AI，难度介于 9 和 10 之间。
+>
+>这个 AI 拥有一支极其强大的猎手舰队，而且它们会表现得极为好战。
+>
+>如果这还不够，还有一队掠夺者和爆破者正在逼近该区域。
+>
+>你将获得一些直接听命于你的灾祸部队；你需要收集资源为它们建造建筑，但它们会提供大量额外的防御力量。记住，通过建造灾祸召唤者，你可以召唤你的灾祸附庸与你一同作战。
+The Hunters are upon you!
+
+You must face a single, extraordinarily powerful AI, midway in difficulty between a 9 and a 10.
+
+This AI has an exceptionally powerful Hunter Fleet, which will also be extremely aggressive.
+
+If that's not enough, a team of Marauders and Sappers are encroaching in the area.
+
+You are joined by some Scourge directly under your command; you'll need to collect resources to build structures for them, but they will provide a lot of extra defensive power. Remember that by building a Scourge Summoner, you can call your scourge Vassals to attack with you.
+* [Tooltip|QuickStarts2/9-Extreme (Community)/You Belong To Us]
+>我们的生存维系在岌岌可危的平衡之上。AI 建立了两处控制核心，并拥有与之匹配的双重人格。“Turtle”人格拥有极其坚固的防御，相对而言进攻威胁较小；而其“另一个自我”“Reconquista”则疯狂夺回失去的领地。我们将很难攻占并守住领土。
+>
+>但 AI 或许还不是我们最大的麻烦。侦察兵传回了关于另一种机械威胁的严峻消息，它被恰如其分地称为“Nanocaust”。一切曾抵抗它的存在，都变成了它毫无意识的仆从。如今，它控制着众多强大的爪牙：狡诈的掠夺者、异形灾祸混合体、巨噬细胞瘟疫，甚至还有贪得无厌的吞噬者巨像。
+>
+>似乎只有尖塔对同化具有抗性。黑暗尖塔此刻仍在沉睡，但银河的动荡必将唤醒它。我们唯一的希望，或许就在于为自己夺取尖塔科技。我们母星附近已探测到微弱的尖塔信号。夺取这些废弃的遗物，可能是我们战胜敌人的唯一机会。时间紧迫！
+Our survival hangs in a precarious balance. The AI has established two loci of control and personalities to match. The “Turtle” persona has extremely fortified defenses but will be less of a threat offensively, relatively speaking. It’s “Reconquista” alter ego aggressively recaptures its lost domain. We will be hard-pressed to capture and hold on to territory.
+
+But the AI may not even the biggest of our problems. Scouts have dire reports of another machine menace, the aptly named “Nanocaust.” All that has stood against it have become its mindless servants. Now, it has many powerful minions under its control: the scheming marauders, the alien scourge amalgam, the macrophage pestilence, and even the insatiable Devourer Golem. 
+
+Only the Spire seems to have resistance to assimilation. The Dark Spire slumbers for now but surely will be roused by the galactic turmoil. Our only hope may lie in acquiring Spire technology for ourselves. Faint Spire signatures have been detected near our homeworld. Acquiring these derelict relics may be our only chance to prevail against our foes. Time is of the essence!
+* [Tooltip|QuickStarts2/9-Extreme (Community)/_folder]
+>AI 难度：通常为 9+
+>
+>部分玩家投稿的内容正是为了在最顶级水平上考验你的技巧。
+AI Difficulty:  Usually 9+
+
+Some player submissions are made to test your skills at the highest level.
+* [Tooltip|QuickStarts2/Archived/Bonus Extreme 2]
+>极高难度的奖励场景。只有你和一名 AI，其难度设为最高的 10。
+>
+>地图类型为“真实”，共 80 颗行星，基本可视为默认设置。AI 仅为 Full Ensemble，并无特殊之处。
+>
+>你的初始舰队均为默认选项。
+>
+>本场景与 Extreme 1 场景完全相同，只有一点不同：除了 Co-Processors 和 Super Terminal 之外，没有任何 AI 进度减缓器。
+>
+>能赢下这个场景会非常了不起！如果你做到了，请分享你的经验。
+Extremely difficult bonus scenario. Just you and one AI, which is set to the maximum difficulty of 10.
+
+Map type is "realistic", with 80 planets, pretty much considered the default. The AI is only a Full Ensemble, nothing special.
+
+Your starting fleets are all the default options.
+
+This is identical to the Extreme 1 scenario, with one twist: There are no AI Progress reducers, except for Co-Processors and the Super Terminal.
+
+Winning this would be pretty impressive! If you do, please report how you did it.
+* [Tooltip|QuickStarts2/Archived/Extreme 2]
+>更加极难的场景。这次是两个 AI，难度均设为最高的 10。
+>
+>地图类型为“现实”，共 80 颗行星，基本算是默认设置。AI 仅为 Full Ensemble，没什么特别的。
+>
+>你的初始舰队全部为默认选项。
+>
+>这绝对不公平，无论怎么算都不公平。你现在要应对双倍的进攻波次、两次母星突袭，以及比以往猛烈得多的、朝你倾泻而来的火力。
+>
+>这更接近初代的设定，初代里总是两个 AI。能打赢这个绝对算 bug。
+>
+>如果你真做到了，还有更多场景等着……
+Even more extremely difficult scenario. Two AIs this time which are set to the maximum difficulty of 10.
+
+Map type is "realistic", with 80 planets, pretty much considered the default. The AIs are only a Full Ensemble, nothing special.
+
+Your starting fleets are all the default options.
+
+This definitely is not fair, in any way. You now have to deal with double the waves, two homeworld assaults, and a lot more firepower being sent your way than before.
+
+This is more like what the first game had, which was always two AIs. Beating this is definitely considered a bug.
+
+If you manage this, there's still more scenarios...
+* [Tooltip|QuickStarts2/Archived/Extreme 3]
+>更加极难的开局。这次是两个 AI，难度都设为最高的 10。
+>
+>地图类型为“realistic”，共 80 颗行星，基本算是默认配置。两个 AI 都设为 Royal，主要使用升级过的 Guardians。
+>
+>你的初始舰队都是默认选项。
+>
+>如果说双倍难度 10 已经很糟糕，那这个还要更糟。Royal 被认为是游戏中最难的一类 AI，会带来远多于普通的 Guardians，而且每一个的威力都至少翻倍。
+>
+>需要我说明能赢下来本身就是个 bug 吗？
+Even more extremely difficult scenario. Two AIs this time which are set to the maximum difficulty of 10.
+
+Map type is "realistic", with 80 planets, pretty much considered the default. The AIs are both set to Royal, using mostly upgraded Guardians.
+
+Your starting fleets are all the default options.
+
+If double difficulty 10 was bad, this makes it worse. Royal is considered one of the hardest AI types in the game, bringing far more Guardians than normal, and every one is at least double the power.
+
+Do I need to mention winning this is a bug?
+* [Tooltip|QuickStarts2/Archived/Helping Hands 2]
+>类似于本体游戏中的 Helping Hands 快速开局，但这个会给你 Scourge 盟友而非 Marauder 盟友。
+Similar to the Helping Hands quickstart in the base game, but this one gives you Scourge allies instead of Marauder allies.
+* [Tooltip|QuickStarts2/Archived/Zenith Friends]
+>本情景是了解 Zenith 各阵营的绝佳入门。
+>
+>黑暗 Zenith Svikari 与 Zenith Architrave 均与玩家结盟。Svikari 需要帮助才能扩张，而 Architrave 则能自给自足。
+>
+>AI 为难度 5 下随机的“较容易”AI 类型。
+>
+>银河系中有若干游牧行星在游荡。它们会连接到邻近行星，并在距离过远时断开连接。
+This scenario is a great introduction to the new Zenith factions. 
+
+Both the Dark Zenith Svikari and the Zenith Architrave are allied to the player. The Svikari need help to expand while the Architrave is self-sufficient.
+
+The AI is a random "easier" AI type at difficulty 5. 
+
+There are a couple of nomad planets roaming the galaxy. These will connect to nearby planets and disconnect when too far away.
+* [Tooltip|QuickStarts2/Archived/_folder]
+>已归档的快速开局，指的是那些被认为已过时/失衡，或以其他方式不再适合当前游戏版本的内容。它们曾有过属于自己的时代，但那个时代已经过去。如今它们被存放在这里，不分先后顺序，供任何想要体验的人取用。
+Archived Quickstarts are those deemed obsolete/unbalanced or otherwhise no longer fitting for the current versions of the game.  They had their time, but it has now passed.  Now they reside here, in no particular order, for any who wish to enjoy them.
+* [Tooltip|GameData/QuickStart2/Community/The Devouring Badger]
+>又一个 Badger 的最爱；银河系里到处都是想把你活活吃掉的东西。
+>
+>这里有 3 个强大的 7 级 AI：Gladiator、Ragnarok 和 Beast，所以这些 AI 会获得大量你（最不喜欢）的单位。
+>
+>游牧星球正在银河系中游荡，Devourer Golem 和 Zenith Miners 都饿着肚子。
+>
+>如果你需要帮助，某个信标处有一些 Dark Zenith Svikari 盟友。至于其他所有敌人，他们不过是 Dark Zenith 全部实力的开胃菜而已。
+Another Badger favourite; the galaxy is full of things that want to eat you alive.
+
+This has 3 powerful level 7 AIs, Gladiator, Ragnarok and Beast, so the AIs will get a ton of your (least) favourite units.
+
+Nomad Planets are wandering the galaxy, and the Devourer Golem and Zenith Miners are both hungry.
+
+If you need help there are some Dark Zenith Svikari allies in a beacon. And for all the other foes, they were but an appetizer to the full might of the Dark Zenith.
+* [Tooltip|QuickStarts2/4-Necromancer Intro/Necromancer Introduction (Easy)]
+>这是一个简单难度的剧本，面向从未玩过亡灵法师帝国的玩家。为了降低上手难度，你开局会获得额外的资源和升级。此外，还有强大的人类抵抗军和 Sapper 盟友（强度均为 10）前来协助你。
+>
+>只有一个 AI 与你为敌，难度设为 4（Full Ensemble）。你还会遭遇 Templar 和 Elderling 的抵抗军，强度同样为 4。率领你的亡灵大军，征服银河系吧！
+This is an easy scenario, intended for players who have not played as a Necromancer Empire before.  To ease the learning process, you are given extra resources and upgrades to start off with.  Additionally, strong Human Resistance and Sapper allies, both at intensity 10, are present to aid you.  
+
+A single AI opposes you, set to difficulty 4 Full Ensemble.  You will also encounter Templar and Elderling resistance, also at an intensity of 4.  Go forth with your undead minions and dominate the galaxy!
+* [Tooltip|QuickStarts2/4-Necromancer Intro/Necromancer Introduction (Less Easy)]
+>本战役面向已完成简单版本的玩家，适合想要适度提升挑战的玩家；或者希望首次体验 Necromancer 时难度稍低一些、但也不至于轻松到毫无压力的玩家。
+>
+>你的 Necromancer 帝国拥有默认能力，并会得到新的 Squares 地图类型上强度为 7 的 Sappers 的协助。对手包括难度设为 6 的 Aggressor AI，以及强度为 6 的 Templar 和 Elderlings。
+>
+>如果你能在这里取得成功，或许可以试试更具挑战性的场景，比如其他一些新的 Neinzul 派系！
+This campaign is intended for players who have completed the easy version and are looking for a moderate step upwards in challenge, or those who want their first Necromancer experience to be somewhat on the easy side but not a romp.  
+
+Your Necromancer Empire has default capabilities, and will be aided by intensity 7 Sappers on the new Squares map type.  The opposition consists of an Aggressor AI set to difficulty 6, along with intensity 6 Templar and Elderlings.  
+
+If you succeed here, you may wish to try out more challenging scenarios, perhaps including some of the other new Neinzul factions!
+* [Tooltip|QuickStarts2/4-Necromancer Intro/Neinzul Galaxy]
+>这个 Necromancer 快速开始使用 Necromancer 帝国对抗一个难度 5 的基础 AI。它还加入了 Neinzul 守卫者、Neinzul 迁徙舰队、Neinzul 工兵以及 Neinzul 野生蜂巢。正如某首歌所唱：“Neinzul 在我左边，Neinzul 在我右边”。
+This Necromancer quickstart uses The Necromancer Empire against one difficulty 5 Basic AI. It also adds in the Neinzul Custodians, the Neinzul Migrant Fleet, the Neinzul Sappers, and the Neinzul Wild Hives. As one song put it, "Neinzul to the left of me, Neinzul to the right".
+* [Tooltip|QuickStarts2/4-Necromancer Intro/_folder]
+>AI 难度：6 及以下（简单）
+>
+>Necromancer 是作为 Neinzul Abyss DLC 的一部分加入的可选玩家类型。游玩 Necromancer 与标准的人类帝国在游戏体验上有天壤之别；这些场景可以帮助你熟悉基础内容。
+AI Difficulty:  6 and below (Easy)
+
+Necromancer is an optional player type introduced as part of the Neinzul Abyss DLC.  Playing as Necromancer is a radically different gameplay experience than a standard Human Empire;  these scenarios can help you familiarize yourself with the basics.
+* [Tooltip|Campaigns/10-Fracture Point/01 - The First Cracks]
+>作为人类帝国，你开始察觉到 Malware 对本区域的渗透。AI 已爆发内战——这在银河系中周期性上演，但从未如此次这般。希望人类抵抗军的战斗机盟友能助你直面 Malware 的先遣部队。
+>
+>Fracture Point 战役的一部分。建议在 Humanity Ascendant 下游玩。
+As a Human Empire, you are beginning to see the Malware's influence on this region. The AI has begun a Civil War, which happens periodically in the galaxy, but not like this. Hopefully your Human Resistance Fighter allies can help you face down the Malware vanguard.
+
+Part of the Fracture Point campaign. Playing on Humanity Ascendant is recommended.
+* [Tooltip|Campaigns/10-Fracture Point/02 - A House Divided]
+>AI 的内战仍在激烈进行。但他们还招募了 Spire 雇佣兵，这是你从未见过的对手。迎战他们的部队，以及低强度的 Malware。
+>
+>难度相比 The First Cracks 有显著提升。
+>
+>属于 Fracture Point 战役的一部分。建议在 Humanity Ascendant 下游玩。
+The AI's Civil Wars continue to rage. But they've also recruited Spire mercenaries, which you've never seen before. Face their forces, and a low-intensity Malware.
+
+This is a significant difficulty step up from The First Cracks.
+
+Part of the Fracture Point campaign. Playing on Humanity Ascendant is recommended.
+* [Tooltip|Campaigns/10-Fracture Point/03 - Ghost in the Crossfire]
+>你扮演人类帝国。这场 AI 内战即将结束，Malware 已选定支持的一方。弱小的幽灵 AI 面对强大的对手毫无胜算。这不是你挑起的战争，但这是你必须活下来的战争；AI 之战的胜者必定也会来找你。
+>
+>Fracture Point 战役的一部分。建议在 Humanity Ascendant 难度下游玩。
+You play the Human Empire. This AI Civil War is coming to an end, with the Malware having chosen a side to support. A weak Ghost AI stands no chance against its powerful opponent. This isn't your fight to start, but it's yours to survive; the winner of the AI battle will surely come for you as well.
+
+Part of the Fracture Point campaign. Playing on Humanity Ascendant is recommended.
+* [Tooltip|Campaigns/10-Fracture Point/04 - Ziggurat's Reckoning]
+>当你的舰队与 Malware 交战时，你在多相位空间中探测到了一个异常。Apkallu 将是对抗 Malware 的绝佳盟友，或许能为你提供彻底终结 Malware 与那些相互征战的 AI 的机会！
+>
+>Fracture Point 战役的终章。建议在 Humanity Ascendant 模式下游玩。
+As your fleets face the Malware, you detect an anomaly in multi-phasic space. The Apkallu would make an excellent ally against the Malware, and might give you a way to put an end to the Malware and the warring AIs, once and for all!
+
+The finale of the Fracture Point campaign. Playing on Humanity Ascendant is recommended.
+* [Tooltip|Campaigns/10-Fracture Point/_folder]
+>银河系这一区域的 AI 正变得愈发诡异。你已在 AI 舰队中见识过一些极为先进的 Malware 舰船。AI 之间也开始自相残杀；甚至有部分 Spire 部队也加入了战斗，各自支持着不同的 AI 军队。
+>
+>四个战役场景，按建议顺序编号，但每个都可单独游玩：其中三个是人类帝国对抗新的 Malware 威胁，最后一个是作为 Apkallu 融合帝国迎接一场史诗之战。
+The AI in this region of the galaxy is getting strange. You've seen some really advanced Malware ships as part of the AI fleets. The AI has also begun fighting itself; even some Spire forces have joined in the battle, each supporting a different AI army.
+
+Four scenarios, numbered in suggested order but each playable on its own: three as the Human Empire facing the new Malware menace, and a finale as the Apkallu Infused Empire facing an epic battle.
+* [Tooltip|Campaigns/12-Heart of the Armada/01 - Meet the Neighbors]
+>你扮演舰队帝国，一个由多个种族和打捞修复的星际基地组成的松散联盟。这片银河区域由单个 AI 掌控，而一支 Tyderian 部队刚刚抵达。还有一对出人意料结盟的阵营也在争夺该区域。
+>
+>AI 霸主可以从你的部队面前逃走，你可能需要将其追剿。
+>
+>舰队之心战役的一部分。
+>
+>本剧本 intended 在“人类崛起”下游玩，它使用了在 Challenger+ 上被禁用的特性。
+You play the Armada Empire, a rough coalition of races and salvaged starbases. A single AI holds this stretch of the galaxy, and a force of Tyderian only just arrived. An unlikely pair of allied factions also contest the region.
+
+The AI Overlord is allowed to flee from your forces, you may need to hunt it down.
+
+Part of the Heart of the Armada campaign.
+
+This scenario is intended for play on Humanity Ascendant, it uses features disabled on Challenger+.
+* [Tooltip|Campaigns/12-Heart of the Armada/02 - The Least of our Problems]
+>两个 AI 和 3 个强大的次要派系小队争夺这个银河区域。在这里，Armada 将面临一场真正的大逃杀；4 个独特的敌人。
+>
+>AI 霸主可以从你的部队面前逃跑，你可能需要将其追剿。
+>
+>使用“大逃杀”随机组合；三个独立的次要派系小队。它们会与你、AI 以及彼此交战。AI 及其 Tyderian 盟友可能反而是最容易对付的目标！
+>
+>本情景旨在 Humanity Ascendant 难度下游玩，它使用了在 Challenger+ 上被禁用的特性。
+Two AIs and 3 strong minor faction teams contest this region of the galaxy. Here the Armada faces a true Battle Royale; 4 unique enemies.
+
+The AI Overlord is allowed to flee from your forces, you may need to hunt it down.
+
+Uses the "Battle Royale" random combo; three separate minor faction teams. They will fight you and the AI and each other. The AI and its Tyderian allies may turn out to be the easiest target!
+
+This scenario is intended for play on Humanity Ascendant, it uses features disabled on Challenger+.
+* [Tooltip|Campaigns/12-Heart of the Armada/03 - Haters Gonna Hate]
+>憎恨 AI 是个可怕的敌人；这是一支精锐部队，拥有 AI 军备库中最令人胆寒的战舰。作为 Armada 帝国，你必须率领自己的盟友联军来迎战他们五花八门的舰队。
+>
+>Armada 战役的一部分，也是该战役的终章。
+The Hateful AI is a dreadful foe; a crack force with some of the scariest ships in the AI's arsenal. As the Armada Empire, you must face their varied fleets with your own coalition of allies.
+
+Part of the Heart of the Armada campaign, and its finale.
+* [Tooltip|Campaigns/12-Heart of the Armada/_folder]
+>Armada 帝国在本战役中将面临各种挑战。三个关卡按建议顺序编号，但每个关卡均可单独进行，最终以与 Hateful 型 AI 的战斗告终。
+The Armada Empire faces a variety of challenges in this campaign. Three scenarios, numbered in suggested order but each playable on its own, culminating in a fight against the Hateful AI type.
+* [Tooltip|Campaigns/13-Scourge Reckoning/01 - The Gathering Storm]
+>你扮演方舟帝国，这让你在地图上更加灵活。遗憾的是，残酷AI最憎恨旗舰。还有第二个AI在背后撑腰，而AI的首批灾祸部队已经抵达。附赠的高级研究站有助于缓解压力。背景中矗立着强大的 Zenith、Gray 和 Chromatic Spire 戴森球。
+>
+>Scourge Reckoning 战役的一部分。
+>
+>本剧本 intended 在 Humanity Ascendant 下游玩，它使用了在 Challenger+ 上被禁用的特性。
+You play the Ark Empire, giving you flexibility on the map. Unfortunately, the Cruel AI hates flagships above all else. A second AI backs it up, and the first of the AI's Scourge forces have arrived. Bonus Advanced Research Stations help offset the pressure. Powerful Zenith, Gray, and Chromatic Spire Dyson Spheres loom in the background.
+
+Part of the Scourge Reckoning campaign.
+
+This scenario is intended for play on Humanity Ascendant, it uses features disabled on Challenger+.
+* [Tooltip|Campaigns/13-Scourge Reckoning/02 - The Grand Alliance]
+>你扮演 Ark Empire，对抗 Splintering Spire，Scourge 的大军也全力与 AI 并肩作战。更糟的是，一支 Malware 突袭部队已经抵达。
+>
+>属于 Scourge Reckoning 战役的一部分。
+>
+>本剧本设计为在 Humanity Ascendant 难度下游玩，它使用了在 Challenger+ 上被禁用的特性。
+You play the Ark Empire against the Splintering Spire, with the Scourge fighting at the AI's side in force. To make things worse, a Malware raiding party has arrived.
+
+Part of the Scourge Reckoning campaign.
+
+This scenario is intended for play on Humanity Ascendant, it uses features disabled on Challenger+.
+* [Tooltip|Campaigns/13-Scourge Reckoning/03 - The Hinge of Fate]
+>你扮演方舟帝国，同时面对两股敌对势力：结成邪恶同盟的叛变尖塔与黑暗尖塔，以及与 AI 结盟的灾祸。本任务中进攻堕落尖塔是可选的，但仅凭己力完成本任务可能颇具挑战。
+>
+>本战役的最后一个“常规”任务。在任务末尾，你需要做出选择：与尖塔一同分散并消灭灾祸，或将灾祸据为己有，转而对抗尖塔。
+>
+>属于“灾祸清算”战役的一部分。
+>
+>本剧本 intended 在 Humanity Ascendant 下进行，它使用了在 Challenger+ 上被禁用的特性。
+You play the Ark Empire, facing two hostile forces at once: the Renegade Spire and Dark Spire in sinister alliance, and the Scourge, allied to the AI. Engaging Fallen Spire during this mission is optional, but this mission can be challenging alone.
+
+The last "regular" mission of the campaign. At the end, you choose: scatter and destroy the Scourge alongside the Spire, or seize the Scourge for yourself and turn on the Spire instead.
+
+Part of the Scourge Reckoning campaign.
+
+This scenario is intended for play on Humanity Ascendant, it uses features disabled on Challenger+.
+* [Tooltip|Campaigns/13-Scourge Reckoning/04a - Their Finest Hour]
+>你已与 Spire 结盟，转而将 Scourge 彻底驱散。你扮演 Spire 融合帝国，对抗由 Flenserite 领导的数个 AI，此时 Scourge 的破碎残部正陷入公开的内战，自相厮杀。
+>
+>荣誉系统：仅在你于上一任务中游玩过 Fallen Spire 时可用。
+>
+>Scourge Reckoning 战役中“驱散并消灭 Scourge”的结局。
+You've allied with the Spire and turned to scatter the Scourge for good. You play the Spire Infused Empire against several AIs led by the Flenserite, with the shattered remains of the Scourge now fighting each other in open civil war.
+
+Honor system: this is only available if you played Fallen Spire in the previous mission.
+
+The "scatter and destroy the Scourge" ending of the Scourge Reckoning campaign.
+* [Tooltip|Campaigns/13-Scourge Reckoning/04b - Triumph and Tragedy]
+>你为自己夺走了灾祸，成为了灾祸浸染帝国，并背叛了尖塔。尖塔舰队的残部联合了由剧毒自适应率领的数个 AI，共同对抗你。
+>
+>这是“灾祸清算”战役中“夺取灾祸”的结局。这是一场真正的胜利，但并不干净。
+You've seized the Scourge for yourself, becoming the Scourge-Infused Empire, and betraying the Spire. The remnants of the Spire fleet oppose you, allied to several AIs led by the Virulent Adaptive.
+
+The "claim the Scourge" ending of the Scourge Reckoning campaign. A real victory, but not a clean one.
+* [Tooltip|Campaigns/13-Scourge Reckoning/_folder]
+>你被派往银河系的某一角，去查证一则传闻：某个 AI 研究项目正在打造一支强大的新势力——Scourge，一件潜在的 AI 超级武器。你的任务是击败这个星区的 AI，并消灭 Scourge 的一切残余。三个场景按建议顺序编号，但每个都可单独游玩，并共同通向第三场任务结束时的一次抉择。你是要与 Spire 一同将 Scourge 击溃消灭，还是把 Scourge 据为己有、当作武器使用？两者都是胜利；你愿意付出怎样的代价？
+You've been sent to a corner of the galaxy to deal with rumors of an AI Research Project developing a powerful new faction: the Scourge, a potential AI superweapon. Your mission is to defeat the AI in this quadrant and eliminate any remnant of the Scourge. Three scenarios, numbered in suggested order but each playable on its own, build toward a choice at the end of the third mision. Do you scatter and destroy the Scourge alongside the Spire, or seize the Scourge for yourself and use it as a weapon. Both are victories; what costs are you willing to pay?
+* [Tooltip|Campaigns/14-The Dark Is Rising/01a - Beachhead]
+>Zenith 来袭！
+>
+>你将扮演黑暗 Zenith 帝国，开启帝国等待了数代人之久的入侵。一对坚守的 AI 派系（Golemite 与 PeaceMaker）盘踞在立方体地图上，背后是正在迁徙的游牧星球。少量 Zenith 采矿者已开始交火。
+>
+>属于 The Dark Is Rising 战役的一部分。此为正史路线：黑暗联盟的首次打击，黑暗尖塔 Svikari 已与你一同投入战斗。
+The Zenith are coming!
+
+You play the Dark Zenith Empire, opening the invasion your Empire has waited generations for. A pair of holdout AI types (Golemite and PeaceMaker) are dug in on a Cubular map, backed by native Nomad Planets on the move. A handful of Zenith Miners are beginning to bite.
+
+Part of the Dark Is Rising campaign. This is the canon path: the Dark Alliance's opening strike, with the Dark Spire Svikari already committed alongside you.
+* [Tooltip|Campaigns/14-The Dark Is Rising/01b - Beachhead]
+>你扮演人类帝国，守住这片滩头阵地，对手是与黑暗天顶帝国自身路线开局相同的 Golemite 与 PeaceMaker AI 组合；此外还有游牧星球和少数天顶矿工被夹在中间。
+>
+>属于“黑暗崛起”战役的一部分。这是可选路线：抵抗军视角下的开局之战，黑暗天顶助手已为你而战。
+You play the Human Empire, holding this beachhead against the same Golemite and PeaceMaker AI pairing that opens the Dark Zenith Empire's own path; with Nomad Planets and a handful of Zenith Miners caught in the middle.
+
+Part of the Dark Is Rising campaign. This is the optional path: the Resistance's side of the opening battle, with the Dark Zenith Sidekick already fighting for you.
+* [Tooltip|Campaigns/14-The Dark Is Rising/02a - Rival Claims]
+>你将扮演黑暗 Zenith 帝国，推进至人类与 AI 都不愿共让的争议地带。一座 Zenith Architrave 已在此宣称自己的主权，背后有 Malware 和一个敌对的小势力撑腰；必须将他们击退，你才能巩固权力。中型 Zenith 采矿者也在吞噬行星。
+>
+>黑暗崛起（The Dark Is Rising）战役的一部分。此为正典路线：黑暗联盟宣示其主张。
+You play the Dark Zenith Empire, pushing into contested ground that neither the Humans nor AI intend to share. A Zenith Architrave has staked its own claim here, backed by Malware and a rival minor power; they must be pushed aside for you to consolidate power. Medium Zenith Miners are also devouring planets.
+
+Part of the Dark Is Rising campaign. This is the canon path: the Dark Alliance asserting its claim.
+* [Tooltip|Campaigns/14-The Dark Is Rising/02b - Rival Claims]
+>你扮演人类帝国，夹在步步进逼的黑暗联盟与一个已用 Malware 和自己的敌对次要势力站稳脚跟的 Zenith Architrave 之间；三方争夺之地，还有中型 Zenith Miners。
+>
+>黑暗崛起战役的一部分。这是可选路线：反抗黑暗 Zenith 的抵抗组织仍在坚守。
+You play the Human Empire, caught between the advancing Dark Alliance and a Zenith Architrave that's already dug in with Malware and a rival minor power of its own; three-way contested ground, with medium Zenith Miners as well.
+
+Part of the Dark Is Rising campaign. This is the optional path: the Resistance to the Dark Zenith is holding on.
+* [Tooltip|Campaigns/14-The Dark Is Rising/03a - The Weak Suffer What They Must]
+>你扮演黑暗 Zenith 帝国，眼看三座 Zenith Architrave 自相残杀，而黑暗联盟正在整合壮大。人类掠夺者在残存的资源中勉强求生。重型 Zenith 采矿者正在行动，本地的 AI 势力也陷入自身的三方内战：Adaptive Onslaught、Shadowen 和 Huntrix，各自割据一方。
+>
+>属于 The Dark Is Rising 战役的一部分。这是正史路线：强者尽其所能。
+>
+>推荐在 Humanity Ascendant 下进行游戏。
+You play the Dark Zenith Empire, watching three Zenith Architraves tear each other apart while the Dark Alliance consolidates. Human Marauders scrape by on what's left. Heavy Zenith Miners are on the move, and the local AI presence is a three-way civil war of its own; Adaptive Onslaught, Shadowen, and Huntrix, each carving out its own corner.
+
+Part of the Dark Is Rising campaign. This is the canon path: the strong doing what they can.
+
+Playing on Humanity Ascendant is recommended.
+* [Tooltip|Campaigns/14-The Dark Is Rising/03b - The Weak Suffer What They Must]
+>你扮演人类帝国，一边守住阵地，一边看着三艘 Zenith Architrave 在你周围互相厮杀，黑暗联盟也在步步逼近。重型 Zenith 采矿舰正在活动，而本地的 AI 势力则陷入了一场三方内战：Adaptive Onslaught、Shadowen 和 Huntrix，各自割据一方。
+>
+>本关属于“黑暗崛起”战役。这是可选路线：弱者，承受其必须承受的一切。
+>
+>建议在 Humanity Ascendant 下游玩。
+You play the Human Empire, trying to hold ground while three Zenith Architraves tear each other apart around you and the Dark Alliance closes in. Heavy Zenith Miners are on the move, and the local AI presence is a three-way civil war of its own; Adaptive Onslaught, Shadowen, and Huntrix, each carving out its own corner.
+
+Part of the Dark Is Rising campaign. This is the optional path: the weak, suffering what they must.
+
+Playing on Humanity Ascendant is recommended.
+* [Tooltip|Campaigns/14-The Dark Is Rising/04a - Dominion]
+>你扮演 Dark Zenith 帝国，通过夺取这张 Solar Systems Lite 地图，最终完成对银河系这一区域的掌控。最后一处 AI 据点正陷入自身的内战；两个极其强大的 AI 正进行生死决战。
+>
+>属于 Dark Is Rising 战役的一部分。这是正史路线：彻底的最终胜利，Dark Spire Svikari 已与你并肩投入战斗。
+>
+>建议在 Humanity Ascendant 难度下游玩。
+You play the Dark Zenith Empire, finalizing its grip on this region of the galaxy by seizing this Solar Systems Lite map. The last holdout AI presence is a civil war of its own; two incredibly powerful AIs locked in mortal combat.
+
+Part of the Dark Is Rising campaign. This is the canon path: total, final triumph, with the Dark Spire Svikari already committed alongside you.
+
+Playing on Humanity Ascendant is recommended.
+* [Tooltip|Campaigns/14-The Dark Is Rising/04b - Dominion]
+>你扮演人类帝国，在 Solar Systems Lite 上背水一战，黑暗联盟正步步紧逼。当地的 AI 势力自身也陷入内战（Jabberwock 对抗 JubJubBird）；这只是你已在失利的战斗中又一条战线而已。
+>
+>属于“黑暗崛起”战役的一部分。此为可选路线：抵抗军对抗黑暗天顶的最后一战，Sidekick 盟友将并肩作战。
+>
+>建议在 Humanity Ascendant 难度下游玩。
+You play the Human Empire, making a last stand on Solar Systems Lite as the Dark Alliance closes in for good. The local AI presence is a civil war of its own (Jabberwock against JubJubBird); one more front in a fight you're already losing ground in.
+
+Part of the Dark Is Rising campaign. This is the optional path: the Resistance to the Dark Zenith's last stand, with their Sidekick allies alongside.
+
+Playing on Humanity Ascendant is recommended.
+* [Tooltip|Campaigns/14-The Dark Is Rising/_folder]
+>黑暗联盟正在入侵银河系！四个战役，每个战役都可以从黑暗联盟（黑暗天顶帝国与黑暗尖塔 Svikari，进攻方）或抵抗军（人类帝国与黑暗天顶 Svikari，防守方）任一方开始——'a' 任务遵循帝国的正史路线，'b' 任务则是抵抗军的可选路线，两者每次面对的 AI 敌人都相同。
+The Dark Alliance is invading the galaxy! Four scenarios, each playable from either the Dark Alliance (Dark Zenith Empire and Dark Spire Svikari, invading) or the Resistance (Human Empire and Dark Zenith Svikari, defending) -- the 'a' missions follow the Empire's canon path, the 'b' missions the Resistance's optional one, both against the same AI opposition each time.
+* [Tooltip|Campaigns/15-The Abyss Stirs/01a - From the Deep]
+>你将扮演戴森帝国，对抗收割者——一场亡灵法师风格的入侵正从饱受蹂躏的地面中爬出。轨道 AI 与 Deepstriker AI 陷入内战，Neinzul 野生蜂巢数量庞大。
+>
+>属于“Abyss Stirs”战役的一部分。在“From the Deep”的这一部分中，戴森帝国将对抗亡灵法师的入侵。
+>
+>推荐在 Humanity Ascendant 下进行游戏。
+You play the Dyson Empire, facing down the Reapers; a Necromancer-flavored incursion clawing up from ravaged ground. Orbital and Deepstriker AIs are locked in a civil war, with Neinzul Wild Hives thick in numbers.
+
+Part of the Abyss Stirs campaign. This half of "From the Deep" sees the Dyson Empire facing down a Necromancer invasion.
+
+Playing on Humanity Ascendant is recommended.
+* [Tooltip|Campaigns/15-The Abyss Stirs/01b - From the Deep]
+>你扮演亡灵帝国，来自深渊的敌人。与你为敌的是圣殿武士与长者族，他们背后还有一个弱小的叛变尖塔盟友。轨道 AI 与深袭者 AI 正陷入内战，奈恩祖尔野生蜂巢数量众多。你的崛起由此开始！
+>
+>“深渊蠢动”战役的一部分。“自深渊而来”的这一部分讲述亡灵帝国的崛起。
+>
+>推荐在“人类崛起”下游玩。
+You play the Necromancer Empire; the enemy from the abyss. Opposing you: Templar and Elderlings, backed by a weak Renegade Spire ally. Orbital and Deepstriker AIs are locked in a civil war, with Neinzul Wild Hives thick in numbers. Your rise begins here!
+
+Part of the Abyss Stirs campaign. This half of "From the Deep" follows the rise of the Necromancer.
+
+Playing on Humanity Ascendant is recommended.
+* [Tooltip|Campaigns/15-The Abyss Stirs/02a - Facing the Crusade]
+>你将扮演戴森帝国，夹在 Reapers 的猛攻与一场由 Templar 狂信徒联合 Malware 组成、正席卷地球人星域的十字军之间。英雄 AI 为这场十字军提供了更多 Templar 兵力支援。
+>
+>“深渊蠢动”战役的一部分。在“直面十字军”的这一半中，戴森帝国将抵挡亡灵法师的入侵。
+You play the Dyson Empire, caught between the Reapers onslaught and a crusade of Templar zealots banded together with Malware, sweeping through the Terran Regions. Heroic AI backs the crusade with even more Templar strength.
+
+Part of the Abyss Stirs campaign. This half of "Facing the Crusade" sees the Dyson Empire facing down a Necromancer invasion.
+* [Tooltip|Campaigns/15-The Abyss Stirs/02b - Facing the Crusade]
+>你将扮演亡灵法师帝国，迎击一如既往的圣殿骑士与长老族势力。遗憾的是，圣殿骑士在与恶意软件结盟后势力大增。就连 AI 也屈服于圣殿骑士的力量，一位英雄级 AI 正领导着你的敌人。
+>
+>本关卡属于“深渊蠢动”战役。这是“直面圣战”的后半部分，讲述亡灵法师的崛起。
+You play the Necromancer Empire, facing your usual Templar and Elderling opposition. Unfortunately, the Templar have risen in power with Malware allies. Even the AI has embraced the Templar's power, as a Heroic AI leads your foes.
+
+Part of the Abyss Stirs campaign. This half of "Facing the Crusade" follows the rise of the Necromancer.
+* [Tooltip|Campaigns/15-The Abyss Stirs/03a - The Abyss Gazes Back]
+>你将扮演戴森帝国，面对可怕的敌人：Cthonic 与 Tiamat AI。Malware 的腐化同样侵蚀了 Apkallu，令两支势力合为一体，形成恐怖的力量。它们与工兵、Neinzul 守卫者和迁徙舰队一道，与收割者汇聚于同一片战场。
+>
+>属于 "Abyss Stirs" 战役的一部分。在 "The Abyss Gazes Back" 的这一部分中，戴森帝国将迎击亡灵法师的入侵。
+You play the Dyson Empire, facing a dreadful foe: Cthonic and Tiamat AIs. The Malware's corruption has seized the Apkallu as well, uniting both forces into awful power. They converge alongside Sappers, Neinzul Custodians, and Migrant Fleets on the same ground as the Reapers.
+
+Part of the Abyss Stirs campaign. This half of "The Abyss Gazes Back" sees the Dyson Empire facing down a Necromancer invasion.
+* [Tooltip|Campaigns/15-The Abyss Stirs/03b - The Abyss Gazes Back]
+>你将扮演 Necromancer 帝国，在与一贯的对手 Templar 和 Elderling 的对抗中为这段故事收尾；同时 Cthonic 与 Tiamat 这两个 AI 敌人，以及 Sappers、Neinzul Custodians 和迁徙舰队也会汇聚到同一片战场。
+>
+>"Abyss Stirs" 战役的一部分。"The Abyss Gazes Back" 的后半部分讲述 Necromancer 的崛起。
+You play the Necromancer Empire, closing out the story against your usual Templar and Elderling opposition; with Cthonic and Tiamat AI foes, and Sappers, Neinzul Custodians, and Migrant Fleets converging on the same ground.
+
+Part of the Abyss Stirs campaign. This half of "The Abyss Gazes Back" follows the rise of the Necromancer.
+* [Tooltip|Campaigns/15-The Abyss Stirs/_folder]
+>某种古老的存在正在星系深处苏醒，两个截然不同的帝国响应了召唤。三个战役，每个都可以选择扮演亡灵帝国（对手为圣殿骑士、Elderlings 和弱小的叛变尖塔盟友）或戴森帝国（对抗收割者与亡灵风格的入侵）。你会凝视深渊，还是成为深渊？
+Something ancient stirs in the depths of the galaxy, and two very different empires answer the call. Three scenarios, each playable from the side of the Necromancer Empire (opposed by Templar, Elderlings, and a weak Renegade Spire ally) or the Dyson Empire (fighting the Reapers, a Necromancer-flavored incursion). Will you gaze into the abyss, or become it?
+
+

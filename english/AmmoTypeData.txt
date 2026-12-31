@@ -1,0 +1,26 @@
+* [AmmoTypeData|DefaultAmmo|display_name]
+>默认弹药
+Default Ammo
+* [AmmoTypeData|Photon|display_name]
+>光子
+Photon
+* [AmmoTypeData|Kinetic|display_name]
+>动能
+Kinetic
+* [AmmoTypeData|Electric|display_name]
+>电能
+Electric
+* [AmmoTypeData|Explosive|display_name]
+>炸药
+Explosive
+* [AmmoTypeData|Heat|display_name]
+>热能
+Heat
+* [AmmoTypeData|Frost|display_name]
+>霜冻
+Frost
+* [AmmoTypeData|Acidic|display_name]
+>酸性
+Acidic
+
+

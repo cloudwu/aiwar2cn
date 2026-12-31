@@ -1,0 +1,1002 @@
+* [HackingType|RetrieveSpentScience|display_name]
+>回收已消耗科学点数
+Retrieve Spent Science
+* [HackingType|RetrieveSpentScience|description]
+>回收花费在科技线或舰队上的科学点数。
+Get science back that was spent on a tech line or fleet.
+* [HackingType|RetrieveSpentScience|custom_hacking_display_string_instead_of_name]
+>已获取 {RelatedInt} 科学 来自 {RelatedString}
+Retrieved {RelatedInt} Science From {RelatedString}
+* [HackingType|UnitWasCrippled|display_name]
+>单位被削弱
+Unit Was Crippled
+* [HackingType|UnitWasCrippled|description]
+>当单位被削弱时，失去黑客点数。
+Lost hacking points when a unit was crippled.
+* [HackingType|UnitWasCrippled|custom_hacking_display_string_instead_of_name]
+>{RelatedString} 被削弱
+{RelatedString} Was Crippled
+* [HackingType|TransformShip|display_name]
+>改造舰船
+Transform Ship
+* [HackingType|TransformShip|description]
+>将飞船从一种形态转换为另一种形态。
+Transform a ship from one form into another.
+* [HackingType|TransformShip|custom_hacking_display_string_instead_of_name]
+>已转换 {RelatedString}
+Transformed {RelatedString}
+* [HackingType|HackIncreaseReconRange|display_name]
+>增加 {Target} 侦察 /
+Increase {Target} Recon
+* [HackingType|HackIncreaseReconRange|description]
+>增加侦察范围（该单位周围可见的星球数量）对于此{Target}。
+Increase the recon range (number of planets visible in the area around this unit) for this {Target}.
+* [HackingType|IncreaseHullDurability|display_name]
+>提升船体耐久
+Increase Hull Durability
+* [HackingType|IncreaseHullDurability|description]
+>为这个星球上的你的一艘单位增加船体耐久度。
+Increase the hull durability for one of your units at this planet.
+* [HackingType|IncreaseShieldDurability|display_name]
+>增加盾牌
+Increase Shields
+* [HackingType|IncreaseShieldDurability|description]
+>增加该星球上你的一支部队的护盾耐久度（适用于个人护盾和bubble forcefields）
+Increase the shield durability for one of your units at this planet (works for both personal shields and bubble forcefields).
+* [HackingType|IncreaseWeaponPower|display_name]
+>增强武器权力
+Increase Weapon Power
+* [HackingType|IncreaseWeaponPower|description]
+>提升该星球上你一个单位所有武器的攻击力。
+Increase the attack power for all weapons on one of your units at this planet.
+* [HackingType|SpireArchiveExtraction|display_name]
+>Spire档案库提取
+Spire Archive Extraction
+* [HackingType|SpireArchiveExtraction|description]
+>破解此星脊档案将为你提供大量科学点数，但耗时较长。请为你的单位做好准备，以应对AI的强烈反击。
+Hacking this Spire Archive will grant you a large amount of Science, but it takes a long time. Be prepared for an extreme AI response against your units. 
+* [HackingType|WeakenTurretsOnAIWorld|display_name]
+>削弱AI炮塔
+Weaken AI Turrets
+* [HackingType|WeakenTurretsOnAIWorld|description]
+>入侵本地AI网络将使AI炮塔的射程降低至正常值的25%，伤害输出降低至正常值的50%。仅在6级或更低的星球上生效。
+Hacking into the local AI network will reduce the range of AI turrets to 25% of their normal values, and their damage output to 50% of normal.  Only works on planets of mark 6 or lower.
+* [HackingType|WeakenGuardPostsOnAIWorld|display_name]
+>削弱AI警卫哨站
+Weaken AI Guard Posts
+* [HackingType|WeakenGuardPostsOnAIWorld|description]
+>入侵本地AI网络将使AI哨站的射程降低至正常值的50%，伤害输出降低至正常值的75%。仅在6级及以下的星球上生效。
+Hacking into the local AI network will reduce the range of AI guard posts to 50% of their normal values, and their damage output to 75% of normal.  Only works on planets of mark 6 or lower.
+* [HackingType|ScienceExtractionFromNeutralWorld|display_name]
+>中立星球科学提取
+Neutral Planet Science Extraction
+* [HackingType|ScienceExtractionFromNeutralWorld|description]
+>入侵AI以分散其注意力，同时将你的与科学相关的纳米机器人部署至该星球。
+Hack the AI to distract it as you deploy your science-related nanomachines to the planet.
+* [HackingType|SubvertSuperTerminal|display_name]
+>颠覆超级终端
+Subvert Super Terminal
+* [HackingType|SubvertSuperTerminal|description]
+>坚持时间越长，你将削减的(AIP)越多，但同时也会引发大量AI部队入侵，其中部分将直接前往你的母星发动银河外突袭。注意不要因坚持太久而自取灭亡。你只有一次机会进行此次入侵，因为AI会迅速适应，务必一击必中。响应强度会随着人类帝国与Sidekicks数量的增加而提升，因此三个人类帝国将导致三倍强度的响应。
+The longer you hold on, the more you'll reduce (AIP), but you'll also cause a massive incursion of AI forces while doing it, some of which will head directly to your homeworld as an Exo-Galactic Strike. Careful not to kill yourself by holding on too long. You only get one shot at this hack before the AI adapts, so make it count.  The intensity of the response is increased by the number of human empires and Sidekicks present, so three human empires leads to 3x as strong a response.
+* [HackingType|HackToGrantShipLine|display_name]
+>通用舰船授予基地
+Generic Ship Grant Base
+* [HackingType|HackToGrantShipLine|short_name]
+>授权线路
+Grant Line
+* [HackingType|HackToGrantShipLine|description]
+>该结构中正在进行多项飞船设计研究。通过黑客攻击突破安全防线可获取其中一个项目，但需在AI警报并自毁站点前完成。\n\n这将允许玩家将新的飞船生产线授予执行黑客攻击的旗舰（距离目标最近的那艘）。
+Several ship designs are under research in this structure. Attempting to breach security by hacking would allow retrieval of one of the projects, before the AI is alerted and self-destructs the station.
+
+This will allow the player to grant a new ship line to the hacking Flagship (the one closest to the target).
+* [HackingType|HackToGrantShipLine|choice_text]
+>您想将哪条舰船生产线添加到此黑客的舰队中？
+Which ship line would you like to add to the fleet of this hacker?
+* [HackingType|HackToGrantShipLine_FRS|display_name]
+>窃取实验性舰船线 /FRS
+Steal Experimental Ship Line
+* [HackingType|HackToGrantShipLine_FRS|short_name]
+>窃取经验线
+Steal Exp.Line
+* [HackingType|HackToGrantShipLine_FRS|description]
+>此设施内正在研究先进的原型飞船设计。你可以在AI被警觉并自毁设施之前，入侵以获取其中一项的蓝图。成功入侵将向入侵舰队授予一支强大的新飞船系列；之后可将其转移至另一支舰队。
+Advanced prototype ship designs are under research in this structure. You can hack to retrieve the blueprints for just one of them before the AI is alerted and self-destructs the station.  A successful hack will grant a powerful new ship line to the hacking fleet; it can later be moved to another fleet.
+* [HackingType|HackToGrantShipLine_Cruiser|display_name]
+>窃取精英巡洋舰舰级
+Steal Elite Cruiser Line
+* [HackingType|HackToGrantShipLine_Cruiser|short_name]
+>窃取巡洋舰
+Steal Cruiser
+* [HackingType|HackToGrantShipLine_Cruiser|description]
+>精英巡洋舰船级正在此设施中建造，但尚未准备好部署（这对你来说是个好消息）。你可以通过黑客行动获取它们的设计图，之后AI会察觉并摧毁该设施。成功破解后，该舰队将获得一支强大的新船级；之后可将该船级转移至其他舰队。任何舰队最多只能拥有一支精英船级。
+Elite cruiser ship lines are being constructed in this facility, but are not yet ready for deployment (lucky for you).  You can hack to retrieve the blueprints for them, after which the AI is alerted and self-destructs the station.  A successful hack will grant a powerful new ship line to the hacking fleet; it can later be moved to another fleet.  Only one Elite ship line can be part of any given fleet.
+* [HackingType|HackToGrantShipLine_Destroyer|display_name]
+>窃取精英驱逐舰舰船系列
+Steal Elite Destroyer Line
+* [HackingType|HackToGrantShipLine_Destroyer|short_name]
+>窃取驱逐舰
+Steal Destroyer
+* [HackingType|HackToGrantShipLine_Destroyer|description]
+>精英驱逐舰船队正在此设施中建造，但尚未准备好部署（对你来说是个好消息）。你可以入侵以获取它们的蓝图，之后AI会警报并摧毁该设施。成功的入侵将向入侵舰队授予一支强大的新船队；之后可以将其转移至另一支舰队。任何给定的舰队只能包含一支精英船队。
+Elite destroyer ship lines are being constructed in this facility, but are not yet ready for deployment (lucky for you).  You can hack to retrieve the blueprints for them, after which the AI is alerted and self-destructs the station.  A successful hack will grant a powerful new ship line to the hacking fleet; it can later be moved to another fleet.  Only one Elite ship line can be part of any given fleet.
+* [HackingType|HackToGrantShipLine_ARS|display_name]
+>窃取AI舰船线
+Steal AI Ship Line
+* [HackingType|HackToGrantShipLine_ARS|short_name]
+>窃取线路
+Steal Line
+* [HackingType|HackToGrantShipLine_ARS|description]
+>该结构在三个孤立区域中正在研究各种飞船设计。其中大部分明显源自人类，但AI已进行了多项更新，包括在某些情况下采用外星技术。你可以在AI被警觉并关闭该区域前，通过破解获取每个区域的蓝图。一旦突破所有三个区域，该站点将自毁。
+>
+>成功破解将为破解舰队授予一条新的飞船线，并揭示下一区域的全新潜在飞船线；之后可将该飞船线转移至其他舰队。
+>
+>随着你对该结构进行连续破解，AI的反应将变得愈发激烈；因此请务必小心。最后一个区域的破解成本也可能高得难以承受，因此除非别无选择，否则你可能希望仅进行两次破解。
+Various ship designs are under research in this structure in three isolated sectors.  Most are recognizably human in origin, but the AI has been making various updates, including adapting in alien technology in some cases.  You can hack to retrieve the blueprints for just one per sector before the AI is alerted and shuts down that sector.  Once all three sectors are breached, the station will self-destruct.
+        
+A successful hack will grant a new ship line to the hacking fleet, and then reveal a whole new set of potential ship lines from the next sector; it can later be moved to another fleet.
+
+As you hack the structure successive times, the AI response gets increasingly ferocious; so do be careful of that.  The last sector can also be prohibitively expensive to hack, so unless you have no other options you may wish to leave it at just two.
+* [HackingType|HackToGrantShipLine_ARSTutorial|display_name]
+>窃取AI舰船线路 /
+Steal AI Ship Line
+* [HackingType|HackToGrantShipLine_ARSTutorial|description]
+>由于这是教程，因此在此结构中仅在一个扇区进行各种舰船设计的研究。在主游戏中，你可以最多进行三次黑客攻击以窃取蓝图，但在此教程中仅一次。你可以在每个扇区通过黑客攻击获取一套蓝图，但在AI被警觉并关闭该扇区前只能获取一套。一旦所有扇区被攻破（在教程中，仅有一个），该站点将自毁。
+>
+>成功的黑客攻击将向攻击舰队授予一条新的舰船线，并揭示下一扇区中一套全新的潜在舰船线；之后可以将它转移到其他舰队。
+>
+>通常情况下，随着你对结构进行连续的黑客攻击，AI的反应会变得越来越激烈；因此在主游戏中需要权衡是否继续攻击。最后一个扇区的攻击成本也可能过高，因此除非别无选择，否则在主游戏中你可能希望只进行两次攻击。在此教程中你无需担心这些问题。
+Various ship designs are under research in this structure in just a single sector, since this is the tutorial. In the main game, you can hack up to three times to steal blueprints, but here in the tutorial it is only one.  You can hack to retrieve the blueprints for just one per sector before the AI is alerted and shuts down that sector.  Once all the sectors are breached (in the tutorial, only one), the station will will self-destruct.
+        
+A successful hack will grant a new ship line to the hacking fleet, and then reveal a whole new set of potential ship lines from the next sector; it can later be moved to another fleet.
+
+Normally, as you hack the structure successive times, the AI response gets increasingly ferocious; so in the main game it's a choice whether to keep hacking or not.  The last sector can also be prohibitively expensive to hack, so unless you have no other options you may wish to leave it at just two in the main game.  Here in the tutorial you don't have to worry about that.
+* [HackingType|HackToGrantShipLine_TSS_All|choice_text]
+>您希望将哪种炮塔生产线添加到每个指挥站？
+Which turret line would you like to add to each command station?
+* [HackingType|HackToGrantShipLine_TSS_All|display_name]
+>夺取炮塔线（适用于所有）
+Steal Turret Line (For All)
+* [HackingType|HackToGrantShipLine_TSS_All|short_name]
+>窃取炮塔
+Steal Turret
+* [HackingType|HackToGrantShipLine_TSS_All|description]
+>炮塔设计正在三个孤立区域进行研究。其中大部分明显源自人类，但AI已进行了多项更新，包括在某些情况下采用外星科技。您可以在AI警觉并关闭该区域前，通过黑客行动获取每个区域的蓝图。一旦突破所有三个区域，该设施将自毁。
+>
+>成功的黑客行动将为您设施授予新的防御线（具体是哪种防御线将在本描述末尾注明）。在极少数情况下，您可能会发现该防御结构仅能与指挥站配合使用，或仅能与特定类型的指挥站配合，或存在其他限制。
+>
+>一旦某个区域被破解，将揭示下一区域的全新防御线组合。
+>
+>随着您对同一设施进行多次破解，AI的反应将变得愈发激烈，请务必注意这一点。最后一个区域的破解成本也可能极高，因此除非别无选择，否则您可能希望只破解两次。
+Turret designs are under research in three isolated sectors.  Most are recognizably human in origin, but the AI has been making various updates, including adapting in alien technology in some cases.  You can hack to retrieve the blueprints for just one per sector before the AI is alerted and shuts down that sector.  Once all three sectors are breached, the station will self-destruct.
+        
+A successful hack will grant a new defensive line to your stations (which ones is noted at the end of this description).  In a few rare cases, you may note that the defensive structure only works with command stations, or a certain kind of command station, or some other limitation.
+
+Once a sector is hacked, it reveals a whole new set of potential defensive lines from the next sector.
+
+As you hack the structure successive times, the AI response gets increasingly ferocious; so do be careful of that.  The last sector can also be prohibitively expensive to hack, so unless you have no other options you may wish to leave it at just two.
+* [HackingType|HackToGrantShipLine_TSS_SingleBattlestation|choice_text]
+>您想将哪条炮塔系列添加到此战斗站或要塞？
+Which turret line would you like to add to this battlestation or citadel?
+* [HackingType|HackToGrantShipLine_TSS_SingleBattlestation|display_name]
+>窃取炮塔生产线（3换1）
+Steal Turret Line (3X For One)
+* [HackingType|HackToGrantShipLine_TSS_SingleBattlestation|short_name]
+>窃取炮塔
+Steal Turret
+* [HackingType|HackToGrantShipLine_TSS_SingleBattlestation|description]
+>炮塔设计正在三个孤立区域进行研究。大多数明显源自人类，但AI已进行了各种更新，包括在某些情况下采用外星技术。你可以在AI警觉并关闭该区域前，通过黑客攻击获取每个区域仅一个蓝图。一旦三个区域全部被突破，服务器将自毁。
+>
+>此类成功的黑客攻击将仅授予执行该攻击的要塞或堡垒一条新的防御线，但授予的数量将是正常值的三倍。
+>
+>一旦某个区域被黑客攻击，它将揭示下一个区域的一整套潜在防御线。
+>
+>随着你对结构进行连续多次的黑客攻击，AI的反应将变得越来越激烈；请务必小心。最后一个区域的黑客攻击也可能极其昂贵，因此除非别无选择，否则你可能希望只进行两次。
+Turret designs are under research in three isolated sectors.  Most are recognizably human in origin, but the AI has been making various updates, including adapting in alien technology in some cases.  You can hack to retrieve the blueprints for just one per sector before the AI is alerted and shuts down that sector.  Once all three sectors are breached, the server will self-destruct.
+        
+A successful hack of this sort will grant a new defensive line ONLY to the battlestation or citadel that did the hack, but it will grant thrice the normal amount to them.
+
+One a sector is hacked, it reveals a whole new set of potential defensive lines from the next sector.
+
+As you hack the structure successive times, the AI response gets increasingly ferocious; so do be careful of that.  The last sector can also be prohibitively expensive to hack, so unless you have no other options you may wish to leave it at just two.
+* [HackingType|HackToGrantShipLine_ODSS_All|display_name]
+>窃取防御线（适用于所有）
+Steal Defense Line (For All)
+* [HackingType|HackToGrantShipLine_ODSS_All|short_name]
+>窃取防御
+Steal Defense
+* [HackingType|HackToGrantShipLine_ODSS_All|description]
+>其他防御结构设计正在两个孤立扇区进行研究。大多数明显源自人类，但AI已进行了各种更新，包括在某些情况下采用外星技术。在AI被警觉并关闭该扇区之前，你可以通过黑客攻击获取每个扇区仅一个的蓝图。一旦两个扇区都被攻破，服务器将自毁。
+>
+>成功的黑客攻击将向你的站点授予一条新的防御线（具体是哪一种将在本描述末尾注明）。在极少数情况下，你可能会发现该防御结构仅能与指挥站配合，或某种特定类型的指挥站配合，或存在其他限制。
+>
+>一旦一个扇区被黑客攻击，它将揭示来自下一个扇区的一整套新的潜在防御线。
+>
+>随着你对结构进行多次连续的黑客攻击，AI的反应将变得越来越狂暴；因此请务必小心。
+Other defensive structure designs are under research in two isolated sectors.  Most are recognizably human in origin, but the AI has been making various updates, including adapting in alien technology in some cases.  You can hack to retrieve the blueprints for just one per sector before the AI is alerted and shuts down that sector.  Once both sectors are breached, the server will self-destruct.
+        
+A successful hack will grant a new defensive line to your stations (which ones is noted at the end of this description).  In a few rare cases, you may note that the defensive structure only works with command stations, or a certain kind of command station, or some other limitation.
+
+Once a sector is hacked, it reveals a whole new set of potential defensive lines from the next sector.
+
+As you hack the structure successive times, the AI response gets increasingly ferocious; so do be careful of that.
+* [HackingType|HackToGrantShipLine_ODSS_SingleBattlestation|display_name]
+>窃取防御线（3X For One）
+Steal Defense Line (3X For One)
+* [HackingType|HackToGrantShipLine_ODSS_SingleBattlestation|short_name]
+>窃取防御
+Steal Defense
+* [HackingType|HackToGrantShipLine_ODSS_SingleBattlestation|description]
+>其他防御结构设计正在两个孤立扇区进行研究。其中大部分明显具有人类起源，但AI已进行了多项更新，包括在某些情况下采用外星技术。你可在AI被警觉并关闭该扇区前，通过入侵获取每个扇区仅有的一个蓝图。一旦两个扇区均被突破，服务器将自毁。
+>
+>此类入侵成功后，仅会为执行入侵的要塞或堡垒提供新的防御线，但其获得数量为正常值的三倍。
+>
+>当一个扇区被入侵后，将揭示下一个扇区全新的潜在防御线选项。
+>
+>随着对同一结构的连续入侵，AI的反应将变得愈发激烈；请务必注意这一点。
+Other defensive structure designs are under research in two isolated sectors.  Most are recognizably human in origin, but the AI has been making various updates, including adapting in alien technology in some cases.  You can hack to retrieve the blueprints for just one per sector before the AI is alerted and shuts down that sector.  Once both sectors are breached, the server will self-destruct.
+        
+A successful hack of this sort will grant a new defensive line ONLY to the battlestation or citadel that did the hack, but it will grant thrice the normal amount to them.
+
+One a sector is hacked, it reveals a whole new set of potential defensive lines from the next sector.
+
+As you hack the structure successive times, the AI response gets increasingly ferocious; so do be careful of that.
+* [HackingType|HackToGrantShipLine_DarkSpire|display_name]
+>窃取暗影尖塔生产线
+Steal Dark Spire Line
+* [HackingType|HackToGrantShipLine_DarkSpire|short_name]
+>窃取线路
+Steal Line
+* [HackingType|HackToGrantShipLine_DarkSpire|description]
+>入侵这个复仇发生器将使执行此操作的舰队获得几艘{Dark Spire}舰船，但可能会带来毁灭性的后果；你是否愿意在深渊中点燃战火？
+Hacking this Vengeance Generator will give the Fleet that did it a few of the Dark Spire ships, but it might have devastating consequences; are you willing to set a fire upon the deep?
+* [HackingType|HackToGrantShipLine_DarkSpire|choice_text]
+>您想将哪个船队线添加到该黑客的舰队中？
+Which ship line would you like to add to the fleet of this hacker?
+* [HackingType|HackToGrantShipLine_HRF|display_name]
+>借用HRF线路
+Borrow HRF Line
+* [HackingType|HackToGrantShipLine_HRF|short_name]
+>借用线路
+Borrow Line
+* [HackingType|HackToGrantShipLine_HRF|description]
+>人类抵抗军战斗机说：‘希望这能帮上忙！’
+The Human Resistance Fighters say 'Hope this helps!'
+* [HackingType|HackToGrantShipLine_HRF|choice_text]
+>您想将哪条船级添加到该黑客的舰队中？
+Which ship line would you like to add to the fleet of this hacker?
+* [HackingType|HackToGrantTech_TechVault|display_name]
+>授予技术
+Grant Technology
+* [HackingType|HackToGrantTech_TechVault|short_name]
+>授予科技
+Grant Tech
+* [HackingType|HackToGrantTech_TechVault|description]
+>我们可以通过压倒AI的安全网络来提取记录，但这样做会触发自毁序列。\n\n破解这个将允许玩家解锁一项新科技。通过这种方式解锁科技不会增加使用Science进行研究的成本。
+We can overload the AI's security network to extract the records, but doing so will trigger a self destruct sequence. 
+
+Hacking this will allow the player to unlock a new Tech. Unlocking a Tech this way does not increase the cost of doing it with Science.
+* [HackingType|Sabotage|display_name]
+>破坏敌人
+Sabotage An Enemy
+* [HackingType|Sabotage|short_name]
+>破坏
+Sabotage
+* [HackingType|Sabotage|description]
+>入侵并摧毁该星球上的少数几个敌方建筑。并非所有防御建筑都能被破坏。
+Hack into and destroy one of a few enemy structures on this planet. Not every defensive structure can be sabotaged.
+* [HackingType|SabotageDire|display_name]
+>破坏危险敌人
+Sabotage A Dire Enemy
+* [HackingType|Reprogram|display_name]
+>重新编程敌人
+Reprogram An Enemy
+* [HackingType|Reprogram|short_name]
+>重编程
+Reprogram
+* [HackingType|Reprogram|description]
+>入侵并夺取这颗星球上少数敌方建筑，将其变为己方！并非所有敌方单位都容易以这种方式被俘虏，但确实存在少数例外。若该建筑在正常情况下死亡时会提升AI进度，通过此方式夺取它不会触发这一效果。由于目标很可能会试图杀死你的黑客，黑客行动执行速度非常快。
+Hack into and turn one of a few enemy structures on this planet to become yours! Not many enemy units are vulnerable to capture in this way, but there are a few. If the structure would normally increase AI Progress on death, capturing it this way does not cause that increase.  Hack runs very quickly, due to the likelihood that the target is trying to kill your hacker.
+* [HackingType|ReprogramDire|display_name]
+>重编程 Dire 敌人
+Reprogram A Dire Enemy
+* [HackingType|AccessOutguardBeacon|display_name]
+>与Outguard建立联系
+Make Contact With Outguard
+* [HackingType|AccessOutguardBeacon|short_name]
+>接触Outguard
+Contact Outguard
+* [HackingType|AccessOutguardBeacon|description]
+>入侵此信标将允许你联系部分远卫——这支残存的反AI势力可为你提供援助。由于此操作将通过AI通信渠道进行，因此预计会引发AI的强烈反应。然而一旦建立联系，远卫将在整个战役中根据需要为你所用。他们可直接被召唤至远离你领地的星球，不会产生深空打击或反制打击惩罚，且常能抵达你自身难以直接前往的区域。
+>
+>许多远卫还能在常规战斗中扭转局势，若你需要的话。其他一些远卫则具备更实用或经济相关的特殊功能。
+Hacking this beacon will allow you to contact some of the Outguard -- remnant anti-AI forces that can come to your aid.  Since this is going to be routed through the AI communication channels, expect heavy AI response to this. However, once contacted, the Outguard will be at your disposal as-needed for the rest of your campaign.  They can be called directly to planets far from your territory, they don't incur deepstrike or counterstrike penalties, and they can often reach places you may have trouble directly going yourself.  
+        
+Many outguard can also turn the tide of a conventional battle, if you need them to.  Some others have other functions that are more utilitarian or economic in nature.
+* [HackingType|HackSomeFactionsBeacon|display_name]
+>与……某人建立联系
+Make Contact With... Someone
+* [HackingType|HackSomeFactionsBeacon|description]
+>入侵此信标将邀请某人进入银河系...
+Hacking this beacon will invite someone into the galaxy...
+* [HackingType|ProvokeVengeanceStrike|display_name]
+>复仇突袭
+Provoke Vengeance Strike
+* [HackingType|ProvokeVengeanceStrike|description]
+>完成此次入侵将导致暗塔发动复仇打击，所有复仇发生器将同时派出舰队攻击一切。
+Finishing this Hack will cause the Dark Spire to launch a Vengeance Strike, wherein every Vengeance Generator will simultaneously launch a fleet to attack, well, everything.
+* [HackingType|RenderVengeanceGeneratorVulnerable|display_name]
+>使复仇发生器变得脆弱
+Render Vengeance Generator Vulnerable
+* [HackingType|RenderVengeanceGeneratorVulnerable|description]
+>入侵此复仇发生器将使其对常规武器变得脆弱。这可能会引发极其强烈的Dark Spire反应。
+Hacking this Vengeance Generator will make it vulnerable to conventional weaponry. This is likely to provoke an extremely strong Dark Spire response
+* [HackingType|DestabilizeWormhole|display_name]
+>不稳定虫洞
+Destabilize Wormhole
+* [HackingType|DestabilizeWormhole|description]
+>此黑客攻击使exogalactic wormhole不稳定并坍塌。
+This Hack destabilize and collapse the exogalactic wormhole.
+* [HackingType|TameTelium|display_name]
+>驯服泰利姆
+Tame Macrophage Telium
+* [HackingType|TameTelium|description]
+>入侵该星球上的Telium，将其转化为你的阵营。此入侵将导致其忽略自然生产链中的精神部分，释放出大量狂怒的采集器来保卫自身。
+Hack the mindset of a Telium on this planet, converting it to your cause. This hack will cause it ignore the mental part of its natural production chain, releasing swarms of angry Enraged Harvesters to defend itself.
+* [HackingType|DecodingNanobots|display_name]
+>解码纳米机器人
+Decode Nanobots
+* [HackingType|DecodingNanobots|description]
+>入侵纳米机器人蜂巢核心，将其策反为你的盟友。从那时起，蜂巢将倾尽所有能量去摧毁AI。这将不会轻松。
+Hack the core Nanobot Hive in order to subvert them into being your allies. From then on, the Hive will devote all of its energy to destroying the AI. This will not be easy.
+* [HackingType|DeploySpyNanites_Watch|display_name]
+>监视星球
+Watch Planet
+* [HackingType|DeploySpyNanites_Watch|description]
+>此黑客部署间谍纳米机器人，将为你提供该星球的永久视野。\n\n你可以使用后勤或军事指挥站的侦察能力，或使用间谍来替代此功能。但如果你需要持续监控一个远离你边界的星球，纳米机器人可能是更合适的选择。
+This hack deploys spy nanites that will grant you permanent vision on this planet.  
+        
+You can use the recon ability of logistical or military command stations instead of this, or use spies, as well.  But if there's a planet far from your borders that you need to keep tabs on, then nanites may be the way to go.
+* [HackingType|DeploySpyNanites_Explore|display_name]
+>探索星球
+Explore Planet
+* [HackingType|DeploySpyNanites_Explore|description]
+>此黑客行动部署间谍纳米机器人以探索该星球。
+This hack deploys spy nanites to Explore this planet.
+* [HackingType|HackToGrantShipLine_Sphere|display_name]
+>夺取戴森线
+Steal Dyson Line
+* [HackingType|HackToGrantShipLine_Sphere|description]
+>这将允许玩家将新的舰船系列授予黑客旗舰（距离目标最近的那艘）。\n\n此黑客行动会使戴森球暂时对你敌对。
+This will allow the player to acquire a new ship line to the hacking Flagship (the one closest to the target).
+
+This hack will Antagonize the Dyson Sphere against you for a while.
+* [HackingType|HackToGrantShipLine_Sphere|choice_text]
+>您想将哪个舰船系列添加到该黑客的舰队中？
+Which ship line would you like to add to the fleet of this hacker?
+* [HackingType|IncreaseSphereProduction|display_name]
+>增加 Sphere 生产系统
+Increase Sphere Production
+* [HackingType|IncreaseSphereProduction|description]
+>此黑客将使该球体的每秒预算增加+200%。效果叠加。\n请注意，当球体舰船容量低于10%时，其预算将变为三倍。\n预计球体会对干扰其系统的行为感到愤怒。最终它会冷静下来，并可能成为有用的盟友。希望AI没有让它对我们产生敌意的手段。
+This Hack will increase this Sphere's per second budget by +200% per hack. Stacks additively.
+Note that when the Sphere ship capacity is below 10%, its budget is tripled.
+
+Expect the Sphere to react angrily to messing with its systems. It'll eventually calm down and can become a useful ally. Hopefully the AI doesn't have a way to make it hostile against us.
+* [HackingType|IncreaseSphereMaxStrength|display_name]
+>提升Sphere最大强度
+Increase Sphere Max Strength
+* [HackingType|IncreaseSphereMaxStrength|description]
+>此黑客将每次增加该Sphere的最大强度200%。效果叠加。\n\n预计该Sphere会对其系统被干扰产生愤怒的反应。最终它会冷静下来并成为有用的盟友。希望AI没有让它对我们产生敌意的方法。
+This Hack will increase this Sphere's Max Strength by +200% per hack. Stacks additively.
+
+Expect the Sphere to react angrily to messing with its systems. It'll eventually calm down and can become a useful ally. Hopefully the AI doesn't have a way to make it hostile against us.
+* [HackingType|IncreaseSphereHopRange|display_name]
+>增加 Sphere Hop 范围
+Increase Sphere Hop Range
+* [HackingType|IncreaseSphereHopRange|description]
+>此黑客将增加该球体建造的飞船的跳跃次数1次。预计Sphere会对干扰其系统感到愤怒。它最终会冷静下来并成为有用的盟友。希望AI没有让它对我们敌对的方法。
+This Hack will increase the number of hops that ships built by this sphere will wander by 1.
+
+Expect the Sphere to react angrily to messing with its systems. It'll eventually calm down and can become a useful ally. Hopefully the AI doesn't have a way to make it hostile against us.
+* [HackingType|SearchForRelic|display_name]
+>搜索尖塔遗物
+Search for Spire Relic
+* [HackingType|SearchForRelic|description]
+>用辐射淹没系统以协助捕捉穿越银河的遗迹。遗迹将出现，或共振频率会告知你该行星距离遗迹有多远。\n\n若你确实在此找到遗迹，请做好准备！需准备好庞大的舰队进行保护，在途中的行星部署防御设施也会有很大帮助。你可能需要暂停并决定遗迹的去向。\n\n若你未能迅速做出决定，将被AI部队围攻并死亡，因为AI部队会不断生成直到你将遗迹转移到安全地点，因此暂停是个好主意。\n\n在多人游戏中，破解遗迹的玩家将控制该城市。
+Flood the system with radiation that will help capture a Relic falling through the galaxy. The Relic will appear, or the resonance frequency will tell you how far this planet is from the Relic.
+
+In the event that you DO find the Relic here, be prepared!  Be ready with huge fleets to protect it, and holding planets en route with defenses can help a lot too. Be ready to probably pause and figure out where you want to send the Relic.
+
+You will be swarmed and die if you don't make a decision quickly, as AI forces spawn endlessly until you get this thing to safety, so pausing is a good idea.
+
+In multiplayer, the player who hacks for the relic will have control over the resulting city.
+* [HackingType|AnalyzeSpireDebris|display_name]
+>分析尖塔残骸
+Analyze Spire Debris
+* [HackingType|AnalyzeSpireDebris|description]
+>分析残骸将为你提供一些科技点。
+Analyzing the debris will give you some Science.
+* [HackingType|StealTeliumDebris|display_name]
+>窃取巨噬细胞残骸
+Steal Macrophage Debris
+* [HackingType|StealTeliumDebris|description]
+>对这颗星球上的Telium进行黑客攻击，以窃取其Spire残骸。其大幅提升的生产能力将导致它派出大量Spire感染的采集器向你进攻，做好准备。当任务完成后，Telium将自毁，激怒所有采集器。
+Hack the Telium on this planet in order to steal its Spire Debris. Its vastly increased production capabilities will result in it throwing countless number of Spire Infested Harvesters at you, so be prepared. When finished, the Telium will self destruct, enraging all Harvesters.
+* [HackingType|HackToStealWarhead_SpireSphere|display_name]
+>窃取弹头设计：SpireSphere
+Steal Warhead Design
+* [HackingType|HackToStealWarhead_SpireSphere|description]
+>允许你潜入Sphere的数据库，偷取强力弹头的设计图。\n预期会遭到严厉的回应，并留下长久的怨恨。
+Allows you to sneak into the Sphere's databanks and steal schematics for a powerful Warhead.
+
+Expect a harsh response, and a held grudge.
+* [HackingType|HackToStealWarhead_SpireSphere|choice_text]
+>为您的黑客舰队选择一个弹头设计来窃取。
+Choose a Warhead design to steal for your hacker fleet.
+* [HackingType|HackToStealInterplanetaryWeapon_SpireSphere|display_name]
+>窃取星际武器 /SpireSphere
+Steal Interplanetary Weapon
+* [HackingType|HackToStealInterplanetaryWeapon_SpireSphere|description]
+>允许你潜入Sphere的数据库，窃取一台极其强大的星际武器的设计图。\n预料到严厉的报复和长久的恩怨。
+Allows you to sneak into the Sphere's databanks and steal schematics for an extremely powerful Interplanetary Weapon.
+
+Expect a harsh response, and a held grudge.
+* [HackingType|HackToStealInterplanetaryWeapon_SpireSphere|choice_text]
+>选择一个弹头设计来窃取，用于你的黑客舰队。
+Choose a Warhead design to steal for your hacker fleet.
+* [HackingType|ActivateNomadStructure|display_name]
+>激活游牧控制结构
+Activate Nomad Control Structure
+* [HackingType|ActivateNomadStructure|description]
+>此黑客攻击将激活此被禁用的结构；它将赋予你对星球移动的一定影响力。你可以永久停止游牧结构，或将其撞向另一颗星球。
+>
+>此黑客攻击将为你提供额外的黑客选项以控制游牧星球，但不会超出这些选项地改变游戏玩法。
+This hack will activate this disabled Structure; it will grant you some influence over the planet's movement. You can either stop the Nomad permanently or crash it into another planet.
+
+This hack will grant you additional hacking options to control the Nomad Planet, but will not modify gameplay beyond those options.
+* [HackingType|DeactivateNomadStructure|display_name]
+>停用游牧星球结构
+Stop Nomad Planet
+* [HackingType|DeactivateNomadStructure|description]
+>该黑客攻击将停用游牧星球核心枢纽。它将永久停止该星球的移动。
+This hack will deactivate the Nomad Planet Nexus. It will permanently stop the planet from moving.
+* [HackingType|SendNomadToNearestAIKing|display_name]
+>选择游牧者坠毁目标
+Select Nomad Crash Target
+* [HackingType|SendNomadToNearestAIKing|description]
+>激活后，这颗星球将飞向选定目标并撞毁目标，摧毁双方星球。AI将对此做出强烈反应，Exo力量在第一分钟内稳步增长至峰值强度。
+Once activated, this planet will fly to the chosen target and crash into it, destroying both planets. The AI will respond very strongly to this, with the Exo strength steadily increasing over the first minute to its peak strength.
+* [HackingType|DestroyProbe|display_name]
+>摧毁探测器
+Destroy Probe
+* [HackingType|DestroyProbe|description]
+>通过摧毁探测器，你可以阻止Zenith Miner的到来。
+By destroying the probe you will prevent the Zenith Miner from arriving.
+* [HackingType|RerouteProbe|display_name]
+>重定向探测
+Reroute Probe
+* [HackingType|RerouteProbe|description]
+>将探测器移动到你选择的相邻已探索星球
+Move the probe to an adjacent explored planet of your choice
+* [HackingType|ReprogramProbeForFasterShips|display_name]
+>重编程探测器：更快的飞船
+Reprogram Probe: faster ships
+* [HackingType|ReprogramProbeForFasterShips|description]
+>通过重新编程此探测器，你可以让Zenith Miner改变行星而非摧毁它。\n\n此黑客将导致Zenith Miner降低行星重力，使所有飞船在行星上移动更快。
+By reprogramming this probe you can make the Zenith Miner change the planet rather than destroying it.
+
+This hack will cause the Zenith Miner to decrease the planetary gravity, causing all ships to move faster on the planet.
+* [HackingType|ReprogramProbeForSlowerShips|display_name]
+>重编程探测器：使飞船减速
+Reprogram Probe: slower ships
+* [HackingType|ReprogramProbeForSlowerShips|description]
+>通过重新编程此探测器，可使Zenith Miner改变行星而非摧毁它。\n此黑客行为将导致Zenith Miner增加行星重力，使所有飞船在行星上移动变慢。
+By reprogramming this probe you can make the Zenith Miner change the planet rather than destroying it.
+
+This hack will cause the Zenith Miner to increase the planetary gravity, causing all ships to move slower on the planet.
+* [HackingType|MakePlanetNomadic|display_name]
+>重编程探测器：使星球游牧
+Reprogram Probe: Make Planet Nomadic
+* [HackingType|MakePlanetNomadic|description]
+>通过重新编程此探测器，你可以让Zenith Miner改变星球而非摧毁它。\n\n此黑客行为将使星球变为游牧状态；它现在将像游牧星球一样行动。请注意，此星球不会拥有游牧核心枢纽，因此你无法撞击或停止它。
+By reprogramming this probe you can make the Zenith Miner change the planet rather than destroying it.
+
+This hack will cause the planet to become Nomadic; it will now act just like a Nomad Planet. Note that this planet will not have a Nomad Nexus, so you won't be able to crash or stop it.
+* [HackingType|ZATruce|display_name]
+>脆弱的停战
+An Uneasy Truce
+* [HackingType|ZATruce|description]
+>触发与至高拱顶的临时停战。
+>
+>至高拱顶将不再将你视为敌对目标，除非他们处于扩张模式或内战中。这意味着他们有时会对您和平，有时会敌对；在最好的情况下，他们只是不稳定的盟友，因此请谨慎。
+>
+>仅对"Hostile To All"类型的拱顶有效。
+>
+>使用此黑客手段将防止其他任何黑客手段再次被用于此传送门。
+Trigger a temporary truce with the Zenith Architrave.
+
+The Zenith Architrave will stop seeing you as hostile unless they are in Expansion mode or in Civil War. This means that they will be sometimes peaceful and sometimes hostile to you; they are Uneasy Allies at best, so be cautious.
+
+Only works with 'Hostile To All' Architraves.
+
+Using this hack will prevent any other hacks from ever being used against this portal.
+* [HackingType|HackToGrantShipLine_ZenithArchitrave|display_name]
+>授予舰船线
+Grant Ship Line
+* [HackingType|HackToGrantShipLine_ZenithArchitrave|description]
+>此黑客行动将授予新的船队线，但Castra将被淘汰并成为制造极其危险的Architrave飞船的工厂。
+This hack will grant a new ship line, but the Castra will phase out and become a factory for extremely dangerous Architrave ships.
+* [HackingType|HackToGrantShipLine_ZenithArchitrave|choice_text]
+>您想将哪条船级添加到此黑客的舰队中？
+Which ship line would you like to add to the fleet of this hacker?
+* [HackingType|HackToGrantShipLine_ZenithArchitrave_Portal|display_name]
+>授予巡洋舰
+Grant Cruiser
+* [HackingType|HackToGrantShipLine_ZenithArchitrave_Portal|description]
+>此黑客将授予一艘强大的巡洋舰，一支精英shipline，但会阻止其他任何黑客手段再次被用于此传送门。
+This hack will grant a powerful cruiser, an elite shipline, but prevent any other hacks from ever being used against this portal.
+* [HackingType|ZAQuiesce|display_name]
+>静默拱顶
+Quiesce the Architrave
+* [HackingType|ZAQuiesce|description]
+>暂时禁用Architrave传送门，并阻止ZA进入战争模式。这将使他们成为易受攻击的目标。\n\n当传送门解除封锁时，他们将对你非常不满。\n\n使用此黑客手段将永久阻止其他任何黑客手段被用于此传送门。
+Temporarily disables the Architrave Portal, and prevents the ZA from entering War Mode. This will make them easy pickings.
+
+When the portal is unblocked, they will be very unhappy with you.
+
+Using this hack will prevent any other hacks from ever being used against this portal.
+* [HackingType|HackToGrantShipLine_DarkZenith|display_name]
+>授予舰船线 / DarkZenith
+Grant Ship Line
+* [HackingType|HackToGrantShipLine_DarkZenith|description]
+>此黑客攻击将授予一条新的舰船生产线。
+This hack will grant a new ship line.
+* [HackingType|HackToGrantShipLine_DarkZenith|choice_text]
+>您想将哪个舰种添加到此黑客的舰队中？
+Which ship line would you like to add to the fleet of this hacker?
+* [HackingType|HackToGrantCruiser_DarkZenith|display_name]
+>授予巡洋舰
+Grant Cruiser
+* [HackingType|InitiateShowdown|display_name]
+>发起对决
+Initiate Showdown
+* [HackingType|InitiateShowdown|description]
+>触发决战装置最终决战
+Trigger the showdown device final battle
+* [HackingType|RetrieveSpentScience_Necromancer|display_name]
+>检索已花费的科学
+Retrieve Spent Science
+* [HackingType|RetrieveSpentScience_Necromancer|custom_hacking_display_string_instead_of_name]
+>已获取 {RelatedInt} 科学点数 来自 {RelatedString}
+Retrieved {RelatedInt} Science From {RelatedString}
+* [HackingType|ClaimShowdownDevice|display_name]
+>夺取对决装置
+Claim Showdown Device
+* [HackingType|ClaimShowdownDevice|description]
+>为亡灵术士夺取此对峙装置；对于人类帝国，正常情况下在占领星球后将正常夺取此建筑。
+Claims this showdown device for the Necromancer; for the human empire, you will claim this structure normally after capturing the planet.
+* [HackingType|UpgradeNecromancerFlagship|display_name]
+>旗舰升级
+Flagship Mark Up
+* [HackingType|UpgradeNecromancerFlagship|description]
+>将此旗舰的标记等级提升1级。
+Increases the mark level of this flagship by one.
+* [HackingType|UpgradeNecromancerNecropolis|display_name]
+>死城升级
+Necropolis Mark Up
+* [HackingType|UpgradeNecromancerNecropolis|description]
+>将该死城的标记等级提升一级。
+Increases the mark level of this Necropolis by one.
+* [HackingType|MovePhylactery|display_name]
+>移动圣物
+Move Phylactery
+* [HackingType|MovePhylactery|description]
+>更改Phylactery和您选择的另一个未受损的Necropolis的星球。如果您的Phylactery将死亡但存在至少一个合适的Necropolis且Essence充足，这将自动发生，并随机选择一个Necropolis。
+Change the planets of the Phylactery and another non-crippled Necropolis of your choice. If your Phylactery would die but there is at least one suitable Necropolis and enough Essence, this will happen automatically with a random Necropolis.
+* [HackingType|MoveNecropolis|display_name]
+>移动 Necropolis
+Move Necropolis
+* [HackingType|MoveNecropolis|description]
+>将此要塞与其他未受损的要塞的星球进行交换。您不能通过这种方式与Phylactery交换。
+Swap the planets of this Necropolis and another non-crippled Necropolis of your choice. You cannot swap with the Phylactery this way.
+* [HackingType|TransformNecromancerFlagship|display_name]
+>转换旗舰
+Transform Flagship
+* [HackingType|TransformNecromancerFlagship|description]
+>将此旗舰转换为已声称 {Blueprints} 的旗舰变种之一。
+Transforms this flagship into one of the flagship variants whose Blueprints you have claimed.
+* [HackingType|ClaimSkeletonAmplifier|display_name]
+>夺取骨架放大器
+Claim Skeleton Amp
+* [HackingType|ClaimSkeletonAmplifier|description]
+>夺取此骨骼放大器的控制权。
+Takes control of this Skeleton Amplifier.
+* [HackingType|ClaimWightAmplifier|display_name]
+>占领增幅器
+Claim Wight Amp
+* [HackingType|ClaimWightAmplifier|description]
+>夺取此亡灵增幅器的控制权。
+Takes control of this Wight Amplifier.
+* [HackingType|ClaimMummyAmplifier|display_name]
+>夺取Mummy放大器
+Claim Mummy Amp
+* [HackingType|ClaimMummyAmplifier|description]
+>夺取此 Mmummy Amplifier 的控制权。
+Takes control of this Mmummy Amplifier.
+* [HackingType|RiftHack|display_name]
+>裂隙圣殿骑士骇入
+Hack Templar Rift
+* [HackingType|RiftHack|description]
+>亡灵法师可以入侵这些虫洞，从圣殿骑士那里窃取强大的技术。随后可能会遭到圣殿骑士的突袭。
+The Necromancer can hack these rifts to steal powerful technology from the Templar. Expect a Templar assault afterward.
+* [HackingType|RiftHack|choice_text]
+>我们该如何增强部队？
+How shall we strengthen our forces?
+* [HackingType|CorruptCastle|display_name]
+>腐化圣殿骑士防御
+Corrupt Templar Defenses
+* [HackingType|CorruptCastle|description]
+>此黑客将腐蚀圣殿骑士的防御并授予你一个新的防御结构。
+This hack will corrupt the Templar defenses and grant you a new defensive structure.
+* [HackingType|TransformElderling|display_name]
+>转换Elderling
+Transform Elderling
+* [HackingType|TransformElderling|description]
+>通过用黑客辐射轰击长老，可使其转化为更强大的形态。击败该强大形态将获得其亡灵旗舰的<color=#E16CFF>蓝图</color>。每个长老拥有独特的<color=#E16CFF>蓝图</color>，为旗舰赋予特定武器。注意，击杀献祭型长老会按长老强度比例增加<color=#ff5454>AIP</color>。
+<![CDATA[By blasting an Elderling with hacking radiation, you can cause it to transform into a more powerful form. Defeating this powerful form will grant its Necromancer Flagship <color=#E16CFF>Blueprint</color>. Each Elderling has a unique <color=#E16CFF>Blueprint</color> that grants the Flagship its specific weapon. Beware, killing a Sacrificial Elderling will increase <color=#ff5454>AIP</color> in proportion to the power level of the Elderling.]]>
+* [HackingType|TransformElderling|choice_text]
+>我们要转换哪个Elderling？
+Which elderling will we transform?
+* [HackingType|LureElderling|display_name]
+>诱饵：Elderlings
+Lure Elderlings
+* [HackingType|LureElderling|description]
+>此黑客将发射辐射，引诱所有将该星球纳入其领地的Elderlings前往该星球。这非常有用，可以将Elderlings引离原位置以攻击其他目标，或用于战斗 Royale。\n{}
+This hack will emit radiation to lure any Elderlings with this planet in its Territory to this planet. This is very useful to get Elderlings out of position to attack another target, or for a battle royale.
+* [HackingType|TrackElderling|display_name]
+>追踪Elderling领地
+Tracks Elderling Territory
+* [HackingType|TrackElderling|description]
+>通过用黑客辐射轰击长老，可以揭示其通常巡逻的区域和其他重要数据，鼠标悬停时可浏览\n\n此外，使用长老信息银河显示模式（设置过滤器为Elderling Information），可以快速查看其许多统计数据，并点击以完整可视化其领土
+By blasting an Elderling with hacking radiation, you can reveal the territory it normally patrols, and other important data, which can be browsed by mousing over it at any time.
+
+Additionally, using the Elderling Information galaxy display mode (set filter to Elderling Information), you can see many of their stats at a glance, and you can click on it to visualize its territory in full.
+* [HackingType|TrackElderling|choice_text]
+>我们将追踪哪个elderling？
+Which elderling will we track?
+* [HackingType|SummonTranscendantElderling|display_name]
+>召唤超越者长老
+Summon Transcendant Elderling
+* [HackingType|SummonTranscendantElderling|description]
+>通过使用黑客辐射轰击长老，你可以尝试将一个恐怖的长老召唤至银河系中。他们将出现在银河系的其他位置，你可追踪并猎杀他们以获取大量精华。
+By blasting an Elderling with hacking radiation, you can attempt to summon a terrifying Elderling into the galaxy. They will appear elsewhere in the galaxy, and you may hunt them down for an exceptional quantity of Essence.
+* [HackingType|MultiPhasicConduitHack|display_name]
+>入侵多相位导管
+Hack Multi-Phasic Conduit
+* [HackingType|MultiPhasicConduitHack|description]
+>通过此导管发送黑客辐射，你将为另一侧的存在提供信标，使其能够穿越过来。
+>
+><color=#ffb020>做好准备：</color> 此次入侵将触发<color=#ff6a5a>立即战斗</color>，并导致<color=#ff6a5a>Apkallu</color>加入你的一方，而Malware将加入AI一方。
+<![CDATA[By sending hacking radiation through this conduit, you provide a beacon for something on the other side to be able to come through.
+
+<color=#ffb020>Be prepared:</color> this hack triggers an <color=#ff6a5a>immediate battle</color> and will cause the <color=#ff6a5a>Apkallu</color> to join your side and the Malware to join the AI.]]>
+* [HackingType|BreachNexus|display_name]
+>入侵核心枢纽
+Breach Nexus
+* [HackingType|BreachNexus|description]
+>Apkallu旗舰必须入侵核心枢纽，并且必须是距离该结构最近的旗舰。该星球上的Apkallu部队随后将潜入Apsu，以干扰Malware在那里的行动。
+An Apkallu Flagship must hack the Nexus, and must be the closest flagship to that structure. Apkallu forces on this planet will then Dive into the Apsu to disrupt the Malware's efforts there.
+* [HackingType|SealFissure|display_name]
+>封锁裂缝
+Seal Fissure
+* [HackingType|SealFissure|description]
+>Apkallu旗舰必须入侵裂缝，并且必须是该建筑最近的旗舰。为此，它们将潜入Apsu以干扰该处的Malware行动。
+An Apkallu Flagship must hack the Fissure, and must be the closest flagship to that structure. To do so, they will Dive into the Apsu to disrupt the Malware's efforts there.
+* [HackingType|CorruptedZigguratCapture|display_name]
+>净化被腐蚀的齐格拉特
+Purify Corrupted Ziggurat
+* [HackingType|CorruptedZigguratCapture|description]
+>通过用黑客辐射轰击这个齐格拉特，Apkallu可以将其带入现实并击败恶意软件的侵扰。\n\n一旦被黑，齐格拉特将永久留在该星球上，因此请谨慎选择位置！\n\n占领齐格拉特将使Apkallu获得更强的升级和更好的资源。这是一个非常重要的目标。
+By blasting this Ziggurat with hacking radiation, the Apkallu can bring it into this reality and defeat the Malware infestation.
+
+Once hacked, the Ziggurat will permanently remain on this planet, so choose a spot wisely!
+
+Claiming a Ziggurat will grant the Apkallu access to stronger upgrades and better resources. It is a very high priority objective.
+* [HackingType|TransformApkalluFlagship|display_name]
+>转换旗舰
+Transform Flagship
+* [HackingType|TransformApkalluFlagship|description]
+>将此旗舰转换为你已解锁的旗舰变种之一。
+Transforms this flagship into one of the flagship variants you have claimed.
+* [HackingType|SwapApkalluDuru|display_name]
+>交换星球
+Swap Planets
+* [HackingType|SwapApkalluDuru|description]
+>交换此结构与您选择的Esangil、Birtu或Duru的星球。二者均不能被摧毁。Enki塔（Apkallu帝国）无法移动。\n此黑客将摧毁两颗星球上的所有驻军结构。
+Swap the planets of this structure and an Esangil, Birtu or Duru of your choice. Neither can be crippled. The Tower of Enki (for the Apkallu Empire) cannot be moved.
+
+This hack will destroy any Garrison structures on both planets.
+* [HackingType|ClaimApkalluTemen|display_name]
+>夺取 Temen / Apkallu
+Claim Temen
+* [HackingType|ClaimApkalluTemen|description]
+>Apkallu 可以控制这个 Temen。
+>
+>Temen 是 Apkallu 的关键经济结构；它们是朝圣者的中转站，还可以建造防御工事。
+The Apkallu can take control of this Temen.
+
+Temen are critical economic structures for the Apkallu; they are way stations for Pilgrims, and can also build defensive structures.
+* [HackingType|ClaimApkalluNamburbi|display_name]
+>夺取废弃风险分析器
+Claim Abandoned Risk Analyzer
+* [HackingType|HackToGrantShipLine_RenegadeSpire|display_name]
+>劫持叛逆者生产线 /
+Steal Renegade Line
+* [HackingType|HackToGrantShipLine_RenegadeSpire|short_name]
+>窃取线路
+Steal Line
+* [HackingType|HackToGrantShipLine_RenegadeSpire|choice_text]
+>您想将哪条船级添加到此黑客的舰队中？
+Which ship line would you like to add to the fleet of this hacker?
+* [HackingType|HackToGrantShipLine_RenegadeSpire|description]
+>破解此 Shard Reliquary 将授予执行黑客行动的旗舰一艘船队线。
+Hacking this Shard Reliquary will grant a ship line to the hacking Flagship.
+* [HackingType|DismantleStronghold|display_name]
+>拆除要塞
+Dismantle Stronghold
+* [HackingType|DismantleStronghold|description]
+>允许你破坏要塞；要塞及其所有建筑将被摧毁。你将获得部分Orichalcum退款。
+Allows you to dismantle a stronghold; the stronghold and all its structures are destroyed. You will get a partial refund on Orichalcum.
+* [HackingType|GrantModules|display_name]
+>授予模块
+Grant Modules
+* [HackingType|GrantModules|description]
+>授予此旗舰一个模块点数。
+Grants a module point to this flagship.
+* [HackingType|ClaimMoonDysonSidekick|display_name]
+>占领月球 / 戴森球辅助单位
+Claim Moon
+* [HackingType|ClaimMoonDysonSidekick|description]
+>夺取此坠毁的Reaper Moon控制权；这允许你将其变为属于自己的月球；可归属任意派系。
+Takes control of this crashed Reaper Moon; this allows you to make it a Moon of your own; it can be for any faction.
+* [HackingType|ClaimMoonNonDysonSidekick|description]
+>夺取对这颗坠毁的Reaper Moon的控制权；这允许你将其变为自己的卫星。
+Takes control of this crashed Reaper Moon; this allows you to make it a Moon of your own.
+* [HackingType|SubvertSuperTerminalForArmada|display_name]
+>渗透超级终端 / 舰队
+Subvert Super Terminal
+* [HackingType|ChooseEpistyleProduction|display_name]
+>埃皮斯泰尔生产系统
+Epistyle Production
+* [HackingType|ChooseEpistyleProduction|description]
+>允许你选择Epistyle将要建造的内容
+Allows you to choose what an Epistyle will build
+* [HackingType|ChooseFlagshipForEpistyle|display_name]
+>Epistyle 集结目标
+Epistyle Rally Target
+* [HackingType|ChooseFlagshipForEpistyle|description]
+>允许你指定此epistyle生产出来的舰船将加入哪艘旗舰。默认为'最近的舰队'。
+Allows you to specify which flagship this epistyle's produced ships will join. Default is 'the closest fleet'.
+* [HackingType|ClaimDZFlagship|display_name]
+>夺取DZ旗舰
+Claim DZ Flagship
+* [HackingType|ClaimDZFlagship|description]
+>夺取Dark Zenith旗舰的控制权。
+Takes control of this Dark Zenith Flagship.
+* [HackingType|FimbulwinterPlanet|display_name]
+>Fimbulwinter 星球
+Fimbulwinter Planet
+* [HackingType|FimbulwinterPlanet|description]
+>Fimbulwinter降临于这颗星球。完成时将获得Science，并允许你的舰船在星球上移动更快。
+The Fimbulwinter descends upon this planet. When completed, this will grant Science and allow your ships to move more quickly on the planet.
+* [HackingType|ReclaimArchitraveTerritory|display_name]
+>收复Architrave领土
+Reclaim Architrave Territory
+* [HackingType|ReclaimArchitraveTerritory|description]
+>将Zenith Architrave从星球上驱逐出去。他们被允许重新占领，但更倾向于不占领防御严密的星球。通过加强防御，你可能能够阻止他们重新占领这颗星球。
+Push the Zenith Architrave back from the planet. They are allowed to reclaim it, but prefer not to claim heavily defended planets. You can probably prevent them from reclaiming this planet by fortifying it heavily.
+* [HackingType|ClaimSpireFlagship|display_name]
+>占领尖塔旗舰
+Claim Spire Flagship
+* [HackingType|ClaimSpireFlagship|description]
+>夺取此 Spire Flagship 的控制权。
+Takes control of this Spire Flagship.
+* [HackingType|ClaimDZFortress|display_name]
+>夺取DZ堡垒
+Claim DZ Fortress
+* [HackingType|ClaimDZFortress|description]
+>夺取此Dark Zenith堡垒的控制权；如果被摧毁，该堡垒将变为中立，你需要再次入侵它。
+Takes control of this Dark Zenith Fortress; if killed this fortress will become neutral and you'll need to hack for it again.
+* [HackingType|ClaimDZRegionProtector|display_name]
+>占领前哨
+Claim Encampment
+* [HackingType|ClaimDZRegionProtector|description]
+>夺取此Dark Zenith Encampment的控制权。
+Takes control of this Dark Zenith Encampment.
+* [HackingType|ClaimMinorSocketIncreaser|display_name]
+>夺取次要锻造厂
+Claim Minor Forge
+* [HackingType|ClaimMinorSocketIncreaser|description]
+>夺取此Forge的控制权，为你的阵营所用。
+Takes control of this Forge for your faction.
+* [HackingType|ClaimMajorSocketIncreaser|display_name]
+>夺取主要接口增幅器
+Claim Major Forge
+* [HackingType|ClaimMinorSocketIncreaser_Armada|display_name]
+>占领小型Socket增加器_舰队
+Claim Minor Forge
+* [HackingType|ClaimMinorSocketIncreaser_Apkallu|display_name]
+>占领小规模插槽增加器_Apkallu
+Claim Minor Forge
+* [HackingType|ClaimMajorSocketIncreaser_Armada|display_name]
+>占领主接口增幅器_舰队
+Claim Major Forge
+* [HackingType|ClaimMinorProducer|display_name]
+>夺取小型生产者
+Claim Minor Producer
+* [HackingType|ClaimMinorProducer|description]
+>夺取此Producer的控制权，为你的阵营所用。
+Takes control of this Producer for your faction.
+* [HackingType|ClaimMajorProducer|display_name]
+>夺取主要生产者
+Claim Major Producer
+* [HackingType|HackForMetal|display_name]
+>为Octiron的黑客攻击
+Hack For Octiron
+* [HackingType|HackForMetal|description]
+>消耗此建筑以向黑客舰队提供Octiron。这些资源随后可被Epistyles或Terminii使用。
+Consumes this structure to grant Octiron to the hacking fleet. These resources can then be used by Epistyles or Terminii
+* [HackingType|HackForGreen|display_name]
+>骇入：Thaumite
+Hack For Thaumite
+* [HackingType|HackForGreen|description]
+>消耗此建筑以向破解舰队提供Thaumite。这些资源随后可用于Epistyles或Terminii
+Consumes this structure to grant Thaumite to the hacking fleet. These resources can then be used by Epistyles or Terminii
+* [HackingType|HackForBlue|display_name]
+>为切洛尼姆的黑客攻击
+Hack For Chelonium
+* [HackingType|HackForBlue|description]
+>消耗此建筑以向破解舰队授予Chelonium。这些资源随后可被Epistyles或Terminii使用。
+Consumes this structure to grant Chelonium to the hacking fleet. These resources can then be used by Epistyles or Terminii
+* [HackingType|HackForWhite|display_name]
+>为Alhahest而战
+Hack For Alhahest
+* [HackingType|HackForWhite|description]
+>消耗该结构以向破解舰队授予Alhakest。这些资源随后可被Epistyles或Terminii使用
+Consumes this structure to grant Alhakest to the hacking fleet. These resources can then be used by Epistyles or Terminii
+* [HackingType|HackForRed|display_name]
+>对Izumite的黑客攻击
+Hack For Izumite
+* [HackingType|HackForRed|description]
+>消耗此建筑以向黑客舰队提供Izumite。这些资源随后可被Epistyles或Terminii使用。
+Consumes this structure to grant Izumite to the hacking fleet. These resources can then be used by Epistyles or Terminii
+* [HackingType|HackForBlack|display_name]
+>针对Skrith的黑客攻击
+Hack For Skrith
+* [HackingType|HackForBlack|description]
+>消耗此结构以向黑客舰队授予Skrith。这些资源随后可被Epistyles或Terminii使用。
+Consumes this structure to grant Skrith to the hacking fleet. These resources can then be used by Epistyles or Terminii
+* [HackingType|DepositResources|display_name]
+>转移资源
+Transfer Resources
+* [HackingType|DepositResources|description]
+>将资源从这艘旗舰存入这个epistyle
+Deposit resources from this flagship to this epistyle
+* [HackingType|TransformArmory|display_name]
+>转换灾祸附庸军械库
+Transform Scourge Vassal Armory
+* [HackingType|TransformArmory|description]
+>将此附庸军械库转换为其他种族的军械库
+Change this Vassal Armory into that of another race
+* [HackingType|MarkupSpawner|display_name]
+>标记生成器
+Mark Up Spawner
+* [HackingType|MarkupSpawner|description]
+>如果该生成器拥有足够的经验，提升其标记等级。
+Increase the mark level of this spawner if it has enough experience.
+* [HackingType|MarkupArmory|display_name]
+>标记武器库
+Mark Up Armory
+* [HackingType|MarkupArmory|description]
+>如果该军械库拥有足够的经验，提升其Mark等级。
+Increase the mark level of this armory if it has enough experience.
+* [HackingType|MarkupBestiary|display_name]
+>标记图鉴
+Mark Up Bestiary
+* [HackingType|MarkupBestiary|description]
+>如果其经验足够，提升此图鉴的标记等级。
+Increase the mark level of this bestiary if it has enough experience.
+* [HackingType|MarkupFortress|display_name]
+>标记堡垒
+Mark Up Fortress
+* [HackingType|MarkupFortress|description]
+>如果其拥有足够的经验，提升此堡垒的标记等级。
+Increase the mark level of this fortress if it has enough experience.
+* [HackingType|ClaimScourgeFlagship|display_name]
+>夺取Scourge旗舰
+Claim Scourge Flagship
+* [HackingType|ClaimScourgeFlagship|description]
+>夺取此旗舰的控制权。
+Takes control of this flagship.
+* [HackingType|ClaimArmadaStarbase|display_name]
+>占领星际基地
+Claim Starbase
+* [HackingType|ClaimArmadaStarbase|description]
+>夺取这个星际基地的控制权。
+Takes control of this Starbase.
+* [HackingType|DismantleArmadaStarbase|display_name]
+>拆除星际基地
+Dismantle Starbase
+* [HackingType|DismantleArmadaStarbase|description]
+>拆除此星基地，以便建造另一个。
+Dismantle this starbase so you can build another one.
+* [HackingType|ArmadaSabotage|display_name]
+>破坏敌人
+Sabotage An Enemy
+* [HackingType|ArmadaSabotage|short_name]
+>破坏
+Sabotage
+* [HackingType|ArmadaSabotageDire|display_name]
+>破坏一个可怕的敌人
+Sabotage A Dire Enemy
+* [HackingType|ArmadaReprogram|display_name]
+>重编程敌人
+Reprogram An Enemy
+* [HackingType|ArmadaReprogram|short_name]
+>重编程
+Reprogram
+* [HackingType|SummonTiberiumAbomination|display_name]
+>召唤泰伯利亚怪物 (→Tyd)
+Summon Tyderian Abomination (→Tyd)
+* [HackingType|SummonTiberiumAbomination|description]
+>通过用黑客辐射轰击这条矿脉，你可以召唤出一个强大的敌人。击败此敌人可获得更多Tyderian！希望它不会逃跑，之后再来猎杀你……
+By blasting this vein with hacking radiation, you can call forth a powerful enemy. Defeat this enemy and get more Tyderian!
+
+Hope it doesn't run away and come hunt you later...
+* [HackingType|SummonTiberiumEschaton|display_name]
+>召唤泰德里安终焉（→Sci）
+Summon Tyderian Eschaton (→Sci)
+* [HackingType|SummonTiberiumEschaton|description]
+>通过用黑客辐射轰击这个静脉，你可以召唤出一个强大的敌人。击败此敌人并获得更多Science！
+>
+>希望它不会逃跑，之后再来猎杀你……
+By blasting this vein with hacking radiation, you can call forth a powerful enemy. Defeat this enemy and get more Science!
+
+Hope it doesn't run away and come hunt you later...
+* [HackingType|EmpowerVein|display_name]
+>培养 {Tyderian Vein}
+Cultivate Tyderian Vein
+* [HackingType|EmpowerVein|description]
+>通过用黑客辐射轰击这条静脉，可以鼓励它建造新的Veins。
+>
+>这有风险；种植Tyderian可以为你带来大量资源，但它可能会失控。
+By blasting this vein with hacking radiation, you can encourage it to build new Veins.
+
+This is risky; farming Tyderian can get you a lot of resources, but it can grow out of control.
+* [HackingType|EnterMultiphase|display_name]
+>进入多相位
+Enter Multiphase
+* [HackingType|EnterMultiphase|description]
+>通过使用黑客力量，你可以生成足够的量子辐射，让这艘旗舰短暂进入Multi-Phase。
+By using hacking power, you are able to generate enough quantum radiation to allow this flagship to briefly enter Multi-Phase.
+* [HackingType|SearchForRelicSidekick|display_name]
+>搜索尖塔遗物
+Search for Spire Relic
+* [HackingType|SearchForRelicSidekick|description]
+>用辐射淹没系统，以帮助捕捉穿越银河的遗物。遗物会出现，或者共振频率会告诉你这颗行星距离遗物有多远。\n\n如果你确实在这里找到了遗物，请做好准备！准备好庞大的舰队来保护它，途中用防御设施占领行星也会有很大帮助。准备好可能需要暂停并决定要将遗物送往何处。\n\n如果你不迅速做出决定，你将被围攻并死亡，因为AI部队会不断生成，直到你将这个东西安全转移，因此暂停是个好主意。\n\n在多人游戏中，破解遗物的玩家将控制结果城市。
+Flood the system with radiation that will help capture a Relic falling through the galaxy. The Relic will appear, or the resonance frequency will tell you how far this planet is from the Relic.
+
+In the event that you DO find the Relic here, be prepared!  Be ready with huge fleets to protect it, and holding planets en route with defenses can help a lot too. Be ready to probably pause and figure out where you want to send the Relic.
+
+You will be swarmed and die if you don't make a decision quickly, as AI forces spawn endlessly until you get this thing to safety, so pausing is a good idea.
+
+In multiplayer, the player who hacks for the relic will have control over the resulting city.
+* [HackingType|AnalyzeSpireSidekickDebris|display_name]
+>分析尖塔碎片
+Analyze Spire Debris
+* [HackingType|AnalyzeSpireSidekickDebris|description]
+>分析残骸将为你提供一些科技点
+Analyzing the debris will give you some Science.
+
+

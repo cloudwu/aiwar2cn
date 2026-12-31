@@ -1,0 +1,20 @@
+* [TutorialCategory|Basics|display_name]
+>基础
+Basics
+* [TutorialCategory|Basics|description]
+>关于如何游戏的入门教程。
+The starting tutorials on how to play.
+* [TutorialCategory|Factions|display_name]
+>阵营
+Factions
+* [TutorialCategory|Factions|description]
+>关于如何游玩特定派系的教程。
+Tutorials about how to play with specific factions.
+* [TutorialCategory|Examples|display_name]
+>示例
+Examples
+* [TutorialCategory|Examples|description]
+>并非正式教程，而是为有意制作教程或剧本的玩家准备的示例，展示如何搭建教程或剧本（无需编程！）
+Not real tutorials, but examples of how to set up tutorials or scenarios for people looking to do that (no coding required!).
+
+

@@ -1,0 +1,75 @@
+* [Expansion|1_The_Spire_Rises|display_name]
+>扩展1：尖塔崛起
+The Spire Rises
+* [Expansion|1_The_Spire_Rises|abbreviation]
+>TSR /尖塔升起
+TSR
+* [Expansion|1_The_Spire_Rises|description]
+>除了在安装此扩展包后任何游戏中均可获得的新可捕获物、炮塔和其他船只外，还有两个主要的新阵营。  
+>
+>Scourge 是您最大的敌人，AI 最聪明且最危险的子群。Fallen Spire 是您最强大的盟友，为您提供前所未有的火力。  
+>
+>首次发布：2020年2月27日
+In addition to some new capturables, turrets, and other ships that are available in any game once this expansion is installed, there are two major new factions.
+          
+The Scourge is your greatest foe, the smartest and most dangerous sub-group of the AI. The Fallen Spire is your greatest ally, providing you with unprecedented firepower.
+
+Initially Released: Feb 27, 2020
+* [Expansion|2_Zenith_Onslaught|display_name]
+>巅峰猛攻
+Zenith Onslaught
+* [Expansion|2_Zenith_Onslaught|abbreviation]
+>ZO
+ZO
+* [Expansion|2_Zenith_Onslaught|description]
+>除了为您的舰队新增精英舰船外，该扩展包在安装后可在任何游戏中使用多种地图和AI类型。\n\n该扩展包还带来了‘Zenith’势力的回归；无论作为盟友还是敌人，这些派系为每场游戏增添了全新的深度和复杂性。\nDark Zenith入侵。Zenith Architrave宣称主权。Zenith Miners吞噬星球。Nomad Planets持续改写星图。\n\n首次发布：2021年5月18日
+In addition to new Elite ships for your fleets, this expansion has a number of map and AI types available in any game once this expansion is installed.
+
+This expansion also features the return of the Zenith; these factions, whether friend or foe, add a whole new level of depth and complexity to every game.
+Dark Zenith invade. The Zenith Architrave stakes its claim. Zenith Miners devour planets. Nomad Planets continually rewrite the star charts.
+
+Initially Released: May 18th 2021
+* [Expansion|3_The_Neinzul_Abyss|display_name]
+>涅因祖尔深渊
+The Neinzul Abyss
+* [Expansion|3_The_Neinzul_Abyss|abbreviation]
+>NA
+NA
+* [Expansion|3_The_Neinzul_Abyss|description]
+>我们以前曾遭遇过Neinzul，但从未见过这样的场面；现在，面对他们强大的长老族、狂野蜂巢、助战的爆破工兵等全新势力。  
+>
+>全新的“玩家类型”——Necromancer，为你带来全然不同的游戏方式：收集Essence，对抗Templars，收割敌人。  
+>
+>最初发布日期：2022年4月22日
+We have encountered the Neinzul before, but never like this; now meet the full might of their Elderlings, wild hives, helpful sappers and more.  
+		  
+A new 'player type' of Necromancer also gives you entirely new ways to play the game -- gather Essence, fight the Templars, and harvest your enemies.
+
+Initially Released: April 22nd, 2022
+* [Expansion|4_Forge_Of_Titans|display_name]
+>泰坦熔炉
+Forge of Titans
+* [Expansion|4_Forge_Of_Titans|abbreviation]
+>FOT /泰坦锻造
+FOT
+* [Expansion|4_Forge_Of_Titans|description]
+>除了新增的AI类型、地图类型和敌对派系，该扩展包还提供了平衡版的Beacons和全新的玩家类型。
+>
+>Apkallu是一个为逃离Malware而迁徙的文明，Malware是一种新型的AI，正以病毒般的方式向统治地位蔓延。作为被Apkallu感染的帝国，你必须在Malware的腐化吞噬AI本身之前，拯救Apkallu舰队残存的部分。
+>
+>该扩展包包含五部完整战役，其中的故事与所有先前扩展包均有联动。
+>
+>该扩展包还整合了完整的Forge of Empires模组，解锁了大量额外的AI类型、地图类型和玩家类型。
+>
+>最初发布日期：202年11月23日
+In addition to new AI types, map types, and enemy factions, this expansion also provides a balanced version of Beacons and a new player type.
+
+The Apkallu are a migratory civilization fleeing the Malware, a virulent new form of AI clawing its way toward dominance. As the Apkallu-Infused Empire, you must save what's left of their fleet before the Malware's corruption can consume the AI itself.
+
+Five full campaigns ship with this expansion, including stories that cross over with every prior expansion.
+
+This expansion also folds in the entire Forge of Empires mod, unlocking a wide range of additional AI types, map types, and player types.
+
+Initially Released: November 23rd, 2026
+
+

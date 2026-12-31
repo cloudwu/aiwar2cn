@@ -1,0 +1,313 @@
+* [FleetDesignTemplate|AssaultFleet|display_name]
+>突击舰队
+Assault Fleet
+* [FleetDesignTemplate|AssaultFleet|description]
+>由多种舰船组成的坚韧舰队，其中一艘驱逐舰能够瘫痪敌方炮塔。其Porcupine舰可造成巨大伤害，但非常脆弱。
+A tough mix of ships with a frigate capable of disabling enemies turrets. Its Porcupine ships can inflict extreme damage, but are very fragile.
+* [FleetDesignTemplate|OmniscientStartingFleet|display_name]
+>全知舰队
+Omniscient Fleet
+* [FleetDesignTemplate|OmniscientStartingFleet|description]
+>专为对抗隐形单位而设计的舰队，旨在寻找并摧毁它们。
+A mix hating stealth units and created to find and destroy them.
+* [FleetDesignTemplate|DenialStartingFleet|display_name]
+>封锁初始舰队
+Denial Fleet
+* [FleetDesignTemplate|DenialStartingFleet|description]
+>一种专注于压制敌人的配置，同时舰队其余部分负责击毁关键目标并消灭残余部队。
+A mix focusing on suppressing enemies while the rest of the fleet takes out key targets and finish off stragglers.
+* [FleetDesignTemplate|ClassicStartingDefenses|display_name]
+>经典防御 / ClassicStartingDefenses
+Classic Defenses
+* [FleetDesignTemplate|ClassicStartingDefenses|description]
+>这个经典组合擅长阻止或减缓通过虫洞的来敌，并对中型敌人有良好的火力。\n选择相同的起始战斗站两次时，第二次选择会随机化。
+This classic mix is good at stopping or slowing things as they come through your wormholes, and has good firepower against midsized foes.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|ShieldStartingDefenses|display_name]
+>盾牌防御
+Shield Defenses
+* [FleetDesignTemplate|ShieldStartingDefenses|description]
+>从你的母星开始时附带额外力场，并配备少量但威力强大的炮塔，以及狙击手。\n重复选择同一起始战斗站时，第二次选择将随机化。
+Start with an extra forcefield on your home planet, and some very powerful turrets in small quantities.  Also snipers.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|EclecticStartingDefenses|display_name]
+>折衷防御
+Eclectic Defenses
+* [FleetDesignTemplate|EclecticStartingDefenses|description]
+>哇，这真是五花八门。工程增强、一些常规炮塔、雷区、额外牵引光束，以及一些移动哨兵护卫舰。做好应对任何情况的准备！\n选择相同的起始战斗站两次会使第二次选择随机化。
+Wow this is all over the place.  Engineering boosts, some regular turrets, minefields, extra tractor beams, and some mobile sentry frigates.  Be prepared for anything!
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|MinelayerStartingDefenses|display_name]
+>水雷舰初始防御
+Minelayer Defenses
+* [FleetDesignTemplate|MinelayerStartingDefenses|description]
+>大型数量的各种地雷场，加上范围效果类型的炮塔，用于当你真的想对母星进行彻底布防时。\n选择相同的初始战斗站两次将会随机化第二次的选择。
+Large numbers of all the kinds of minefields, plus area-of-effect type turrets, for when you really want to booby-trap the heck out of your homeworld.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|WebbedStartingDefenses|display_name]
+>网状初始防御
+Webbed Defenses
+* [FleetDesignTemplate|WebbedStartingDefenses|description]
+>此配置对隐身舰船、引擎较弱的舰船、小型舰船群以及高能量操作成本的舰船效果显著。\n选择相同的起始战斗站两次时，第二次选择将随机化。
+This mix is great against cloaking ships, ships with weak engines, groups of small ships, and ships with high energy operation costs.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|ClassicStartingFleet|display_name]
+>经典舰队
+Classic Fleet
+* [FleetDesignTemplate|ClassicStartingFleet|description]
+>这个经典组合没有特别突出的某一点，但对任何敌人都能应对自如。力场的存在更让事情变得更好。
+This classic mix isn't good at any one particular thing, but is well-rounded against any foe.  The forcefields just make things even better.
+* [FleetDesignTemplate|CloakedStartingFleet|display_name]
+>隐匿舰队
+Cloaked Fleet
+* [FleetDesignTemplate|CloakedStartingFleet|description]
+>悄无声息地接近，随后随意摧毁目标，凭借这支强大且可选隐形的舰队。
+Get in unseen, then wreck stuff as you see fit, with this powerful and optionally-invisible force.
+* [FleetDesignTemplate|ParasiticStartingFleet|display_name]
+>寄生舰队
+Parasitic Fleet
+* [FleetDesignTemplate|ParasiticStartingFleet|description]
+>窃取敌方资源并利用其自身力量对抗他们，尽管这支舰队本身并不直接具备同等实力。
+Steal from the enemy and use their own strength against them, even though this fleet is not directly as strong by itself.
+* [FleetDesignTemplate|RaidStartingFleet|display_name]
+>突袭舰队
+Raid Fleet
+* [FleetDesignTemplate|RaidStartingFleet|description]
+>快速移动，猛烈打击。
+Move fast, strike hard.
+* [FleetDesignTemplate|DoorkickerStartingFleet|display_name]
+>破门者舰队
+Doorkicker Fleet
+* [FleetDesignTemplate|DoorkickerStartingFleet|description]
+>侧重于突破单位，带有一些群体控制能力，并配备了一些攻城护卫舰，可在需要时对大型目标造成巨大伤害。
+Bit of a focus on breaching units, with a touch of crowd control and some siege frigates along to punch giant holes in large targets when required.
+* [FleetDesignTemplate|ConsumerStartingFleet|display_name]
+>消费者舰队
+Consumer Fleet
+* [FleetDesignTemplate|ConsumerStartingFleet|description]
+>以吞噬敌方舰船和建筑为主，同时配备数量充足的轰炸机用于摧毁目标，并拥有大型狙击星舰提供远程火力支援。
+Mostly focused on eating enemy ships and structures, but also has a healthy complement of bombers for smashing things, and large sniper starships for adding fire support from afar.
+* [FleetDesignTemplate|StartingCombatEngineerAndFactoryCombo|display_name]
+>战斗支援
+Combat Support
+* [FleetDesignTemplate|StartingCombatEngineerAndFactoryCombo|description]
+>一支数量可观的战斗工程师部队，可随你前往任何想去的地方，无论是敌方星球还是其他区域——再加上一座移动工厂，配备基础战斗无人机，即使深入敌方领地也能随你携带！
+A decent number of Combat Engineers that can go anywhere you please, enemy planets or otherwise -- plus a mobile factory with basic combat drones that you can take with you even deep into enemy territory!
+* [FleetDesignTemplate|StartingCombatEngineerAndRejuvenatorFactoryCombo|display_name]
+>再生支援
+Rejuvenated Support
+* [FleetDesignTemplate|StartingCombatEngineerAndRejuvenatorFactoryCombo|description]
+>大量战斗工程师，可前往任何您想去的地方，无论是敌方星球还是其他区域——此外还配备了一座可携带的移动工厂，附带诱饵无人机用于吸收敌方火力，即使深入敌方领地也能随行！
+Lots of Engineers that can go anywhere you please, enemy planets or otherwise -- plus a mobile factory with decoy drones that soak up enemy fire that you can take with you even deep into enemy territory!
+* [FleetDesignTemplate|StartingCombatEngineerAndOverloaderFactoryCombo|display_name]
+>支援
+Overloader Support
+* [FleetDesignTemplate|StartingCombatEngineerAndOverloaderFactoryCombo|description]
+>少量可自由前往任何地点（包括敌方星球）的战斗工程师，加上一个可携带至敌方领地深处的移动工厂，配备{}结构禁用无人机……当其在附近时还会加速友方舰船！
+A small number of Combat Engineers that can go anywhere you please, enemy planets or otherwise -- plus a mobile factory with structure disabling drones that you can take with you even deep into enemy territory... that also speeds up allied ships when it is around!
+* [FleetDesignTemplate|Mod_TurtleDefenses|display_name]
+>龟甲防御
+Turtle Defenses
+* [FleetDesignTemplate|Mod_TurtleDefenses|description]
+>一种高度防御性的组合，旨在阻止所有类型的攻击。拥有独特的建造力场的能力。\n选择相同的起始战斗站两次将使第二次选择随机化。
+A highly defensive mix meant to stop all kind of attacks. Has the unique ability to build forcefields.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_IndiscretionDefenses|display_name]
+>Indiscretion 防御
+Indiscretion Defenses
+* [FleetDesignTemplate|Mod_IndiscretionDefenses|description]
+>一种针对使用类似突袭舰的入侵的强力克制组合。\n若两次选择相同的起始战斗站，第二次将随机化。
+A nasty combination created to hard-counter incursions using raid-like ships.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_DenudingDefenses|display_name]
+>削弱防御
+Denuding Defenses
+* [FleetDesignTemplate|Mod_DenudingDefenses|description]
+>此处对绕过防护和吸引注意的侧重相当不恰当。在范围内极其强大，但对更冷静、射程更远的对手无能为力。\n选择相同的起始战斗站两次将使第二次选择随机化。
+A fairly indecent focus on bypassing protection and attracting attention here. Extremely powerful within range but helpless against cooler, longer-ranged opposition.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_ObservantDefenses|display_name]
+>监察防御
+Observant Defenses
+* [FleetDesignTemplate|Mod_ObservantDefenses|description]
+>全能型配置，威力不容小觑。将更强大的群体型Harmonic集中部署在一颗星球，其余炮塔分散至其他星球，即可应对大多数威胁。\n若两次选择相同的起始战斗站，第二次将随机化。
+An All-rounder mix that can pack a punch. Stack the stronger-in-pack Harmonic on one planet while spreading the rest of the turrets around your planets, you'll be ready for most problems.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_InordinateDefenses|display_name]
+>过多防御
+Inordinate Defenses
+* [FleetDesignTemplate|Mod_InordinateDefenses|description]
+>火力过剩是该设计模板的定义。它围绕压倒性力量展开，大型威胁将迅速被消灭。\n请注意群攻单位。\n若选择相同的起始战斗站两次，第二次将随机化。
+Excessive firepower is the definition of this build. It's all about overkill and bigger threats will die fast. Just watch out for swarmers.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_StupefyDefenses|display_name]
+>使防御失效
+Stupefy Defenses
+* [FleetDesignTemplate|Mod_StupefyDefenses|description]
+>如果你需要暂停行动，这就是你要找的东西。麻痹效果无处不在，无时不有。只需带点别的东西来击杀目标。\n选择相同的起始战斗站两次会使第二次选择随机化。
+If you need to pause the action this is what you're looking for. Paralysis effects everywhere and in everything. Just bring something else to kill stuff.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_RaiderDefenses|display_name]
+>突袭防御
+Raider Defenses
+* [FleetDesignTemplate|Mod_RaiderDefenses|description]
+>银河系中常见的仅用于突袭的战斗站初始变种。这种专精型建造方案配备了比通常更多的炮塔，在进攻时表现出色。成本低廉且部署迅速，但过于专精。
+>选择相同的初始战斗站两次时，第二次将随机生成。
+A starting variant of the often found raid-only battlestation laying around the Milky Way. This mono-focused build has more turrets than usual and is powerful on the offense. Cheap and fast to deploy but too overspecialized.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_ChewingDefenses|display_name]
+>Chewing 防御
+Chewing Defenses
+* [FleetDesignTemplate|Mod_ChewingDefenses|description]
+>近距离混合配置，用于摧毁群集单位和脆弱的船只。其每秒伤害虽分散，但胜过许多其他配置。\n选择相同的起始战斗站两次时，第二次选择将随机化。
+A close-range mix used to wreck swarmers and fragile ships. Its sheer damage-per-second is diffused but outshines many others mixes.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_ArtilleryDefenses|display_name]
+>火力防御
+Artillery Defenses
+* [FleetDesignTemplate|Mod_ArtilleryDefenses|description]
+>为围攻爱好者量身打造的全狙击手混合配置，可在原地消灭所有目标。请不要指望重力站能独自阻止对你的火炮基地进行炸毁或狙击的尝试。\n选择相同的初始战斗站两次时，第二个将随机化。
+The all-sniper mix of choice for a siege enthusiast who wants to kill everything without moving from where they stand. Just don't expect the gravitic station to single-handedly stop attempts to blow up or snipe your artillery site.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_FishingDefenses|display_name]
+>捕鱼防御
+Fishing Defenses
+* [FleetDesignTemplate|Mod_FishingDefenses|description]
+>用拦截者诱使敌人靠近，用crusher将其拉近，然后用Tesla电死他们。与引力站协同作用，防止猎物逃跑。\n选择相同的起始战斗站两次会使第二次选择的战斗站随机化。
+Bait the enemy closer with interceptor, reel them in with crusher then shock them to death with Tesla. A synergistic mix with a gravitic station to prevent your prey from fleeing.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_DivorceDefenses|display_name]
+>离婚防御
+Divorce Defenses
+* [FleetDesignTemplate|Mod_DivorceDefenses|description]
+>这种痛苦的混合策略旨在保持与敌方的距离，同时以巨大的打击逐步重创对手。效果可怕。代价高昂。\n选择相同的起始战斗站两次将使第二次选择随机化。
+This painful mix is all about keeping the other side at a distance, while slowly hammering them with big blows. Terrifyingly effective. Pricy.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_DualityDefenses|display_name]
+>双重防御
+Duality Defenses
+* [FleetDesignTemplate|Mod_DualityDefenses|description]
+>一种讽刺地使用核心科技的特殊组合。无论大小，有隐形或无隐形。对（大多数）事物都有应对措施。不过，不要期待奇特效果。选择相同的起始战斗站两次会随机化第二个。
+A specialized combination ironically using Core technology. Small or large, cloaked and not. This has a response to (most) things. Don't expect exotic effects however.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_ImpregnableDefenses|display_name]
+>不可攻破的防御
+Impregnable Defenses
+* [FleetDesignTemplate|Mod_ImpregnableDefenses|description]
+>要塞，最佳防御敌军。装有牵引武器的炮塔在入口处阻止敌军，巴士底要塞覆盖出口，而高耸的堡垒则俯瞰两侧。防护站可为巴士底要塞组件提供掩护和伤害加成。选择相同的起始战斗站两次将使第二次选择随机化。
+Fortifications to stop enemies armies at its best. Tractor-armed turrets to stop enemy armies at the entrance, Bastille to cover the exit and looming fortresses to loom over both. The shielded station can provide cover and damage boost to its bastille complement.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_EscalationDefenses|display_name]
+>升级防御
+Escalation Defenses
+* [FleetDesignTemplate|Mod_EscalationDefenses|description]
+>一种用于部署炮塔的强力组合，可产生逐步增强的效果。酸性炮塔将提升对目标的伤害，而Makeshift模块会生成一群爆炸无人机。最适合用于机动进攻，搭配群集舰队使用。\n若两次选择相同的起始战斗站，第二次将随机化。
+A potent mix about deploying turrets for every increasing effects. The acid turrets will boost damage against its targets and Makeshift provides a swarm of explosive drones. Best used for mobile offense, with swarmers fleets.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|Mod_TabloidDefenses|display_name]
+>通俗防御
+Tabloid Defenses
+* [FleetDesignTemplate|Mod_TabloidDefenses|description]
+>一个效率存疑但出人意料全面的混杂组合。\n选择相同的起始战斗站两次将随机化第二个。
+An eclectic mix of questionable efficiency but somehow surprisingly well-rounded.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|GiantSlayerFleet|display_name]
+>巨像杀手舰队
+GiantSlayer Fleet
+* [FleetDesignTemplate|GiantSlayerFleet|description]
+>专为消灭大型目标而设计的舰队组合。速度缓慢且容易受到strikecraft攻击。
+A mix focused on killing big targets. Slow and vulnerable to strikecraft.
+* [FleetDesignTemplate|SniperFleet|display_name]
+>狙击舰队
+Sniper Fleet
+* [FleetDesignTemplate|SniperFleet|description]
+>专精狙击舰队，能够从进入点对任何目标发动攻击。擅长摧毁战略目标。造价高昂且在正面交锋中表现不佳。
+A dedicated sniper fleet that can strike at anything from its entry point. Excellent for taking out strategic targets. Expensive and not so great at straight up fights.
+* [FleetDesignTemplate|DemolitionFleet|display_name]
+>爆破舰队
+Demolition Fleet
+* [FleetDesignTemplate|DemolitionFleet|description]
+>由专注于爆炸的舰船组合而成。火力强大，但速度较慢且缺乏集中性。
+A combination of ships that is all about explosions. Excellent firepower but somewhat slow and unfocused.
+* [FleetDesignTemplate|UndyingStartingFleet|display_name]
+>不朽舰队
+Undying Fleet
+* [FleetDesignTemplate|UndyingStartingFleet|description]
+>特别坚韧的舰队，擅长遏制大规模部队而不引发反击。
+A particularly resilient fleet adept at holding large forces at bay without prompting counterattacks.
+* [FleetDesignTemplate|BroadsideFleet|display_name]
+>舷侧舰队
+Broadside Fleet
+* [FleetDesignTemplate|BroadsideFleet|description]
+>由高伤害、长距离且昂贵的舰船组成，可执行压倒性首击。\n普遍缓慢的装填时间与糟糕的速度，鼓励在装载时快速重新定位。
+A mix of high-damage and long range expensive ships to carry out overwhelming alpha strike. Universally slow reload time and terrible speed encourage quick repositioning while loaded.
+* [FleetDesignTemplate|OnslaughtFleet|display_name]
+>突击舰队
+Onslaught Fleet
+* [FleetDesignTemplate|OnslaughtFleet|description]
+>专为适应Zenith Onslaught而设计的舰队，使用所有新技术。
+A fleet designed to adapt to the Zenith Onslaught, using all new technologies.
+* [FleetDesignTemplate|ReversalMinelayerDefenses|display_name]
+>逆转防御
+Reversal Defenses
+* [FleetDesignTemplate|ReversalMinelayerDefenses|description]
+>大量地雷，加上伏击炮塔和冲击炮塔，用于在真正想要扭转局势时对抗入侵者。\n选择相同的起始战斗站两次将使第二次选择随机化。
+Large numbers of mines, plus ambush and concussion turrets, for when you really want flip the tables on invaders.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|DisruptionMinelayerDefenses|display_name]
+>干扰防御
+Disruption Defenses
+* [FleetDesignTemplate|DisruptionMinelayerDefenses|description]
+>大量水雷，配合长矛与光束炮塔，用于控制咽喉要道。\n选择相同的起始战斗站两次时，第二次将随机生成。
+Large numbers of mines, plus pike and beam turrets, for when you are looking to control choke points.
+Picking the same starting battlestation twice will randomize the second one.
+* [FleetDesignTemplate|AbyssalFleet|display_name]
+>深渊舰队
+Abyssal Fleet
+* [FleetDesignTemplate|AbyssalFleet|description]
+>一支专为利用由Neinzul Abyss带来的新技术而设计的舰队。重甲、缓慢，但异域且强大。
+A fleet designed to exploit new technologies brought about by the Neinzul Abyss. Heavily armoured, slow, but exotic and powerful.
+* [FleetDesignTemplate|WardedFleet|display_name]
+>守护舰队
+Warded Fleet
+* [FleetDesignTemplate|WardedFleet|description]
+>配备轨道防御的舰队，可击退敌人。由多种船只组成，应对各种情况。
+A fleet with orbital wards that repulse enemies. Uses a motley crew of ships to handle any situation.
+* [FleetDesignTemplate|ZenithMoon|display_name]
+>顶点月
+Zenith Moon
+* [FleetDesignTemplate|ZenithMoon|description]
+>Zenith Moon 装备了专门用于撕裂和软化装甲以促进代谢的炮塔。
+The Zenith Moon is equipped with turrets designed to shred and soften armor to facilitate metabolism.
+* [FleetDesignTemplate|NeinzulMoon|display_name]
+>尼因祖尔月球
+Neinzul Moon
+* [FleetDesignTemplate|NeinzulMoon|description]
+>Neinzul Moon 配备了谐波炮塔，用于摧毁装甲薄弱的舰船，并将敌人转化为有用的僵尸。
+The Neinzul Moon is equipped with harmonic turrets to ravage poorly armored ships and convert foes into useful zombies.
+* [FleetDesignTemplate|SpireMoon|display_name]
+>尖塔月
+Spire Moon
+* [FleetDesignTemplate|SpireMoon|description]
+>Spire Moon 配备了各种远程炮塔。
+The Spire Moon is equipped with various long range turrets.
+* [FleetDesignTemplate|TemplarMoon|display_name]
+>圣殿骑士月球 /
+Templar Moon
+* [FleetDesignTemplate|TemplarMoon|description]
+>Templar Moon 配备有各种远程炮塔。
+The Templar Moon is equipped with various long range turrets.
+* [FleetDesignTemplate|FiringSquadStartingFleet|display_name]
+>Firing Squad初始舰队
+Firing Squad Fleet
+* [FleetDesignTemplate|FiringSquadStartingFleet|description]
+>一支执行者炮舰小队会在反复攻击目标时造成递增伤害。它们由一艘力场护卫舰和一些搏斗型特斯拉护卫舰支援。
+A squadron of Executioner Gunboats will do ramping damage as they hit a target repeatedly. They are backed with a Forcefield frigate and some brawling tesla corvettes.
+* [FleetDesignTemplate|HeadsmanStartingFleet|display_name]
+>Headsman 舰队
+Headsman Fleet
+* [FleetDesignTemplate|HeadsmanStartingFleet|description]
+>执行者驱逐舰允许玩家对强大的单艘舰船造成强大伤害。配备蜘蛛和冲击护卫舰
+The Executioner Frigate allows the player to do strong damage to powerful single ships. Backed with Spiders and Concussion Corvettes.
+
+

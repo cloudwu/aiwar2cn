@@ -1,0 +1,104 @@
+* [PlanetNameType|Standard|display_name]
+>标准
+Standard
+* [PlanetNameType|Standard|description]
+>灵感源自著名科学家，以及来自其他作品的真实与虚构命名的行星和地点。由 Chris 和 Keith 创建。
+Inspired by famous scientists, along with real and fictional named planets and locations from other works.  Created by Chris and Keith.
+* [PlanetNameType|NoGravitas|display_name]
+>无重力
+No Gravitas
+* [PlanetNameType|NoGravitas|description]
+>灵感源自一部相当幽默的科幻系列中的短语和飞船名称。由 Draco18s 创建（Chris 编辑）。
+Inspired by phrases and spaceship names in a pretty humorous sci fi series.  Created by Draco18s (edited by Chris).
+* [PlanetNameType|FantasyMonsters|display_name]
+>奇幻怪物
+Fantasy Monsters
+* [PlanetNameType|FantasyMonsters|description]
+>灵感源自多款奇幻游戏中的怪物名称。由 Zoutzakje 创建（Chris 编辑）。
+Inspired by the names of monsters in several fantasy games.  Created by Zoutzakje (edited by Chris).
+* [PlanetNameType|KahunasRealStars|display_name]
+>卡胡纳的真实星辰
+Kahuna's Real Stars
+* [PlanetNameType|KahunasRealStars|description]
+>极其庞大的真实恒星名称列表，其中还包含它们的代号。另外藏有一些彩蛋。由 Kahuna 制作。
+Absolutely enormous list of actual star names, including codenames for them.  Plus a few Easter eggs in there.  Created by Kahuna.
+* [PlanetNameType|KahunasRealStarsNoCodenames|display_name]
+>Kahuna 的无代号恒星
+Kahuna's No-Codename Stars
+* [PlanetNameType|KahunasRealStarsNoCodenames|description]
+>极其庞大的真实恒星名称列表，但不含代号风格的名称。其中还藏有几个彩蛋。由 Kahuna 制作。
+Absolutely enormous list of actual star names, but minus the codename-y sort.  Plus a few Easter eggs in there.  Created by Kahuna.
+* [PlanetNameType|Mesopotamia|display_name]
+>美索不达米亚
+Mesopotamia
+* [PlanetNameType|Mesopotamia|description]
+>古代美索不达米亚的城市与地点。由 Badger 创作。
+Cities and locations in Ancient Mesopotamia. Created by Badger.
+* [PlanetNameType|Cities_DE|display_name]
+>城市 (DE)
+Cities (DE)
+* [PlanetNameType|Cities_DE|description]
+>这里会显示大多数德国城市的名称，前提是名称不超过 10 个字符。由 Viss Valdyr 创建。
+Most cities in Germany show up here, if they are 10 characters or fewer.  Created by Viss Valdyr.
+* [PlanetNameType|Cities_UK|display_name]
+>城市（英国）
+Cities (UK)
+* [PlanetNameType|Cities_UK|description]
+>英国的大多数城市都会出现在这里，前提是名称不超过 10 个字符。由 Viss Valdyr 创建。
+Most cities in the UK show up here, if they are 10 characters or fewer.  Created by Viss Valdyr.
+* [PlanetNameType|Cities_US|display_name]
+>城市（美国）
+Cities (US)
+* [PlanetNameType|Cities_US|description]
+>美国的大多数城市都会出现在这里，前提是名称不超过 10 个字符。由 Viss Valdyr 创建。
+Most cities in the US show up here, if they are 10 characters or fewer.  Created by Viss Valdyr.
+* [PlanetNameType|Cities_RUS|display_name]
+>城市（俄语）
+Cities (RUS)
+* [PlanetNameType|Cities_RUS|description]
+>俄罗斯的大多数城市都会出现在这里，前提是名称不超过 10 个字符。由 Viss Valdyr 创建。
+Most cities in Russia show up here, if they are 10 characters or fewer.  Created by Viss Valdyr.
+* [PlanetNameType|Cities_FRandSP|display_name]
+>城市 (FR/SPA)
+Cities (FR/SPA)
+* [PlanetNameType|Cities_FRandSP|description]
+>这里收录了法国和西班牙的大多数城市，前提是名称不超过 10 个字符。由于它们的大多数城市名都相当长，所以这是一份更短（且合并）的列表！由 Viss Valdyr 创建。
+Most cities in France and Spain show up here, if they are 10 characters or fewer.  It's a shorter (and combined) list because most of their city names are quite long!  Created by Viss Valdyr.
+* [PlanetNameType|Cities_Nederlandse|display_name]
+>城市（荷兰语）
+Cities (Dutch)
+* [PlanetNameType|Cities_Nederlandse|description]
+>大多数长度少于 10 个字符的荷兰城市、村庄和小村落；同时包含许多当地的拼写变体。由 GreatYng 创建。
+Most Dutch cities, villages, and hamlets shorter than 10 characters; also includes many local spelling variations.  Created by GreatYng.
+* [PlanetNameType|Oddball|display_name]
+>古怪
+Oddball
+* [PlanetNameType|Oddball|description]
+>旨在营造一种历史感。一个充满战事与无聊侦察船长的小世界。由 Kizor 创建。感谢 Loweko、R. Jean Mathieu、Vornicus、McMartin、Reiver、Quasispace、Derakon、Kyoshyu 以及各位匿名人士。
+Aims to give a sense of history. One heavy with warfare and bored scout captains. Created by Kizor. Thanks to Loweko, R. Jean Mathieu, Vornicus, McMartin, Reiver, Quasispace, Derakon, Kyoshyu, and the anonymous.
+* [PlanetNameType|RomanEmpire|display_name]
+>罗马帝国
+Roman Empire
+* [PlanetNameType|RomanEmpire|description]
+>罗马帝国历史上著名的地名
+Place names famous in the history of the Roman Empire
+* [PlanetNameType|HackerOS|display_name]
+>黑客操作系统
+Hacker OS
+* [PlanetNameType|HackerOS|description]
+>以黑客为主题的名称。  由 ZeroTheHero 创建。
+Hacking-themed names.  Created by ZeroTheHero.
+* [PlanetNameType|League+|display_name]
+>联盟+
+League+
+* [PlanetNameType|League+|description]
+>名称以某款热门 MOBA 为主题。由 Angel of death 创建。
+Names themed around a certain popular MOBA.  Created by Angel of death.
+* [PlanetNameType|Meles|display_name]
+>梅勒斯
+Meles
+* [PlanetNameType|Meles|description]
+>灵感源自各种獾的多样化名称集合
+A varied set of names inspired by various Badgers.
+
+

@@ -1,0 +1,74 @@
+* [FleetMetricsArchetype|InTheThick|display_name]
+>前锋
+Front Liner
+* [FleetMetricsArchetype|InTheThick|description]
+>冲锋在前；持续攻击，承受大量伤害。
+In the thick of the battle; spends most of its time firing, and tanks a lot of damage.
+* [FleetMetricsArchetype|BigDamageDealer|display_name]
+>重击者
+Heavy Hitter
+* [FleetMetricsArchetype|BigDamageDealer|description]
+>你舰队的主要伤害来源之一。
+One of your fleet's main damage sources.
+* [FleetMetricsArchetype|PunchesAboveMark|display_name]
+>后起之秀
+Underdog
+* [FleetMetricsArchetype|PunchesAboveMark|description]
+>一艘实力超群的舰船；可能值得升级。
+A ship that's punching above its weight; might be worth upgrading.
+* [FleetMetricsArchetype|WaitingForTargets|display_name]
+>超出范围
+Out of Range
+* [FleetMetricsArchetype|WaitingForTargets|description]
+>该舰船持续未能找到目标进行攻击。
+This ship consistently fails to find targets to hit.
+* [FleetMetricsArchetype|ShutDown|display_name]
+>群体控制
+Crowd Controlled
+* [FleetMetricsArchetype|ShutDown|description]
+>这艘飞船经常被敌方群体控制禁用。
+This ship is often disabled by enemy crowd control.
+* [FleetMetricsArchetype|LostEarly|display_name]
+>早期损失
+Early Casualties
+* [FleetMetricsArchetype|LostEarly|description]
+>这艘舰船在战斗初期常被摧毁。
+This ship often dies early in battle.
+* [FleetMetricsArchetype|ArrivedLate|display_name]
+>时尚地迟到
+Fashionably Late
+* [FleetMetricsArchetype|ArrivedLate|description]
+>该舰错过了大部分战斗。
+This ship missed a lot of the fight.
+* [FleetMetricsArchetype|MakingOthersBetter|display_name]
+>协同强化
+Support
+* [FleetMetricsArchetype|MakingOthersBetter|description]
+>这艘飞船为您的舰队奠定成功基础。
+This ship sets up your fleet for success.
+* [FleetMetricsArchetype|Wasteful|display_name]
+>过度杀戮者
+Overkiller
+* [FleetMetricsArchetype|Wasteful|description]
+>这艘船在过度击杀目标时会浪费大量伤害。
+This ship wastes a lot of damage overkilling its targets.
+* [FleetMetricsArchetype|Tank|display_name]
+>坦克
+Tank
+* [FleetMetricsArchetype|Tank|description]
+>该舰船在你的舰队其他部分战斗时吸收伤害。
+This ship soaks up damage while the rest of your fleet fights.
+* [FleetMetricsArchetype|HoldingFire|display_name]
+>保持开火
+Holding Fire
+* [FleetMetricsArchetype|HoldingFire|description]
+>这艘飞船在战斗中大部分时间处于待机状态。
+This ship spent most of the fight on hold fire.
+* [FleetMetricsArchetype|Underperformer|display_name]
+>表现欠佳者
+Underperformer
+* [FleetMetricsArchetype|Underperformer|description]
+>这艘舰船曾发动攻击，但未能发挥其应有的威力。
+This ship was firing, but did little damage for its strength.
+
+

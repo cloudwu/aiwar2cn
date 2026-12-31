@@ -1,0 +1,693 @@
+* [MapType|Octopus|display_name]
+>章鱼
+Octopus
+* [MapType|Octopus|description]
+>中心是一团行星，向外延伸出多条"臂"。
+>              
+>Deathwish 难度及以上不可用。
+A central block of planets with multiple 'Arms' spreading out from it.
+              
+Not available on Deathwish mode and up.
+* [MapType|Octopus|map_option|OctopusNumArms|display_name]
+>触手数量
+Number of Arms
+* [MapType|Octopus|map_option|OctopusNumArms|description]
+>地图的连接机制；控制地图的连通性。
+Linking Mechanism for Map; controls map connectivity.
+* [MapType|Simple|display_name]
+>简单
+Simple
+* [MapType|Simple|description]
+>通用型地图：行星均匀分布，并与最近的邻居相连。
+A generalist map: planets are spread evenly and connected to their nearest neighbors.
+* [MapType|Simple|map_option|SimpleLinkMethod|display_name]
+>地图链接算法
+Map Linking Algorithm
+* [MapType|Simple|map_option|SimpleLinkMethod|description]
+>简单地图的连接机制；控制行星之间的连接程度。
+Linking Mechanism for Simple; controls how connected the planets are.
+* [MapType|Simple|map_option|SimplePointDistribution|display_name]
+>星球布局
+Planet Layout
+* [MapType|Simple|map_option|SimplePointDistribution|description]
+>控制行星的基本布局。
+Controls the basic layout of the planets.
+* [MapType|Realistic|display_name]
+>真实
+Realistic
+* [MapType|Realistic|description]
+>感觉更杂乱、更自然。
+Feels more messy and organic.
+* [MapType|Realistic|map_option|RealisticLinkMethod|display_name]
+>地图链接风味
+Map Linking Flavor
+* [MapType|Realistic|map_option|RealisticLinkMethod|description]
+>现实地图的链接机制；控制行星之间的连接程度。
+Linking Mechanism for Realistic; controls how connected the planets are.
+* [MapType|Realistic|map_option|RealisticPointDistribution|display_name]
+>星球布局
+Planet Layout
+* [MapType|Realistic|map_option|RealisticPointDistribution|description]
+>控制行星的基本布局。
+Controls the basic layout of the planets.
+* [MapType|D18Rings|display_name]
+>相连环带
+Linked Rings
+* [MapType|D18Rings|description]
+>生成环，环上再生成环，环上再生成环。
+>
+>Deathwish 模式及以上不可用。
+Generates rings that are themselves generated on rings that are themselves generated on rings.
+              
+Not available on Deathwish mode and up.
+* [MapType|D18Rings|map_option|ExtraSatellitesToHitTarget|display_name]
+>命中目标的额外卫星？
+Extra Satellites To Hit Target?
+* [MapType|D18Rings|map_option|ExtraSatellitesToHitTarget|description]
+>是否应额外添加星球，以达到目标星球数量？否则这种地图类型往往会生成过少的星球。
+Should we add in extra planets in order to hit the target planet count?  Otherwise this map type has a habit of giving too few planets.
+* [MapType|D18Swirl|display_name]
+>漩涡
+Swirl
+* [MapType|D18Swirl|description]
+>星球呈同心椭球环排列，连接基于邻近程度。与 Concentric 类似。
+Planets are arranged in concentric ellipsoid rings with connections based on proximity. Similar to Concentric.
+* [MapType|D18Bubbles|display_name]
+>气泡
+Bubbles
+* [MapType|D18Bubbles|description]
+>看起来有点像肥皂泡。圆环彼此聚集在一起，并与相邻的圆环相连。
+>
+>Deathwish 模式及以上不可用。
+Kind of looks like soap bubbles. Rings clustered near each other with connections to neighboring rings.
+              
+Not available on Deathwish mode and up.
+* [MapType|D18Bubbles|map_option|PlanetsPerBubble|display_name]
+>每气泡星球数
+Planets Per Bubble
+* [MapType|D18Bubbles|map_option|PlanetsPerBubble|description]
+>每个气泡中包含多少颗行星？该数值同时也决定了气泡的总数。
+How many planets go into each bubble?  This number also then determines how many bubbles there are.
+* [MapType|D18Bubbles|map_option|RandomExtraConnections|display_name]
+>随机额外连接
+Random Extra Connections
+* [MapType|D18Bubbles|map_option|RandomExtraConnections|description]
+>气泡内部或之间应有多少额外的环？
+How many extra rings should there be in or between the bubbles?
+* [MapType|ClustersMicrocosm|display_name]
+>集群微宇宙
+Clusters Microcosm
+* [MapType|ClustersMicrocosm|description]
+>星群以高度规则的形状排列。
+Clusters are arranged in highly regular shapes.
+* [MapType|ClustersMicrocosm|map_option|ClustersSpacing|display_name]
+>星团间距
+Clusters Spacing
+* [MapType|ClustersMicrocosm|map_option|ClustersSpacing|description]
+>星团之间的间距有多大？
+How much space between clusters?
+* [MapType|ClustersMicrocosm|map_option|ClusterRadius|display_name]
+>星团半径
+Cluster Radius
+* [MapType|ClustersMicrocosm|map_option|ClusterRadius|description]
+>整体连接程度。
+Overall Level of Connectivity.
+* [MapType|ClustersMicrocosm|map_option|RandomExtraConnections|display_name]
+>随机额外连接
+Random Extra Connections
+* [MapType|ClustersMicrocosm|map_option|RandomExtraConnections|description]
+>星团内部或星团之间应有多少额外的环？
+How many extra rings should there be in or between the clusters?
+* [MapType|Tutorial_01|display_name]
+>教程 01
+Tutorial 01
+* [MapType|Tutorial_01|description]
+>（不需要）
+(unneeded)
+* [MapType|Snake|display_name]
+>螺旋蛇形
+Spiral Snake
+* [MapType|Snake|description]
+>星球呈螺旋状排列，所有星球之间只有一条通路。这可能导致极具挑战性的对局，因为你无法轻易绕过强大的星球。
+Planets are organized into a spiral, with only one path between all planets. This can lead to very challenging games since you can't easily bypass strong planets.
+* [MapType|Concentric|display_name]
+>同心圆
+Concentric
+* [MapType|Concentric|description]
+>星球呈同心环状排列。
+>              
+>Deathwish 模式及以上难度不可用。
+Planets are arranged in concentric rings.
+              
+Not available on Deathwish mode and up.
+* [MapType|Concentric|map_option|ExtraRings|display_name]
+>额外环带
+Extra Rings
+* [MapType|Concentric|map_option|ExtraRings|description]
+>螺旋中应该有多少额外的环？
+How many extra rings should there be in the spiral?
+* [MapType|Concentric|map_option|RandomExtraConnections|display_name]
+>随机额外连接
+Random Extra Connections
+* [MapType|Concentric|map_option|RandomExtraConnections|description]
+>环与环之间应有多少额外连接？？
+How many extra connections should there be between the rings??
+* [MapType|Concentric|map_option|SpiralSnake|display_name]
+>螺旋蛇？
+Spiral Snake?
+* [MapType|Concentric|map_option|SpiralSnake|description]
+>要使用“螺旋蛇”模式吗？这是一个非常危险的模式，会让游戏变得极其困难。
+Should we use the 'spiral snake' mode?  This is a very dangerous mode that makes the game super hard.
+* [MapType|X|display_name]
+>X
+X
+* [MapType|X|description]
+>星球被划分为四个独立的区域，彼此之间仅通过一颗中央星球相连。
+>
+>此地图拥有若干独特特性，并且与部分派系和 AI 类型之间存在明显的平衡性问题。请自行斟酌使用。专家模式及以上难度不可用。
+Planets are organized into four distinct groups only connected via a single central planet.
+
+This map has a number of unique features, and has some significant balance issues with some factions and AI types. Use at your own risk.  Not available on Expert mode and up.
+* [MapType|X|map_option|RandomExtraConnections|display_name]
+>随机额外连接
+Random Extra Connections
+* [MapType|X|map_option|RandomExtraConnections|description]
+>环之间应有多少额外连接？
+How many extra connections should there be between the rings?
+* [MapType|X|map_option|GoForPerfectSymmetry|display_name]
+>追求完美对称
+Go for Perfect Symmetry
+* [MapType|X|map_option|GoForPerfectSymmetry|description]
+>如果采用完美对称，实际的行星数量会与我们设定的数量不同，因此请留意这一点，并结合你所设定的行星数量加以考虑。
+If we go for perfect symmetry, we'll have a different number of planets than we actually ask for, so you'll want to keep an eye on that relative to the number of planets you ask for.
+* [MapType|Grid|display_name]
+>网格
+Grid
+* [MapType|Grid|description]
+>星球按整齐的网格排列。
+Planets are organized into an orderly grid.
+* [MapType|Grid|map_option|GridType|display_name]
+>网格类型
+Grid Type
+* [MapType|Grid|map_option|GridType|description]
+>选择网格生成算法。
+Choose the Grid Generation Algorithm.
+* [MapType|Grid|map_option|RandomExtraConnections|display_name]
+>随机额外连接
+Random Extra Connections
+* [MapType|Grid|map_option|RandomExtraConnections|description]
+>网格位置之间应有多少额外连接？
+How many extra connections should there be between grid locations?
+* [MapType|Maze|display_name]
+>迷宫
+Maze
+* [MapType|Maze|description]
+>星球被排列成迷宫般的网格。
+>              
+>Deathwish 模式及以上难度不可用。
+Planets are organized into a maze-like grid.
+              
+Not available on Deathwish mode and up.
+* [MapType|Maze|map_option|MazeType|display_name]
+>迷宫类型
+Maze Type
+* [MapType|Maze|map_option|MazeType|description]
+>选择迷宫生成算法。
+Choose the Maze Generation Algorithm.
+* [MapType|Maze|map_option|RandomExtraConnections|display_name]
+>随机额外连接
+Random Extra Connections
+* [MapType|Maze|map_option|RandomExtraConnections|description]
+>迷宫位置之间应有多少条额外连接？
+How many extra connections should there be between maze locations?
+* [MapType|Clusters|display_name]
+>星团
+Clusters
+* [MapType|Clusters|description]
+>星球被划分为若干星团，每个星团只有少量虫洞通向其他星团。同一星团内的星球彼此之间拥有中等数量的连接。
+Planets are organized into a number of clusters, each of which has only a few wormholes that lead to other clusters. Planets within a cluster each have a moderate number of connections to other planets within the cluster.
+* [MapType|Clusters|map_option|ClusterStyle|display_name]
+>要创建的星团类型
+Type of Clusters to Create
+* [MapType|Clusters|map_option|ClusterStyle|description]
+>允许你设置将存在多少个不同的星团。
+Allows you to set how many different clusters there will be.
+* [MapType|Clusters|map_option|RandomExtraConnections|display_name]
+>随机额外连接
+Random Extra Connections
+* [MapType|Clusters|map_option|RandomExtraConnections|description]
+>星团内部或星团之间应有多少额外连接？
+How many extra connections should there be in or between the clusters?
+* [MapType|Wheel|display_name]
+>轮盘
+Wheel
+* [MapType|Wheel|description]
+>星球呈轮状排列，由若干辐条和一个外环构成。
+Planets are arranged in a wheel-like shape with a number of spokes and a rim.
+* [MapType|Honeycomb|display_name]
+>蜂巢
+Honeycomb
+* [MapType|Honeycomb|description]
+>星球呈六边形排列。
+>              
+>绝望难度及以上不可用。
+Planets are arranged in a hexagonal pattern.
+              
+Not available on Deathwish mode and up.
+* [MapType|Honeycomb|map_option|Dissonance|display_name]
+>不和谐音
+Dissonance
+* [MapType|Honeycomb|map_option|Dissonance|description]
+>蜂巢应该被打散到什么程度？
+How much should the honeycomb be broken apart?
+* [MapType|Honeycomb|map_option|RandomExtraConnections|display_name]
+>随机额外连接
+Random Extra Connections
+* [MapType|Honeycomb|map_option|RandomExtraConnections|description]
+>随机星球上应有多少额外连接？
+How many extra connections should there be in random planets?
+* [MapType|Honeycomb|map_option|SolarSnake|display_name]
+>太阳蛇？
+Solar Snake?
+* [MapType|Honeycomb|map_option|SolarSnake|description]
+>要使用太阳蛇模式吗？
+Should we use the solar snake mode?
+* [MapType|Encapsulated|display_name]
+>封装
+Encapsulated
+* [MapType|Encapsulated|description]
+>星球在外围环带内以小、大簇群的形式分布。有时所有簇群彼此相连，有时你必须穿越环带才能抵达其他簇群。
+>              
+>挑战者模式及以上难度不可用。
+Planets are arranged in small and large clusters inside an outer rim. Sometimes the clusters all connect to each other, other times you have to traverse the rim to get to the other clusters.
+              
+Not available on Challenger mode and up.
+* [MapType|Encapsulated|map_option|EncapsulatedCircleSize|display_name]
+>圆圈大小
+Circle Size
+* [MapType|Encapsulated|map_option|EncapsulatedCircleSize|description]
+>选择圆形大小。
+Select Circle Size.
+* [MapType|TestChamber|display_name]
+>测试室
+Test Chamber
+* [MapType|Classic|display_name]
+>经典
+Classic
+* [MapType|Classic|description]
+>拥挤区域与空旷区域的有趣混合。
+An interesting mix of crowded and empty regions.
+* [MapType|Classic|map_option|ClassicConnectivity|display_name]
+>经典连通性
+Classic Connectivity
+* [MapType|Classic|map_option|ClassicConnectivity|description]
+>这张地图的连通性如何？
+How connected is this map?
+* [MapType|Chaotic|display_name]
+>混乱
+Chaotic
+* [MapType|Chaotic|description]
+>星球呈混乱排列，彼此之间存在非平面连接。
+>
+>注意：由于该地图高度互联，可能较难判断距离远近。
+Planets are chaotically arranged, with non-planar links between them.
+
+Note: Due to the highly interconnected nature of this map, it can be hard to judge proximity.
+* [MapType|Chaotic|map_option|RandomExtraConnections|display_name]
+>随机额外连接
+Random Extra Connections
+* [MapType|Chaotic|map_option|RandomExtraConnections|description]
+>星团内部或星团之间应有多少额外连接？
+How many extra connections should there be in or between the clusters?
+* [MapType|FatSnake|display_name]
+>立方体
+Cubular
+* [MapType|FatSnake|description]
+>这张地图看起来像一个 3D 立方体。地形上与 Spiral Snake 相似，但可以有多个行星的厚度。这让游戏更容易，因为绕过特别强大的行星的途径更多。
+>            
+>Logistician 难度及以上不可用。
+This map appears similar to a 3-D cube. Topographically it's similar to Spiral Snake, but can be multiple planets thick. This makes it easier since there are more ways to bypass particularly strong planets.
+            
+Not available on Logistician mode and up.
+* [MapType|FatSnake|map_option|SnakeThickness|display_name]
+>方块厚度
+Cube Thickness
+* [MapType|FatSnake|map_option|SnakeThickness|description]
+>立方体的每个区块有几颗行星宽。
+How many planets wide each chunk of the cube is.
+* [MapType|FatSnake|map_option|SnakeConnectivity|display_name]
+>立方体连通性
+Cube Connectivity
+* [MapType|FatSnake|map_option|SnakeConnectivity|description]
+>立方体的连通程度。
+How connected is the cube.
+* [MapType|FatSnake|map_option|DaliStyle|display_name]
+>达利风格
+Dali Style
+* [MapType|FatSnake|map_option|DaliStyle|description]
+>行星是否不应排成一条直线。
+Whether the planets should not be in straight lines.
+* [MapType|Compass|display_name]
+>罗盘
+Compass
+* [MapType|Compass|description]
+>中央星团，外围环绕着一系列环带。
+>
+>Deathwish 难度及以上不可用。
+A central cluster with a series of rings around it.
+              
+Not available on Deathwish mode and up.
+* [MapType|Compass|map_option|CompassCenterSize|display_name]
+>中央星团大小
+Central Cluster Size
+* [MapType|Compass|map_option|CompassCenterSize|description]
+>中央星团的大小。
+Size of central cluster.
+* [MapType|Compass|map_option|CompassNumRings|display_name]
+>环的数量
+Number of Rings
+* [MapType|Compass|map_option|CompassNumRings|description]
+>中央星群周围的环数。
+Number of rings around the central cluster.
+* [MapType|Compass|map_option|CompassConnectionsToRing|display_name]
+>与各环的连接数
+Connections to Each Ring
+* [MapType|Compass|map_option|CompassConnectionsToRing|description]
+>从中央星团到每个星环的连接。
+Connections from Central Cluster to each ring.
+* [MapType|Compass|map_option|CompassConnectTheRings|display_name]
+>额外连接
+Additional Connections
+* [MapType|Compass|map_option|CompassConnectTheRings|description]
+>是否进行额外的环形连接。
+Whether to do additional ring connections.
+* [MapType|CrazyBranching|display_name]
+>疯狂分支
+Crazy Branching
+* [MapType|CrazyBranching|description]
+>星球被划分为选定数量的独立群组，各群组由一个中心枢纽相连。除此之外，连接方式会变得极为疯狂，形成大量分支。其中大多数都能让你好好享受不少咽喉要道！
+>
+>Deathwish 模式及以上不可用。
+Planets are organized into a chosen number of distinct groups connected by a central nexus.  Beyond that, the connections get a lot more crazy into branches.  There are quite a few choke points to enjoy in most of these!
+              
+Not available on Deathwish mode and up.
+* [MapType|CrazyBranching|map_option|NumberOfGroups|display_name]
+>分组数量
+Number Of Groups
+* [MapType|CrazyBranching|map_option|NumberOfGroups|description]
+>应该有多少个分组？
+How many groups should there be?
+* [MapType|CrazyBranching|map_option|MinPlanetsPerBranch|display_name]
+>每分支最少星球数
+Min Planets Per Branch
+* [MapType|CrazyBranching|map_option|MinPlanetsPerBranch|description]
+>每个分支点允许的最少行星数量是多少？如果将其设置为大于或等于最大行星数，则始终以两者中的最大值为准。
+What is the smallest number of planets allowed per branch point?  If you set this equal to or greater than the max planets, it will always be the max of the two.
+* [MapType|CrazyBranching|map_option|MaxPlanetsPerBranch|display_name]
+>每分支最大星球数
+Max Planets Per Branch
+* [MapType|CrazyBranching|map_option|MaxPlanetsPerBranch|description]
+>每个分支点允许的最大行星数量是多少？如果将其设置为小于或等于最小行星数，则始终以两者中的较大值为准。
+What is the largest number of planets allowed per branch point?  If you set this equal to or less than the min planets, it will always be the max of the two.
+* [MapType|CrazyBranching|map_option|ForceSinglePlanetEvery|display_name]
+>每 X 强制单星球
+Force Single Planet Every X
+* [MapType|CrazyBranching|map_option|ForceSinglePlanetEvery|description]
+>每隔一定数量的分支，是否只保留一个子分支再继续？
+Every certain number of branches, should there just be a single child before moving on?
+* [MapType|CrazyBranching|map_option|StartingSpacing|display_name]
+>星球初始间距
+Starting Spacing Of Planets
+* [MapType|CrazyBranching|map_option|StartingSpacing|description]
+>最内侧的行星彼此相距多远？这也会影响之后的行星间距，但具体影响程度取决于间距衰减。
+How far apart are the innermost planets from one another?  This also affects later planet spacing, but the impact of that depends on the spacing falloff.
+* [MapType|CrazyBranching|map_option|PlanetSpacingFalloff|display_name]
+>星球间距衰减
+Planet Spacing Falloff
+* [MapType|CrazyBranching|map_option|PlanetSpacingFalloff|description]
+>越远离中心，行星之间的距离就越小。但会小多少呢？
+The distance between planets gets smaller as you get further from the center. But by how much?
+* [MapType|TheSquare|display_name]
+>方块
+Squares
+* [MapType|TheSquare|description]
+>Clusters 风格的地图，但所有星团始终呈网格排列。
+>
+>Deathwish 难度及以上不可用。
+A Clusters-style map, but with all the clusters always in a grid.
+            
+Not available on Deathwish mode and up.
+* [MapType|TheSquare|map_option|SquareLinkingStyle|display_name]
+>整体链接风格
+Overall Link Style
+* [MapType|TheSquare|map_option|SquareLinkingStyle|description]
+>整个方块的连接机制。
+Linking Mechanism for overall Square.
+* [MapType|TheSquare|map_option|SquareIntraClusterLinkMethod|display_name]
+>星团内链接样式
+Intra-Cluster Link Style
+* [MapType|TheSquare|map_option|SquareIntraClusterLinkMethod|description]
+>每个星团的链接机制。
+Linking Mechanism for each cluster.
+* [MapType|TheSquare|map_option|SquareSize|display_name]
+>星团大小
+Cluster Size
+* [MapType|TheSquare|map_option|SquareSize|description]
+>集群应该多大？
+What size should the clusters be?
+* [MapType|Dissonance|display_name]
+>不和谐
+Dissonance
+* [MapType|Dissonance|description]
+>银河系的某些区域行星众多，而另一些区域则没有行星。
+Some areas of the galaxy are rich in planets, while other areas have no planets.
+* [MapType|Dissonance|map_option|DissonanceConnectivity|display_name]
+>不和连接度
+Dissonance Connectivity
+* [MapType|Dissonance|map_option|DissonanceConnectivity|description]
+>这张地图的连通性如何？
+How connected is this map?
+* [MapType|CircuitBoard|display_name]
+>电路板
+Circuit Board
+* [MapType|CircuitBoard|description]
+>星系看起来像一块电路板；笔直的长通道，带有分支和周期性的长连接。
+The galaxy looks like a circuit board; long straight runs with offshoots and periodic long connections.
+* [MapType|CircuitBoard|map_option|CircuitTraceDensity|display_name]
+>线路密度
+Trace Density
+* [MapType|CircuitBoard|map_option|CircuitTraceDensity|description]
+>线路排布的紧密程度。
+How tightly the lines are packed.
+* [MapType|CircuitBoard|map_option|CircuitVias|display_name]
+>长连接
+Long Connections
+* [MapType|CircuitBoard|map_option|CircuitVias|description]
+>有多少条长连接横跨地图。
+How many long connections jump across the board.
+* [MapType|CircuitBoard|map_option|CircuitBoardShape|display_name]
+>电路板形状
+Board Shape
+* [MapType|CircuitBoard|map_option|CircuitBoardShape|description]
+>电路板的尺寸。
+The dimensions of the board.
+* [MapType|VaguelyModerate|display_name]
+>模糊
+Vagueness
+* [MapType|VaguelyModerate|description]
+>与“经典”类似，但随机移除了更多连接。
+This is similar to Classic, but has a lot more connections randomly removed.
+* [MapType|Double|display_name]
+>双地图
+Double
+* [MapType|Double|description]
+>银河系中有两个大型星团，仅由一条连接通道分隔。
+The galaxy has two large clusters, separated by a single connection.
+* [MapType|Solar_Systems_Lite|display_name]
+>太阳系 Lite
+Solar Systems Lite
+* [MapType|Solar_Systems_Lite|description]
+>此地图类型由一系列小型恒星系组成，每个恒星系都与其恒星相连。各恒星在中心处相互连接。
+This map type is a series of small solar systems, each connected to its sun. The suns are connected in the center.
+* [MapType|Solar_Systems_Lite|map_option|SolarSystemsLinkMethod|display_name]
+>地图链接算法
+Map Linking Algorithm
+* [MapType|Solar_Systems_Lite|map_option|SolarSystemsLinkMethod|description]
+>地图链接机制。
+Linking Mechanism for Map.
+* [MapType|Solar_Systems_Lite|map_option|SolarSystemsOuterCircleLayout|display_name]
+>外环布局
+Outer Circle Layout
+* [MapType|Solar_Systems_Lite|map_option|SolarSystemsOuterCircleLayout|description]
+>每个外环中的行星如何排列。
+How each outer ring's planets are organized.
+* [MapType|Solar_Systems_Lite|map_option|SolarSystemsInnerCircleLayout|display_name]
+>内环布局
+Inner Circle Layout
+* [MapType|Solar_Systems_Lite|map_option|SolarSystemsInnerCircleLayout|description]
+>中心恒星（每个恒星系一颗）的摆放方式。
+How Suns in the center (one per solar system) are placed.
+* [MapType|Nebula|display_name]
+>星云
+Nebula
+* [MapType|Nebula|description]
+>一个名副其实的星团星云，拥有大量可调参数
+A veritable nebula of clusters with lots of tunables
+* [MapType|Nebula|map_option|NebulaClusterSize|display_name]
+>星团大小
+Cluster Size
+* [MapType|Nebula|map_option|NebulaClusterSize|description]
+>星团规模
+Cluster Size
+* [MapType|Nebula|map_option|NebulaSizeVariety|display_name]
+>尺寸多样
+Size Variety
+* [MapType|Nebula|map_option|NebulaSizeVariety|description]
+>尺寸多样性
+Size Variety
+* [MapType|Nebula|map_option|NebulaClusterShapes|display_name]
+>星云簇形状
+Cluster Shapes
+* [MapType|Nebula|map_option|NebulaClusterShapes|description]
+>星云簇形状
+Cluster Shapes
+* [MapType|Nebula|map_option|NebulaLayout|display_name]
+>银河布局
+Galaxy Layout
+* [MapType|Nebula|map_option|NebulaLayout|description]
+>银河布局
+Galaxy Layout
+* [MapType|Nebula|map_option|NebulaConnectivity|display_name]
+>连通性
+Connectivity
+* [MapType|Nebula|map_option|NebulaConnectivity|description]
+>连通性
+Connectivity
+* [MapType|Nebula|map_option|NebulaGateways|display_name]
+>传送门
+Gateways
+* [MapType|Nebula|map_option|NebulaGateways|description]
+>星门
+Gateways
+* [MapType|Nebula|map_option|NebulaShortcuts|display_name]
+>捷径
+Shortcuts
+* [MapType|Nebula|map_option|NebulaShortcuts|description]
+>捷径
+Shortcuts
+* [MapType|Nebula|map_option|NebulaPockets|display_name]
+>死路口袋
+Dead-End Pockets
+* [MapType|Nebula|map_option|NebulaPockets|description]
+>死路口袋
+Dead-End Pockets
+* [MapType|FigureEight|display_name]
+>8字形
+Figure-Eight
+* [MapType|FigureEight|description]
+>银河系分为三个独立区域；两个外围星团夹着一个较小的中央星团。
+The galaxy is in three distinct regions; two outer clusters flanking a smaller central cluster.
+* [MapType|FigureEight|map_option|FigureEightLinking|display_name]
+>内部连接
+Inner Linking
+* [MapType|FigureEight|map_option|FigureEightLinking|description]
+>地图的连接机制；控制地图连通性。
+Linking Mechanism for Map; controls map connectivity.
+* [MapType|FigureEight|map_option|FigureEightJunction|display_name]
+>中部星团大小
+Middle Cluster Size
+* [MapType|FigureEight|map_option|FigureEightJunction|description]
+>中央星团相对于两个外围星团的大小。
+How large the central cluster is relative to the two outer clusters.
+* [MapType|FigureEight|map_option|FigureEightShape|display_name]
+>外部星团大小
+Outer Cluster Sizes
+* [MapType|FigureEight|map_option|FigureEightShape|description]
+>两个外侧星团的大小是否相等。
+Whether the two outer clusters are equally sized.
+* [MapType|GraphMaps|display_name]
+>图论
+Graph Theory
+* [MapType|GraphMaps|description]
+>由组合数学与图论中著名的小型（大多对称的）图构成的小型集群。
+Small clusters made of famous small (mostly symmetric) graphs from combinatorics and graph theory.
+* [MapType|GraphMaps|map_option|GraphType|display_name]
+>图谱类型
+Graph Type
+* [MapType|GraphMaps|map_option|GraphType|description]
+>选择银河系布局。
+Select the galaxy layout.
+* [MapType|GraphMaps|map_option|PrismSize|display_name]
+>[Prism] 环大小
+[Prism] Ring Size
+* [MapType|GraphMaps|map_option|PrismSize|description]
+>每个环上的行星数量。
+Number of planets on each ring.
+* [MapType|HubBackbone|display_name]
+>枢纽主干
+Hub Backbone
+* [MapType|HubBackbone|description]
+>若干星团沿一条主干串联排列。
+A number of clusters strung along a backbone.
+* [MapType|HubBackbone|map_option|BackboneHubCount|display_name]
+>枢纽数量
+Hub Count
+* [MapType|HubBackbone|map_option|BackboneHubCount|description]
+>枢纽星球的数量。
+How many hub planets.
+* [MapType|HubBackbone|map_option|BackboneTopology|display_name]
+>主干拓扑
+Backbone Topology
+* [MapType|HubBackbone|map_option|BackboneTopology|description]
+>小型枢纽集群之间的连接方式。
+How the small hub clusters are linked.
+* [MapType|HubBackbone|map_option|BackboneGateways|display_name]
+>星群传送门
+Cluster Gateways
+* [MapType|HubBackbone|map_option|BackboneGateways|description]
+>枢纽星球与其星团之间存在的通路数量。
+How many paths there are between a hub planet and its cluster.
+* [MapType|RealWorldMaps|display_name]
+>地球人区域
+Terran Regions
+* [MapType|RealWorldMaps|description]
+>一组基于地球各地地点的固定地图布局。每个区域的星球数量固定。
+A set of fixed map layouts based on locations from the planet Earth. Planet counts are fixed per region.
+* [MapType|RealWorldMaps|map_option|RealWorldMap|display_name]
+>地区
+Region
+* [MapType|RealWorldMaps|map_option|RealWorldMap|description]
+>选择使用哪个真实世界地区作为地图布局。
+Which real-world region to use as the map layout.
+* [MapType|Ziggurat|display_name]
+>金字形神塔
+Ziggurat
+* [MapType|Ziggurat|description]
+>从上方俯瞰的阶梯金字塔。
+A stepped pyramid seen from above.
+* [MapType|Ziggurat|map_option|ZigguratTerraces|display_name]
+>阶地数量
+Terrace Count
+* [MapType|Ziggurat|map_option|ZigguratTerraces|description]
+>构成金字形神塔的同心方形层级数量。
+The number of concentric square terraces making up the ziggurat.
+* [MapType|Ziggurat|map_option|ZigguratStaircases|display_name]
+>阶梯
+Staircases
+* [MapType|Ziggurat|map_option|ZigguratStaircases|description]
+>金字塔有多少个面设有通往上层的连接通道。阶梯越少，瓶颈点越多。
+How many sides of the ziggurat have a link up to the next level. Fewer staircases will have more choke points.
+* [MapType|Ziggurat|map_option|ZigguratAscent|display_name]
+>攀升
+Ascent
+* [MapType|Ziggurat|map_option|ZigguratAscent|description]
+>楼梯是否对齐。
+Whether the staircases line up.
+* [MapType|Ziggurat|map_option|ZigguratExtraConnectivity|display_name]
+>额外连接
+Extra Connections
+* [MapType|Ziggurat|map_option|ZigguratExtraConnectivity|description]
+>生成一些额外的捷径连接
+Make a few extra shortcut links.
+
+

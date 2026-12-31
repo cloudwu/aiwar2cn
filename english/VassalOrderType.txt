@@ -1,0 +1,62 @@
+* [VassalOrderType|MoveToPlanet|description]
+>尽可能多的附属派系单位将移动至指定的星球，去执行它们自己的行动。
+As much of the vassal faction as possible will move to the specified planet, to do whatever they do.
+* [VassalOrderType|AttackPlanet|description]
+>附庸派系的进攻部队将倾其所能，攻击目标星球上的敌人。
+The vassal faction offensive forces will attack enemies on the target planet with as much strength as they can.
+* [VassalOrderType|AttackUnit|description]
+>附庸派系的进攻部队将倾尽全力攻击指定的目标单位。
+The vassal faction offensive forces will attack a specific target unit with as much strength as they can.
+* [VassalOrderType|WaveBudgetAgainstPlanet|description]
+>附庸派系在积累到指定预算后，将向目标星球发动一次进攻波。
+The vassal faction will launch a wave against the target planet once they have the specified budget to do so.
+* [VassalOrderType|WaveBudgetAgainstPlanet|option|wVerySmall|display_name]
+>1000
+1000
+* [VassalOrderType|WaveBudgetAgainstPlanet|option|wVerySmall|description]
+>这波规模很小，但可以快速派出。
+This is quite a small wave, but can be sent quickly.
+* [VassalOrderType|WaveBudgetAgainstPlanet|option|wStillSnall|display_name]
+>5000
+5000
+* [VassalOrderType|WaveBudgetAgainstPlanet|option|wStillSnall|description]
+>这仍然只是一支小规模舰队，但可以相对快速地派出。
+This is still a small wave, but can be sent relatively quickly.
+* [VassalOrderType|WaveBudgetAgainstPlanet|option|wLargerWave|display_name]
+>45000
+45000
+* [VassalOrderType|WaveBudgetAgainstPlanet|option|wLargerWave|description]
+>这仍然是一支大规模舰队，可能需要相当长的时间才能准备就绪。
+This is still a large wave, and make take quite some time to be ready.
+* [VassalOrderType|Scourge_BuildSpawnerOnPlanet|display_name]
+>在星球上建造生成器
+Build Spawner On Planet
+* [VassalOrderType|Scourge_BuildSpawnerOnPlanet|description]
+>附庸的 Scourge 派系将在目标星球上建造生成器。
+The vassal Scourge faction will work to build a spawner on the target planet.
+* [VassalOrderType|Scourge_NextArmoryShouldBe|display_name]
+>建造军械库类型
+Build Armory Type
+* [VassalOrderType|Scourge_NextArmoryShouldBe|description]
+>附庸国 Scourge 派系将以此风格建造其下一个军械库。
+The vassal Scourge faction will build their next armory in this style.
+* [VassalOrderType|Scourge_NextArmoryShouldBe|option|Burlust|display_name]
+>Burlust
+Burlust
+* [VassalOrderType|Scourge_NextArmoryShouldBe|option|Evuck|display_name]
+>Evuck
+Evuck
+* [VassalOrderType|Scourge_NextArmoryShouldBe|option|Neinzul|display_name]
+>Neinzul
+Neinzul
+* [VassalOrderType|Scourge_NextArmoryShouldBe|option|Peltian|display_name]
+>Peltian
+Peltian
+* [VassalOrderType|Scourge_NextArmoryShouldBe|option|Thoraxian|display_name]
+>Thoraxian
+Thoraxian
+* [VassalOrderType|Scourge_NextArmoryShouldBe|option|Zenith|display_name]
+>Zenith
+Zenith
+
+

@@ -1,0 +1,65 @@
+* [Balance_Defense|Structure|display_name]
+>结构
+Structure
+* [Balance_Defense|Armor|display_name]
+>装甲
+Armor
+* [Balance_Defense|Evasion|display_name]
+>规避干扰器
+Jammers
+* [Balance_Defense|Shields|display_name]
+>盾牌
+Shields
+* [Balance_Defense|Deflectors|display_name]
+>偏转器
+Deflectors
+* [Balance_Defense|Artillery|display_name]
+>火炮
+Artillery
+* [Balance_Defense|CloseCombat|display_name]
+>近战战斗
+Close Combat
+* [Balance_Defense|CommandGrade|display_name]
+>指挥官等级
+Command Grade
+* [Balance_Defense|Composite|display_name]
+>复合体
+Composite
+* [Balance_Defense|Heavy|display_name]
+>重型
+Heavy
+* [Balance_Defense|Light|display_name]
+>轻型
+Light
+* [Balance_Defense|Medium|display_name]
+>中型
+Medium
+* [Balance_Defense|Neutron|display_name]
+>中子
+Neutron
+* [Balance_Defense|Polycrystal|display_name]
+>多晶体
+Polycrystal
+* [Balance_Defense|Refractive|display_name]
+>折射防御
+Refractive
+* [Balance_Defense|Scout|display_name]
+>侦察兵
+Scout
+* [Balance_Defense|Structural|display_name]
+>结构
+Structural
+* [Balance_Defense|Swarmer|display_name]
+>蜂群
+Swarmer
+* [Balance_Defense|Turret|display_name]
+>炮塔
+Turret
+* [Balance_Defense|UltraHeavy|display_name]
+>超重型
+UltraHeavy
+* [Balance_Defense|UltraLight|display_name]
+>超轻型
+UltraLight
+
+

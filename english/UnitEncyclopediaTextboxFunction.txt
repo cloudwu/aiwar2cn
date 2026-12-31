@@ -1,0 +1,56 @@
+* [UnitEncyclopediaTextboxFunction|SearchByEverything|display_name]
+>搜索全部内容
+Search By Everything
+* [UnitEncyclopediaTextboxFunction|SearchByEverything|tooltip]
+>仅显示提示文本中任意位置包含所输入文字的结果。
+Show only results which have the typed text somewhere, anywhere, in their tooltip-text.
+* [UnitEncyclopediaTextboxFunction|SearchByEverything|placeholder_text]
+>搜索...
+Search for...
+* [UnitEncyclopediaTextboxFunction|SearchByName|display_name]
+>按名称搜索
+Search By Name
+* [UnitEncyclopediaTextboxFunction|SearchByName|tooltip]
+>将上方的列表——无论当前已选中哪个子集——进一步筛选为仅显示名称与右侧文本框中的文本相匹配的单位（若文本框中有内容）。此搜索会同时匹配简称和全名。
+Causes the list above -- whatever subset you have selected -- to be further limited to just units whose name matches the text in the textbox to the right (if any text is there).  This searches both the short name and the full name.
+* [UnitEncyclopediaTextboxFunction|SearchByName|placeholder_text]
+>搜索…
+Search for...
+* [UnitEncyclopediaTextboxFunction|SearchByDescription|display_name]
+>按描述搜索
+Search By Desc
+* [UnitEncyclopediaTextboxFunction|SearchByDescription|tooltip]
+>将上方的列表——无论您已选中哪个子集——进一步限制为仅显示描述中含有右侧文本框内文本的单位（如果文本框中有内容）。此处会同时搜索简短描述和完整描述。
+>
+>           
+>请注意，这里指的是颜色略深的那一行自由文本，而非整个工具提示。
+Causes the list above -- whatever subset you have selected -- to be further limited to just units whose description includes the text in the textbox to the right (if any text is there).  This searches both the short description and the full description.  
+           
+Please note that this refers to the slightly-darker line of freetext, not the entire tooltip.
+* [UnitEncyclopediaTextboxFunction|SearchByDescription|placeholder_text]
+>搜索...
+Search for...
+* [UnitEncyclopediaTextboxFunction|SearchByLore|display_name]
+>按背景故事搜索
+Search By Lore
+* [UnitEncyclopediaTextboxFunction|SearchByLore|tooltip]
+>将上方的列表——无论您已选中哪个子集——进一步限制为仅显示背景文本中含有右侧文本框内文本的单位（如果文本框内有文本）。由于背景文本可能非常冗长，此操作可能会较慢。
+>           
+>提示：切换到这种搜索模式后，条目会被限制为仅拥有背景文本的单位，这本身就很实用！
+Causes the list above -- whatever subset you have selected -- to be further limited to just units whose lore text includes the text in the textbox to the right (if any text is there).  This may be slow, as lore text can be very lengthy.
+           
+Tip: switching into this search mode limits the entries to only those who have lore, which is useful all on its own!
+* [UnitEncyclopediaTextboxFunction|SearchByLore|placeholder_text]
+>搜索...
+Search for...
+* [UnitEncyclopediaTextboxFunction|SearchByTech|display_name]
+>按科技搜索
+Search By Tech
+* [UnitEncyclopediaTextboxFunction|SearchByTech|tooltip]
+>使上方的列表——无论您已选中哪个子集——进一步缩小为仅显示受益于所输入科技的单位。
+Causes the list above -- whatever subset you have selected -- to be further limited to just units who benefit from the typed Tech.
+* [UnitEncyclopediaTextboxFunction|SearchByTech|placeholder_text]
+>搜索..
+Search for...
+
+

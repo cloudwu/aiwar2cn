@@ -1,0 +1,2437 @@
+* [SpecialFaction|AI|custom_NameForLobby]
+>额外的 <color=#CC5500>AI</color> 阵营
+<![CDATA[Additional <color=#CC5500>AI</color> Faction]]>
+* [SpecialFaction|AI|display_name]
+>AI 哨兵
+AI Sentinels
+* [SpecialFaction|AI|short_name]
+>AI
+AI
+* [SpecialFaction|AI|description]
+>AI。
+>		   
+>增加 AI 数量会对游戏产生重大影响。AI 越多，波次就越多，需要同时应对的事情也越多。当然，需要击败的 AI 霸主也更多。
+>
+>每个 AI 都有自己独立的收入，但随着游戏中 AI 数量增多，我们会适当削减：
+>x1 个 AI = 100%
+>x2 个 AI = 90%
+>x3 个 AI = 80%
+>4 个及以上 AI = 70%
+>
+>但如果各个 AI 之间并非友好关系，它们就不计入其中。因此，在击败两个 AI 中的第一个之后，剩下的那个会从 90% 提升到 100%。同样，如果你开启了 AI 内战，它们就都会是 100%。
+The AI.
+		   
+Adding more AIs has a large impact on the game. More AIs mean more Waves and other things to deal with at once. And of course, more AI Overlords to defeat. 
+
+Each AI gets its own income, but we reduce it a bit with more AIs in the game. 
+x1 AIs = 100%
+x2 AIs =  90%
+x3 AIs =  80%
+4+ AIs =  70%
+
+But if the AIs are not friendly with one another, they don't count. So after defeating the first of two AIs the one left would go up from 90% to 100%. Similarly if you have AI Civil War on they all would be 100%.
+* [SpecialFaction|AI|custom_field|AIType|display_name]
+>AI 类型
+AI Type
+* [SpecialFaction|AI|custom_field|AIDifficulty|display_name]
+>AI 主难度
+AI Main Difficulty
+* [SpecialFaction|AI|custom_field|UniversalDifficulty|display_name]
+>通用难度
+Universal Difficulty
+* [SpecialFaction|AI|custom_field|UniversalDifficulty|description]
+>大多数情况下，让一个 AI 派系内的 AI、猎手、守卫者和禁卫军这几种难度保持一致，是最理想的设置。
+>
+>启用此设置后，子派系的难度将与主派系的难度保持一致。请注意：这意味着如果你单独修改了它们，就必须禁用此设置，否则中央设置会覆盖你的修改！
+Most of the time, having the AI, Hunter, Warden, and Praetorian Guard difficulties levels all match within an AI faction is the desired setup.
+                  
+With this setting enable, the subfaction difficulties will be set to match that of the main faction.  Key note: that means if you do make changes to them individually, you need to disable this setting or else the central setting will override!
+* [SpecialFaction|AI|custom_field|AIWarden_TrimColor|display_name]
+>守卫者舰队边框颜色
+Warden Fleet Border Color
+* [SpecialFaction|AI|custom_field|AIWarden_TrimColor|description]
+>Warden 舰队会保卫 AI 星球，抵御你的进攻。
+The Warden Fleet defends AI planets against your attacks.
+* [SpecialFaction|AI|custom_field|WardenType|display_name]
+>Warden 舰队类型
+Warden Fleet Type
+* [SpecialFaction|AI|custom_field|WardenType|description]
+>守卫者舰队会保卫 AI 星球，抵御你的进攻。
+The Warden Fleet defends AI planets against your attacks.
+* [SpecialFaction|AI|custom_field|AIDifficulty_WardenFleet|display_name]
+>守护者舰队难度
+Warden Fleet Difficulty
+* [SpecialFaction|AI|custom_field|AIDifficulty_WardenFleet|description]
+>看守舰队会保卫 AI 星球，抵御你的进攻。
+The Warden Fleet defends AI planets against your attacks.
+* [SpecialFaction|AI|custom_field|HunterFleet_TrimColor|display_name]
+>猎手舰队边框颜色
+Hunter Fleet Border Color
+* [SpecialFaction|AI|custom_field|HunterFleet_TrimColor|description]
+>猎手舰队会寻找你防线中的弱点并发起攻击。
+The Hunter Fleet looks for weaknesses in your defenses and attacks.
+* [SpecialFaction|AI|custom_field|HunterFleetType|display_name]
+>猎手舰队类型
+Hunter Fleet Type
+* [SpecialFaction|AI|custom_field|HunterFleetType|description]
+>猎手舰队会寻找你防御中的弱点并发起攻击。
+The Hunter Fleet looks for weaknesses in your defenses and attacks.
+* [SpecialFaction|AI|custom_field|AIDifficulty_HunterFleet|display_name]
+>猎手舰队难度
+Hunter Fleet Difficulty
+* [SpecialFaction|AI|custom_field|AIDifficulty_HunterFleet|description]
+>猎手舰队会寻找你防御中的弱点并发起攻击。
+The Hunter Fleet looks for weaknesses in your defenses and attacks.
+* [SpecialFaction|AI|custom_field|PraetorianGuard_TrimColor|display_name]
+>禁卫军边框颜色
+Praetorian Guard Border Color
+* [SpecialFaction|AI|custom_field|PraetorianGuard_TrimColor|description]
+>禁卫军是保卫 AI 母星的精锐部队。
+The Praetorian Guard is an elite force that defends AI homeworlds.
+* [SpecialFaction|AI|custom_field|AIDifficulty_PraetorianGuard|display_name]
+>禁卫军难度
+Praetorian Guard Difficulty
+* [SpecialFaction|AI|custom_field|AIDifficulty_PraetorianGuard|description]
+>禁卫军是保卫 AI 母星的精锐部队。
+The Praetorian Guard is an elite force that defends AI homeworlds.
+* [SpecialFaction|AIWarden|display_name]
+>Warden 舰队
+Warden Fleet
+* [SpecialFaction|AIWarden|short_name]
+>守卫者
+Warden
+* [SpecialFaction|AIWarden|description]
+>守卫舰队会保卫 AI 星球，抵御你的进攻。
+The Warden Fleet defends AI planets against your attacks.
+* [SpecialFaction|HunterFleet|display_name]
+>猎手舰队
+Hunter Fleet
+* [SpecialFaction|HunterFleet|short_name]
+>猎手
+Hunter
+* [SpecialFaction|HunterFleet|description]
+>猎手舰队会寻找你防御中的弱点并发起攻击。
+The Hunter Fleet looks for weaknesses in your defenses and attacks.
+* [SpecialFaction|PraetorianGuard|display_name]
+>禁卫军
+Praetorian Guard
+* [SpecialFaction|PraetorianGuard|short_name]
+>禁卫军
+Praetorian
+* [SpecialFaction|PraetorianGuard|description]
+>禁卫军是保卫 AI 母星的精锐部队。
+The Praetorian Guard is an elite force that defends AI homeworlds.
+* [SpecialFaction|AICrossPlanetAttacker|display_name]
+>跨星球攻击
+Cross Planet Attack
+* [SpecialFaction|AICrossPlanetAttacker|short_name]
+>CPA
+CPA
+* [SpecialFaction|AICrossPlanetAttacker|description]
+>该 AI 派系负责管理跨星球攻击的逻辑
+This AI faction manages the logic for attacking Cross Planet Attacks
+* [SpecialFaction|AIRelentlessWave|display_name]
+>无情 AI 波次
+Relentless AI Wave
+* [SpecialFaction|AIRelentlessWave|short_name]
+>无情
+Relent
+* [SpecialFaction|AIRelentlessWave|description]
+>该 AI 派系负责管理攻击无畏波次的逻辑，这些波次不会真正撤退，也不会转而加入猎手一方。
+This AI faction manages the logic for attacking Relentless Waves, which do not really retreat or go over to the hunters.
+* [SpecialFaction|AIBorderAggression|display_name]
+>边境侵犯
+Border Aggression
+* [SpecialFaction|AIBorderAggression|short_name]
+>B 仇恨
+B Aggro
+* [SpecialFaction|AIBorderAggression|description]
+>该 AI 派系管理攻击 Border Aggression 的逻辑，它们不会真正撤退，也不会倒向猎手一方。
+This AI faction manages the logic for attacking Border Aggression, which do not really retreat or go over to the hunters.
+* [SpecialFaction|NaturalObject|display_name]
+>自然天体
+Natural Objects
+* [SpecialFaction|NaturalObject|short_name]
+>自然天体
+Natural Objects
+* [SpecialFaction|NaturalObject|description]
+>银河系中的一种通用特征（例如虫洞）
+A generic feature of the galaxy (like a wormhole)
+* [SpecialFaction|AIReserves|display_name]
+>AI 预备队
+AI Reserves
+* [SpecialFaction|AIReserves|short_name]
+>AI 预备队
+AI Reserves
+* [SpecialFaction|AIReserves|description]
+>以过度武力回应人类的纵深打击。
+Responds to deepstrikes by the humans with excessive force.
+* [SpecialFaction|Instigators|display_name]
+>AI 煽动者
+AI Instigators
+* [SpecialFaction|Instigators|short_name]
+>AI 煽动者
+AI Instig
+* [SpecialFaction|Instigators|description]
+>该 AI 派系会为 AI 提供额外的强度与力量加成。
+This AI faction generates bonus strength and power for the AI.
+* [SpecialFaction|AntiAIZombie|display_name]
+>反AI僵尸
+Anti-AI Zombie
+* [SpecialFaction|AntiAIZombie|short_name]
+>僵尸 AI
+Zombie A-AI
+* [SpecialFaction|AntiAIZombie|description]
+>来自任意来源的僵尸化舰船，憎恨 AI。
+Zombified ships from whatever source who hate the AI.
+* [SpecialFaction|AntiPlayerZombie|display_name]
+>反玩家僵尸
+Anti-Player Zombie
+* [SpecialFaction|AntiPlayerZombie|short_name]
+>僵尸 A-P
+Zombie A-P
+* [SpecialFaction|AntiPlayerZombie|description]
+>来自任意来源的僵尸化舰船，憎恨人类。
+Zombified ships from whatever source who hate humans.
+* [SpecialFaction|AntiEveryoneZombie|display_name]
+>敌视一切僵尸
+Anti-Everyone Zombie
+* [SpecialFaction|AntiEveryoneZombie|short_name]
+>僵尸 A-E
+Zombie A-E
+* [SpecialFaction|AntiEveryoneZombie|description]
+>源自任意来源的僵尸化舰船，它们憎恨……所有人，真的是所有人。
+Zombified ships from whatever source who hate... just everybody, really.
+* [SpecialFaction|Outguard|display_name]
+>外围守卫
+Outguard
+* [SpecialFaction|Outguard|short_name]
+>外围守卫
+Outguard
+* [SpecialFaction|Outguard|description]
+>Outguard 是玩家召唤而来的独立单位。占领地图上的 Outguard 信标，即可调用这些强大战力——只需按下按钮便可部署到地图上的任意位置，且无需承担反击惩罚。
+Outguard are independent units summoned by the player. Capture Outguard Beacons on the map to gain access to these powerful forces that can be deployed anywhere on the map at the press of a button, and without incurring counterattack penalties.
+* [SpecialFaction|WormholeInvasion|display_name]
+>虫洞入侵
+Wormhole Invasion
+* [SpecialFaction|WormholeInvasion|short_name]
+>虫洞入侵
+Worm Inv
+* [SpecialFaction|WormholeInvasion|description]
+>该 AI 派系负责处理虫洞入侵。
+This AI faction handles Wormhole Invasions.
+* [SpecialFaction|RandomFaction|custom_NameForLobby]
+>额外的<color=#9EB9D4>随机</color>阵营
+<![CDATA[Additional <color=#9EB9D4>Random</color> Faction]]>
+* [SpecialFaction|RandomFaction|display_name]
+>随机阵营
+Random Faction
+* [SpecialFaction|RandomFaction|short_name]
+>随机
+Random
+* [SpecialFaction|RandomFaction|description]
+>这是一个随机阵营。你可以通过多种方式来指定它：效忠选项和“阵营影响”选项。随机选择的阵营，其本意就是真正、嗯，随机的。
+>
+>若想获得完整的“探索”体验，请使用“隐藏银河系”设置，在“设置”菜单中开启“隐藏随机阵营”，然后在“游戏大厅”的“银河系设计”下启用阵营额外随机性。
+This is a random faction. There are a number of ways you can specify it; allegiance options, and 'faction impact' options. Randomly chosen factions are intended to be really, well, random.
+
+For the full 'exploration' experience, use the Hidden Galaxy setting, set Hide Random Factions in the Settings menu, then in the Game Lobby under 'Galaxy Design', enable faction additional randomness.
+* [SpecialFaction|RandomFaction|custom_field|RandomFactionType|display_name]
+>随机类型
+Random Type
+* [SpecialFaction|RandomFaction|custom_field|Allegiance|display_name]
+>阵营
+Allegiance
+* [SpecialFaction|RandomFaction|custom_field|Allegiance|description]
+>该阵营的效忠对象是什么？注意，“敌对玩家”通常只是意味着“让游戏更有挑战性”；该阵营可能是AI的盟友、对所有阵营敌对，或者只是带来一些额外的麻烦。
+>
+>“次要阵营盟友”意味着“处于某支次要阵营队伍中”，会随机选择红/蓝/绿；若想直接强制加入某支队伍，请改为选择具体的次要阵营队伍选项。
+What is this faction's allegiance? Note that 'hostile to player' generally just means 'make the game more challenging'; the faction could be Allied to the AI, hostile to all, or just adding their own complications.
+
+Minor Faction Allied means 'on a minor faction team', randomly picking Red/Blue/Green; pick one of the specific Minor Faction Team options instead to force that team directly.
+* [SpecialFaction|RandomFaction|custom_field|Impact|display_name]
+>冲击
+Impact
+* [SpecialFaction|RandomFaction|custom_field|Impact|description]
+>这个派系有多强？它会对游戏产生多大的影响？
+>
+> 注意，中等强度的派系在高强度下可能是弱派系，在低强度下则可能是强派系。所以，嗯，随机吧。使用残酷派系请自负风险！
+How strong of a faction is this? How much impact could it have on the game?
+
+ Note that a moderate faction can be a weak faction at high intensity, or a strong faction at low intensity. Expect, well, Randomness. And use a Brutal faction at your own risk!
+* [SpecialFaction|Human|display_name]
+>玩家阵营
+Player Faction
+* [SpecialFaction|Human|short_name]
+>人类
+Human
+* [SpecialFaction|Human|custom_NameForLobby]
+>额外的<color=#318CE7>玩家</color>阵营
+<![CDATA[Additional <color=#318CE7>Player</color> Faction]]>
+* [SpecialFaction|Human|description]
+>玩家阵营的功能会因所选的玩家类型而有很大差异。
+The player faction varies widely in function depending on the Player Type that is selected.
+* [SpecialFaction|Human|custom_field|PlayerType|display_name]
+>玩家类型
+Player Type
+* [SpecialFaction|Human|custom_field|PlayerType|description]
+>你要成为什么样的玩家？传统的人类帝国、旁观者，还是更另类的存在？
+What type of player are you going to be?  The traditional human empire, a spectator, or something more exotic?
+* [SpecialFaction|Human|custom_field|StartingFleet|display_name]
+>初始舰队
+Starting Fleet
+* [SpecialFaction|Human|custom_field|StartingFleet|description]
+>为这个人类派系的进攻行动选择初始旗舰。
+Choose the starting flagship for this human faction's offensive operations.
+* [SpecialFaction|Human|custom_field|StartingFleet|random_option_description]
+>完全随机地选择一支初始作战舰队。
+Picks a completely random starting combat fleet.
+* [SpecialFaction|Human|custom_field|StartingBattlestation1|display_name]
+>初始战斗站 1
+Starting Battlestation 1
+* [SpecialFaction|Human|custom_field|StartingBattlestation1|description]
+>为这个人类阵营的防御选择第一座战斗空间站。它会在战役过程中大幅扩张，但这将决定你在游戏前期拥有什么。
+Choose the first battlestation for this human faction's defenses.  It will be greatly expanded over the course of the campaign, but this will define what you have available in the early game.
+* [SpecialFaction|Human|custom_field|StartingBattlestation1|random_option_description]
+>完全随机地选择一个初始战斗空间站。
+Picks a completely random starting battlestation.
+* [SpecialFaction|Human|custom_field|StartingBattlestation2|display_name]
+>初始战斗站 2
+Starting Battlestation 2
+* [SpecialFaction|Human|custom_field|StartingBattlestation2|description]
+>为这个人类阵营的防御选择第二座战斗空间站。它会在整个战役过程中大幅扩张，但这将决定你在游戏前期拥有什么。
+Choose the second battlestation for this human faction's defenses.  It will be greatly expanded over the course of the campaign, but this will define what you have available in the early game.
+* [SpecialFaction|Human|custom_field|StartingBattlestation2|random_option_description]
+>完全随机地选择一个初始战斗空间站。
+Picks a completely random starting battlestation.
+* [SpecialFaction|Human|custom_field|StartingSupportFleet|display_name]
+>初始支援舰队
+Starting Support Fleet
+* [SpecialFaction|Human|custom_field|StartingSupportFleet|description]
+>为这个人类派系选择初始支援舰队。
+Choose the starting support fleet for this human faction.
+* [SpecialFaction|Human|custom_field|StartingSupportFleet|random_option_description]
+>随机选择一支初始支援舰队。
+Picks a completely random starting support fleet.
+* [SpecialFaction|Human|custom_field|HumanCryogenicPodsToStartWith|display_name]
+><color=#ff7e64>高级：</color> 冷冻舱数量
+<![CDATA[<color=#ff7e64>Advanced:</color> Number of Cryogenic Pods]]>
+* [SpecialFaction|Human|custom_field|HumanCryogenicPodsToStartWith|description]
+>在该派系的母星上，可以放置一定数量的人类冷冻舱。它们能大幅提升你的能量，尤其是在游戏早期，但它们非常脆弱，一旦被摧毁就会使 AI 进度增加 1。
+>
+>你在风险与收益的天平上如何取舍，以及你对保卫母星有多大信心，将真正决定你是要默认的 25 个、要更多，还是一个都不要。
+On this faction's homeworld, some number of Human Cryogenic Pods can be placed.  These give you a major boost in energy, particularly in the early game, but they are very vulnerable and increase the AI Progress by 1 if they are destroyed.
+      
+Where you fall on the risk/reward spectrum and how confident you are in defending your homeworld is really going to determine if you want the default 25 of these, or more of them, or none at all.
+* [SpecialFaction|Human|custom_field|HomeHumanSettlementsToStartWith|display_name]
+><color=#ff7e64>高级：</color> 母星定居点数量
+<![CDATA[<color=#ff7e64>Advanced:</color> Number of Home Settlements]]>
+* [SpecialFaction|Human|custom_field|HomeHumanSettlementsToStartWith|description]
+>在此派系的母星上，可以放置一定数量的人类本土定居点。它们能大幅提升你的金属收入，尤其是在游戏前期，但它们相当脆弱，一旦被摧毁就会使 AI 进度增加 5。
+>
+>你在风险与回报之间如何取舍，以及对保卫母星有多大信心，将真正决定你是要默认的 4 个，还是要更多，或者一个都不要。
+On this faction's homeworld, some number of Home Human Settlements can be placed.  These give you a major boost in metal income, particularly in the early game, but they are fairly vulnerable and increase the AI Progress by 5 if they are destroyed.
+      
+Where you fall on the risk/reward spectrum and how confident you are in defending your homeworld is really going to determine if you want the default 4 of these, or more of them, or none at all.
+* [SpecialFaction|Human|custom_field|StartingMetal|display_name]
+><color=#ff7e64>进阶：</color>初始金属
+<![CDATA[<color=#ff7e64>Advanced:</color> Starting Metal]]>
+* [SpecialFaction|Human|custom_field|StartingMetal|description]
+>该玩家初始拥有多少金属？默认为 250 万（这也是上限，因为再多也放不进初始指挥站的存储容量）。初始金属多一些或少一些，对平衡性的影响都不大。
+How much Metal does this player start with?  Default is 2.5 million (that is also the maximum, because adding more would not fit in the storage capacity of your starting command station).  Starting with more or less is not considered much of a difference in balance.
+* [SpecialFaction|Human|custom_field|StartingScience|display_name]
+><color=#ff7e64>高级：</color>初始科研
+<![CDATA[<color=#ff7e64>Advanced:</color> Starting Science]]>
+* [SpecialFaction|Human|custom_field|StartingScience|description]
+>该玩家初始拥有多少科研？默认为 15000。初始拥有更多被视为作弊，但最多可设为 50000。
+How much Science does this player start with?  Default is 15 thousand.  Starting with more is considered cheating, but you can start with up to 50 thousand.
+* [SpecialFaction|Human|custom_field|StartingHacking|display_name]
+><color=#ff7e64>高级：</color> 初始黑客
+<![CDATA[<color=#ff7e64>Advanced:</color> Starting Hacking]]>
+* [SpecialFaction|Human|custom_field|StartingHacking|description]
+>该玩家初始拥有多少黑客点数（HaP）？默认为 60。初始点数过高会被视为作弊，但最多可设为 120。
+How many Hacking Points (HaP) does this player start with?  Default is 60.  Starting with more is considered cheating, but you can start with up to 120.
+* [SpecialFaction|DevourerGolem|display_name]
+>吞噬者巨像
+Devourer Golem
+* [SpecialFaction|DevourerGolem|short_name]
+>吞噬者
+Devourer
+* [SpecialFaction|DevourerGolem|description]
+>近乎不可摧毁的吞噬者巨像（Devourer Golem）在银河系中缓慢行进，吸收它遇到的所有机动军事力量，以此驱动并修复自身。
+>
+>           
+>此外，若它造访的星球上存在任何停火协议，只要吞噬者仍在场，停火即告失效。
+>		   
+><color=#f25e1c>低影响：</color>该派系不会扩张，也不会造成任何不可挽回的破坏。不过有时会在战斗中引发巨大变数。
+<![CDATA[The nigh-indestructible Devourer Golem makes its way slowly around the galaxy, absorbing all of the mobile military forces it finds in order to power and repair itself.
+           
+Additionally, if there are any ceasefires on a given planet it visits, the ceasefire is nullified so long as the Devourer is present.
+		   
+<color=#f25e1c>LOW IMPACT:</color> This faction does not expand, and doesn't do any irreparable damage. Can sometimes create massive shifts in a fight, however.]]>
+* [SpecialFaction|DevourerGolem|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|DevourerGolem|custom_field|Allegiance|description]
+>该派系对 AI、人类友好，还是对谁都不友好？
+Is this faction friendly to the AI(s), humans, or nobody?
+* [SpecialFaction|ZenithDysonSphere|custom_NameForLobby]
+>戴森球：<color=#324AB2>Zenith</color>
+<![CDATA[Dyson Sphere: <color=#324AB2>Zenith</color>]]>
+* [SpecialFaction|ZenithDysonSphere|display_name]
+>Zenith 戴森球
+Zenith Dyson Sphere
+* [SpecialFaction|ZenithDysonSphere|short_name]
+>天顶球体
+Zenith Sphere
+* [SpecialFaction|ZenithDysonSphere|description]
+>巨型戴森球傀儡存在于某个 AI 星球上，本质上是一座会同时攻击人类和 AI 的超级要塞。不过，如果你把该星球从 AI 手中解放出来，戴森球会察觉到你并无恶意，并会帮你攻打邻近星球上的 AI。如果你把该星球据为己有，戴森球就会一直攻击你，直到你放弃该星球为止。
+>		   
+><color=#f25e1c>中等影响：</color>该派系不会扩张，也不会造成任何无法挽回的损失。它可以被提升到远高于初始水平的等级，但如果开局不佳，有时会有些疲软。
+<![CDATA[The massive Dyson Sphere Golem exists at one of the AI planets, and is basically a massive fortress that will attack humans and AIs alike. However, if you free the planet from the AI, the sphere will realize your benign intent and will help you fight the AI on nearby planets. If you take the planet for yourself, the sphere will attack you until you give up the planet.
+		   
+<color=#f25e1c>MEDIUM IMPACT:</color> This faction does not expand, and doesn't do any irreparable damage. It can be boosted to a level much higher than it starts, but can occasionally be a bit wimpy if it has a bad start.]]>
+* [SpecialFaction|ZenithDysonSphere|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|ZenithDysonSphere|custom_field|Intensity|description]
+>它们对游戏玩法的影响有多大？
+>	建议在 AI 难度较高或阵营较多时，将此值从 5 调高。
+>	强度达到 8 以上时，AI Dyson Antagonize 将频繁出现。
+How much of an impact are they likely to have on gameplay? 
+	It's recommended to raise this from 5 with higher AI difficulties or with more factions.
+	At intensity 8+ the AI Dyson Antagonize will regularly appear.
+* [SpecialFaction|ZenithTrader|display_name]
+>天顶贸易商
+Zenith Trader
+* [SpecialFaction|ZenithTrader|short_name]
+>Z 贸易商
+Z Trader
+* [SpecialFaction|ZenithTrader|description]
+>这些外星商人乐于与任何付得起钱的买家做生意。他们周游银河，向人类和 AI 玩家双方提供特殊建筑（需支付高昂费用）。
+>           
+>同时会在其到访的任何星球上引发临时停火——若你正需要喘息之机，这或许是好事；若你的敌人需要喘息之机，那就是坏事。
+>		   
+><color=#f25e1c>低影响：</color>该派系不会扩张，也完全不参与战斗。可能有益，可能碍事，也可能两者皆有，但通常影响不大。 
+<![CDATA[These alien traders are happy to do business with anyone who can pay. They travel around the galaxy, providing special structures (for a hefty fee) to both human and AI players alike.
+           
+Also causes a temporary ceasefire on any planet it is visiting, which can be a good thing if you need a break or a bad thing if your enemies need a break.
+		   
+<color=#f25e1c>LOW IMPACT:</color> This faction does not expand, and isn't a combatant in any way. Can be helpful, a hindrance, or both, but not usually to a large degree. ]]>
+* [SpecialFaction|HumanResistanceFighters|display_name]
+>人类抵抗军
+Human Resistance
+* [SpecialFaction|HumanResistanceFighters|short_name]
+>人类抵抗军
+Human Resistance
+* [SpecialFaction|HumanResistanceFighters|description]
+>人类抵抗军（HRF）是仍生活在 AI 星球周边深空中的人类盟友；当他们看到你与 AI 作战时，有时会现身并加入你。
+>		   
+><color=#f25e1c>低影响：</color>该派系不会扩张，也不会造成任何不可弥补的损失。他们是你战力的良好补充，但无法单凭自身赢得对局。
+<![CDATA[The Human Resistance, also called the HRF, are allies to humanity still living in deep space around AI planets; When they see you fighting the AI, sometimes they will reveal themselves and join you.
+		   
+<color=#f25e1c>LOW IMPACT:</color> This faction does not expand, and doesn't do any irreparable damage. They are a nice boost to your power, but they won't win games for you on their own.]]>
+* [SpecialFaction|HumanResistanceFighters|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|HumanResistanceFighters|custom_field|Intensity|description]
+>通常设计为中等强度的派系，能提供帮助，但无法凭一己之力扭转战局。不过在更高强度下，它能从战斗中恢复并留作后续使用的部队数量可能过多，除非 AI 也拥有一些盟友来形成制衡。
+Usually meant to be a moderate intensity faction that can help, but doesn't swing games by itself. However at higher intensities the number of forces it can recover from battles for future use can be excessive if not counter-balanced by the AI having some allies as well.
+* [SpecialFaction|HumanMarauders|display_name]
+>掠夺者
+Marauders
+* [SpecialFaction|HumanMarauders|short_name]
+>掠夺者
+Marauders
+* [SpecialFaction|HumanMarauders|description]
+>生活在深空中的敌对人类流浪者，偶尔会以传统推进方式突袭人类或 AI 的星球（因此他们从星系边缘进入，而非虫洞）。若他们攻占了一颗星球，就会加以固守，并利用其资源强化后续攻击。强度越高，该派系的攻击就越强、越频繁。
+>		   
+><color=#f25e1c>影响可变：</color>该派系会扩张，并可能造成不可挽回的破坏。若放任其扩张到足够规模，可能成为巨大的威胁，但初期往往难以起步。他们最初的攻击方式也可能迫使玩家采取不同的策略。
+<![CDATA[Hostile human vagabonds who live in deep space will occasionally raid human or AI planets via traditional propulsion methods (and thus come in from the edge of a system, not a wormhole). If they capture a planet, then they will fortify it and use its resources to strengthen future attacks. Higher intensity gives this faction stronger and more frequent attacks.
+		   
+<color=#f25e1c>VARIABLE IMPACT:</color> This faction expands, and can do irreparable damage. If allowed to expand enough, they can be an enormous threat, but can struggle to get going initially. Their first method of attack can force some different strategies on the player as well.]]>
+* [SpecialFaction|HumanMarauders|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|HumanMarauders|custom_field|Intensity|description]
+>他们对游戏玩法的影响有多大？
+>	  将其设置为与 AI 主要难度相同即可。
+How much of an impact are they likely to have on gameplay?
+	  Setting this equal to AI main difficulty is good.
+* [SpecialFaction|HumanMarauders|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|HumanMarauders|custom_field|Allegiance|description]
+>该派系对 AI、人类友好，还是对谁都不友好？
+Is this faction friendly to the AI(s), humans, or nobody?
+* [SpecialFaction|HumanMarauders|custom_field|Intelligence|display_name]
+>情报
+Intelligence
+* [SpecialFaction|HumanMarauders|custom_field|Intelligence|description]
+>扩张时，掠夺突袭者该采用什么策略？战术家很聪明，蛮干很愚蠢
+What strategies should Marauder Raiders use when expanding? Tactician is smart, Brute Force is dumb
+* [SpecialFaction|HumanMarauders|custom_field|InvasionTime|display_name]
+>入侵时间
+Invasion Time
+* [SpecialFaction|HumanMarauders|custom_field|InvasionTime|description]
+>可以设置掠夺者在游戏中的某个未知时间开始入侵银河系，也可以立即入侵。
+The Marauders can be set to start invading the galaxy at some unknown time during the game, or immediately.
+* [SpecialFaction|AIRiskAnalyzers|display_name]
+>AI 风险分析师
+AI Risk Analyzers
+* [SpecialFaction|AIRiskAnalyzers|short_name]
+>AI 风险
+AI Risk
+* [SpecialFaction|AIRiskAnalyzers|description]
+>银河系中散布着最多 10 个风险分析器。每小时 AI 都会利用它们分析你的存在，每个使 AIP 增加 1。若你摧毁其中一个，会立即产生 10 点 AIP。若你占领它们，就能给 AI 喂送错误数据；每个被你占领的风险分析器每小时使 AIP 降低 2。你夺取的风险分析器越多，AI 对你发动的系外打击部队就越强大。若风险分析器位于 AI 星球上，它对打击部队强度的贡献很小。若位于中立星球上，则贡献多出不少。若该星球归你所有，则随时间推移会大幅增加大量强度。
+>		   
+><color=#f25e1c>高影响：</color> 这会显著增强 AI，既提高你的 AI 进度（AIP），也会带来更多针对你的攻击，其频率与强度取决于你与它们的互动方式。降低 AIP 的机制可以开启一些有趣的策略。
+<![CDATA[Up to 10 Risk Analyzers are scattered throughout the galaxy. Each hour the AI uses them to analyze your presence, causing the AIP to go up 1 for each one. If you destroy one then it generates 10 AIP. If you capture them then you can feed the AI bad data; each captured Risk Analyzer brings the AIP down 2 per hour. The AI will launch Exogalactic Strikeforces against you with greater force the more Risk Analyzers you take. If an Analyzer is on an AI planet, it contributes very little to the Strikeforce's strength. If it's on a neutral planet, it adds a fair bit more. If you own the planet, it adds a LOT more strength over time.
+		   
+<color=#f25e1c>HIGH IMPACT:</color> This is a notable boost to the AI, both increasing your AI Progress (AIP) and creating more attacks against you, the frequency and power of which depends on how you interact with them. Can open up some interesting strategies with the AIP reduction.]]>
+* [SpecialFaction|AIRiskAnalyzers|custom_field|NumberToSeed|display_name]
+>用于播种的分析器
+Analyzers To Seed
+* [SpecialFaction|AIRiskAnalyzers|custom_field|NumberToSeed|description]
+>初始播种的此类单位数量。
+Number of these units to seed initially.
+* [SpecialFaction|AIRiskAnalyzers|custom_field|ResponseStrength|display_name]
+>响应强度
+Response Strength
+* [SpecialFaction|AIRiskAnalyzers|custom_field|ResponseStrength|description]
+>AI 在风险分析器方面的整体强度。提升河外打击部队的威力与间隔。
+AI's overall strength in regards to Risk Analyzers. Increases the power and interval of Exogalactic Strikeforces.
+* [SpecialFaction|AIRiskAnalyzers|custom_field|timeIntervalForAnalyzer|display_name]
+>分析器效果间隔分钟数
+Minutes between Analyzer Effects
+* [SpecialFaction|AIRiskAnalyzers|custom_field|timeIntervalForAnalyzer|description]
+>AIP 变化的间隔（分钟）
+Minutes between AIP changes.
+* [SpecialFaction|AIRiskAnalyzers|custom_field|AIPIncrease|display_name]
+>AI 的 AIP 提升
+AIP Increase for AI
+* [SpecialFaction|AIRiskAnalyzers|custom_field|AIPIncrease|description]
+>被 AI 拥有时提升 AIP。
+Increase to AIP when owned by an AI.
+* [SpecialFaction|AIRiskAnalyzers|custom_field|AIPDecrease|display_name]
+>人类的 AIP 减少
+AIP Decrease for Human
+* [SpecialFaction|AIRiskAnalyzers|custom_field|AIPDecrease|description]
+>人类拥有时 AIP 降低。
+AIP decrease when owned by a Human.
+* [SpecialFaction|AIRiskAnalyzers|custom_field|AIPIncreaseOnDeath|display_name]
+>死亡时 AIP 增加
+AIP Increase on Death
+* [SpecialFaction|AIRiskAnalyzers|custom_field|AIPIncreaseOnDeath|description]
+>分析器死亡时 AIP 增加。
+AIP Increase when an Analyzer dies.
+* [SpecialFaction|DarkSpire|display_name]
+>黑暗尖塔
+Dark Spire
+* [SpecialFaction|DarkSpire|short_name]
+>暗塔
+Dark Spire
+* [SpecialFaction|DarkSpire|description]
+>在整个银河系的 AI 星球上，散布着若干神秘而古老的结构。它们无法被摧毁，也不配备任何武器，但当飞船在同一星球上阵亡时，它们会吸收能量。当它们吸收了过多能量，会发生什么？
+>		   
+><color=#f25e1c>影响巨大：</color>该派系的玩法截然不同，总体上偏向被动应对。视局势发展而定，它们可能几乎无所作为，也可能称霸银河系。
+<![CDATA[Several mysterious, ancient structures exist on AI Planets throughout the galaxy. They cannot be harmed and do not have any weapons, but they absorb energy when a ship dies on the same planet. What happens when they absorb too much?
+		   
+<color=#f25e1c>HIGH IMPACT:</color> This faction plays very differently, and is generally reactive. They can range from essentially doing near nothing, to dominating the galaxy depending on events.]]>
+* [SpecialFaction|DarkSpire|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|DarkSpire|custom_field|Intensity|description]
+>这个派系究竟有多恐怖？强度越高，它们就越致命。
+>\t 将其设为 AI 主难度减二即可，效果不错。
+Just how terrifying is this faction? Higher intensities makes them far more deadly.
+	  Setting this equal to AI main difficulty minus two is good.
+* [SpecialFaction|DarkSpire|custom_field|EnableExpansion|display_name]
+>启用扩张
+Enable Expansion
+* [SpecialFaction|DarkSpire|custom_field|EnableExpansion|description]
+>启用后，若现有复仇发生器附近有未设防的星球，黑暗尖塔便可生成新的复仇发生器。
+When enabled, Dark Spire can spawn new Vengeance Generators if there are undefended planets near their existing VGs.
+* [SpecialFaction|DarkSpire|custom_field|AlternateSpawningStyle|display_name]
+>替代生成逻辑
+Alternate Spawning Logic
+* [SpecialFaction|DarkSpire|custom_field|AlternateSpawningStyle|description]
+>启用后，单位创建将使用不同的逻辑。单位的构成会多样得多，而不会像通常的最终局面那样到处充满 Eidolon。
+When enabled, uses different logic for unit creation. Units will be of a much more diverse composition, rather than the normal end state of Eidolons everywhere.
+* [SpecialFaction|AstroTrains|display_name]
+>星际列车
+Astro Trains
+* [SpecialFaction|AstroTrains|short_name]
+>星际列车
+Astro Trains
+* [SpecialFaction|AstroTrains|description]
+>AI 会定期生成仓库，它们是各种 AI 反制人类手段的核心。列车会在空间站之间生成并驶向仓库，以增强这些攻击的威力。拦截并摧毁列车，即可削弱这些攻击。
+>
+><color=#f25e1c>中等影响：</color> 这会显著增强 AI，使其获得强化并创造出新的独特单位来对抗你，两者的类型都取决于所选的强度。不过，你可以抢劫列车，获取一些通常较为稀缺的资源，因此若做得得当，反而能对你有所增益。
+<![CDATA[The AI periodically spawns Depots that are the focal points of various AI anti-human countermeasures. Trains will spawn and travel between Stations on the way to the Depot to increase the power of these attacks. Intercept and destroy the trains to weaken these attacks.
+		   
+<color=#f25e1c>MEDIUM IMPACT:</color> This is a notable boost to the AI, boosting it and creating new unique units to fight you, the types of both depending on the selected Intensity. However, you can perform some robberies on the Trains for some usually limited resources, so if done right they can be a net boost to you.]]>
+* [SpecialFaction|AstroTrains|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|AstroTrains|custom_field|Intensity|description]
+>它们对游戏玩法的影响有多大？强度会影响它们建造仓库和列车的速度，以及它们能够开展哪些项目
+>	  当 AI 主难度较低时，将此值调高效果更好。AI 对银河系的掌控越强，列车强度就越应调低。
+How much of an impact are they likely to have on gameplay? Intensity affects how fast they build Depots and Trains, as well as what projects it can undertake
+	  Setting this higher when AI main difficulty is lower is good. The more the AI dominates the galaxy, the lower you want train intensity to be.
+* [SpecialFaction|MacrophageInfestation|display_name]
+>巨噬细胞侵染
+Macrophage Infestation
+* [SpecialFaction|MacrophageInfestation|short_name]
+>巨噬细胞
+Macrophage
+* [SpecialFaction|MacrophageInfestation|description]
+>银河正遭到巨大的生物体巨噬细胞的入侵。它们以 AI 为食来掠夺金属，也会试图吃掉你的舰船。
+>		   
+><color=#f25e1c>低影响：</color>该派系的玩法与众不同；它能够扩张，但方式并非传统扩张。根据开局情况，它可能极其强大，也可能影响较小。
+>将其设置为 AI 主难度加 0 到 2 之间较为合适。
+<![CDATA[The galaxy is being invaded by enormous biological Macrophages. They prey on the AI for metal, and will try to eat your ships, too.
+		   
+<color=#f25e1c>LOW IMPACT:</color> This faction plays differently; being capable of expanding, but not in a traditional manner. Depending on their start, they can be extremely strong, or a bit more low impact.
+Setting this equal to AI main difficulty plus between 0 and 2 is good.]]>
+* [SpecialFaction|MacrophageInfestation|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|MacrophageInfestation|custom_field|Intensity|description]
+>这个派系究竟有多恐怖？
+Just how terrifying is this faction?
+* [SpecialFaction|MacrophageInfestation|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|MacrophageInfestation|custom_field|Allegiance|description]
+>该派系对 AI、人类友好，还是对谁都不友好？
+Is this faction friendly to the AI(s), humans, or nobody?
+* [SpecialFaction|MacrophageInfestation|custom_field|SpawningOptions|display_name]
+>生成选项
+Spawning Options
+* [SpecialFaction|MacrophageInfestation|custom_field|SpawningOptions|description]
+>修改此派系的生成方式。
+>默认：根据强度，在数量递增的星球上各生成一个 Telium。
+>孤立 Telium：生成一个愤怒的 Telium，它永不扩张，但生产能力大幅提升。
+>集群 Telia：根据强度，在全银河以每组 2 个的形式生成 Telia。
+Modifies the spawning style of this faction.
+Default spawns a single Telium on a scaling number of planets based on Intensity.
+Lone Telium spawns a single angry Telium that never expands but has vastly increased production capabilities.
+Clustered Telia spawns Telia in groups of 2 across the galaxy based on Intensity.
+* [SpecialFaction|TamedMacrophage|display_name]
+>巨噬细胞侵扰 - 已驯服
+Macrophage Infestation - Tamed
+* [SpecialFaction|TamedMacrophage|short_name]
+>驯服巨噬体
+M-Phage Tame
+* [SpecialFaction|TamedMacrophage|description]
+>如果银河系正遭到巨大的生物巨噬细胞入侵，那么这些还算是比较温顺的。它们捕食 AI 以获取金属，也会试图吃掉你的舰船。
+If the galaxy is being invaded by enormous biological Macrophages, these ones are more on the tame side.  They prey on the AI for metal, and will try to eat your ships too.
+* [SpecialFaction|EnragedMacrophage|display_name]
+>巨噬细胞侵染 - 狂怒
+Macrophage Infestation - Enraged
+* [SpecialFaction|EnragedMacrophage|short_name]
+>M-Phage 狂暴
+M-Phage Rage
+* [SpecialFaction|EnragedMacrophage|description]
+>如果银河系正遭到巨大的生物巨噬细胞入侵，那这些家伙可是彻底被激怒了。它们捕食 AI 以获取金属，也会试图吃掉你的舰船。
+If the galaxy is being invaded by enormous biological Macrophages, these are absolutely pissed off.  They prey on the AI for metal, and will try to eat your ships too.
+* [SpecialFaction|MissingFaction|display_name]
+>缺失的阵营
+Missing Faction
+* [SpecialFaction|MissingFaction|short_name]
+>缺失
+Missing
+* [SpecialFaction|MissingFaction|description]
+>用于某些原因下无法找到的派系，以防其报错。
+This is used for factions that can't be found for some reason to keep them from erroring.
+* [SpecialFaction|AntagonizedDysonSphere|display_name]
+>敌对戴森球
+Antagonized Dyson Sphere
+* [SpecialFaction|AntagonizedDysonSphere|short_name]
+>敌对戴森球
+Dyson Antag
+* [SpecialFaction|AntagonizedDysonSphere|description]
+>巨大的戴森球巨像已被 AI 激怒，即将对你发动攻击
+The massive Dyson Sphere Golem has been antagonized by the AI and is going to attack you
+* [SpecialFaction|Nanocaust|display_name]
+>纳米浩劫
+Nanocaust
+* [SpecialFaction|Nanocaust|short_name]
+>纳米浩劫
+Nanocaust
+* [SpecialFaction|Nanocaust|description]
+>Nanocaust 是一群夺取其他飞船的纳米机器人集群。它既憎恨人类，也憎恨 AI。
+>		   
+><color=#f25e1c>影响极高：</color>该派系会扩张，并可能造成不可挽回的破坏。它也是最强的派系之一，能够夺取敌方飞船，从而碾压大多数敌人。即便是低强度也会十分危险。它们很可能主宰其所出现的任何对局，需要专门的策略来应对。
+<![CDATA[The Nanocaust is a horde of nanobots that take over other ships. Hates the Humans and AI alike.
+		   
+<color=#f25e1c>EXTREMELY HIGH IMPACT:</color> This faction expands, and can do irreparable damage. It is also one of the strongest, capable of steamrolling most enemies due to being able to capture their ships. Even a low Intensity will be dangerous. They will likely dominate any game they appear in, and require specialized strategies to deal with.]]>
+* [SpecialFaction|Nanocaust|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|Nanocaust|custom_field|Intensity|description]
+>这个派系究竟有多恐怖？
+Just how terrifying is this faction?
+* [SpecialFaction|Nanocaust|custom_field|Allegiance|display_name]
+>效忠派
+Allegiance
+* [SpecialFaction|Nanocaust|custom_field|Allegiance|description]
+>该派系对 AI、人类友好，还是对谁都不友好？注意，与玩家结盟的 Nanocaust 会迅速提升 AIP。你可以通过部分银河设置来修改这一点。
+Is this faction friendly to the AI(s), humans, or nobody? Note that player-allied Nanocaust will drive up AIP very quickly. You can modify this by some Galaxy Settings.
+* [SpecialFaction|Nanocaust|custom_field|InvasionTime|display_name]
+>入侵时间
+Invasion Time
+* [SpecialFaction|Nanocaust|custom_field|InvasionTime|description]
+>Nanocaust 可以被设置为在游戏中某个未知的时间入侵银河系，也可以立即入侵。立即出现是最可怕的，有时会让游戏变得异常困难。
+The Nanocaust can be set to invade the galaxy at some unknown time during the game, or immediately. An immediate spawn is the scariest, and can sometimes make the game extraordinarily hard.
+* [SpecialFaction|Nanocaust|custom_field|SpawnNearPlayer|display_name]
+>在玩家附近生成
+Spawn Near Player
+* [SpecialFaction|Nanocaust|custom_field|SpawnNearPlayer|description]
+>这通常等同于死刑判决，只有友方 Nanocaust 例外。
+This is often a death sentence except for Friendly Nanocast.
+* [SpecialFaction|Nanocaust|custom_field|Intelligence|display_name]
+>情报
+Intelligence
+* [SpecialFaction|Nanocaust|custom_field|Intelligence|description]
+>Nanocaust 扩张时应该采取什么策略？战术家很聪明，蛮力很蠢。
+What strategies should the Nanocaust use when expanding? Tactician is smart, Brute Force is dumb.
+* [SpecialFaction|Nanocaust|custom_field|SpawnPlanet|display_name]
+>生成星球
+Spawn Planet
+* [SpecialFaction|Nanocaust|custom_field|SpawnPlanet|description]
+>通常，Nanocaust 会生成在星系中已有的行星上。若将此选项设为 true，它们将改为获得一颗新的母星作为其蜂巢的家园，并与星系相连。
+Normally the Nanocaust spawn on an existing planet in the galaxy. If this is set true they instead get a new homeworld planet for their hive which is linked into the galaxy.
+* [SpecialFaction|Nanocaust|custom_field|ReinvadeFrequency|display_name]
+>再入侵频率
+Reinvade Frequency
+* [SpecialFaction|Nanocaust|custom_field|ReinvadeFrequency|description]
+>通常情况下，Nanocaust 一生只会生成一个巢穴。若更改此设置，当银河系中一段时间内没有其巢穴时，它们会重新入侵并带来新的巢穴。
+Normally the Nanocaust only spawn one hive ever. If this setting is changed, they will instead reinvade with a new hive after some time without one in the galaxy.
+* [SpecialFaction|ZenithDysonSphere|custom_field|PartOfTheAntiDarkSpireCoalition|display_name]
+>反黑暗尖塔同盟成员
+Part Of The Anti Dark Spire Coalition
+* [SpecialFaction|ZenithDysonSphere|custom_field|PartOfTheAntiDarkSpireCoalition|description]
+>若启用了 Splintering Spire，该派系可加入反黑暗尖塔联盟。
+Allows this faction to join the Anti Dark Spire Coalition if Splintering Spire is enabled.
+* [SpecialFaction|Human|custom_field|StartingArk|display_name]
+>人类方舟
+Humanity's Ark
+* [SpecialFaction|Human|custom_field|StartingArk|description]
+>选择何种方舟作为人类的最后堡垒。
+Choose what kind of Ark serves as humanity's last bastion.
+* [SpecialFaction|Human|custom_field|StartingArk|random_option_description]
+>为人类完全随机地挑选一艘方舟。
+Picks a completely random ark for humanity.
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup1|display_name]
+>舰船系列 1
+Ship Line 1
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup1|description]
+>从你的方舟起飞的第一条飞船生产线会是什么？
+What will the first ship line flying from your ark be?
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup1|random_option_description]
+>完全随机地选择一条舰船系列。
+Picks a completely random ship line.
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup2|display_name]
+>舰船系列 2
+Ship Line 2
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup2|description]
+>从你的方舟出发的第二条舰船线会是什么？
+What will the second ship line flying from your ark be?
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup2|random_option_description]
+>完全随机地选择一条舰船系列。
+Picks a completely random ship line.
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup3|display_name]
+>舰船系列 3
+Ship Line 3
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup3|description]
+>从你的方舟出发的第三条飞船线会是什么？
+What will the third ship line flying from your ark be?
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup3|random_option_description]
+>完全随机地选择一条舰船系列。
+Picks a completely random ship line.
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup4|display_name]
+>舰船系列 4
+Ship Line 4
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup4|description]
+>从你的方舟出发的第四条飞船生产线会是什么？
+What will the fourth ship line flying from your ark be?
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup4|random_option_description]
+>完全随机地选择一条舰船系列。
+Picks a completely random ship line.
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup5|display_name]
+>舰船系列 5
+Ship Line 5
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup5|description]
+>从你的方舟出发的第五条舰船线会是什么？
+What will the fifth ship line flying from your ark be?
+* [SpecialFaction|Human|custom_field|ArkEmpireOptionGroup5|random_option_description]
+>完全随机地选择一条舰船系列。
+Picks a completely random ship line.
+* [SpecialFaction|Human|custom_field|ExpertMode|display_name]
+><color=#65d9ff>Spire</color>：专家模式（Spire 舰船减速）
+<![CDATA[<color=#65d9ff>Spire</color>: Expert Mode (Slow Spire Ships)]]>
+* [SpecialFaction|Human|custom_field|ExpertMode|description]
+>使 Spire 舰船速度变慢。这会增加放置城市时所需的战略规划量。
+Make spire ships slower. This increases the amount of strategic planning need when placing cities.
+* [SpecialFaction|Human|custom_field|SpireEmpireIntensity|display_name]
+><color=#65d9ff>Spire</color>：AI 响应强度
+<![CDATA[<color=#65d9ff>Spire</color>: AI Response Strength]]>
+* [SpecialFaction|Human|custom_field|SpireEmpireIntensity|description]
+>AI 对 Spire 的回应应有多强烈？默认值为 5，旨在提供挑战。数值越高，痛苦越多。
+>	将此值设为 AI 主难度减 2 较为合适。
+How strongly should the AI respond to the Spire? 5 is default, and is intended to be a challenge. Higher values bring more pain.
+	Setting this equal to AI main difficulty minus two is good.
+* [SpecialFaction|FallenSpire|display_name]
+>坠落尖塔
+Fallen Spire
+* [SpecialFaction|FallenSpire|short_name]
+>坠落尖塔
+Fallen Spire
+* [SpecialFaction|FallenSpire|description]
+>启用“坠落尖塔”战役，一种游戏的另类玩法，可获得极其强大的外星势力，但 AI 也会以同样的方式回应。对“黑暗尖塔”会有一些非常强烈的反应。
+>		   
+>注意：如果你想体验这一游戏模式，但不想要神器追逐以及其他一些内容，请尝试“尖塔强化帝国”玩家类型。
+>
+><color=#f25e1c>影响巨大：</color>一旦选择，这将彻底改变游戏的进行方式。游戏会变得更像全面战争，出现的势力往往远超你通常遇到的水平。
+>
+>不建议刚入手本作的玩家使用，请先以常规方式积累一些经验。
+<![CDATA[Enables the Fallen Spire campaign, an alternative way to play the game, granting access to very powerful alien forces, but the AI responds in kind. Has some very strong reactions to the Dark Spire.
+		   
+Note: If you would like to play this game mode, but without the relic chases and a few of the other things, then try the Spire-Infused Empire Player Type.
+
+<color=#f25e1c>HIGH IMPACT:</color> This drastically changes how the game will play, if it is embarked upon. This shifts the game into more like all out war, and the forces that appear tend to vastly outclass what you would see normally.
+
+Not recommended for someone who just picked up the game until they have some experience playing normally.]]>
+* [SpecialFaction|FallenSpire|custom_field|Intensity|display_name]
+>AI 响应强度
+AI Response Strength
+* [SpecialFaction|FallenSpire|custom_field|Intensity|description]
+>AI 对尖塔的反应有多强烈？5 为默认值，旨在构成一项挑战。数值越高，痛苦越多。
+>	将此值设为 AI 主难度减二较为合适。
+>	只有当你拥有两座尖塔城市后，遗物列车才会出现，在此之前不会出现。
+How strongly should the AI respond to the Spire? 5 is default, and is intended to be a challenge. Higher values bring more pain.
+	Setting this equal to AI main difficulty minus two is good.
+	Relic trains can only appear once you have two spire cities, not before.
+* [SpecialFaction|FallenSpire|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|FallenSpire|custom_field|Allegiance|description]
+>该派系对玩家友好。
+This faction is friendly to players.
+* [SpecialFaction|FallenSpire|custom_field|DebugMode|display_name]
+>超简单模式
+Super Easy Mode
+* [SpecialFaction|FallenSpire|custom_field|DebugMode|description]
+>适合只想快速体验 Fallen Spire 的玩家：此选项会大幅缩小 AI 的反击规模，并让遗物生成得更快。
+For people who just want the experience of trying the Fallen Spire quickly, this makes the AI responses much smaller and the relics spawn more quickly.
+* [SpecialFaction|FallenSpire|custom_field|ExpertMode|display_name]
+>专家模式（缓慢尖塔舰船）
+Expert Mode (Slow Spire Ships)
+* [SpecialFaction|FallenSpire|custom_field|ExpertMode|description]
+>使尖塔舰船速度变慢。这会增加放置城市时所需的战略规划量。
+Make spire ships slower. This increases the amount of strategic planning need when placing cities.
+* [SpecialFaction|Scourge|display_name]
+>天灾
+Scourge
+* [SpecialFaction|Scourge|short_name]
+>天灾
+Scourge
+* [SpecialFaction|Scourge|description]
+>AI 的一种全新设计，无情地追逐着你的毁灭。若它对你怀有敌意，会让游戏更具挑战性。
+>		   
+><color=#f25e1c>影响巨大：</color>该派系若作为敌方启用，将彻底改变游戏的玩法。通常时间压力并不算大，但 Scourge 会将其大幅提升。它们的单位可能相当棘手，往往需要针对性的解法。
+<![CDATA[A new design of the AI that is remorselessly seeking your doom. Makes the game much more challenging if hostile to you.
+		   
+<color=#f25e1c>HIGH IMPACT:</color> This faction drastically changes how the game will play if enabled as an enemy. Normally, there's not too much time pressure, but the Scourge ramp it up. Their units can be nasty, and tend to require specific solutions.		   ]]>
+* [SpecialFaction|Scourge|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|Scourge|custom_field|Intensity|description]
+>它们对游戏玩法的影响有多大？添加一个与AI结盟的Scourge时，其难度大致相当于添加一个同等强度的新AI。
+>
+>提升强度会提高Scourge建造单位或建筑的速度、其单位单体强化的速度、它们能建造的最高级单位数量以及单位的生产速度。强度达到6时，Scourge便可动用其全部智能。
+>
+>若想提高难度，请提升AI主难度或（！）Scourge强度。两者同时提升会让它们更加可怕，因为AI难度越高，前往Scourge建筑就越困难，因此也更难将其削弱。
+>
+>将此值设为与AI主难度相同是个不错的选择。
+How much of an impact are they likely to have on gameplay? When adding an AI-allied scourge, it's roughly equivalent in difficulty to adding a new AI of that strength.
+
+Increasing strength increases how quickly the scourge build units or structures, how quickly their units individually mark up, how many top-tier units they can build and how fast they produce their units. At Strength 6 the scourge have access to all their intelligence.
+
+To increase difficulty, either increase AI main difficulty OR(!) Scourge intensity. Doing both makes them much more fearsome, as harder AI makes traveling to Scourge buildings far more difficult. Thus it's harder to cripple them.
+
+Setting this equal to AI main difficulty is good.
+* [SpecialFaction|Scourge|custom_field|Allegiance|display_name]
+>效忠对象
+Allegiance
+* [SpecialFaction|Scourge|custom_field|Allegiance|description]
+>该派系对 AI 还是玩家友好？让它与玩家结盟会使游戏简单得多。
+Is this faction friendly to the AI(s) or the player? Having it allied to the player makes the game much easier.
+* [SpecialFaction|Scourge|custom_field|ExtraStrongMode|display_name]
+>沙盒：超强模式
+Sandbox: Extra Strong Mode
+* [SpecialFaction|Scourge|custom_field|ExtraStrongMode|description]
+>启用此设置会让 Scourge 变得远比正常情况下强大得多。
+>
+>如果你想要真正的挑战、一个强得离谱的盟友，或者只是想调整沙盒设置，就使用它吧。
+Enabling this setting makes the Scourge way more powerful than they would be otherwise.
+
+If you want a true challenge, an insanely strong ally or just tweak a sandbox, then use this.
+* [SpecialFaction|Scourge|custom_field|FirstArmory|display_name]
+>高级：第一军械库
+Advanced: First Armory
+* [SpecialFaction|Scourge|custom_field|FirstArmory|description]
+>Scourge 建造的第一个军械库。此项仅适用于与玩家结盟的 Scourge，面向资深玩家。
+The first armory the scourge will build. This is only for player-allied scourge, and is intended for advanced players.
+* [SpecialFaction|Scourge|custom_field|SmoothUpgrade|display_name]
+>平滑升级
+Smooth Upgrading
+* [SpecialFaction|Scourge|custom_field|SmoothUpgrade|description]
+>启用此设置后，Scourge 单位在升级为新的类别时将不再降为 1 级，而是保留其原有的等级。
+>
+>此外，Scourge 单位永远不会双重升级。
+>
+>综合效果是让 Scourge 稍微更强一些。
+Enabling this setting makes the Scourge units no longer drop to mark 1 when upgrading to a new class, but to instead keep their previous mark level.
+
+Also scourge units will never double-upgrade.
+
+The net effect of this is to make the scourge a bit more powerful.
+* [SpecialFaction|SpireSphere|display_name]
+>尖塔戴森球
+Spire Dyson Sphere
+* [SpecialFaction|SpireSphere|short_name]
+>尖塔球体
+Spire Sphere
+* [SpecialFaction|SpireSphere|description]
+>向银河系中添加一个 Spire 戴森球（灰色或彩色）。这些势力影响深远，但只要你不去招惹它们，它们往往会专注于自己的事务。它们或许能成为牵制 AI 的不错幌子。它们的整体实力、逻辑，乃至与你的互动方式，都会根据你所选择的戴森球类型而有所不同。
+>
+><color=#f25e1c>中等影响：</color> 虽然它们能在本土戴森球周围造成可观的威胁，但通常不会太久地阻挡你的脚步。在某些情况下，只要你尊重它们的边界，它们可能会成为可以接受的盟友。
+<![CDATA[Adds a Spire Dyson Sphere (Gray or Chromatic) into the galaxy. These are impactful factions that tend to keep to their own affairs, as long as you leave them alone. They may make for a decent distraction for the AI. Their overall strength, logic, and even how they interact with you, changes based on the type of Sphere you choose.
+
+<color=#f25e1c>MEDIUM IMPACT:</color> While capable of putting out a notable amount of threat around its home Sphere, it will generally not halt you for too long. In some cases, they may prove to be an acceptable ally, so long as you respect their boundaries.]]>
+* [SpecialFaction|SpireSphere|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|SpireSphere|custom_field|Intensity|description]
+>它们对游戏玩法可能有多大影响？
+How much of an impact are they likely to have on gameplay?
+* [SpecialFaction|SpireSphere|custom_field|SphereType|display_name]
+>球体类型
+Sphere Type
+* [SpecialFaction|SpireSphere|custom_field|SphereType|description]
+>哪个 Spire 将居住在这个球体中？它们的整体性格，乃至它们所处的球体，都会随你的选择而改变。
+>
+>Gray Spire 最为和平，也是唯一愿意与你完全结盟的类型，前提是你不要靠近它们的球体。它们可以远离其球体行星最多 4 跳。它们的球体可以被入侵以获取弹头。
+>
+>Chromatic Spire 相当好战，强度仅次于 Imperial Spire，远超其他所有类型。它们在开火前只会给你短暂的警告。它们可以远离其球体行星最多 2 跳。它们的球体可以被入侵以获取行星际武器。
+What Spire will inhabit this Sphere? Their overall personality, and even the sphere they reside in, changes based on your choice.
+
+The Gray Spire are the most peaceful, and are the only type that are willing to fully ally themselves with you, so long as you stay away from their Sphere. They can wander up to 4 hops away from their Sphere planet. Their Sphere can be hacked for Warheads.
+
+The Chromatic Spire are quite aggressive, and far outclass all but the Imperial Spire in strength. They will only give you a momentary warning before firing. They can wander up to 2 hops away from their Sphere planet. Their Sphere can be hacked for Interplanetary Weapons.
+* [SpecialFaction|SpireSphere|custom_field|PartOfTheAntiDarkSpireCoalition|display_name]
+>反DarkSpire联盟成员
+Part Of The Anti DarkSpire Coalition
+* [SpecialFaction|SpireSphere|custom_field|PartOfTheAntiDarkSpireCoalition|description]
+>若启用“分裂尖塔”，该派系可加入反黑暗尖塔联盟。
+Allows this faction to join the Anti Dark Spire Coalition if Splintering Spire is enabled.
+* [SpecialFaction|SpireSphere_Gray|display_name]
+>灰色尖塔戴森球
+Gray Spire Dyson Sphere
+* [SpecialFaction|SpireSphere_Gray|short_name]
+>灰色球体
+Gray Sphere
+* [SpecialFaction|SpireSphere_Gray|custom_NameForLobby]
+>戴森球：<color=#A1A1A1>灰色</color>
+<![CDATA[Dyson Sphere: <color=#A1A1A1>Gray</color>]]>
+* [SpecialFaction|SpireSphere_Gray|description]
+>在银河系中生成一个 Gray Spire 戴森球。Gray Spire 是最爱好和平的派系，也是唯一愿意与你全面结盟的类型——只要你远离他们的球体。他们还能提供外星飞船与弹头图纸。
+>
+><color=#f25e1c>中等影响：</color> 尽管他们能在主场球体周围造成可观的威胁，但通常不会让你受阻太久。在某些情况下，只要你尊重他们的边界，他们可能成为可以接受的盟友。
+<![CDATA[Adds a Gray Spire Dyson Sphere into the galaxy. The Gray Spire are the most peaceful, and are the only type that are willing to fully ally themselves with you, so long as you stay away from their Sphere. They can also be source of alien ship and warhead schematics.
+
+<color=#f25e1c>MEDIUM IMPACT:</color> While capable of putting out a notable amount of threat around its home Sphere, it will generally not halt you for too long. In some cases, they may prove to be an acceptable ally, so long as you respect their boundaries.]]>
+* [SpecialFaction|SpireSphere_Gray|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|SpireSphere_Gray|custom_field|Intensity|description]
+>它们对游戏玩法的影响可能有多大？
+How much of an impact are they likely to have on gameplay?
+* [SpecialFaction|SpireSphere_Gray|custom_field|SphereType|display_name]
+>不适用
+na
+* [SpecialFaction|SpireSphere_Gray|custom_field|SphereType|description]
+>na
+na
+* [SpecialFaction|SpireSphere_Chromatic|display_name]
+>彩色尖塔球体
+Chromatic Spire Sphere
+* [SpecialFaction|SpireSphere_Chromatic|short_name]
+>彩色球体
+Chromatic Sphere
+* [SpecialFaction|SpireSphere_Chromatic|custom_NameForLobby]
+>戴森球：<color=#FF00FF>彩色</color>
+<![CDATA[Dyson Sphere: <color=#FF00FF>Chromatic</color>]]>
+* [SpecialFaction|SpireSphere_Chromatic|description]
+>在银河系中加入一个 Chromatic Spire 戴森球。这类派系影响力可观，但只要你不去招惹它们，它们往往会专注于自己的事务。它们或许能成为牵制 AI 的不错干扰。Chromatic Spire 是各戴森球中最具攻击性和领地意识的一族，但活动范围最小。它还可能成为外星舰船与独特蓝图的来源
+>
+><color=#f25e1c>中等影响力：</color> 尽管它能在自家戴森球周围造成可观的威胁，但通常不会让你受阻太久。在某些情况下，只要你不侵犯它们的边界，它们可能会成为可接受的盟友。
+<![CDATA[Adds a Chromatic Spire Dyson Sphere into the galaxy. These are impactful factions that tend to keep to their own affairs, as long as you leave them alone. They may make for a decent distraction for the AI. Chromatic Spire is the most aggressive and territorial of the spheres but with the smallest range. It also can be a source of alien ship and unique schematics
+
+<color=#f25e1c>MEDIUM IMPACT:</color> While capable of putting out a notable amount of threat around its home Sphere, it will generally not halt you for too long. In some cases, they may prove to be an acceptable ally, so long as you respect their boundaries.]]>
+* [SpecialFaction|SpireSphere_Chromatic|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|SpireSphere_Chromatic|custom_field|Intensity|description]
+>它们对游戏玩法的影响有多大？
+How much of an impact are they likely to have on gameplay?
+* [SpecialFaction|SpireSphere_Chromatic|custom_field|SphereType|display_name]
+>不适用
+na
+* [SpecialFaction|SpireSphere_Chromatic|custom_field|SphereType|description]
+>不适用
+na
+* [SpecialFaction|SplinteringSpire|display_name]
+>碎裂尖塔
+Splintering Spire
+* [SpecialFaction|SplinteringSpire|short_name]
+>碎裂尖塔
+Splintering Spire
+* [SpecialFaction|SplinteringSpire|description]
+>启用分裂尖塔后，黑暗尖塔与银河系中所有球体阵营之间将爆发大规模战争。球体阵营会派出小规模特遣舰队，联合起来试图拆解黑暗尖塔 VG 以夺取部件，而黑暗尖塔 VG 将远比平时更倾向于扩张。随着黑暗尖塔 VG 被摧毁，它们会留下残骸，球体阵营将为此争夺，为各自阵营带来额外收入。昨日的盟友便是明日的敌人。
+>
+>启用该阵营时，会自动生成一个灰色球体和一个彩色球体，这些阵营将使用该阵营所设定的强度。
+>
+>系统会自动在此阵营旁添加一个黑暗尖塔阵营，可单独进行配置。
+>
+>如果你帮助灰色尖塔或彩色尖塔取得足够的主导地位，你就能入侵它们，以获得弹头（灰色尖塔）或行星际武器（彩色尖塔）。
+>
+><color=#f25e1c>高影响：</color>启用此项后，你不仅会加入两个球体阵营和一个黑暗尖塔阵营，而且它们每一个都会比正常情况下更强，并会主动寻求战斗。除了你自己的战争之外，你还得操心另一场战争。
+>
+>尤其值得注意的是，黑暗尖塔不在乎是谁攻击了它们，它们会血债血偿。为此，你需要比平时更加巩固防御。
+<![CDATA[Enables the Splintering Spire, which is a large scale war between the Dark Spire and all Sphere factions in the galaxy. Sphere factions will unleash small task forces that band together in an attempt to dismantle Dark Spire VG for parts, while the Dark Spire VG will be far more likely to expand. As Dark Spire VGs are destroyed, they will leave behind Derelicts, which Sphere factions will then fight over for extra income for their respective factions. Yesterday's friend is tomorrow's foe.
+
+A Gray Sphere and a Chromatic sphere will be automatically seeded when this Faction is enabled, and these factions will use the Intensity set for this faction.
+
+A Dark Spire faction will be automatically added alongside this Faction, and can be configured separately.
+
+If you help either the Gray Spire or Chromatic Spire become suitably dominant, you will be able to hack them in order to get either Warheads (Gray Spire) or Interplanetary Weapons (Chromatic Spire).
+
+<color=#f25e1c>HIGH IMPACT:</color> By enabling this, not only are you adding in two Sphere factions and a Dark Spire faction, but every single one will be stronger than normal, and be actively aiming to fight. You will have a whole other war to worry about than your own.
+
+Most notably, the Dark Spire do not care who attacked them, and will be out for blood. You'll want to shore up your defenses more than usual to account for this.]]>
+* [SpecialFaction|SplinteringSpire|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|SplinteringSpire|custom_field|Intensity|description]
+>Splintering Spire 在强化 Sphere 阵营方面应该有多有效？Coalition 部队应该有多强？
+How effective should Splintering Spire be in powering up Sphere Factions, and how strong should Coalition forces be?
+* [SpecialFaction|SplinteringSpire|custom_field|AntiDarkSpireCoalitionLateAwakeTimer|display_name]
+>迟醒倒计时（分钟）
+Minutes Until Late Awakening
+* [SpecialFaction|SplinteringSpire|custom_field|AntiDarkSpireCoalitionLateAwakeTimer|description]
+>如果没有通过特殊手段唤醒，联盟需要多少分钟才会觉醒？常规游戏中不建议将此数值设置得过低。
+How many minutes will it take for the Coalition to awaken if not awakened via special means? Setting this too low is not recommended for regular gameplay.
+* [SpecialFaction|SplinteringSpireSubfactionGrey|display_name]
+>尖塔领域
+Spire Sphere
+* [SpecialFaction|SplinteringSpireSubfactionGrey|short_name]
+>尖塔领域
+Spire Sphere
+* [SpecialFaction|SplinteringSpireSubfactionGrey|description]
+>作为“分裂尖塔”的一部分，一颗灰色尖塔球体已被播撒至银河系中。
+A Gray Spire Sphere has been seeded into the galaxy as part of Splintering Spire.
+* [SpecialFaction|SplinteringSpireSubfactionGrey|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|SplinteringSpireSubfactionGrey|custom_field|Intensity|description]
+>他们对游戏性的影响可能有多大？
+How much of an impact are they likely to have on gameplay?
+* [SpecialFaction|SplinteringSpireSubfactionGrey|custom_field|SphereType|display_name]
+>球体类型
+Sphere Type
+* [SpecialFaction|SplinteringSpireSubfactionGrey|custom_field|SphereType|description]
+>这是一个灰尖塔球体。
+This is a Gray Spire Sphere.
+* [SpecialFaction|SplinteringSpireSubfactionGrey|custom_field|SplinteringSpireSubfaction|display_name]
+>碎裂尖塔的子阵营
+Subfaction of Splintering Spire
+* [SpecialFaction|SplinteringSpireSubfactionGrey|custom_field|SplinteringSpireSubfaction|description]
+>此尖塔球体随尖塔战争派系一同自动添加。
+This Spire Sphere was auto added alongside the Spire Wars faction.
+* [SpecialFaction|SplinteringSpireSubfactionGrey|custom_field|PartOfTheAntiDarkSpireCoalition|display_name]
+>反尖塔联盟的一部分
+Part Of The Anti DarkSpire Coalition
+* [SpecialFaction|SplinteringSpireSubfactionGrey|custom_field|PartOfTheAntiDarkSpireCoalition|description]
+>启用 Splintering Spire 后，该派系可加入反黑暗尖塔联盟。
+Allows this faction to join the Anti Dark Spire Coalition if Splintering Spire is enabled.
+* [SpecialFaction|SplinteringSpireSubfactionChromatic|display_name]
+>尖塔球体
+Spire Sphere
+* [SpecialFaction|SplinteringSpireSubfactionChromatic|short_name]
+>尖塔领域
+Spire Sphere
+* [SpecialFaction|SplinteringSpireSubfactionChromatic|description]
+>作为碎裂尖塔的一部分，一颗变色尖塔球体已被播撒到银河系中。
+A Chromatic Spire Sphere has been seeded into the galaxy as part of Splintering Spire.
+* [SpecialFaction|SplinteringSpireSubfactionChromatic|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|SplinteringSpireSubfactionChromatic|custom_field|Intensity|description]
+>它们对游戏玩法的影响有多大？
+How much of an impact are they likely to have on gameplay?
+* [SpecialFaction|SplinteringSpireSubfactionChromatic|custom_field|SphereType|display_name]
+>球体类型
+Sphere Type
+* [SpecialFaction|SplinteringSpireSubfactionChromatic|custom_field|SphereType|description]
+>这是一个色谱尖塔球体。
+This is a Chromatic Spire Sphere.
+* [SpecialFaction|SplinteringSpireSubfactionChromatic|custom_field|SplinteringSpireSubfaction|display_name]
+>碎裂尖塔的附属派系
+Subfaction of Splintering Spire
+* [SpecialFaction|SplinteringSpireSubfactionChromatic|custom_field|SplinteringSpireSubfaction|description]
+>此 Spire Sphere 随 Spire Wars 派系一同自动添加。
+This Spire Sphere was auto added alongside the Spire Wars faction.
+* [SpecialFaction|SplinteringSpireSubfactionChromatic|custom_field|PartOfTheAntiDarkSpireCoalition|display_name]
+>反 DarkSpire 联盟成员
+Part Of The Anti DarkSpire Coalition
+* [SpecialFaction|SplinteringSpireSubfactionChromatic|custom_field|PartOfTheAntiDarkSpireCoalition|description]
+>若启用了 Splintering Spire，该派系可加入反 Dark Spire 联盟。
+Allows this faction to join the Anti Dark Spire Coalition if Splintering Spire is enabled.
+* [SpecialFaction|ChromaticHorror|display_name]
+>色彩恐怖
+Chromatic Horror
+* [SpecialFaction|ChromaticHorror|short_name]
+>色.恐怖
+Chro. Horror
+* [SpecialFaction|ZenithDysonSphere|custom_field|SeedOnNomadIfPossible|display_name]
+>若有可能则在 Nomad 上播种
+Seed On Nomad If Possible
+* [SpecialFaction|ZenithDysonSphere|custom_field|SeedOnNomadIfPossible|description]
+>如果启用了 Nomad 星球，则尝试在此派系的一个 Nomad 星球上播种。
+If Nomad Planets are enabled, attempt to seed this faction on a Nomad planet.
+* [SpecialFaction|MacrophageInfestation|custom_field|SeedOnNomadIfPossible|display_name]
+>如可能在 Nomad 上播种
+Seed On Nomad If Possible
+* [SpecialFaction|MacrophageInfestation|custom_field|SeedOnNomadIfPossible|description]
+>如果启用了 Nomad 星球，则尝试将该派系播种到一个 Nomad 星球上。
+If Nomad Planets are enabled, attempt to seed this faction on a Nomad planet.
+* [SpecialFaction|DarkSpire|description@DLC2]
+>银河系中众多 AI 星球上都存在着一座座神秘而古老的结构体。它们无法被摧毁，也不配备任何武器，但当飞船在同一星球上阵亡时，它们会吸收能量。吸收过多会发生什么？
+>
+><color=#f25e1c>影响巨大：</color>该派系的玩法截然不同，通常较为被动。根据局势发展，它们可能几乎无所作为，也可能称霸银河。
+>
+>同时启用多个黑暗联盟成员会大幅提升难度
+<![CDATA[Several mysterious, ancient structures exist on AI Planets throughout the galaxy. They cannot be harmed and do not have any weapons, but they absorb energy when a ship dies on the same planet. What happens when they absorb too much?
+
+<color=#f25e1c>HIGH IMPACT:</color> This faction plays very differently, and is generally reactive. They can range from essentially doing near nothing, to dominating the galaxy depending on events. 
+
+Having multiple members of the Dark Alliance enabled simultaneously is a massive difficulty increase]]>
+* [SpecialFaction|DarkSpire|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|DarkSpire|custom_field|Allegiance|description]
+>该派系默认是黑暗联盟的成员
+This faction is a member of the Dark Alliance by default
+* [SpecialFaction|AI|custom_field|StartingAIPlanetRatio|display_name]
+>初始 AI 帝国规模
+Starting AI Empire Size
+* [SpecialFaction|AI|custom_field|StartingAIPlanetRatio|description]
+>控制游戏开始时该 AI 将拥有多少颗星球。除玩家母星外，所有星球都将由 AI 拥有
+Controls how many planets this AI will have at the beginning of the game. All non-player-homeworld planets will be owned by AIs
+* [SpecialFaction|AI|custom_field|StartingAILayout|display_name]
+>AI 布局
+AI Layout
+* [SpecialFaction|AI|custom_field|StartingAILayout|description]
+>用于安排该 AI 的起始行星。默认情况下，AI 在其母星周围拥有一小簇行星，其余行星则随机分配。
+How to organize this AI's starting planets. By default AIs have a small cluster of planets around their homeworlds, then the rest of the planets are assigned randomly.
+* [SpecialFaction|AI|custom_field|WormholeBorerIncomeModifier|display_name]
+>Wormhole Borer 收入修正
+Wormhole Borer Income Modifier
+* [SpecialFaction|AI|custom_field|WormholeBorerIncomeModifier|description]
+>允许你影响虫洞钻掘者的出现速率。虫洞钻掘者在难度 5 及以上时启用。
+Allows you to influence wormhole borer rate. Wormhole Borers are enabled for difficulties 5 and above.
+* [SpecialFaction|ZenithArchitrave|display_name]
+>天顶主梁
+Zenith Architrave
+* [SpecialFaction|ZenithArchitrave|short_name]
+>Z Architrave
+Z Architrave
+* [SpecialFaction|ZenithArchitrave|description]
+>Architrave 是一群尚武的 Zenith。他们会宣称银河中的一小块区域为自己的领地，并不惜一切地守卫它。他们会定期尝试进一步扩张。
+>
+>这是一个机制复杂的派系，阅读日志（Journals）肯定能帮你理解它们的运作方式。
+><color=#f25e1c>相位：</color>该派系大量使用相位技术。彼此处于不同相位的舰船完全无法相互作用。Architrave 舰船可以将自己或敌方舰船相位移出，从而创造出独立的战场。
+>
+><color=#f25e1c>中等影响：</color>该派系实际上会阻止你进入银河中的某些区域，除非你愿意打几场大战（例如，它可能使一些数据中心、ARS 或其他有价值的可占领目标更难夺取）。
+>
+>如果想要<color=#f25e1c>高影响：</color>版本，你可以启用内战。
+>如果有 2 个或更多启用内战的 Architrave，那么当任意一个启用内战的 Architrave 变得过于强大时，它们就会彼此开战（即使它们属于同一个次要派系阵营）。你可能会被卷入交火，务必小心。占据中心位置可能意味着会有庞大的 Architrave 舰队从你的星球之间穿过。由于内战影响巨大，这些 ZA 的扩张速度会更慢。注意，这意味着你可以只将单个 Architrave 设为启用内战模式，使其略微变弱，同时不会触发内战。
+<![CDATA[The Architrave are a warlike bunch of Zenith. They will claim a small part of the galaxy as their Territory, and defend it ruthlessly. Periodically, they will attempt to expand further.
+
+This is a complex faction, and reading the Journals will definitely help you understand how they work.
+<color=#f25e1c>PHASING:</color> This faction makes heavy use of phasing technology. Ships out-of-phase with each other are unable to interact at all. Architrave ships can phase out themselves or enemy ships, creating an independent battlefield. 
+
+<color=#f25e1c>MEDIUM IMPACT:</color> This faction will essentially prevent you from accessing a region of the galaxy unless you want some major battles (for example, it might make some Data Centers, ARSs or other valuable capturables much harder to take).
+
+For a <color=#f25e1c>HIGH IMPACT:</color> version, you can enable the Civil War.
+If there are 2 or more Architraves with Civil War enabled, then they will wage war against each other when any Civil War Enabled Architrave gets too powerful (even if they are on the same minor faction team). You can get caught in the crossfire, so be wary. Taking a central position can mean you have giant Architrave armadas pathing through your planets. Since Civil Wars are so impactful, these ZAs will expand more slowly. Note that this means you can put a single Architrave into Civil War Enabled mode to make it a bit weaker but without triggering the Civil War.]]>
+* [SpecialFaction|ZenithArchitrave|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|ZenithArchitrave|custom_field|Intensity|description]
+>这决定了 Architrave 的总能量预算：Architrave 建造飞船的速度有多快、它们扩张领地的频率（以及扩张的效率）等等...
+This determines the overall power budget of the Architrave; how quickly the Architrave can build ships, how often they will try to expand their territory (and how effective they'll be at expanding), etc...
+* [SpecialFaction|ZenithArchitrave|custom_field|NumberToSeed|display_name]
+>领地规模
+Territory Size
+* [SpecialFaction|ZenithArchitrave|custom_field|NumberToSeed|description]
+>ZA 将宣称多少颗行星作为其基地领土。
+How many planets the ZA will claim as their base Territory.
+* [SpecialFaction|ZenithArchitrave|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|ZenithArchitrave|custom_field|Allegiance|description]
+>该派系是否属于某个次要派系团队？
+Is this faction part of a minor faction team?
+* [SpecialFaction|ZenithArchitrave|custom_field|CivilWarEnabled|display_name]
+>内战已启用
+Civil War Enabled
+* [SpecialFaction|ZenithArchitrave|custom_field|CivilWarEnabled|description]
+>当银河系中存在多个 ZA 时，它们有时会爆发内战，这可能会迫使玩家四处逃命。
+When there are multiple ZAs in a galaxy, they sometimes have Civil Wars which can force players to run for cover.
+* [SpecialFaction|ZenithArchitrave|custom_field|DebugMode|display_name]
+>超强模式
+Super Strong Mode
+* [SpecialFaction|ZenithArchitrave|custom_field|DebugMode|description]
+>将强度调到 11；这会让 ZA 强得离谱。保证让你的对局失衡又混乱；不建议在正常游戏中使用。
+Turn the Intensity up to 11; this makes the ZA incredibly strong. Guaranteed to make your games imbalanced and messy; not recommended for normal play.
+* [SpecialFaction|ZenithMiners|display_name]
+>天顶矿工
+Zenith Miners
+* [SpecialFaction|ZenithMiners|short_name]
+>Z 矿工
+Z Miners
+* [SpecialFaction|ZenithMiners|description]
+>吞噬一颗行星，对消化可是大有裨益。
+>
+>时不时地，巨大的 Zenith Miners 会降临银河系，试图吞噬行星。为了拯救行星，这可能会引发一些大规模的战斗。
+>
+><color=#f25e1c>中等影响：</color> 若不加遏制，该派系会将行星从银河系中移除，连同该行星上的所有建筑。
+<![CDATA[It's amazing what eating a planet will do for your digestion.
+
+Every so often, gigantic Zenith Miners will descend on the galaxy and attempt to eat planets. They can lead to some major battles to save a planet.
+
+<color=#f25e1c>MEDIUM IMPACT:</color> If not kept under control, this faction will remove planets from the galaxy; including all the structures on that planet.]]>
+* [SpecialFaction|ZenithMiners|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|ZenithMiners|custom_field|Intensity|description]
+>该派系将变得多么强大
+How powerful this faction will become
+* [SpecialFaction|ZenithMiners|custom_field|DebugMode|display_name]
+>早期矿工生成
+Early Miner Spawn
+* [SpecialFaction|ZenithMiners|custom_field|DebugMode|description]
+>仅供开发者使用；使采矿船立即在玩家身旁生成，用于测试
+For Dev Only; makes a miner spawn ASAP next to the player for testing
+* [SpecialFaction|NomadPlanets|display_name]
+>游牧星球
+Nomad Planets
+* [SpecialFaction|NomadPlanets|short_name]
+>游牧者
+Nomads
+* [SpecialFaction|NomadPlanets|description]
+>流浪星球会在银河地图上缓慢移动。
+>		   
+>
+><color=#f25e1c>低影响：</color>流浪星球在地图上移动时会创建并移除通往自身的虫洞连接，这可能会使防御瓶颈极难建立。
+<![CDATA[Nomad Planets move slowly around the galaxy map.
+		   
+
+<color=#f25e1c>LOW IMPACT:</color> Nomad planets will create and remove wormhole connections to themselves as they move around the map, so it can make it very hard to have defensive choke points.]]>
+* [SpecialFaction|NomadPlanets|custom_field|Intensity|display_name]
+>星球数量
+Number of Planets
+* [SpecialFaction|NomadPlanets|custom_field|Intensity|description]
+>将生成的行星数量
+How many planets to spawn
+* [SpecialFaction|NomadPlanets|custom_field|NomadMovementSpeed|display_name]
+>移动速度
+Movement Speed
+* [SpecialFaction|NomadPlanets|custom_field|NomadMovementSpeed|description]
+>流浪行星在银河系中移动得有多快？
+How fast do nomad planets move around the galaxy?
+* [SpecialFaction|NomadPlanets|custom_field|DebugMode|display_name]
+>超快速移动
+Super Fast Movement
+* [SpecialFaction|NomadPlanets|custom_field|DebugMode|description]
+>使 Nomad Planets 移动得非常频繁。仅用于调试测试
+Makes the Nomad Planets move very frequently. For debug testing only
+* [SpecialFaction|DarkZenith|display_name]
+>黑暗天顶
+Dark Zenith
+* [SpecialFaction|DarkZenith|short_name]
+>暗天顶
+Dark Zenith
+* [SpecialFaction|DarkZenith|description]
+>Dark Zenith 迟早会入侵银河系。他们是一股由扭曲的 Zenith 构成的恐怖力量。目前尚不清楚究竟是什么样的邪恶力量将 Zenith 变成了冷酷的杀戮者，但要在 Zenith 攻势中幸存下来将是一场煎熬。
+>
+>Dark Zenith 与 Dark Spire 联手组成黑暗联盟时尤其令人畏惧。
+>
+><color=#f25e1c>影响极高：</color>当该派系入侵时，他们会在银河系中生成若干新行星，并以此为入侵的集结基地。在他们发动打击之前，你用于备战的时间非常短暂。祝你好运，指挥官！
+<![CDATA[At some point the Dark Zenith will invade the galaxy. They are a terrifying force of twisted Zenith. It's not sure what diabolical force could have turned the Zenith into ruthless slayers, but surviving the Zenith Onslaught will be an ordeal.
+
+The Dark Zenith and Dark Spire together in a Dark Alliance are particularly intimidating.
+
+<color=#f25e1c>Extremely High Impact:</color> When this faction invades they will spawn some new planets in the galaxy and use that as a staging base for their invasion. You'll have a very short window before they strike to prepare for the attack. Good luck Commander!]]>
+* [SpecialFaction|DarkZenith|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|DarkZenith|custom_field|Intensity|description]
+>该派系将变得多强
+How powerful this faction will become
+* [SpecialFaction|DarkZenith|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|DarkZenith|custom_field|Allegiance|description]
+>在官方设定中，该派系是黑暗联盟的成员。
+This faction is a member of the Dark Alliance canonically.
+* [SpecialFaction|DarkZenith|custom_field|EnableFimbulwinter|display_name]
+>启用 Fimbulwinter
+Enable Fimbulwinter
+* [SpecialFaction|DarkZenith|custom_field|EnableFimbulwinter|description]
+>启用后，Dark Zenith 将试图带来 Fimbulwinter，改造银河系中的所有行星，使其更符合自身需求。Dark Zenith 会开始改造其占领的行星；行星一经改造，Dark Zenith 及其盟友便会在该处更加强大，而其敌人则更加虚弱。
+When enabled, Dark Zenith will attempt to bring about the Fimbulwinter, modifying all of the planets in the galaxy to be more suitable for their needs. The Dark Zenith will begin transforming the planets they capture; once transformed the DZ and its allies are more powerful there, and their enemies are weaker.
+* [SpecialFaction|DarkZenith|custom_field|InvasionTime|display_name]
+>入侵模式时间
+Invasion Time
+* [SpecialFaction|DarkZenith|custom_field|InvasionTime|description]
+>Dark Zenith 何时入侵银河系？进行全面入侵时，DZ 会将新的星球接入银河地图。
+>
+>注意：立即入侵的难度极高。
+When will the Dark Zenith invade the galaxy? With a full invasion the DZ will link new planets into the galaxy map.
+
+Nota Bene: Immediate invasion is incredibly hard.
+* [SpecialFaction|DarkZenithSvikari|display_name]
+>暗极 Svikari
+Dark Zenith Svikari
+* [SpecialFaction|DarkZenithSvikari|short_name]
+>DZ Svikari
+DZ Svikari
+* [SpecialFaction|DarkZenithSvikari|description]
+>一小群背叛的 Dark Zenith 想要叛离黑暗联盟，加入本星系中现有的派系。若被召唤，他们仅在一个盟友星球上以单一建筑起步。然而，若给予他们时间发展经济，他们仍可能成长为一股不可阻挡的力量。
+>
+><color=#f25e1c>可变影响：</color> 游戏前期他们需要大量保护，但一旦站稳脚跟便可变得极为强大。
+<![CDATA[A small group of traitorous Dark Zenith wish to betray the Dark Alliance and join existing factions in this galaxy. If summoned, they start with but a single structure on an allied planet. However, if given time to get their economy going, they can still become a juggernaut.
+
+<color=#f25e1c>Variable Impact:</color> They require a lot of protection in the early game but can become very powerful once established.]]>
+* [SpecialFaction|DarkZenithSvikari|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|DarkZenithSvikari|custom_field|Intensity|description]
+>该派系将变得多强
+How powerful this faction will become
+* [SpecialFaction|DarkZenithSvikari|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|DarkZenithSvikari|custom_field|Allegiance|description]
+>这些 Zenith 是黑暗联盟的叛徒。
+These Zenith are traitors to the Dark Alliance.
+* [SpecialFaction|DarkZenithSvikari|custom_field|EnableFimbulwinter|display_name]
+>启用芬布尔之冬
+Enable Fimbulwinter
+* [SpecialFaction|DarkZenithSvikari|custom_field|EnableFimbulwinter|description]
+>启用后，Dark Zenith Svikari 将试图带来 Fimbulwinter，改造银河系中的所有行星，使其更适合自身及其盟友的需求。Svikari 会开始改造其占领的行星；行星一经改造，Svikari 及其盟友在其上的实力将更强，而其敌人则会被削弱。
+When enabled, Dark Zenith Svikari will attempt to bring about the Fimbulwinter, modifying all of the planets in the galaxy to be more suitable for the needs of themselves and their allies. The Svikari will begin transforming the planets they capture; once transformed the Svikari and its allies are more powerful there, and their enemies are weaker.
+* [SpecialFaction|Human|custom_field|NecromancerSkeletonGroup|display_name]
+>骷髅
+Skeleton
+* [SpecialFaction|Human|custom_field|NecromancerSkeletonGroup|description]
+>你想要哪种类型的骷髅？
+What skeleton type do you want
+* [SpecialFaction|Human|custom_field|NecromancerSkeletonGroup|random_option_description]
+>随机选择一项升级。
+Picks a random upgrade.
+* [SpecialFaction|Human|custom_field|NecromancerWightGroup|display_name]
+>尸鬼
+Wight
+* [SpecialFaction|Human|custom_field|NecromancerWightGroup|description]
+>你需要哪种 Wight 类型？
+What wight type do you want
+* [SpecialFaction|Human|custom_field|NecromancerWightGroup|random_option_description]
+>随机选择一项升级。
+Picks a random upgrade.
+* [SpecialFaction|Human|custom_field|NecromancerUtilityGroup|display_name]
+>辅助
+Utility
+* [SpecialFaction|Human|custom_field|NecromancerUtilityGroup|description]
+>你想要哪种辅助舰船类型？
+What utility ship type do you want
+* [SpecialFaction|Human|custom_field|NecromancerUtilityGroup|random_option_description]
+>随机选择一项升级。
+Picks a random upgrade.
+* [SpecialFaction|Human|custom_field|Templar_Color|display_name]
+>圣殿骑士配色
+Templar Color
+* [SpecialFaction|Human|custom_field|Templar_Color|description]
+>圣殿骑士团建造防御以对抗亡灵法师。
+The Templar build defenses against the Necromancer.
+* [SpecialFaction|Human|custom_field|Templar_Difficulty|display_name]
+>Templar 难度
+Templar Difficulty
+* [SpecialFaction|Human|custom_field|Elderling_Color|display_name]
+>Elderling 颜色
+Elderling Color
+* [SpecialFaction|Human|custom_field|Elderling_Color|description]
+>Elderling 在银河系中巡逻，抵御 Necromancer。
+The Elderlings patrol the galaxy against the Necromancer.
+* [SpecialFaction|Human|custom_field|Elderling_Difficulty|display_name]
+>Elderling 难度
+Elderling Difficulty
+* [SpecialFaction|Human|custom_field|BonusStartingResources|display_name]
+>额外初始资源
+Bonus Starting Resources
+* [SpecialFaction|Human|custom_field|BonusStartingResources|description]
+>启用此设置后，Necromancer 将携带额外资源开局。
+Enabling this setting makes the Necromancer start with extra resources.
+* [SpecialFaction|Human|custom_field|BonusSkeletonCap|display_name]
+>奖励骷髅
+Bonus Skeletons
+* [SpecialFaction|Human|custom_field|BonusSkeletonCap|description]
+>提高此项可让你每支舰队比平时多招募这么多骷髅。
+Increasing this will allow you to raise this many more skeletons than usual per-fleet.
+* [SpecialFaction|Human|custom_field|BonusWightCap|display_name]
+>Wight 数量加成
+Bonus Wights
+* [SpecialFaction|Human|custom_field|BonusWightCap|description]
+>提高此项将允许你比正常情况下拥有更多 Wight。
+Increasing this will allow you to raise more Wights than normal.
+* [SpecialFaction|Human|custom_field|BonusStartingWight|display_name]
+>额外初始 Wight
+Bonus Starting Wight
+* [SpecialFaction|Human|custom_field|BonusStartingWight|description]
+>启用此项将使 Necromancer 在开局时拥有一条额外的 Wight 舰船系列；此选项旨在让游戏稍微简单一些。
+Enabling this will start the Necromancer with a bonus Wight ship line; this is intended to make the game a bit easier.
+* [SpecialFaction|Human|custom_field|StartWithAllUpgrades|display_name]
+>沙盒模式
+Sandbox Mode
+* [SpecialFaction|Human|custom_field|StartWithAllUpgrades|description]
+>启用此项后，亡灵法师开局即拥有建造任意建筑的能力。请注意，部分建筑只有在亡灵都市升级到更高的 Mark 等级后才能建造。
+Enabling this will start the Necromancer with the ability to build any structure. Keep in mind that some structures are available only to a necropolis that is upgraded to a higher mark level.
+* [SpecialFaction|NeinzulCustodiansParent|display_name]
+>Neinzul 守护者
+Neinzul Custodians
+* [SpecialFaction|NeinzulCustodiansParent|short_name]
+>Neinzul 守护者
+Neinzul Custodians
+* [SpecialFaction|NeinzulCustodiansParent|description]
+>一支规模相对庞大的 Neinzul 辗转来到了我们的星系，却因意见分歧而分裂，每一支新形成的小股势力都在四处寻求潜在的盟友。
+>
+>虽然整体上已不再强大，但它们会对任何接纳自己的势力表现出至死不渝的忠诚。
+>
+><color=#f25e1c>中等影响：</color>启用该派系后，会有一定数量的 Neinzul 作为你的盟友、AI 的盟友以及次要派系队伍的盟友加入战局。
+>
+>这些 Neinzul 是任何其成功加入的队伍中极为强力的机动力量，并可能弥补原本存在的弱点。
+<![CDATA[A relatively large collection of Neinzul that have found their way to our galaxy have fractured due to disagreements, each new small force reaching out to potential allies.
+
+While no longer collectively strong, they will show undying loyalty to any that accept them.
+
+<color=#f25e1c>MEDIUM IMPACT:</color> Enabling this faction causes a number of Neinzul to join in as allies to you, allies to the AI, and allies to minor faction teams.
+
+These Neinzul act as a very potent mobile addition to any team they manage to join, and may potentially cover what would normally be a weakness.]]>
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|Intensity|description]
+>它们对游戏性的影响有多大？
+How much of an impact are they likely to have on gameplay?
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|LogicPreset|display_name]
+>逻辑风格
+Logic Style
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|LogicPreset|description]
+>总体而言，各个 Neinzul 派系应如何行动？
+>
+>猎手 - 攻击目标可以相对较远，防守舰队较少，撤退频率较低。
+>守卫 - 攻击目标必须相对较近，防守舰队较多，撤退更频繁。
+>狂怒 - 攻击目标可以极远，没有防守舰队，从不撤退。
+>懦夫 - 攻击目标必须相对较近，一半舰队用于防守，哪怕只是擦破点皮也会撤退。
+How should each Neinzul faction act, in general?
+
+Hunter - Attack targets can be relatively far away, has fewer fleets on defense, and doesn't retreat as often.
+Warden - Attack targets must be relatively close, has more fleets on defense, and retreats more often.
+Berserk - Attack targets can be extremely far away, has no fleets on defense, and never retreats.
+Coward - Attack targets must be relatively close, has half its fleets on defense, and retreats if they get a paper cut.
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|NeinzulCustodiansPearl|display_name]
+>珍珠守护者
+Pearl Custodians
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|NeinzulCustodiansPearl|description]
+>启用或禁用珍珠守护者，它们与玩家结盟。
+Enable or disable the Pearl Custodians, which are allied to the Player.
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|NeinzulCustodiansDiamond|display_name]
+>钻石守护者
+Diamond Custodians
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|NeinzulCustodiansDiamond|description]
+>启用或禁用钻石守卫者（与 AI 结盟）。
+Enable or disable the Diamond Custodians, which are allied to the AI.
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|NeinzulCustodiansRuby|display_name]
+>红宝石守卫者
+Ruby Custodians
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|NeinzulCustodiansRuby|description]
+>启用或禁用 Ruby Custodians，它们与次要阵营红队结盟。（至少需要一个盟友才会生成。）
+Enable or disable the Ruby Custodians, which are allied to Minor Faction Team Red. (Requires at least one ally to spawn.)
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|NeinzulCustodiansSaphire|display_name]
+>蓝宝石守护者
+Sapphire Custodians
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|NeinzulCustodiansSaphire|description]
+>启用或禁用蓝宝石守卫者，该阵营与次要阵营蓝队结盟。（需要至少有一个盟友才会生成。）
+Enable or disable the Sapphire Custodians, which are allied to Minor Faction Team Blue. (Requires at least one ally to spawn.)
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|NeinzulCustodiansEmerald|display_name]
+>翡翠守卫者
+Emerald Custodians
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|NeinzulCustodiansEmerald|description]
+>启用或禁用翡翠守卫者，它们与次要阵营绿队结盟。（生成时至少需要一名盟友。）
+Enable or disable the Emerald Custodians, which are allied to Minor Faction Team Green. (Requires at least one ally to spawn.)
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|NeinzulCustodiansOnyx|display_name]
+>Onyx 守护者
+Onyx Custodians
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|NeinzulCustodiansOnyx|description]
+>启用或禁用 Onyx Custodians，它们是黑暗联盟的盟友。（需要至少有一个盟友才会生成。）
+Enable or disable the Onyx Custodians, which are allied to the Dark Alliance. (Requires at least one ally to spawn.)
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|UseCustomLogicForHumanAllies|display_name]
+>玩家自定义
+Player Customization
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|UseCustomLogicForHumanAllies|description]
+>与玩家结盟的 Neinzul 将使用下方定义的高级自定义逻辑。
+Player allied Neinzul will use the advanced custom logic defined below.
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|HopsFromTerritoryToAttack|display_name]
+>玩家：攻击最大跳跃次数
+Player: Max Hops to Attack
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|HopsFromTerritoryToAttack|description]
+>你的 Neinzul 会在距离蜂巢星球多远时考虑发动攻击？
+How far away from Hive planets will your Neinzul consider attacking?
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|HullRatioToRetreatAt|display_name]
+>玩家：撤退百分比
+Player: Retreat Percentage
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|HullRatioToRetreatAt|description]
+>你的 Neinzul 飞地在船体%降至多少时会撤退治疗？不会主动作用于 Clanlings；但它们撤退时会自然跟随所属飞地。设为 0 以禁用。
+At what hull% should your Neinzul Enclaves retreat to heal? Does not actively apply to Clanlings; but they will naturally follow their Enclave when they retreat. Set to 0 to disable.
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|EveryXFireteamsAsDefense|display_name]
+>玩家：防御性火力小队
+Player: Defensive Fireteams
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|EveryXFireteamsAsDefense|description]
+>你的每个飞地都将担任防御任务。设为 0 即可禁用。
+Every X Enclave of yours will be put on defensive duty. Set to 0 to disable.
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|OverkillRatio|display_name]
+>玩家：过度杀伤率
+Player: Overkill Ratio
+* [SpecialFaction|NeinzulCustodiansParent|custom_field|OverkillRatio|description]
+>当友军与敌军的兵力达到此比例时，你的飞地通常会判定战斗已获胜。达到该数值后，它们会缓慢抽调兵力去支援银河系的其他区域。
+Your Enclaves will generally consider a fight won at this ratio of allied strength to hostile strength. As this value is reached, they will slowly bleed off forces to cover other parts of the galaxy.
+* [SpecialFaction|NeinzulCustodiansPearl|display_name]
+>珍珠守护者
+Pearl Custodians
+* [SpecialFaction|NeinzulCustodiansPearl|short_name]
+>珍珠守护者
+Pearl Custodians
+* [SpecialFaction|NeinzulCustodiansPearl|description]
+>守护者（Custodians）的子派系，属于玩家阵营。
+A subfaction of the Custodians, part of the Player team.
+* [SpecialFaction|NeinzulCustodiansPearl|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|NeinzulCustodiansPearl|custom_field|Allegiance|description]
+>固定值
+Fixed Value
+* [SpecialFaction|NeinzulCustodiansDiamond|display_name]
+>钻石守护者
+Diamond Custodians
+* [SpecialFaction|NeinzulCustodiansDiamond|short_name]
+>钻石守护者
+Diamond Custodians
+* [SpecialFaction|NeinzulCustodiansDiamond|description]
+>守卫者的一个派系，属于 AI 阵营。
+A subfaction of the Custodians, part of the AI team.
+* [SpecialFaction|NeinzulCustodiansDiamond|custom_field|Allegiance|display_name]
+>阵营
+Allegiance
+* [SpecialFaction|NeinzulCustodiansDiamond|custom_field|Allegiance|description]
+>固定值
+Fixed Value
+* [SpecialFaction|NeinzulCustodiansRuby|display_name]
+>红宝石守护者
+Ruby Custodians
+* [SpecialFaction|NeinzulCustodiansRuby|short_name]
+>红宝石守护者
+Ruby Custodians
+* [SpecialFaction|NeinzulCustodiansRuby|description]
+>守卫者的一个派系，属于红队。
+A subfaction of the Custodians, part of the Red team.
+* [SpecialFaction|NeinzulCustodiansRuby|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|NeinzulCustodiansRuby|custom_field|Allegiance|description]
+>固定值
+Fixed Value
+* [SpecialFaction|NeinzulCustodiansSaphire|display_name]
+>蓝宝石守护者
+Sapphire Custodians
+* [SpecialFaction|NeinzulCustodiansSaphire|short_name]
+>蓝宝石守护者
+Sapphire Custodians
+* [SpecialFaction|NeinzulCustodiansSaphire|description]
+>守护者的一个子派系，属于蓝队。
+A subfaction of the Custodians, part of the Blue team.
+* [SpecialFaction|NeinzulCustodiansSaphire|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|NeinzulCustodiansSaphire|custom_field|Allegiance|description]
+>固定值
+Fixed Value
+* [SpecialFaction|NeinzulCustodiansEmerald|display_name]
+>翡翠守卫者
+Emerald Custodians
+* [SpecialFaction|NeinzulCustodiansEmerald|short_name]
+>翡翠守护者
+Emerald Custodians
+* [SpecialFaction|NeinzulCustodiansEmerald|description]
+>守护者的一个子派系，属于绿色阵营。
+A subfaction of the Custodians, part of the Green team.
+* [SpecialFaction|NeinzulCustodiansEmerald|custom_field|Allegiance|display_name]
+>隶属
+Allegiance
+* [SpecialFaction|NeinzulCustodiansEmerald|custom_field|Allegiance|description]
+>固定值
+Fixed Value
+* [SpecialFaction|NeinzulCustodiansOnyx|display_name]
+>缟玛瑙守护者
+Onyx Custodians
+* [SpecialFaction|NeinzulCustodiansOnyx|short_name]
+>缟玛瑙守护者
+Onyx Custodians
+* [SpecialFaction|NeinzulCustodiansOnyx|description]
+>守卫者的一个子派系，属于黑暗联盟阵营。
+A subfaction of the Custodians, part of the Dark Alliance team.
+* [SpecialFaction|NeinzulCustodiansOnyx|custom_field|Allegiance|display_name]
+>效忠阵营
+Allegiance
+* [SpecialFaction|NeinzulCustodiansOnyx|custom_field|Allegiance|description]
+>固定值
+Fixed Value
+* [SpecialFaction|MigrantFleets|display_name]
+>Neinzul 迁徙舰队
+Neinzul Migrant Fleets
+* [SpecialFaction|MigrantFleets|short_name]
+>移民舰队
+Migrant Fleets
+* [SpecialFaction|MigrantFleets|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|MigrantFleets|custom_field|Intensity|description]
+>它们对游戏性的影响可能有多大？
+How much of an impact are they likely to have on gameplay?
+* [SpecialFaction|MigrantFleets|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|MigrantFleets|custom_field|Allegiance|description]
+>该派系对玩家友好，还是对某个派系团队友好？
+Is this faction friendly to the player or a faction team?
+* [SpecialFaction|NeinzulWildHives|display_name]
+>Neinzul 野生蜂巢
+Neinzul Wild Hives
+* [SpecialFaction|NeinzulWildHives|short_name]
+>野生蜂巢
+Wild Hives
+* [SpecialFaction|NeinzulWildHives|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|NeinzulWildHives|custom_field|Intensity|description]
+>它们可能对游戏玩法产生多大影响？
+How much of an impact are they likely to have on gameplay?
+* [SpecialFaction|FriendlyNeinzulWildHives|display_name]
+>友好的Neinzul野生蜂巢
+Friendly Neinzul Wild Hives
+* [SpecialFaction|FriendlyNeinzulWildHives|short_name]
+>野生蜂巢
+Wild Hives
+* [SpecialFaction|FriendlyNeinzulWildHives|description]
+>容纳由 Neinzul 野蜂巢派系生成的玩家友好单位。
+Holds player-friendly units spawned by the Neinzul Wild Hive faction.
+* [SpecialFaction|Sappers|display_name]
+>Neinzul 工兵
+Neinzul Sappers
+* [SpecialFaction|Sappers|short_name]
+>工兵
+Sappers
+* [SpecialFaction|Sappers|custom_field|Intensity|display_name]
+>强
+Strength
+* [SpecialFaction|Sappers|custom_field|Intensity|description]
+>这决定了 Sappers 会产生多大的影响。
+This determines how much impact the Sappers will have.
+* [SpecialFaction|Sappers|custom_field|Allegiance|display_name]
+>效忠派
+Allegiance
+* [SpecialFaction|Sappers|custom_field|Allegiance|description]
+>该派系对 AI 还是玩家友好？与玩家结盟会让游戏简单很多。
+Is this faction friendly to the AI(s) or the player? Having it allied to the player makes the game much easier.
+* [SpecialFaction|Sappers|custom_field|ExtraStrongMode|display_name]
+>沙盒：超强模式
+Sandbox: Extra Strong Mode
+* [SpecialFaction|Sappers|custom_field|ExtraStrongMode|description]
+>启用此设置会使 Sappers 远比正常情况下强大得多。
+>
+>此设置仅供沙盒模式使用，未经过常规游戏的平衡性调整。
+Enabling this setting makes the Sappers way more powerful than they would be otherwise.
+
+Intended for sandbox play, not balanced for regular play.
+* [SpecialFaction|Elderlings|display_name]
+>长者族
+Elderlings
+* [SpecialFaction|Elderlings|short_name]
+>长者族
+Elderlings
+* [SpecialFaction|Elderlings|description]
+>Neinzul Elderlings 的一支入侵部队已进入银河系。每个 Elderling 都会守卫地图上的一个区域，并缓慢繁殖。最终会有越来越多的 Elderling 在银河系中游荡。
+>
+>击杀 Elderling 将获得科学。
+>
+>在挑战者+难度下，Elderlings 会强大得多。
+>
+><color=#f25e1c>高影响：</color>如果不定期清除 Elderlings，它们会让你在银河系中的行动变得极为困难。
+<![CDATA[An incursion of Neinzul Elderlings has come into the galaxy. Each Elderling will defend a territory of the map, and reproduce slowly. Eventually more and more Elderlings will patrol the galaxy.
+
+Killing Elderlings will grant Science.
+
+Elderlings are significantly more powerful on Challenger+.
+
+<color=#f25e1c>HIGH IMPACT:</color> If the Elderlings are not culled regularly, then they can make it very hard to move around the galaxy.]]>
+* [SpecialFaction|Elderlings|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|Elderlings|custom_field|Intensity|description]
+>这将决定 Elderlings 会产生多大的影响。
+This determines how much impact the Elderlings will have.
+* [SpecialFaction|Elderlings|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|Elderlings|custom_field|Allegiance|description]
+>该派系对 AI 还是玩家友好？将其设为玩家的盟友会让游戏简单得多。
+Is this faction friendly to the AI(s) or the player? Having it allied to the player makes the game much easier.
+* [SpecialFaction|Elderlings|custom_field|ExtraStrongMode|display_name]
+>沙盒：超强模式
+Sandbox: Extra Strong Mode
+* [SpecialFaction|Elderlings|custom_field|ExtraStrongMode|description]
+>启用此设置会使 Elderlings 远比正常情况下强大得多。
+>
+>此选项仅供沙盒模式使用，未经过常规游戏的平衡调整。
+Enabling this setting makes the Elderlings way more powerful than they would be otherwise.
+
+Intended for sandbox play, not balanced for regular play.
+* [SpecialFaction|ElderlingsAgainstNecromancer|display_name]
+>长者族
+Elderlings
+* [SpecialFaction|ElderlingsAgainstNecromancer|short_name]
+>长者裔
+Elderlings
+* [SpecialFaction|ElderlingsAgainstNecromancer|description]
+>当游戏中加入 Necromancer 时，会自动加入一个由 AI 盟友控制的 Elderlings 派系。Necromancer 需要通过击败 Elderlings 来获取关键资源，因此不建议将此项强度设置得过低。
+>
+>该派系与普通的“AI 盟友”Elderlings 派系完全相同。
+When the Necromancer is added to the game, it automatically adds an AI-allied Elderling faction. The Necromancer has access to critical resources by fighting the Elderlings, so setting this to a really low Intensity is not recommended.
+
+This faction is identical to a 'normal' AI-Allied Elderlings faction.
+* [SpecialFaction|ElderlingsAgainstNecromancer|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|ElderlingsAgainstNecromancer|custom_field|Intensity|description]
+>这决定了 Elderlings 会产生多大的影响。
+This determines how much impact the Elderlings will have.
+* [SpecialFaction|ElderlingsAgainstNecromancer|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|ElderlingsAgainstNecromancer|custom_field|Allegiance|description]
+>反死灵法师的 Elderlings 始终是 AI 的盟友。
+The anti-Necromancer Elderlings is always Allied To AI.
+* [SpecialFaction|ElderlingsAgainstNecromancer|custom_field|ExtraStrongMode|display_name]
+>沙盒：超强模式
+Sandbox: Extra Strong Mode
+* [SpecialFaction|ElderlingsAgainstNecromancer|custom_field|ExtraStrongMode|description]
+>启用此选项后，Elderlings 将远比正常情况下强大得多。
+>
+>此选项专为沙盒模式设计，未经过常规游戏的平衡性调整。
+Enabling this setting makes the Elderlings way more powerful than they would be otherwise.
+
+Intended for sandbox play, not balanced for regular play.
+* [SpecialFaction|MaddenedElderlings|display_name]
+>癫狂的 Elderlings
+Maddened Elderlings
+* [SpecialFaction|MaddenedElderlings|short_name]
+>疯狂长者
+Mad Eldrlng
+* [SpecialFaction|MaddenedElderlings|description]
+>这是一个隐藏的 Elderling 子派系。当 Elderling 陷入疯狂时，它们会加入该派系，随后（希望如此）会被其他 Elderling 击杀以获取更多经验，或者攻击玩家并向其提供资源。
+This is a hidden Elderling subfaction. When Elderlings go mad they join this faction, which should then (hopefully) be killed by the other Elderlings for more experience, or to attack the player and give them resources.
+* [SpecialFaction|Templar|display_name]
+>圣殿骑士
+Templar
+* [SpecialFaction|Templar|short_name]
+>圣殿骑士
+Templar
+* [SpecialFaction|Templar|description]
+>该派系的存在就是为了与 Necromancer 作战。当你添加 Necromancer 派系时，它会自动启用。
+>
+>Necromancer 会通过攻击 Templar 获得黑客点数和科研点数。Templar 会定期发动进攻波次打击 Necromancer。它们还会在银河系中建造防御设施，保卫周围的领土。
+>
+>极低的 Templar 强度会让游戏更简单，但会减少 Necromancer 能获得的资源数量。高阶 Templar 拥有更多资源，但相比之下也强大得多。
+This faction exists to fight the Necromancer. It is enabled automatically when you add a Necromancer faction.
+
+The Necromancer will get hacking and science points from fighting the Templar. Templar will launch periodic assault waves against the Necromancer. They will also build defensive structures in the galaxy that will defend the territory around them.
+
+A very low Templar intensity will make the game easier, but reduce the number of resources the Necromancer can get. High-tier Templars have more resources, but are much stronger by comparison.
+* [SpecialFaction|Templar|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|Templar|custom_field|Intensity|description]
+>他们对游戏性的影响有多大？如果强度太低，亡灵法师可支配的资源就会更少。
+How much of an impact are they likely to have on gameplay? If the Intensity is too low then the Necromancer will have fewer resources to work with.
+* [SpecialFaction|Templar|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|Templar|custom_field|Allegiance|description]
+>圣殿骑士团始终与 AI 结为盟友。
+The Templar are always Allied To AI.
+* [SpecialFaction|Human|custom_field|ApkalluIntensity|display_name]
+>强度
+Strength
+* [SpecialFaction|Human|custom_field|ApkalluIntensity|description]
+>Apkallu 的强度：提升前哨站的金属收入，并使裂隙出现得更频繁。
+How powerful the Apkallu will be: raises Outpost metal income and makes Fissures appear more often.
+* [SpecialFaction|Human|custom_field|Malware_Difficulty|display_name]
+><color=#ff6565>恶意软件响应</color>
+<![CDATA[<color=#ff6565>Malware Response</color>]]>
+* [SpecialFaction|Human|custom_field|Malware_Difficulty|description]
+>Malware 对抗 Apkallu 时会有多强。
+How powerful the Malware opposed to the Apkallu will be.
+* [SpecialFaction|Human|custom_field|ApkalluDifficultyTuning|display_name]
+>难度调整
+Difficulty Tuning
+* [SpecialFaction|Human|custom_field|ApkalluDifficultyTuning|description]
+>如果你想在游玩 Apkallu 时获得更大的挑战，可以提高游戏难度。想要挑战自我的强力玩家可以在专家模式中找到乐趣。
+If you want a greater challenge as the Apkallu, you can make the game more challenging. Strong players who want a challenge can find it in Expert mode.
+* [SpecialFaction|Human|custom_field|ImmediateDuruSpawnSidekick|display_name]
+>立即开始
+Immediate Start
+* [SpecialFaction|Human|custom_field|ImmediateDuruSpawnSidekick|description]
+>Apkallu 开局拥有一艘 Esangil 和一艘旗舰。禁用此项后，你必须先营救 Apkallu。
+The Apkallu begin with an Esangil and a Flagship. With this disabled, you must first rescue the Apkallu.
+* [SpecialFaction|Human|custom_field|ImmediateDuruSpawn|display_name]
+>立即开始
+Immediate Start
+* [SpecialFaction|Human|custom_field|ImmediateDuruSpawn|description]
+>Apkallu 开局拥有一艘 Esangil 和一艘旗舰。禁用此项后，你必须先营救 Apkallu。
+The Apkallu begin with an Esangil and a Flagship. With this disabled, you must first rescue the Apkallu.
+* [SpecialFaction|Human|custom_field|SpawnEarlyNexus|display_name]
+>调试：提前生成核心枢纽
+Debug: Spawn Early Nexus
+* [SpecialFaction|Human|custom_field|SpawnEarlyNexus|description]
+>调试：使恶意软件核心枢纽的生成时间远早于正常情况。
+Debug: Causes the Malware Nexus to spawn much earlier than normal.
+* [SpecialFaction|Human|custom_field|SpawnManyNexuses|display_name]
+>调试：生成大量核心枢纽
+Debug: Spawn Lots Of Nexuses
+* [SpecialFaction|Human|custom_field|SpawnManyNexuses|description]
+>调试：生成大量 Malware 核心枢纽。
+Debug: Causes many Malware Nexuses to spawn.
+* [SpecialFaction|Human|custom_field|UnlockAllBreaches|display_name]
+>调试：解锁所有裂隙
+Debug: Unlock All Breaches
+* [SpecialFaction|Human|custom_field|UnlockAllBreaches|description]
+>调试：解锁所有 Breach。
+Debug: Unlock All Breaches.
+* [SpecialFaction|Human|custom_field|ExtraResourcesAtStart|display_name]
+>调试：初始额外资源
+Debug: Extra Resources At Start
+* [SpecialFaction|Human|custom_field|ExtraResourcesAtStart|description]
+>调试：初始拥有 100,000 科研，以及 Lapis、Naphtha 和 Ichor 各 1,000。
+Debug: Start with 100,000 science and 1,000 each of Lapis, Naphtha and Ichor.
+* [SpecialFaction|DarkSpireSvikari|display_name]
+>黑暗尖塔 Svikari
+Dark Spire Svikari
+* [SpecialFaction|DarkSpireSvikari|short_name]
+>DS Svikari
+DS Svikari
+* [SpecialFaction|DarkSpireSvikari|description]
+>部分 Dark Spire 已放弃了灭绝宇宙的征程，转而援助其盟友。
+>
+><color=#f25e1c>可变影响：</color>它们是出色的防御者。
+<![CDATA[Some Dark Spire have abandoned their quest to sterilize the universe, and will instead aid their allies.
+
+<color=#f25e1c>VARIABLE IMPACT:</color> They are exceptional defenders.]]>
+* [SpecialFaction|DarkSpireSvikari|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|DarkSpireSvikari|custom_field|Allegiance|description]
+>Dark Spire Svikari 与谁并肩作战？
+Who does the Dark Spire Svikari fight alongside?
+* [SpecialFaction|DarkSpireSvikari|custom_field|AlliedAIFactionIndex|display_name]
+>AI 盟友阵营
+Allied AI Faction
+* [SpecialFaction|DarkSpireSvikari|custom_field|AlliedAIFactionIndex|description]
+>若与 AI 结盟，此设置可使一个派系仅与单个 AI 结盟。它有两种模式：在内战模式下，该派系将与其所属的 AI 并肩作战，对抗其他 AI；若非内战模式，则为“宿怨对决模式”，该派系会与所有 AI 结盟，但会攻击那些设置为仅与另一个 AI 结盟的派系。该派系将始终对你保持敌对。
+If allied to the AI, this setting allows a faction to be only allied to a single AI. This works in two modes; in Civil War, this faction will fight alongside their AI against the other AIs. If not in Civil War, this is 'grudge match mode'; this faction will be allied to all AIs, but will fight against other factions set to be allied to only a different AI. This faction will always be hostile to you.
+* [SpecialFaction|DarkSpireSvikari|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|DarkSpireSvikari|custom_field|Intensity|description]
+>该派系将变得多么强大
+How powerful this faction will become
+* [SpecialFaction|DarkSpireSvikari|custom_field|EnableExpansion|display_name]
+>启用扩张
+Enable Expansion
+* [SpecialFaction|DarkSpireSvikari|custom_field|EnableExpansion|description]
+>启用后，若现有复仇发生器（VG）附近有未设防的星球，Dark Spire Svikari 便可生成新的复仇发生器。
+When enabled, Dark Spire Svikari can spawn new Vengeance Generators if there are undefended planets near their existing VGs.
+* [SpecialFaction|DarkSpireSvikari|custom_field|AlternateSpawningStyle|display_name]
+>备用生成逻辑
+Alternate Spawning Logic
+* [SpecialFaction|DarkSpireSvikari|custom_field|AlternateSpawningStyle|description]
+>启用后，单位创建将使用不同的逻辑。单位的构成会多样化得多，而不会出现通常那种到处全是 Eidolon 的最终局面。
+When enabled, uses different logic for unit creation. Units will be of a much more diverse composition, rather than the normal end state of Eidolons everywhere.
+* [SpecialFaction|Scourge|custom_field|Allegiance|display_name@DLC4]
+>效忠
+Allegiance
+* [SpecialFaction|Scourge|custom_field|Allegiance|description@DLC4]
+>该派系对 AI 还是玩家友好？与玩家结盟会让游戏简单得多。
+Is this faction friendly to the AI(s) or the player? Having it allied to the player makes the game much easier.
+* [SpecialFaction|Scourge|custom_field|AlliedAIFactionIndex|display_name]
+>盟友 AI 阵营
+Allied AI Faction
+* [SpecialFaction|Scourge|custom_field|AlliedAIFactionIndex|description]
+>若与 AI 结盟，此设置可使该派系仅与单个 AI 结盟。此设置有两种模式：在内战模式下，该派系将与自己的 AI 并肩作战，对抗其他 AI；若非内战模式，则为“恩怨对决模式”：该派系与所有 AI 结盟，但会攻击那些设定为仅与另一个 AI 结盟的派系。该派系将始终对你敌对。
+If allied to the AI, this setting allows a faction to be only allied to a single AI. This works in two modes; in Civil War, this faction will fight alongside their AI against the other AIs. If not in Civil War, this is 'grudge match mode'; this faction will be allied to all AIs, but will fight against other factions set to be allied to only a different AI. This faction will always be hostile to you.
+* [SpecialFaction|Elderlings|custom_field|AlliedAIFactionIndex|display_name]
+>盟友 AI 阵营
+Allied AI Faction
+* [SpecialFaction|Elderlings|custom_field|AlliedAIFactionIndex|description]
+>若与 AI 结盟，此设置可使该派系仅与单个 AI 结盟。此设置有两种模式：在“内战”模式下，该派系将与其结盟的 AI 并肩作战，对抗其他 AI；若非内战模式，则为“宿敌对决模式”：该派系将与所有 AI 结盟，但会攻击其他仅与某一个不同 AI 结盟的派系。该派系将始终对你怀有敌意。
+If allied to the AI, this setting allows a faction to be only allied to a single AI. This works in two modes; in Civil War, this faction will fight alongside their AI against the other AIs. If not in Civil War, this is 'grudge match mode'; this faction will be allied to all AIs, but will fight against other factions set to be allied to only a different AI. This faction will always be hostile to you.
+* [SpecialFaction|ScourgeVassal|display_name]
+>Scourge 附庸
+Scourge Vassal
+* [SpecialFaction|ScourgeVassal|short_name]
+>灾祸
+Scourge
+* [SpecialFaction|ScourgeVassal|description]
+>这些 Scourge 是被 Scourge 侵蚀的人类帝国的附庸。不应出现在大厅中，但若游戏中存在被 Scourge 侵蚀的帝国，则应自动加入游戏。
+These Scourge are vassal to the Scourge Infused Human Empire. Should not appear in lobby, but should be auto-added to the game if the Scourge Infused Empire are present.
+* [SpecialFaction|ScourgeVassal|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|ScourgeVassal|custom_field|Allegiance|description]
+>每个 Scourge 派系（每个 AI 各一个）都与该 AI 友好，但与其他每个新增的 Scourge 派系敌对。这些派系对你也全都敌对。
+Each scourge faction (one for each AI) is friendly to the AI but hostile to each of the other newly added scourge factions. These factions are all also hostile to you.
+* [SpecialFaction|DarkZenith|custom_field|IncrementalUpgrade|display_name]
+>渐进升级
+Incremental Upgrade
+* [SpecialFaction|DarkZenith|custom_field|IncrementalUpgrade|description]
+>默认情况下，DZ 全面入侵时会自带全部升级。启用此设置后，他们拥有的升级组合将取决于入侵发生的时间；较早的入侵仍需进行研究。
+By default, the DZ Full Invasion will arrive with all their Upgrades. This setting will cause them to have a different set of upgrades based on when they invade; earlier invasions still have to do research.
+* [SpecialFaction|ScourgeCivilWar|display_name]
+>灾祸战争
+Scourge War
+* [SpecialFaction|ScourgeCivilWar|short_name]
+>S 战争
+S War
+* [SpecialFaction|ScourgeCivilWar|description]
+>Scourge 仍然忠于 AI，但 Scourge 的各个蜂巢之间已互不信任。它们内战的混乱将使其无法集中力量对付你。
+>
+><color=#f25e1c>高影响：</color> 每个 AI 都将拥有属于自己的 Scourge 派系。每个 Scourge 派系都是该 AI 的盟友，同时是所有其他 Scourge 派系以及你的敌人。
+<![CDATA[The Scourge remain loyal to the AI, but different Hives of Scourge no longer trust one another. The chaos of their civil war will prevent them from focusing on you.
+
+<color=#f25e1c>HIGH IMPACT:</color> Each AI will get its own faction of the Scourge. Each scourge faction is an ally to the AI, and enemy to all the other scourge factions and to you.]]>
+* [SpecialFaction|ScourgeCivilWar|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|ScourgeCivilWar|custom_field|Intensity|description]
+>每个 Scourge 派系的影响力大小。
+>
+>提高强度会加快 Scourge 建造单位或结构的速度、提升其单个单位的升级速度、增加可建造的最高级单位数量，并加快单位的生产速度。强度达到 6 时，Scourge 将掌握其全部情报。
+How much of an impact each scourge faction has.
+
+Increasing strength increases how quickly the scourge build units or structures, how quickly their units individually mark up, how many top-tier units they can build and how fast they produce their units. At Strength 6 the scourge have access to all their intelligence.
+* [SpecialFaction|ScourgeCivilWar|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|ScourgeCivilWar|custom_field|Allegiance|description]
+>每个灾祸阵营（每个 AI 各对应一个）都对该 AI 友好，但与其他新加入的灾祸阵营彼此敌对。这些阵营对你也全部敌对。
+Each scourge faction (one for each AI) is friendly to the AI but hostile to each of the other newly added scourge factions. These factions are all also hostile to you.
+* [SpecialFaction|ScourgeCivilWar|custom_field|AllowDarkZenith|display_name]
+>允许 Dark Zenith
+Allow Dark Zenith
+* [SpecialFaction|ScourgeCivilWar|custom_field|AllowDarkZenith|description]
+>不再只生成 Scourge 派系（每个 AI 各一个），其中部分派系可能会被 Dark Zenith Svikari 取代。
+Instead of only scourge factions spawning (one for each AI), some of those factions may be replaced with Dark Zenith Svikari.
+* [SpecialFaction|ScourgeCivilWar|custom_field|OnlyDarkZenith|display_name]
+>仅限 Dark Zenith
+Only Dark Zenith
+* [SpecialFaction|ScourgeCivilWar|custom_field|OnlyDarkZenith|description]
+>不再只生成 Scourge 派系（每个 AI 各一个），所有这些派系都将被替换为 Dark Zenith Svikari。
+Instead of only scourge factions spawning (one for each AI), all of those factions will be replaced with Dark Zenith Svikari.
+* [SpecialFaction|TemplarWithoutNecromancer|display_name]
+>圣殿骑士
+Templar
+* [SpecialFaction|TemplarWithoutNecromancer|short_name]
+>圣殿骑士
+Templar
+* [SpecialFaction|TemplarWithoutNecromancer|description]
+>圣殿武士是一个强大的防御派系，会试图割据并守卫银河系的一部分。
+>
+>与为对抗死灵法师而生的圣殿武士不同，这些圣殿武士不会生成裂隙。
+The templar, a powerful defensive faction, will attempt to carve out and defend part of the galaxy.
+
+Unlike the Templar that spawn to fight the Necromancer, these do not spawn rifts.
+* [SpecialFaction|TemplarWithoutNecromancer|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|TemplarWithoutNecromancer|custom_field|Intensity|description]
+>它们对游戏性的影响有多大？
+How much of an impact are they likely to have on gameplay?
+* [SpecialFaction|TemplarWithoutNecromancer|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|TemplarWithoutNecromancer|custom_field|Allegiance|description]
+>这些圣堂武士无需与 AI 结盟。
+These templar do not need to be allied to the AI.
+* [SpecialFaction|TemplarWithoutNecromancer|custom_field|AlliedAIFactionIndex|display_name]
+>盟友 AI 阵营
+Allied AI Faction
+* [SpecialFaction|TemplarWithoutNecromancer|custom_field|AlliedAIFactionIndex|description]
+>若与 AI 结盟，此设置可使该派系仅与单个 AI 结盟。此设置有两种模式：在内战模式中，该派系将与其结盟的 AI 并肩作战，共同对抗其他 AI；若非内战模式，则为“宿怨对决模式”：该派系会与所有 AI 结盟，但会攻击其他被设定为仅与不同 AI 结盟的派系。该派系将始终对你怀有敌意。
+If allied to the AI, this setting allows a faction to be only allied to a single AI. This works in two modes; in Civil War, this faction will fight alongside their AI against the other AIs. If not in Civil War, this is 'grudge match mode'; this faction will be allied to all AIs, but will fight against other factions set to be allied to only a different AI. This faction will always be hostile to you.
+* [SpecialFaction|Reapers|display_name]
+>收割者
+Reapers
+* [SpecialFaction|Reapers|short_name]
+>收割者
+Reapers
+* [SpecialFaction|Reapers|description]
+>被劫掠的星球会为一名强大而邪恶的亡灵法师打开通往本宇宙的通道。他们会由此发动危险的进攻。此信息不会显示在游戏大厅中，仅在游戏中才会显现。
+Ravaged planets grant access to this universe to a powerful, evil Necromancer.  They will send dangerous attacks through. This is not visible in the game lobby, and is only exposed in game.
+* [SpecialFaction|Reapers|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|Reapers|custom_field|Allegiance|description]
+>该派系始终敌视所有派系。
+This faction is always hostile to all.
+* [SpecialFaction|Reapers|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|Reapers|custom_field|Intensity|description]
+>他们对游戏性的影响有多大？如果强度太低，亡灵法师可动用的资源就会更少。
+How much of an impact are they likely to have on gameplay? If the Intensity is too low then the Necromancer will have fewer resources to work with.
+* [SpecialFaction|ReapersWithoutDyson|display_name]
+>收割者
+Reapers
+* [SpecialFaction|ReapersWithoutDyson|short_name]
+>收割者
+Reapers
+* [SpecialFaction|ReapersWithoutDyson|description]
+>收割者是一支强大的死灵法师势力，企图征服银河系。他们会夺取行星，或将行星劫掠一空以供养战争机器。
+>
+>收割者通常作为戴森的对立势力而存在，但此版本不需要戴森势力。
+>
+>Badger 关于此项没有太多平衡性数据，如果你遇到问题，请在 Discord 上反馈。
+>
+>不支持在添加此势力的同时添加戴森辅助方（请直接使用戴森辅助方，收割者会自动加入）
+The Reapers are a powerful force of Necromancers seeking to conquer the galaxy. They will seize planets, or ravage them to fuel their war machine.
+
+The Reapers exist normally to counter the Dyson, but this version does not require a Dyson faction.
+
+Badger doesn't have much balance data for this, so if you have problems please give feedback on Discord.
+
+Adding this faction alongside a dyson sidekick is not supported (instead just use the dyson sidekick and the Reapers will be added automatically)
+* [SpecialFaction|ReapersWithoutDyson|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|ReapersWithoutDyson|custom_field|Allegiance|description]
+>该派系始终敌视所有势力。
+This faction is always hostile to all.
+* [SpecialFaction|ReapersWithoutDyson|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|ReapersWithoutDyson|custom_field|Intensity|description]
+>它们对游戏性的影响可能有多大？目前仅支持强度 5。
+How much of an impact are they likely to have on gameplay? Currently only intensity 5 is supported.
+* [SpecialFaction|Human|custom_field|DysonStartingStronghold|display_name]
+>起始要塞
+Starting Stronghold
+* [SpecialFaction|Human|custom_field|DysonStartingStronghold|description]
+>你想从哪个要塞开始？
+Which Stronghold do you want to start with?
+* [SpecialFaction|Human|custom_field|DysonStartingMoon|display_name]
+>起始卫星
+Starting Moon
+* [SpecialFaction|Human|custom_field|DysonStartingMoon|description]
+>你想从哪颗卫星开始？
+Which Moon do you want to start with?
+* [SpecialFaction|Human|custom_field|DysonSidekickIncome|display_name]
+>收入
+Income
+* [SpecialFaction|Human|custom_field|DysonSidekickIncome|description]
+>Dyson 能获得多少收入？数值越高，资源越多。
+How much income does the Dyson get? Higher numbers mean more resources.
+* [SpecialFaction|Human|custom_field|DysonSidekickIntensity|display_name]
+>收割者难度
+Reaper Difficulty
+* [SpecialFaction|Human|custom_field|DysonSidekickIntensity|description]
+>Dyson 的敌人会得到多强的反击？数值越高，兵力越多。此数值是针对 Sidekick（拥有盟友）平衡的，因此若选择帝国，你可能需要调低难度。
+How strong of responses do the Dyson's enemies get? Higher numbers mean more forces. This is balanced for the Sidekick (which has allies), so on Empire you may want a lower Difficulty.
+* [SpecialFaction|Human|custom_field|DysonStartingResources|display_name]
+>沙盒：额外起始资源
+Sandbox: Bonus Starting Resources
+* [SpecialFaction|Human|custom_field|DysonStartingResources|description]
+>将此值调至 0 以上，可在游戏开始时获得戴森的额外资源。
+Moving this above 0 will grant the Dyson bonus resources at the start of the game.
+* [SpecialFaction|Human|custom_field|DysonUnlockAllTechs|display_name]
+>沙盒：所有单位访问权限
+Sandbox: All Unit Access
+* [SpecialFaction|Human|custom_field|DysonUnlockAllTechs|description]
+>建筑不受 District、已钻探行星或要塞等级的限制，因此你可以立即使用所有建筑。仅供沙盒模式/测试使用。
+Buildings are not gated by District, or Drilled planets or Stronghold mark level, so you get access to all structures immediately. Intended for sandbox play/testing.
+* [SpecialFaction|Human|custom_field|SpireSidekickIntensity|display_name]
+>强度
+Strength
+* [SpecialFaction|Human|custom_field|SpireSidekickIntensity|description]
+>这决定了 AI 对 Spire Sidekick 的反应。
+This determines the AI response to the Spire Sidekick.
+* [SpecialFaction|Human|custom_field|ScourgeEmpireStrength|display_name]
+>强度
+Strength
+* [SpecialFaction|Human|custom_field|ScourgeEmpireStrength|description]
+>这将决定你天灾部队的强度。
+This determines the strength of your Scourge forces.
+* [SpecialFaction|Human|custom_field|ScourgeEmpireDifficulty|display_name]
+>强度
+Strength
+* [SpecialFaction|Human|custom_field|ScourgeEmpireDifficulty|description]
+>这决定了 AI 对你方 Scourge 部队的反应强度。
+This determines the strength of the AI response to your Scourge forces.
+* [SpecialFaction|Human|custom_field|StartingArkSidekick|display_name]
+>方舟
+Ark
+* [SpecialFaction|Human|custom_field|StartingArkSidekick|description]
+>选择哪种方舟作为 Sidekick 的大本营。
+Choose what kind of Ark serves as the Sidekick's home base.
+* [SpecialFaction|Human|custom_field|StartingArkSidekick|random_option_description]
+>为 Sidekick 随机选择一个方舟。
+Picks a completely random ark for the Sidekick.
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup1|display_name]
+>舰船系列 1
+Ship Line 1
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup1|description]
+>从你的方舟出发的第一条飞船生产线会是什么？
+What will the first ship line flying from your ark be?
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup1|random_option_description]
+>完全随机地选择一条舰船系列。
+Picks a completely random ship line.
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup2|display_name]
+>舰船系列 2
+Ship Line 2
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup2|description]
+>从你的方舟出发的第二条飞船序列会是什么？
+What will the second ship line flying from your ark be?
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup2|random_option_description]
+>随机选择一条舰船生产线。
+Picks a completely random ship line.
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup3|display_name]
+>舰船系列 3
+Ship Line 3
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup3|description]
+>从你的方舟出发的第三条飞船系列会是什么？
+What will the third ship line flying from your ark be?
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup3|random_option_description]
+>完全随机地选择一条舰船系列。
+Picks a completely random ship line.
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup4|display_name]
+>舰船系列 4
+Ship Line 4
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup4|description]
+>从你的方舟出发的第四条飞船生产线会是什么？
+What will the fourth ship line flying from your ark be?
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup4|random_option_description]
+>完全随机地选择一条舰船系列。
+Picks a completely random ship line.
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup5|display_name]
+>舰船系列 5
+Ship Line 5
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup5|description]
+>从你的方舟起飞的第五条飞船线会是什么？
+What will the fifth ship line flying from your ark be?
+* [SpecialFaction|Human|custom_field|ArkSidekickOptionGroup5|random_option_description]
+>完全随机地选择一条舰船生产线。
+Picks a completely random ship line.
+* [SpecialFaction|Human|custom_field|ArmadaIncome|display_name]
+>权力
+Power
+* [SpecialFaction|Human|custom_field|ArmadaIncome|description]
+>影响舰队的实力；经济与军事。
+Influences the Armada's power; economic and military.
+* [SpecialFaction|Human|custom_field|ArmadaDifficulty|display_name]
+>难度
+Difficulty
+* [SpecialFaction|Human|custom_field|ArmadaDifficulty|description]
+>这决定了 AI 对你 Armada 舰队的反击强度；其中既包括 Tyderian 的战力，也包括 AI 获得的加成。
+This determines the strength of the AI response to your Armada forces; this includes both power of the Tyderian and the bonuses to the AI.
+* [SpecialFaction|Human|custom_field|ArmadaStartingResources|display_name]
+>沙盒：额外起始资源
+Sandbox: Bonus Starting Resources
+* [SpecialFaction|Human|custom_field|ArmadaStartingResources|description]
+>将此项调至 0 以上，可在游戏开始时为舰队提供额外的起始资源。
+Moving this above 0 will grant the Armada bonus resources at the start of the game.
+* [SpecialFaction|Human|custom_field|ArmadaStartingStarbase|display_name]
+>起始星际基地
+Starting Starbase
+* [SpecialFaction|Human|custom_field|ArmadaStartingStarbase|description]
+>你开局时拥有的星基地类型
+The type of starbase you start with
+* [SpecialFaction|DarkZenith|custom_field|Allegiance|display_name@DLC4]
+>效忠
+Allegiance
+* [SpecialFaction|DarkZenith|custom_field|Allegiance|description@DLC4]
+>在正史设定中，该派系是黑暗联盟的成员。
+This faction is a member of the Dark Alliance canonically.
+* [SpecialFaction|DarkZenith|custom_field|AlliedAIFactionIndex|display_name]
+>盟友 AI 阵营
+Allied AI Faction
+* [SpecialFaction|DarkZenith|custom_field|AlliedAIFactionIndex|description]
+>若与 AI 结盟，此设置可使该派系仅与单个 AI 结盟。它有两种模式：在内战模式下，该派系将与自己的 AI 并肩作战，对抗其他 AI；若非内战模式，则为“宿怨对决模式”：该派系会与所有 AI 结盟，但会攻击那些设定为仅与另一个 AI 结盟的派系。该派系将始终对你怀有敌意。
+If allied to the AI, this setting allows a faction to be only allied to a single AI. This works in two modes; in Civil War, this faction will fight alongside their AI against the other AIs. If not in Civil War, this is 'grudge match mode'; this faction will be allied to all AIs, but will fight against other factions set to be allied to only a different AI. This faction will always be hostile to you.
+* [SpecialFaction|DarkZenithSvikari|custom_field|Allegiance|display_name@DLC4]
+>效忠
+Allegiance
+* [SpecialFaction|DarkZenithSvikari|custom_field|Allegiance|description@DLC4]
+>这些 Zenith 是黑暗联盟的叛徒。
+These Zenith are traitors to the Dark Alliance.
+* [SpecialFaction|DarkZenithSvikari|custom_field|AlliedAIFactionIndex|display_name]
+>盟友 AI 阵营
+Allied AI Faction
+* [SpecialFaction|DarkZenithSvikari|custom_field|AlliedAIFactionIndex|description]
+>若与 AI 结盟，此设置可使一个派系仅与单个 AI 结盟。它有两种模式：在内战中，该派系将与其所属的 AI 并肩作战，对抗其他 AI；若非内战，则为“宿敌对决模式”：该派系与所有 AI 结盟，但会攻击那些设置为仅与另一个 AI 结盟的派系。该派系将始终对你敌对。
+If allied to the AI, this setting allows a faction to be only allied to a single AI. This works in two modes; in Civil War, this faction will fight alongside their AI against the other AIs. If not in Civil War, this is 'grudge match mode'; this faction will be allied to all AIs, but will fight against other factions set to be allied to only a different AI. This faction will always be hostile to you.
+* [SpecialFaction|RenegadeSpire|display_name]
+>叛军尖塔
+Renegade Spire
+* [SpecialFaction|RenegadeSpire|short_name]
+>叛军 Spire
+Renegade Sp
+* [SpecialFaction|RenegadeSpire|description]
+>Renegade Spire 已从帝国中分裂而出。他们是强大的入侵者，拥有线圈光束和坚固的防御。
+>
+><color=#f25e1c>高影响：</color> 他们是出色的防守者，并积极扩张。不适合低 AIP 局；你必须扩张并正面迎击他们。
+<![CDATA[The Renegade Spire have broken away from the Imperium. They are powerful invaders, wielding coil beams and powerful defenses.
+
+
+
+<color=#f25e1c>HIGH IMPACT:</color> They are exceptional defenders and expand aggressively. Not suitable for low AIP games; you must expand and meet them head on.]]>
+* [SpecialFaction|RenegadeSpire|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|RenegadeSpire|custom_field|Intensity|description]
+>它们对游戏玩法可能有多大影响？
+How much of an impact are they likely to have on gameplay?
+* [SpecialFaction|RenegadeSpire|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|RenegadeSpire|custom_field|Allegiance|description]
+>该派系对 AI 还是玩家友好？若与玩家结盟，游戏会变得轻松许多。
+Is this faction friendly to the AI(s) or the player? Having it allied to the player makes the game much easier.
+* [SpecialFaction|RenegadeSpire|custom_field|AlliedAIFactionIndex|display_name]
+>盟友 AI 阵营
+Allied AI Faction
+* [SpecialFaction|RenegadeSpire|custom_field|AlliedAIFactionIndex|description]
+>若与 AI 结盟，此设置可使该派系仅与单个 AI 结盟。此设置有两种模式：在内战模式下，该派系将与己方 AI 并肩作战，对抗其他 AI；若非内战模式，则为“恩怨对决模式”：该派系会与所有 AI 结盟，但会攻击那些设定为仅与另一个 AI 结盟的派系。该派系将始终对你怀有敌意。
+If allied to the AI, this setting allows a faction to be only allied to a single AI. This works in two modes; in Civil War, this faction will fight alongside their AI against the other AIs. If not in Civil War, this is 'grudge match mode'; this faction will be allied to all AIs, but will fight against other factions set to be allied to only a different AI. This faction will always be hostile to you.
+* [SpecialFaction|RenegadeSpire|custom_field|ExtraStrongMode|display_name]
+>沙盒：超强模式
+Sandbox: Extra Strong Mode
+* [SpecialFaction|RenegadeSpire|custom_field|ExtraStrongMode|description]
+>启用此设置会让 Renegade Spire 远比正常情况下强大得多。
+>
+>如果你想要真正的挑战、一个强得离谱的盟友，或者只是想调整一下沙盒，就用它吧。
+Enabling this setting makes the Renegade Spire way more powerful than they would be otherwise.
+
+If you want a true challenge, an insanely strong ally or just tweak a sandbox, then use this.
+* [SpecialFaction|HumanResistanceFighters|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|HumanResistanceFighters|custom_field|Allegiance|description]
+>该派系对玩家或派系团队友好吗？
+Is this faction friendly to the player or a faction team?
+* [SpecialFaction|Malware|display_name]
+>恶意软件
+Malware
+* [SpecialFaction|Malware|short_name]
+>恶意软件
+Malware
+* [SpecialFaction|Malware|description]
+>恶意软件是一种致命的新型 AI；它们会强化 AI，或协助次要派系阵营。
+><color=#f25e1c>高影响：</color>恶意软件会强化 AI。作为次要派系或玩家的盟友时，它们会协助防守与进攻。
+<![CDATA[The Malware are a deadly new form of AI; they will enhance an AI, or aid a minor faction team.
+<color=#f25e1c>High Impact:</color> The Malware empower the AI. As a minor faction or player ally, they will help defend and attack.]]>
+* [SpecialFaction|Malware|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|Malware|custom_field|Intensity|description]
+>该派系将变得多强
+How powerful this faction will become
+* [SpecialFaction|Malware|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|Malware|custom_field|Allegiance|description]
+>该派系在正史设定中是 AI 的盟友。
+This faction is a canonically Allied to AI.
+* [SpecialFaction|Malware|custom_field|AlliedAIFactionIndex|display_name]
+>盟友 AI 阵营
+Allied AI Faction
+* [SpecialFaction|Malware|custom_field|AlliedAIFactionIndex|description]
+>若与 AI 结盟，此设置可使该派系仅与单个 AI 结盟。此设置有两种模式：在内战模式中，该派系将与己方 AI 并肩作战，对抗其他 AI；若非内战模式，则为“宿敌对决模式”：该派系会与所有 AI 结盟，但会攻击那些设置为仅与另一个 AI 结盟的派系。该派系将始终对你敌对。
+If allied to the AI, this setting allows a faction to be only allied to a single AI. This works in two modes; in Civil War, this faction will fight alongside their AI against the other AIs. If not in Civil War, this is 'grudge match mode'; this faction will be allied to all AIs, but will fight against other factions set to be allied to only a different AI. This faction will always be hostile to you.
+* [SpecialFaction|Malware|custom_field|NeverRaiseAIP|display_name]
+>永不提升 AIP
+Never Raise AIP
+* [SpecialFaction|Malware|custom_field|NeverRaiseAIP|description]
+>高强度下的 AI 阵营恶意软件若未被摧毁，其核心枢纽有时会使 AIP 提升。此设置将禁用提升 AIP 的核心枢纽。
+AI-Allied malware at higher intensity can sometimes have a Nexus raise AIP if not destroyed. This setting will disable the AIP-increasing nexuses.
+* [SpecialFaction|MalwareForApkalluTemplate|display_name]
+>恶意软件
+Malware
+* [SpecialFaction|MalwareForApkalluTemplate|short_name]
+>恶意软件
+Malware
+* [SpecialFaction|MalwareForApkalluTemplate|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|MalwareForApkalluTemplate|custom_field|Intensity|description]
+>该派系将变得多强
+How powerful this faction will become
+* [SpecialFaction|MalwareForApkalluTemplate|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|MalwareForApkalluTemplate|custom_field|Allegiance|description]
+>在正史设定中，该派系是黑暗联盟的成员。
+This faction is a member of the Dark Alliance canonically.
+* [SpecialFaction|MalwareForApkalluTemplate|custom_field|AlliedAIFactionIndex|display_name]
+>盟友 AI 阵营
+Allied AI Faction
+* [SpecialFaction|MalwareForApkalluTemplate|custom_field|AlliedAIFactionIndex|description]
+>若与 AI 结盟，此设置可使该派系仅与单个 AI 结盟。此设置有两种模式：在内战模式下，该派系将与其所属的 AI 并肩作战，共同对抗其他 AI；若非内战模式，则为“宿敌对决模式”：该派系会与所有 AI 结盟，但会攻击那些设置为仅与另一个 AI 结盟的派系。该派系将始终对你敌对。
+If allied to the AI, this setting allows a faction to be only allied to a single AI. This works in two modes; in Civil War, this faction will fight alongside their AI against the other AIs. If not in Civil War, this is 'grudge match mode'; this faction will be allied to all AIs, but will fight against other factions set to be allied to only a different AI. This faction will always be hostile to you.
+* [SpecialFaction|RandomFactionCombo|custom_NameForLobby]
+>额外的<color=#9EB9D4>随机组合</color>阵营
+<![CDATA[Additional <color=#9EB9D4>Random Combo</color> Faction]]>
+* [SpecialFaction|RandomFactionCombo|display_name]
+>随机阵营组合
+Random Faction Combo
+* [SpecialFaction|RandomFactionCombo|short_name]
+>组合
+Combo
+* [SpecialFaction|RandomFactionCombo|description]
+>不会只添加一个随机派系，而是会添加一组随机派系中的其中一个。
+Instead of adding a single random faction, this will add one of a set of random factions.
+* [SpecialFaction|RandomFactionCombo|custom_field|ComboType|display_name]
+>组合类型
+Combo Type
+* [SpecialFaction|TiberiumInfestation|display_name]
+>Tyderian 侵染
+Tyderian Infestation
+* [SpecialFaction|TiberiumInfestation|short_name]
+>Tyderian
+Tyderian
+* [SpecialFaction|TiberiumInfestation|description]
+>Tyderian Infestation 将增强 AI 的力量。他们的矿脉会蔓延至整个银河系，强化并改造他们的舰船与建筑。采集它们可获得资源，若置之不理则后果自负！
+>
+>如果游戏中已有 Armada Empire，请不要使用本派系；使用 Armada Empire 时会自动添加一份本派系。
+The Tyderian Infestation will empower the AI. Their Veins will spread across the galaxy, empowering and transforming their ships and structures. Harvest them for resources, and ignore them at your peril!
+
+Do not use this faction if you have the Armada Empire in the game; a copy of this faction will automatically be added if you use the Armada Empire.
+* [SpecialFaction|TiberiumInfestation|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|TiberiumInfestation|custom_field|Intensity|description]
+>它们对游戏玩法可能产生多大影响？如果强度太低，Armada 可支配的资源就会更少。
+How much of an impact are they likely to have on gameplay? If the Intensity is too low then the Armada will have fewer resources to work with.
+* [SpecialFaction|TiberiumInfestationForArmada|display_name]
+>泰德里安侵染
+Tyderian Infestation
+* [SpecialFaction|TiberiumInfestationForArmada|short_name]
+>Tyderian
+Tyderian
+* [SpecialFaction|TiberiumInfestationForArmada|description]
+>Tyderian 感染将强化 AI 并永久改变它。它们的矿脉将蔓延至整个银河系，强化并改造它们的舰船与建筑。此版本的存在是因为游戏中有 Armada。此版本的难度将取自 Armada。
+The Tyderian Infestation will empower and permanently change the AI. Their Veins will spread across the galaxy, empowering and transforming their ships and structures. This version exists because the Armada is in the game. This version will take its Difficulty from the Armada.
+* [SpecialFaction|TiberiumInfestationForArmada|custom_field|Intensity|display_name]
+>强度
+Intensity
+* [SpecialFaction|TiberiumInfestationForArmada|custom_field|Intensity|description]
+>它们会对游戏玩法产生多大影响？如果强度太低，Armada 可获得的资源就会更少。
+How much of an impact are they likely to have on gameplay? If the Intensity is too low then the Armada will have fewer resources to work with.
+* [SpecialFaction|Human|custom_field|Intensity|display_name]
+>强度
+Strength
+* [SpecialFaction|Human|custom_field|Intensity|description]
+>这决定了 Dark Zenith 的整体能量预算
+This determines the overall power budget of the Dark Zenith
+* [SpecialFaction|Human|custom_field|InvasionTime|display_name]
+>入侵时间
+Invasion Time
+* [SpecialFaction|Human|custom_field|InvasionTime|description]
+>默认情况下，你的部队是一支完整的 Dark Zenith 入侵军。使用 Svikari 后，你将与你的帝国盟友一同以小股部队开局。
+By default your forces are a full Dark Zenith Invasion. By using Svikari, you will spawn with a small force with your empire ally.
+* [SpecialFaction|Human|custom_field|NadirStrength|display_name]
+>Nadir 权力
+Nadir Power
+* [SpecialFaction|Human|custom_field|NadirStrength|description]
+>Nadir 由 AI 生成，用于对抗 Dark Zenith；与它们作战是 Dark Zenith 获取资源的重要途径。
+The Nadir are spawned by the AI to fight the Dark Zenith; fighting them is an important source of resources for the Dark Zenith.
+* [SpecialFaction|Human|custom_field|DZSidekickStartingFlagship|display_name]
+>初始旗舰
+Starting Flagship
+* [SpecialFaction|Human|custom_field|DZSidekickStartingFlagship|description]
+>你想以哪艘旗舰开局？
+Which flagship do you want to start with?
+* [SpecialFaction|Human|custom_field|ScourgeVassalIntensity|display_name]
+>Scourge 强度
+Scourge Intensity
+* [SpecialFaction|Human|custom_field|ScourgeVassalIntensity|description]
+>你的 Scourge 盟友的强度。
+The intensity for your scourge allies.
+* [SpecialFaction|Human|custom_field|FirstArmory|display_name]
+>第一军械库
+First Armory
+* [SpecialFaction|Human|custom_field|FirstArmory|description]
+>Scourge 建造的第一座军械库。
+The first armory the scourge will build.
+* [SpecialFaction|Human|custom_field|StartsWithBane|display_name]
+>初始拥有旗舰
+Starts with Flagship
+* [SpecialFaction|Human|custom_field|StartsWithBane|description]
+>被 Scourge 融合的帝国会在游戏开局时获得一艘强大的 Scourge 主题旗舰。
+The scourge infused empire gets a powerful scourge-themed flagship at game start time.
+* [SpecialFaction|Human|custom_field|EnableFimbulwinter|display_name]
+>启用 Fimbulwinter
+Enable Fimbulwinter
+* [SpecialFaction|Human|custom_field|EnableFimbulwinter|description]
+>启用后，Dark Zenith 将试图带来 Fimbulwinter，改造银河系中的所有行星，使其更符合它们的需求。Dark Zenith 会开始改造其占领的行星；行星一经改造，Dark Zenith 及其盟友在那里将更为强大，而其敌人则更为弱小。
+When enabled, Dark Zenith will attempt to bring about the Fimbulwinter, modifying all of the planets in the galaxy to be more suitable for their needs. The Dark Zenith will begin transforming the planets they capture; once transformed the DZ and its allies are more powerful there, and their enemies are weaker.
+* [SpecialFaction|Human|custom_field|Allegiance|display_name]
+>效忠
+Allegiance
+* [SpecialFaction|Human|custom_field|Allegiance|description]
+>这些 Zenith 效忠于玩家
+These Zenith are loyal to the Player.
+
+

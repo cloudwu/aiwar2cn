@@ -1,0 +1,377 @@
+* [ObjectiveDetailsHooks|FindEnemyKing|default_display_name]
+>定位 AI 霸主
+Locate AI Overlord(s)
+* [ObjectiveDetailsHooks|DestroyCustomKing|default_display_name]
+>摧毁的中央指挥部
+Destroy central command of
+* [ObjectiveDetailsHooks|LiberatePlanets|default_display_name]
+>解放行星，使其脱离
+Liberate planets from
+* [ObjectiveDetailsHooks|LiberatePlanets_ExcludeHomeTerritory|default_display_name]
+>解放非核心星球
+Liberate non-core planets from
+* [ObjectiveDetailsHooks|ExterminateMobileCombattants|default_display_name]
+>歼灭……的机动军事力量
+Exterminate mobile military of
+* [ObjectiveDetailsHooks|ExterminateCombattants|default_display_name]
+>歼灭 的军事力量
+Exterminate military of
+* [ObjectiveDetailsHooks|ExterminateAll|default_display_name]
+>全部消灭
+Exterminate all
+* [ObjectiveDetailsHooks|SecureHomeworld|default_display_name]
+>保卫
+Secure 
+* [ObjectiveDetailsHooks|FindInstigatorBases|default_display_name]
+>探索银河系以寻找 Instigator 基地
+Explore Galaxy To Find Instigator Base(s)
+* [ObjectiveDetailsHooks|ClaimMinorForge|default_display_name]
+>占领次要熔炉
+Claim Minor Forge 
+* [ObjectiveDetailsHooks|ClaimMajorForge|default_display_name]
+>占领大型熔炉
+Claim Major Forge 
+* [ObjectiveDetailsHooks|ReclaimFlagship_Base|default_display_name]
+>占领舰队
+Claim Fleet 
+* [ObjectiveDetailsHooks|ReclaimFlagship_Officer|default_display_name]
+>夺取军官舰队
+Claim Officer Fleet 
+* [ObjectiveDetailsHooks|ReclaimFlagship_Strike|default_display_name]
+>夺取打击舰队
+Claim Strike Fleet 
+* [ObjectiveDetailsHooks|ReclaimFlagship_Support|default_display_name]
+>夺取支援舰队
+Claim Support Fleet 
+* [ObjectiveDetailsHooks|ReclaimBattlestation|default_display_name]
+>占领战斗空间站
+Claim Battlestation 
+* [ObjectiveDetailsHooks|ReclaimCitadel|default_display_name]
+>占领城堡
+Claim Citadel 
+* [ObjectiveDetailsHooks|CaptureGCA|default_display_name]
+>占领 GCA
+Capture GCA 
+* [ObjectiveDetailsHooks|HackTSS|default_display_name]
+>破解 TSS
+Hack TSS 
+* [ObjectiveDetailsHooks|HackODSS|default_display_name]
+>入侵 ODSS
+Hack ODSS 
+* [ObjectiveDetailsHooks|HackSpireArchive|default_display_name]
+>破解 Spire Archive 以获取科研
+Hack Spire Archive for science 
+* [ObjectiveDetailsHooks|AcquireScienceByDestruction|default_display_name]
+>通过摧毁获得科研
+Get Science by destroying 
+* [ObjectiveDetailsHooks|AcquireHackingByDestruction|default_display_name]
+>通过摧毁获得 HaP
+Get HaP by destroying 
+* [ObjectiveDetailsHooks|AcquireScienceAndHackingByDestruction|default_display_name]
+>通过摧毁获得 HaP 和科学
+Get HaP and Science by destroying 
+* [ObjectiveDetailsHooks|AcquireScienceByDestructionOnPlanet|default_display_name]
+>毁灭获取科技
+Science by Destruction 
+* [ObjectiveDetailsHooks|AcquireHackingByDestructionOnPlanet|default_display_name]
+>通过摧毁获取 HaP
+HaP by Destruction 
+* [ObjectiveDetailsHooks|AcquireScienceAndHackingByDestructionOnPlanet|default_display_name]
+>通过摧毁获取科学与 HaP
+Science and HaP by Destruction 
+* [ObjectiveDetailsHooks|AcquireScienceFromPlanet|default_display_name]
+>科学
+Science 
+* [ObjectiveDetailsHooks|AcquireHackingFromPlanet|default_display_name]
+>黑客点数
+Hacking Points 
+* [ObjectiveDetailsHooks|CaptureZenithPowerGenerator|default_display_name]
+>占领 ZPG 获得能量
+Get Energy from Capturing ZPG 
+* [ObjectiveDetailsHooks|CaptureZenithMatterConverter|default_display_name]
+>占领 ZMC 获取金属
+Get Metal from Capturing ZMC 
+* [ObjectiveDetailsHooks|InvestigateBeacon|default_display_name]
+>调查
+Investigate 
+* [ObjectiveDetailsHooks|ExpandScourgeInfrastructure|default_display_name]
+>为 Scourge 扩张腾出空间
+Create space for Scourge Expansion
+* [ObjectiveDetailsHooks|DestroyScourgeInfrastructure|default_display_name]
+>摧毁 Scourge 基础设施
+Destroy Scourge Infrastructure
+* [ObjectiveDetailsHooks|FindNanocaust|default_display_name]
+>寻找 Nanocaust
+Find Nanocaust
+* [ObjectiveDetailsHooks|FightNanocaustInvasion|default_display_name]
+>对抗 Nanocaust 入侵
+Fight Nanocaust Invasion
+* [ObjectiveDetailsHooks|DestroySpireCitadel|default_display_name]
+>摧毁 Spire Citadel
+Destroy Spire Citadel 
+* [ObjectiveDetailsHooks|DestroySpireResearchLab|default_display_name]
+>摧毁 Spire 研究实验室
+Destroy Spire Research Lab 
+* [ObjectiveDetailsHooks|GetSpireDebris|default_display_name]
+>捕获 Spire 残骸
+Capture Spire Debris 
+* [ObjectiveDetailsHooks|DestroyDysonAntagonizer|default_display_name]
+>摧毁 Dyson Antagonizer
+Destroy Dyson Antagonizer 
+* [ObjectiveDetailsHooks|DestroyNanocaustHive|default_display_name]
+>摧毁 Nanocaust 蜂巢
+Destroy Nanocaust Hive 
+* [ObjectiveDetailsHooks|RescueDysonSphere|default_display_name]
+>解放戴森球
+Free Dyson Sphere 
+* [ObjectiveDetailsHooks|FindDysonSpheres|default_display_name]
+>探索银河系以寻找戴森球
+Explore Galaxy To Find Dyson Sphere(s)
+* [ObjectiveDetailsHooks|HandleRiskAnalyzer|default_display_name]
+>处理风险分析器
+Handle Risk Analyzer 
+* [ObjectiveDetailsHooks|FindRiskAnalyzers|default_display_name]
+>探索银河系寻找风险分析仪
+Explore Galaxy To Find Risk Analyzers
+* [ObjectiveDetailsHooks|HireOutguard|default_display_name]
+>通过信标联络 Outguard
+Contact Outguard from Beacon 
+* [ObjectiveDetailsHooks|HackOutguardBeacon|default_display_name]
+>破解 Outguard 信标
+Hack Outguard Beacon 
+* [ObjectiveDetailsHooks|FindOutguardBeacons|default_display_name]
+>探索银河系寻找 Outguard 基地
+Explore Galaxy To Find Outguard Bases
+* [ObjectiveDetailsHooks|DestroyAstroTrainDepot|default_display_name]
+>摧毁星际列车枢纽站
+Destroy Astro Train Depot 
+* [ObjectiveDetailsHooks|DestroyUnknownAstroTrainDepot|default_display_name]
+>在银河系某处找到并摧毁一座星际列车枢纽站。
+Find and destroy an Astro Train Depot somewhere in the galaxy.
+* [ObjectiveDetailsHooks|FindAstroTrainDepots|default_display_name]
+>探索银河系以寻找 Astro Train 仓库
+Explore Galaxy To Find Astro Train Depots
+* [ObjectiveDetailsHooks|NeedTSSes|default_display_name]
+>破解你的第一个炮塔蓝图服务器
+Hack your first Turret Schematic Server
+* [ObjectiveDetailsHooks|NeedGCAs|default_display_name]
+>占领你的第一个全球命令增幅器
+Capture your first Global Command Augmenter
+* [ObjectiveDetailsHooks|NeedFlagships|default_display_name]
+>夺取你的第一艘新旗舰
+Capture your first new Flagship
+* [ObjectiveDetailsHooks|NeedARSs|default_display_name]
+>破解你的第一座高级研究站
+Hack your first Advanced Research Station
+* [ObjectiveDetailsHooks|NeedEnergy|default_display_name]
+>提升能量产量
+Increase Energy Production
+* [ObjectiveDetailsHooks|BuildEngineers|default_display_name]
+>建造工程师，用于飞船生产和维修
+Build engineers for ship production and repair
+* [ObjectiveDetailsHooks|SpendScience|default_display_name]
+>消耗科研点数来强化你的部队
+Spend Science to strengthen your forces
+* [ObjectiveDetailsHooks|EarlyExpansion|default_display_name]
+>占领几个行星
+Capture a few planets
+* [ObjectiveDetailsHooks|DefendFromWaves|default_display_name]
+>准备迎接波次
+Brace for waves 
+* [ObjectiveDetailsHooks|GateRaiding|default_display_name]
+>突袭闸门
+Gate Raiding
+* [ObjectiveDetailsHooks|WaveStockpile|default_display_name]
+>AI 波次：囤积
+AI Waves: Stockpiling
+* [ObjectiveDetailsHooks|UpgradeNecroFlagships|default_display_name]
+>升级旗舰
+Upgrade Flagships
+* [ObjectiveDetailsHooks|UpgradeNecroFlagshipVariants|default_display_name]
+>使用旗舰变体
+Use Flagship Variants
+* [ObjectiveDetailsHooks|UpgradeNecropolises|default_display_name]
+>升级 Necropolis
+Upgrade Necropolises
+* [ObjectiveDetailsHooks|BuildNecropolises|default_display_name]
+>建造 Necropolis
+Build Necropolises
+* [ObjectiveDetailsHooks|UnusedSockets|default_display_name]
+>未使用的插槽位于
+Unused Sockets on 
+* [ObjectiveDetailsHooks|CitadelCapturablesThatGiveMore_Sniper|default_display_name]
+>占领要塞
+Claim Citadel 
+* [ObjectiveDetailsHooks|FleetCapturablesThatGiveMore_Sniper|default_display_name]
+>占领舰队
+Claim Fleet 
+* [ObjectiveDetailsHooks|ODSSCapturablesThatGiveMore_Sniper|default_display_name]
+>破解 ODSS
+Hack ODSS 
+* [ObjectiveDetailsHooks|TSSCapturablesThatGiveMore_Sniper|default_display_name]
+>骇入 TSS
+Hack TSS 
+* [ObjectiveDetailsHooks|AcquireEssenceByDestruction|default_display_name]
+>通过摧毁获得精华
+Get Essence by destroying 
+* [ObjectiveDetailsHooks|AcquireEssenceByDestructionOnPlanet|default_display_name]
+>毁灭获取精粹
+Essence by Destruction 
+* [ObjectiveDetailsHooks|UnusedHexes|default_display_name]
+>Necropolis 中未使用的六边形
+Unspent Hexes in Necropolises
+* [ObjectiveDetailsHooks|ClearElderlingHuntingGrounds|default_display_name]
+>清剿 Elderling 猎场
+Clear Out Elderling Hunting Grounds
+* [ObjectiveDetailsHooks|EarlyUpgrades|default_display_name]
+>早期 Necromancer 升级
+Early Necromancer Upgrades
+* [ObjectiveDetailsHooks|HackRifts|default_display_name]
+>破解圣殿骑士裂隙
+Hack Templar Rifts
+* [ObjectiveDetailsHooks|HuntElderlings|default_display_name]
+>猎杀 Elderlings
+Hunt Elderlings
+* [ObjectiveDetailsHooks|FightTemplar|default_display_name]
+>战斗圣殿骑士
+Fight Templar
+* [ObjectiveDetailsHooks|ArmadaUnclaimedStarbase|default_display_name]
+>占领星际基地，位于
+Claim Starbase on 
+* [ObjectiveDetailsHooks|ArmadaClaimStarbases|default_display_name]
+>占领星际基地
+Claim Starbases
+* [ObjectiveDetailsHooks|ArmadaSwarmTactics|default_display_name]
+>蜂群诱饵与发射器
+Swarm Lures and Launchers
+* [ObjectiveDetailsHooks|ArmadaMining|default_display_name]
+>资源开采
+Mining for Resources
+* [ObjectiveDetailsHooks|ArmadaRangers|default_display_name]
+>游骑兵
+Rangers
+* [ObjectiveDetailsHooks|ArmadaFightTyderian|default_display_name]
+>为资源与 Tyderian 作战
+Fight Tyderian for Resources
+* [ObjectiveDetailsHooks|DZFleetMenu|default_display_name]
+>查看舰队侧边栏
+Check the Fleets Sidebar
+* [ObjectiveDetailsHooks|DZEconomy|default_display_name]
+>发展你的经济
+Build Your Economy
+* [ObjectiveDetailsHooks|DZTechTree|default_display_name]
+>科技树
+The Tech Tree
+* [ObjectiveDetailsHooks|DZShipVariants|default_display_name]
+>舰船变体
+Ship Variants
+* [ObjectiveDetailsHooks|DZFimbulwinter|default_display_name]
+>芬布尔之冬
+The Fimbulwinter
+* [ObjectiveDetailsHooks|DZNadir|default_display_name]
+>Nadir 部队
+Nadir Forces
+* [ObjectiveDetailsHooks|CuendillarAsteroid|default_display_name]
+>山铜小行星 在
+Orichalcum Asteroid on 
+* [ObjectiveDetailsHooks|CuendillarPlanetoidObj|default_display_name]
+>山铜小行星 于
+Orichalcum Planetoid on 
+* [ObjectiveDetailsHooks|ReaperChrysalisObj|default_display_name]
+>蛹壳开启
+Chrysalis on 
+* [ObjectiveDetailsHooks|DysonDrilling|default_display_name]
+>钻探 Orichalcum
+Drilling for Orichalcum
+* [ObjectiveDetailsHooks|DysonReapers|default_display_name]
+>收割者威胁
+The Reaper Threat
+* [ObjectiveDetailsHooks|DysonMoons|default_display_name]
+>卫星
+Moons
+* [ObjectiveDetailsHooks|DysonRaceSpecializations|default_display_name]
+>种族专长
+Race Specializations
+* [ObjectiveDetailsHooks|DysonSphere|default_display_name]
+>戴森球
+The Dyson Sphere
+* [ObjectiveDetailsHooks|DysonUnusedSockets|default_display_name]
+>未使用的插槽
+Unused Sockets on 
+* [ObjectiveDetailsHooks|RallyScatteredFleet|default_display_name]
+>集结散落的舰队
+Rally the Scattered Fleet
+* [ObjectiveDetailsHooks|AnchorTheApkallu|default_display_name]
+>锚定 Apkallu
+Anchor the Apkallu
+* [ObjectiveDetailsHooks|ResourcesOfDeep|default_display_name]
+>深空资源
+Resources of the Deep
+* [ObjectiveDetailsHooks|ReclaimDepths|default_display_name]
+>收复深渊
+Reclaim the Depths
+* [ObjectiveDetailsHooks|UncoverInvasion|default_display_name]
+>揭露入侵模式
+Uncover the Invasion
+* [ObjectiveDetailsHooks|BuildDestabilizer|default_display_name]
+>建造星云干扰器
+Build the Nebular Disruptor
+* [ObjectiveDetailsHooks|EndTheInvasion|default_display_name]
+>终结入侵模式
+End the Invasion
+* [ObjectiveDetailsHooks|MalwareFissure|default_display_name]
+>恶意软件裂隙位于
+Malware Fissure on 
+* [ObjectiveDetailsHooks|BreachMalwareNexus|default_display_name]
+>恶意软件核心枢纽位于
+Malware Nexus on 
+* [ObjectiveDetailsHooks|MalwareConvergence|default_display_name]
+>多相位融合来袭
+Multi-Phasic Convergence incoming
+* [ObjectiveDetailsHooks|DestroyPhasicGenerator|default_display_name]
+>相位发生器开启
+Phasic Generator on 
+* [ObjectiveDetailsHooks|CorruptZiggurat|default_display_name]
+>占领 上的金字塔
+Claim Ziggurat on 
+* [ObjectiveDetailsHooks|FindZiggurat|default_display_name]
+>寻找一座无主的 Ziggurat
+Find an unclaimed Ziggurat
+* [ObjectiveDetailsHooks|MysteriousZiggurats|default_display_name]
+>神秘的神塔
+Mysterious Ziggurats
+* [ObjectiveDetailsHooks|UpgradeFlagship|default_display_name]
+>升级你的 Apkallu 旗舰
+Upgrade your Apkallu Flagship
+* [ObjectiveDetailsHooks|ApkalluUnusedSockets|default_display_name]
+>未使用的插槽：
+Unused Sockets: 
+* [ObjectiveDetailsHooks|LamassuUnusedSockets|default_display_name]
+>未使用的 Ziggurat 插槽
+Unused Ziggurat Sockets 
+* [ObjectiveDetailsHooks|ClaimTemen|default_display_name]
+>占领 Temen
+Claim Temen 
+* [ObjectiveDetailsHooks|ApkalluResourceIncome|default_display_name]
+>Apkallu 经济
+Apkallu Economy
+* [ObjectiveDetailsHooks|ScourgeThresholds|default_display_name]
+>Scourge 阈值
+Scourge Thresholds
+* [ObjectiveDetailsHooks|ScourgeSpawners|default_display_name]
+>建造生成器
+Build Spawners
+* [ObjectiveDetailsHooks|ScourgeArmories|default_display_name]
+>建造军械库
+Build Armories
+* [ObjectiveDetailsHooks|ScourgeCorbomite|default_display_name]
+>生长 Cordomite
+Grow Cordomite
+* [ObjectiveDetailsHooks|ScourgeUpgradeInfrastructure|default_display_name]
+>升级 Scourge 基础设施
+Upgrade Scourge Infrastructure
+* [ObjectiveDetailsHooks|ScourgeUnlockRaces|default_display_name]
+>解锁外星种族
+Unlock Alien Races
+
+

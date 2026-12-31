@@ -1,0 +1,26 @@
+* [GameSpeedType|Epic|display_name]
+>史诗
+Epic
+* [GameSpeedType|Stately Ships|display_name]
+>缓慢-2
+Slow-2
+* [GameSpeedType|Slower Battles|display_name]
+>缓慢-1
+Slow-1
+* [GameSpeedType|Faster Ships|display_name]
+>快速-1
+Fast-1
+* [GameSpeedType|Faster Battles|display_name]
+>快速-2
+Fast-2
+* [GameSpeedType|Cheetah|display_name]
+>猎豹
+Cheetah
+* [GameSpeedType|Insane|display_name]
+>疯狂难度
+Insane
+* [GameSpeedType|Plaid|display_name]
+>Plaid
+Plaid
+
+

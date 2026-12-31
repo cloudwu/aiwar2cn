@@ -1,0 +1,11 @@
+* [PraetorianGuardType|Normal|display_name]
+>保镖
+Bodyguard
+* [PraetorianGuardType|Normal|abbreviation]
+>保镖
+Bodyguard
+* [PraetorianGuardType|Normal|description]
+>这是 AI 霸主的护卫
+This is the bodyguard of the AI Overlord.
+
+

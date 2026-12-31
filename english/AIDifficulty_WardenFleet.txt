@@ -1,0 +1,32 @@
+* [AIDifficulty_WardenFleet|Difficulty_1|display_name]
+>难度 1
+Difficulty 1
+* [AIDifficulty_WardenFleet|Difficulty_2|display_name]
+>难度 2
+Difficulty 2
+* [AIDifficulty_WardenFleet|Difficulty_3|display_name]
+>难度 3
+Difficulty 3
+* [AIDifficulty_WardenFleet|Difficulty_4|display_name]
+>难度4
+Difficulty 4
+* [AIDifficulty_WardenFleet|Normal|display_name]
+>难度5
+Difficulty 5
+* [AIDifficulty_WardenFleet|Difficulty_6|display_name]
+>难度 6
+Difficulty 6
+* [AIDifficulty_WardenFleet|Difficulty_7|display_name]
+>难度 7
+Difficulty 7
+* [AIDifficulty_WardenFleet|Difficulty_8|display_name]
+>难度 8
+Difficulty 8
+* [AIDifficulty_WardenFleet|Difficulty_9|display_name]
+>难度 9
+Difficulty 9
+* [AIDifficulty_WardenFleet|SuperCat|display_name]
+>难度 10
+Difficulty 10
+
+

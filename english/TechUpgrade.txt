@@ -1,0 +1,1256 @@
+* [TechUpgrade|Unused|display_name]
+>无法升级。
+Cannot be upgraded.
+* [TechUpgrade|UpgradeMeFromFleetOnly|short_name]
+>舰队
+Fleet
+* [TechUpgrade|UpgradeMeFromFleetOnly|display_name]
+>仅当母舰队升级时才会升级。
+Upgraded only when the parent fleet upgrades.
+* [TechUpgrade|Splash|short_name]
+>溅射
+Splash
+* [TechUpgrade|Splash|display_name]
+><color=#ffb37b>武器：</color> Splash
+<![CDATA[<color=#ffb37b>Weapon:</color> Splash]]>
+* [TechUpgrade|Splash|description]
+>溅射型舰船通常用于压制成群的目标，或以集中光束、范围伤害的形式打击大量敌人。这可能是对某片区域造成弹片伤害、撕碎低护甲目标，也可能是带有多种效果的强力电击放电。
+Splash ships are usually meant for crowd control, or hitting lots of targets in either a focused beam or area of effect.  This might be shrapnel damage in an area that shreds low-armor targets, or it might be massive electrical discharges with various effects.
+* [TechUpgrade|Concussion|short_name]
+>火炮
+Artillery
+* [TechUpgrade|Concussion|display_name]
+><color=#ffb37b>武器：</color>火炮
+<![CDATA[<color=#ffb37b>Weapon:</color> Artillery]]>
+* [TechUpgrade|Concussion|description]
+>炮舰通常发射冲击型聚能装药，射程多为中远距离。多数单位偏向攻城用途，往往擅长击杀低护甲目标。其中不少还带有击退效果，可让小型敌人无法还击。
+Artillery ships generally fire concussive shaped charges, generally over medium-to-long distances.  Most of the units are siege-oriented, and they often specialize in killing low-armor targets.  A number of them also employ knockback, which can keep smaller enemies from returning fire.
+* [TechUpgrade|Fusion|short_name]
+>穿透
+Pierce
+* [TechUpgrade|Fusion|display_name]
+><color=#ffb37b>武器：</color> 穿透
+<![CDATA[<color=#ffb37b>Weapon:</color> Piercing]]>
+* [TechUpgrade|Fusion|description]
+>穿甲舰船指的是像轰炸机或黄貂鱼这类以某种方式专注于攻击护盾的舰船。聚变型穿甲舰船（轰炸机）能够绕过目标的个人护盾，直接命中船体。它们的整体定位是击毁大型或带护盾的目标。其他穿甲舰船则主要用于摧毁泡状力场，而轰炸机对此并无加成。
+Piercing ships are those like bombers or stingrays, which focus on shields in some fashion.  Fusion-style piercer ships (bombers) are able to bypass personal shields of targets and hit hulls directly.  Their overall theme is smashing large or shielded targets.  The other piercer ships are largely about taking down bubble forcefields, which bombers get no bonus against.
+* [TechUpgrade|Raid|short_name]
+>突袭
+Raid
+* [TechUpgrade|Raid|display_name]
+><color=#ffb37b>武器：</color>突袭
+<![CDATA[<color=#ffb37b>Weapon:</color> Raid]]>
+* [TechUpgrade|Raid|description]
+>突袭舰通常以牺牲船体完整性来换取速度和攻击力。这些单位并不适合正面硬拼，但非常适合突袭和打了就跑的战术。至于炮塔，按体积来看，大多数炮塔价格便宜、防御薄弱，但建造迅速且威力不俗。
+Raid ships usually trade hull integrity for speed and attack power.  These are not the units you want to use in a stand-up fight, but they're great for raiding and for hit-and-run attacks.  When it comes to turrets, most of them are cheap and lightly defended for their size, but quick to build and pack a punch.
+* [TechUpgrade|Melee|short_name]
+>近战
+Melee
+* [TechUpgrade|Melee|display_name]
+><color=#ffb37b>武器：</color>近战
+<![CDATA[<color=#ffb37b>Weapon:</color> Melee]]>
+* [TechUpgrade|Melee|description]
+>近战舰船包括所有近战射程的舰船，它们专注于以极快的速度接近目标，并将其炸毁或撕裂。不过它也包含多种射程极短、极具威胁的炮台，以及其他专注于点防御的单位。
+Melee ships include all of the melee-ranged ships that are focused on very quickly reaching targets and either exploding them or slicing into them.  But it also includes a variety of very short-range dangerous turrets and other units that focus on point defense.
+* [TechUpgrade|Disruptive|short_name]
+>干扰
+Disrupt
+* [TechUpgrade|Disruptive|display_name]
+><color=#ffb37b>武器：</color>干扰型
+<![CDATA[<color=#ffb37b>Weapon:</color> Disruptive]]>
+* [TechUpgrade|Disruptive|description]
+>干扰型飞船差异很大，但每种都能克制某种目标。有些克制护甲极低的飞船，有些克制护甲极高的目标。还有些利用武器干扰或牵引光束来阻止敌人行动。它们的核心都是利用不寻常的弱点。
+Disruptive ships vary a lot, but all counter something.  Some counter very low-armor ships, others counter very high-armor targets.  Others use weapon jamming or tractor beams to prevent enemies from acting.  They are all about exploiting unusual weaknesses.
+* [TechUpgrade|Technologist|short_name]
+>奇异
+Exotic
+* [TechUpgrade|Technologist|display_name]
+><color=#ffb37b>武器：</color>奇异
+<![CDATA[<color=#ffb37b>Weapon:</color> Exotic]]>
+* [TechUpgrade|Technologist|description]
+>奇异舰船属于实验性产物，往往比较脆弱。但它们也包含寄生体这样的珍品（用于夺取敌方舰船）。总体而言，这些舰船涉及大量电子战。
+Exotic ships are experimental and often a bit on the fragile side.  But they include gems like parasites (for taking over enemy ships).  Overall these involve a lot of electronic warfare.
+* [TechUpgrade|Generalist|short_name]
+>核心
+Core
+* [TechUpgrade|Generalist|display_name]
+><color=#ffb37b>武器：</color>核心
+<![CDATA[<color=#ffb37b>Weapon:</color> Core]]>
+* [TechUpgrade|Generalist|description]
+>核心舰船往往是多面手，用于“战线”或执行掩护任务。弹道武器和简单定向能武器这类常规装备并不特别炫目，但它们能完成任务。使用这些系统的舰船非常擅长提供支援，或成为高效舰队的中坚力量。
+Core ships tend to be all-rounders that are for the 'line of battle' or for screening purposes.  Conventional armaments of ballistics and simple directed energy weapons aren't particularly flashy but they get the job done.  Ships using these systems are great at supporting or becoming the backbone of effective fleets.
+* [TechUpgrade|Ambush|short_name]
+>伏击
+Ambush
+* [TechUpgrade|Ambush|display_name]
+><color=#ffb37b>武器：</color>伏击
+<![CDATA[<color=#ffb37b>Weapon:</color> Ambush]]>
+* [TechUpgrade|Ambush|description]
+>伏击舰船的主要特征是对时间要素的利用。比如“对已在星球上停留 X 秒的单位造成额外伤害”，或是首次抵达星球时获得的加成。总体而言，这些舰船以某种方式利用环境。它们也包括利用敌方速度反制敌方的狙击型单位。
+Ambush ships are largely characterized by temporal exploits.  Things like 'Bonus damage to units that have been on planet X seconds,' or a bonus when they first arrive on a planet.  Overall these ships take advantage of the environment in some way.  They also include things like sniper units that use the speed of enemies against them.
+* [TechUpgrade|Subterfuge|short_name]
+>隐秘
+Subtle
+* [TechUpgrade|Subterfuge|display_name]
+><color=#ffb37b>武器：</color> Subterfuge
+<![CDATA[<color=#ffb37b>Weapon:</color> Subterfuge]]>
+* [TechUpgrade|Subterfuge|description]
+>Subterfuge 舰船通常处于隐形状态，但并非总是如此。其中许多会施加负面效果，例如暂时瘫痪引擎。少数是巨型杀手，专门对大型目标发动毁灭性打击。
+Subterfuge ships are often cloaked, but not always.  Many of them apply debuffs, such as temporarily disabling engines.  A few are giant-killers, focusing devastating blows on big targets.
+* [TechUpgrade|Light|short_name]
+>轻型
+Light
+* [TechUpgrade|Light|display_name]
+><color=#fa7bff>船体：</color> 轻型
+<![CDATA[<color=#fa7bff>Hull:</color> Light]]>
+* [TechUpgrade|Light|description]
+>轻型舰船有各种尺寸和能力，但装甲量普遍偏低。这本身并不是问题，除非遇上使用专门克制低装甲的武器的敌人。
+Light ships come in all sizes and capabilities, but tend to have low amounts of armor.  This isn't a problem except when up against enemies that use weaponry that specifically targets that low armor.
+* [TechUpgrade|Medium|short_name]
+>中型
+Medium
+* [TechUpgrade|Medium|display_name]
+><color=#fa7bff>船体：</color>中型
+<![CDATA[<color=#fa7bff>Hull:</color> Medium]]>
+* [TechUpgrade|Medium|description]
+>中型舰船的尺寸和能力各不相同，但通常拥有中等水平的装甲。这类舰船数量较少，但无论是针对高装甲还是低装甲的加成，它们都不太容易成为目标。
+Medium ships come in all sizes and capabilities, but tend to have midlevel amounts of armor.  There are fewer of these, but they are less likely to be the target of bonuses against either high or low armor ratings.
+* [TechUpgrade|Heavy|short_name]
+>重型
+Heavy
+* [TechUpgrade|Heavy|display_name]
+><color=#fa7bff>船体：</color>重型
+<![CDATA[<color=#fa7bff>Hull:</color> Heavy]]>
+* [TechUpgrade|Heavy|description]
+>重型舰船有各种尺寸和能力，但通常拥有大量到极大量的装甲。高装甲量本身不会带来任何加成，但往往伴随着高船体生命值。游戏中确实存在一些专门克制高装甲的杀手单位，但除此之外，能对它们获得加成的舰船就更少了。
+Heavy ships come in all sizes and capabilities, but tend to have large to VERY large amounts of armor.  High amounts of armor does not confer any natural bonuses, but tends to coincide with high amounts of hull health.  There are some specialist high-armor-killer units out there, but beyond that fewer ships get bonuses against them.
+* [TechUpgrade|Turret|short_name]
+>炮塔
+Turret
+* [TechUpgrade|Turret|display_name]
+><color=#fa7bff>船体：</color>炮塔
+<![CDATA[<color=#fa7bff>Hull:</color> Turret]]>
+* [TechUpgrade|Turret|description]
+>炮塔就是没人费心给它绑上引擎的枪。它们通常由你的指挥站、战斗站或要塞建造。一般部署在友好领土上，但你也可以在进攻滩头阵地使用它们。
+Turrets are guns that nobody bothered to strap an engine to.  They're typically built by your command stations, battlestations, or citadels.  Usually in friendly territory, but you can also use them in offensive beachheads.
+* [TechUpgrade|Alien|short_name]
+>外星人
+Alien
+* [TechUpgrade|Alien|display_name]
+><color=#fa7bff>船体：</color>外星人
+<![CDATA[<color=#fa7bff>Hull:</color> Alien]]>
+* [TechUpgrade|Alien|description]
+>外星船体这种东西你几乎不会遇到，除非你专门破解特定派系来获取它们。受益的舰船可能极其强大，且在形态和功能上极为多样。仅影响直接受你指挥的外星舰船，不影响盟友派系。
+Alien hulls are unlikely to be something you encounter at all unless you specifically hack certain factions for them.  The ships that benefit can be extremely powerful and very diverse in form and function. Only affects alien ships directly under your command, does not affect allied factions.
+* [TechUpgrade|Expatriate|short_name]
+>外侨
+Expat
+* [TechUpgrade|Expatriate|display_name]
+><color=#fa7bff>船体：</color> Expatriate
+<![CDATA[<color=#fa7bff>Hull:</color> Expatriate]]>
+* [TechUpgrade|Expatriate|description]
+>除非你专门破解特定派系来获取它们，否则你几乎不会遇到流亡者船体。受益的舰船可能与你自己拥有的舰船非常相似，但仍有一线差别。大多数未被围困在行星上的人类都已经加入了你的战争事业，但有些群体出于各种原因拒绝完全加入。这些群体合称为流亡者。影响所有 Outguards 和 HRF 舰船，但通常不影响其他盟友派系。
+Expatriate hulls are unlikely to be something you encounter at all unless you specifically hack certain factions for them.  The ships that benefit may be very similar to your own, but there is a difference.  Most humans who are not trapped on a planet are already a part of your war effort, but some groups have refused to fully join for various reasons.  Collectively, these are the Expatriates.  Affects all Outguards and HRF ships, but generally does not affect other allied factions.
+* [TechUpgrade|Engineering|short_name]
+>工程师
+Engineer
+* [TechUpgrade|Engineering|display_name]
+><color=#f7fe8d>平民：</color> 工程
+<![CDATA[<color=#f7fe8d>Civilian:</color> Engineering]]>
+* [TechUpgrade|Engineering|description]
+>提升工程师的效能与耐久度，你可以从指挥中心或某些移动工厂建造工程师。工程师达到 3 级后还会获得隐形能力，如果你在危险区域使用工程师，这会极其超级有用。
+Upgrades the effectiveness and durability of the engineers that you can build from command station or from certain mobile factories.  Once engineers reach mark 3, they also become cloaked, which is incredibly super-duper useful if you are using engineers in dangerous areas.
+* [TechUpgrade|MetalGeneration|short_name]
+>采矿
+Mining
+* [TechUpgrade|MetalGeneration|display_name]
+><color=#f7fe8d>平民：</color> 轨道采矿
+<![CDATA[<color=#f7fe8d>Civilian:</color> Orbital Mining]]>
+* [TechUpgrade|MetalGeneration|description]
+>游戏前期，建议直接升级你的母星指挥站舰队（在舰队侧边栏标签页中），收益更高。轨道采矿科技在你拥有大量行星时才更有效。该科技只提升母星上少数几座建筑的效率，以及你在每颗行星上建造的所有金属采集器的效率，仅此而已。
+Early on, consider directly upgrading your home command station fleet (from the fleet sidebar tab) for stronger gains.  The orbital mining tech is more effective when you have a lot of planets.  This upgrades the efficiency of a few structures on your home planet, and of all the metal harvesters you build on every planet, but that's all.
+* [TechUpgrade|CommandEconomic|short_name]
+>经济
+Economic
+* [TechUpgrade|CommandEconomic|display_name]
+><color=#7bffcc>命令：</color>经济
+<![CDATA[<color=#7bffcc>Command:</color> Economic]]>
+* [TechUpgrade|CommandEconomic|description]
+>当你拥有大量此类指挥站时非常有用。或者，也可以考虑直接投资于每个行星的舰队（舰队侧边栏），因为这同样会升级当地的金属采集器和炮塔。本科技会强化你所有的经济指挥站，主要提升金属和能量产量，并略微增强其耐久度。
+Useful when you have a lot of this kind of command station.  Alternatively, consider investing directly in the fleet of each planet (fleet sidebar), since that also upgrades metal harvesters and turrets located there.  This tech improves ALL of your economic command stations, primarily with more metal and energy and a bit of extra sturdiness.
+* [TechUpgrade|CommandMilitary|short_name]
+>军事
+Military
+* [TechUpgrade|CommandMilitary|display_name]
+><color=#7bffcc>命令：</color>军事
+<![CDATA[<color=#7bffcc>Command:</color> Military]]>
+* [TechUpgrade|CommandMilitary|description]
+>当你拥有大量此类指挥站时，这项科技非常有用。或者，也可以考虑直接投资于每个行星的舰队（舰队侧边栏），因为这同样会升级当地的金属采集器和炮塔。本科技会强化你所有的军事指挥站，主要提升其攻击力和船体生命值。
+Useful when you have a lot of this kind of command station.  Alternatively, consider investing directly in the fleet of each planet (fleet sidebar), since that also upgrades metal harvesters and turrets located there.  This tech improves ALL of your military command stations, primarily with more attack strength and hull health.
+* [TechUpgrade|CommandLogistical|short_name]
+>后勤
+Logistic
+* [TechUpgrade|CommandLogistical|display_name]
+><color=#7bffcc>命令：</color>后勤
+<![CDATA[<color=#7bffcc>Command:</color> Logistical]]>
+* [TechUpgrade|CommandLogistical|description]
+>当你拥有大量此类指挥站时非常有用。或者，也可以考虑直接投资于每个星球的舰队（舰队侧边栏），因为这同样会升级那里的金属采集器和炮塔。本科技会强化你所有的后勤指挥站，兼具经济与军事收益，并为该星球上的所有友方舰船提供大幅速度加成。
+Useful when you have a lot of this kind of command station.  Alternatively, consider investing directly in the fleet of each planet (fleet sidebar), since that also upgrades metal harvesters and turrets located there.  This tech improves ALL of your logistical command stations, with a mix of economic and military benefits. and major speed bonuses to all allied ships on its planet.
+* [TechUpgrade|Forcefields|short_name]
+>力场
+Forcefield
+* [TechUpgrade|Forcefields|display_name]
+><color=#908dfe>防御：</color>力场
+<![CDATA[<color=#908dfe>Defense:</color> Forcefields]]>
+* [TechUpgrade|Forcefields|description]
+>升级你在各个指挥站能够建造的所有气泡力场。同时也会强化移动气泡力场发生器（力场护卫舰等）。
+Upgrades all bubble forcefields that you are able to build at your various command stations.  Also improves mobile bubble forcefield generators (Forcefield Frigates, etc).
+* [TechUpgrade|Citadels|short_name]
+>M.堡垒
+M.Fort
+* [TechUpgrade|Citadels|display_name]
+><color=#908dfe>防御：</color> 移动堡垒
+<![CDATA[<color=#908dfe>Defense:</color> Mobile Fort]]>
+* [TechUpgrade|Citadels|description]
+>升级你拥有或获得的所有战斗空间站或要塞。这些建筑允许你在自己的星球上建造额外的防御炮塔、地雷等，或作为“滩头阵地”建在敌方星球上。
+Upgrades any battlestations or citadels you may have or acquire.  These structures allow you to build extra defensive turrets, mines, etc on either your own planets or as a 'beachhead' on enemy planets.
+* [TechUpgrade|Minefields|short_name]
+>雷区
+Minefield
+* [TechUpgrade|Minefields|display_name]
+><color=#908dfe>防御：</color>雷区
+<![CDATA[<color=#908dfe>Defense:</color> Minefields]]>
+* [TechUpgrade|Minefields|description]
+>雷区由指挥站、战斗站或要塞建造。它们并不常见，因此只有在你确定会拥有它们之后，才值得投入。
+Minefields are constructed by either command stations, battlestations, or citadels.  They are not super common, so you may only want to invest once you are sure you are going to have them.
+* [TechUpgrade|Sentries|short_name]
+>St.Keeper
+St.Keeper
+* [TechUpgrade|Sentries|display_name]
+><color=#908dfe>防御：</color>驻守者
+<![CDATA[<color=#908dfe>Defense:</color> Station-Keepers]]>
+* [TechUpgrade|Sentries|description]
+>驻站舰通常是绑定在特定行星引力井中的机动护卫舰。它们作为该行星舰队的一部分，协助防守指挥站。
+Station-Keepers are typically mobile frigates that are bound to the gravity well of a particular planet.  They are there to help defend a command station as part of its fleet.
+* [TechUpgrade|SkeletonWeapon|display_name]
+><color=#ffb37b>舰船：</color> Skeleton
+<![CDATA[<color=#ffb37b>Ship:</color> Skeleton]]>
+* [TechUpgrade|SkeletonWarriorWeapon|display_name]
+><color=#ffb37b>舰船：</color>骷髅战士
+<![CDATA[<color=#ffb37b>Ship:</color> Skeleton Warrior]]>
+* [TechUpgrade|SkeletonArcherWeapon|display_name]
+><color=#ffb37b>舰船：</color> Skeleton Archer
+<![CDATA[<color=#ffb37b>Ship:</color> Skeleton Archer]]>
+* [TechUpgrade|SkeletonDetonatorWeapon|display_name]
+><color=#ffb37b>舰船：</color>骷髅游荡者（Skeleton Rogue）
+<![CDATA[<color=#ffb37b>Ship:</color> Skeleton Rogue]]>
+* [TechUpgrade|SkeletonMageWeapon|display_name]
+><color=#ffb37b>舰船：</color>骷髅法师
+<![CDATA[<color=#ffb37b>Ship:</color> Skeleton Mage]]>
+* [TechUpgrade|SkeletonLordWeapon|display_name]
+><color=#ffb37b>舰船：</color> Skeleton Lord
+<![CDATA[<color=#ffb37b>Ship:</color> Skeleton Lord]]>
+* [TechUpgrade|WightWeapon|display_name]
+><color=#ffb37b>舰船：</color> Wight
+<![CDATA[<color=#ffb37b>Ship:</color> Wight]]>
+* [TechUpgrade|RavenousWightWeapon|display_name]
+><color=#ffb37b>舰船：</color> Ravenous Wight
+<![CDATA[<color=#ffb37b>Ship:</color> Ravenous Wight]]>
+* [TechUpgrade|PossessedWightWeapon|display_name]
+><color=#ffb37b>舰船：</color> Possessed Wight
+<![CDATA[<color=#ffb37b>Ship:</color> Possessed Wight]]>
+* [TechUpgrade|InfectiousWightWeapon|display_name]
+><color=#ffb37b>舰船：</color>感染尸鬼
+<![CDATA[<color=#ffb37b>Ship:</color> Infectious Wight]]>
+* [TechUpgrade|SpectralWightWeapon|display_name]
+><color=#ffb37b>舰船：</color> Spectral Wight
+<![CDATA[<color=#ffb37b>Ship:</color> Spectral Wight]]>
+* [TechUpgrade|VengefulWightWeapon|display_name]
+><color=#ffb37b>舰船：</color> Vengeful Wight
+<![CDATA[<color=#ffb37b>Ship:</color> Vengeful Wight]]>
+* [TechUpgrade|MummyWeapon|display_name]
+><color=#ffb37b>舰船：</color>木乃伊
+<![CDATA[<color=#ffb37b>Ship:</color> Mummy]]>
+* [TechUpgrade|RoyalMummyWeapon|display_name]
+><color=#ffb37b>升级：</color>皇家木乃伊
+<![CDATA[<color=#ffb37b>Upgrade:</color> Royal Mummy]]>
+* [TechUpgrade|DecayingMummyWeapon|display_name]
+><color=#ffb37b>升级：</color> 腐烂木乃伊
+<![CDATA[<color=#ffb37b>Upgrade:</color> Decaying Mummy]]>
+* [TechUpgrade|WitheredMummyWeapon|display_name]
+><color=#ffb37b>升级：</color> 枯萎木乃伊
+<![CDATA[<color=#ffb37b>Upgrade:</color> Withered Mummy]]>
+* [TechUpgrade|IgorWeapon|display_name]
+><color=#ffb37b>舰船：</color> Igor
+<![CDATA[<color=#ffb37b>Ship:</color> Igor]]>
+* [TechUpgrade|IkiryoWeapon|display_name]
+><color=#ffb37b>舰船：</color> Ikiryo
+<![CDATA[<color=#ffb37b>Ship:</color> Ikiryo]]>
+* [TechUpgrade|DraugrWeapon|display_name]
+><color=#ffb37b>舰船：</color>Draugr
+<![CDATA[<color=#ffb37b>Ship:</color> Draugr]]>
+* [TechUpgrade|BansheeWeapon|display_name]
+><color=#ffb37b>舰船：</color> Banshee
+<![CDATA[<color=#ffb37b>Ship:</color> Banshee]]>
+* [TechUpgrade|SpectreWeapon|display_name]
+><color=#ffb37b>舰船：</color> Spectre
+<![CDATA[<color=#ffb37b>Ship:</color> Spectre]]>
+* [TechUpgrade|GhastWeapon|display_name]
+><color=#ffb37b>舰船：</color> Ghast
+<![CDATA[<color=#ffb37b>Ship:</color> Ghast]]>
+* [TechUpgrade|RevenantWeapon|display_name]
+><color=#ffb37b>舰船：</color>Revenant
+<![CDATA[<color=#ffb37b>Ship:</color> Revenant]]>
+* [TechUpgrade|BoneDragonWeapon|display_name]
+><color=#ffb37b>舰船：</color>Bone Dragon
+<![CDATA[<color=#ffb37b>Ship:</color> Bone Dragon]]>
+* [TechUpgrade|NecromancerDefense|display_name]
+><color=#ffb37b>防御：</color> 塔防
+<![CDATA[<color=#ffb37b>Defenses:</color> Tower Defense]]>
+* [TechUpgrade|NecromancerTotems|display_name]
+><color=#ffb37b>防御：</color>图腾
+<![CDATA[<color=#ffb37b>Defenses:</color> Totems]]>
+* [TechUpgrade|ApkalluUgallu|display_name]
+><color=#ffb37b>Apkallu:</color> Ugallu
+<![CDATA[<color=#ffb37b>Apkallu:</color> Ugallu]]>
+* [TechUpgrade|ApkalluUgallu|description]
+>此升级将提升 Ugallu 的等级。
+This upgrade will increase the mark level of Ugallu.
+* [TechUpgrade|ApkalluKusarikku|display_name]
+><color=#ffb37b>Apkallu:</color> Kusarikku
+<![CDATA[<color=#ffb37b>Apkallu:</color> Kusarikku]]>
+* [TechUpgrade|ApkalluKusarikku|description]
+>此升级将提升 Kusarikku 的等级。
+This upgrade will increase the mark level of Kusarikku.
+* [TechUpgrade|ApkalluBasmu|display_name]
+><color=#ffb37b>阿普卡卢：</color>巴斯穆
+<![CDATA[<color=#ffb37b>Apkallu:</color> Basmu]]>
+* [TechUpgrade|ApkalluBasmu|description]
+>此升级将提升 Basmu 的 Mark 等级。
+This upgrade will increase the mark level of Basmu.
+* [TechUpgrade|ApkalluPazuzu|display_name]
+><color=#ffb37b>Apkallu:</color> Pazuzu
+<![CDATA[<color=#ffb37b>Apkallu:</color> Pazuzu]]>
+* [TechUpgrade|ApkalluPazuzu|description]
+>此升级将提升 Pazuzu 的 Mark 等级。
+This upgrade will increase the mark level of Pazuzu.
+* [TechUpgrade|ApkalluEques|display_name]
+><color=#ff7bb3>Apkallu:</color> 骑士
+<![CDATA[<color=#ff7bb3>Apkallu:</color> Eques]]>
+* [TechUpgrade|ApkalluEques|description]
+>此升级将提升 Eques 的等级。
+This upgrade will increase the mark level of Eques.
+* [TechUpgrade|ApkalluScutarius|display_name]
+><color=#ff7bb3>Apkallu：</color> Scutarius
+<![CDATA[<color=#ff7bb3>Apkallu:</color> Scutarius]]>
+* [TechUpgrade|ApkalluScutarius|description]
+>此升级将提升 Scutarius 的等级。
+This upgrade will increase the mark level of Scutarius.
+* [TechUpgrade|ApkalluAnzu|display_name]
+><color=#ff7b10>Apkallu:</color> Anzu
+<![CDATA[<color=#ff7b10>Apkallu:</color> Anzu]]>
+* [TechUpgrade|ApkalluAnzu|description]
+>此升级将提升 Anzu 的 Mark 等级。
+This upgrade will increase the mark level of Anzu.
+* [TechUpgrade|ApkalluMushussu|display_name]
+><color=#ff7b10>Apkallu：</color>Mushussu
+<![CDATA[<color=#ff7b10>Apkallu:</color> Mushussu]]>
+* [TechUpgrade|ApkalluMushussu|description]
+>此次升级将提升 Mushussu 的等级。
+This upgrade will increase the mark level of Mushussu.
+* [TechUpgrade|ApkalluSirrush|display_name]
+><color=#ff7b10>Apkallu:</color> Sirrush
+<![CDATA[<color=#ff7b10>Apkallu:</color> Sirrush]]>
+* [TechUpgrade|ApkalluSirrush|description]
+>此升级将提升 Sirrush 的等级。
+This upgrade will increase the mark level of Sirrush.
+* [TechUpgrade|ApkalluHumbaba|display_name]
+><color=#ff7b10>Apkallu:</color> Humbaba
+<![CDATA[<color=#ff7b10>Apkallu:</color> Humbaba]]>
+* [TechUpgrade|ApkalluHumbaba|description]
+>此升级将提升 Humbaba 的 Mark 等级。
+This upgrade will increase the mark level of Humbaba.
+* [TechUpgrade|PeltianBattler|display_name]
+><color=#c8b4ff>灾祸：</color> Peltian
+<![CDATA[<color=#c8b4ff>Scourge:</color> Peltian]]>
+* [TechUpgrade|PeltianBattler|description]
+>此升级将提升 Peltian Battler 的等级。
+This upgrade will increase the mark level of Peltian Battlers.
+* [TechUpgrade|BurlustBattler|display_name]
+><color=#c8b4ff>天灾：</color> Burlust
+<![CDATA[<color=#c8b4ff>Scourge:</color> Burlust]]>
+* [TechUpgrade|BurlustBattler|description]
+>此升级将提升 Burlust Battler 的等级。
+This upgrade will increase the mark level of Burlust Battlers.
+* [TechUpgrade|EvuckBattler|display_name]
+><color=#c8b4ff>Scourge:</color> Evuck
+<![CDATA[<color=#c8b4ff>Scourge:</color> Evuck]]>
+* [TechUpgrade|EvuckBattler|description]
+>此升级将提升 Evuck Battler 的等级。
+This upgrade will increase the mark level of Evuck Battlers.
+* [TechUpgrade|NeinzulBattler|display_name]
+><color=#c8b4ff>天灾：</color>Neinzul
+<![CDATA[<color=#c8b4ff>Scourge:</color> Neinzul]]>
+* [TechUpgrade|NeinzulBattler|description]
+>此升级将提升 Neinzul Battler 的等级。
+This upgrade will increase the mark level of Neinzul Battlers.
+* [TechUpgrade|ThoraxianBattler|display_name]
+><color=#c8b4ff>Scourge:</color> Thoraxian
+<![CDATA[<color=#c8b4ff>Scourge:</color> Thoraxian]]>
+* [TechUpgrade|ThoraxianBattler|description]
+>此升级将提升 Thoraxian Battler 的等级。
+This upgrade will increase the mark level of Thoraxian Battlers.
+* [TechUpgrade|BurlustEvuckBattler|display_name]
+><color=#c8d4ff>Scourge:</color> Burlust-Evuck
+<![CDATA[<color=#c8d4ff>Scourge:</color> Burlust-Evuck]]>
+* [TechUpgrade|BurlustEvuckBattler|description]
+>此升级将提升 Burlust-Evuck Battler 的标记等级。
+This upgrade will increase the mark level of Burlust-Evuck Battlers.
+* [TechUpgrade|NeinzulBurlustBattler|display_name]
+><color=#c8d4ff>灾祸：</color> Neinzul-Burlust
+<![CDATA[<color=#c8d4ff>Scourge:</color> Neinzul-Burlust]]>
+* [TechUpgrade|NeinzulBurlustBattler|description]
+>此升级将提升 Neinzul-Burlust Battler 的等级。
+This upgrade will increase the mark level of Neinzul-Burlust Battlers.
+* [TechUpgrade|ThoraxianNeinzulBattler|display_name]
+><color=#c8d4ff>Scourge：</color> Thoraxian-Neinzul
+<![CDATA[<color=#c8d4ff>Scourge:</color> Thoraxian-Neinzul]]>
+* [TechUpgrade|ThoraxianNeinzulBattler|description]
+>此升级将提升 Thoraxian-Neinzul Battler 的等级。
+This upgrade will increase the mark level of Thoraxian-Neinzul Battlers.
+* [TechUpgrade|PeltianThoraxianBattler|display_name]
+><color=#c8d4ff>Scourge:</color> Peltian-Thoraxian
+<![CDATA[<color=#c8d4ff>Scourge:</color> Peltian-Thoraxian]]>
+* [TechUpgrade|PeltianThoraxianBattler|description]
+>此升级将提升 Peltian-Thoraxian Battler 的等级。
+This upgrade will increase the mark level of Peltian-Thoraxian Battlers.
+* [TechUpgrade|EvuckPeltianBattler|display_name]
+><color=#c8d4ff>Scourge:</color> Evuck-Peltian
+<![CDATA[<color=#c8d4ff>Scourge:</color> Evuck-Peltian]]>
+* [TechUpgrade|EvuckPeltianBattler|description]
+>此升级将提升 Evuck-Peltian Battlers 的等级。
+This upgrade will increase the mark level of Evuck-Peltian Battlers.
+* [TechUpgrade|MacrophageRangers|display_name]
+><color=#ffb37b>巨噬细胞：</color>游侠
+<![CDATA[<color=#ffb37b>Macrophage:</color> Rangers]]>
+* [TechUpgrade|MacrophageRangers|description]
+>此升级将提升 Macrophage Rangers 的 Mark 等级。
+This upgrade will increase the mark level of Macrophage Rangers.
+* [TechUpgrade|ApkalluMurmillo|display_name]
+><color=#ff7bb3>Apkallu:</color> Murmillo
+<![CDATA[<color=#ff7bb3>Apkallu:</color> Murmillo]]>
+* [TechUpgrade|ApkalluMurmillo|description]
+>此升级将提升 Murmillo 的等级。
+This upgrade will increase the mark level of Murmillo.
+* [TechUpgrade|ApkalluWarGolemTriariShip|display_name]
+><color=#ff7bb3>Apkallu：</color> Triari 猎手
+<![CDATA[<color=#ff7bb3>Apkallu:</color> Triari Hunter]]>
+* [TechUpgrade|ApkalluWarGolemTriariShip|description]
+>此升级将提升 Triari Hunter 的 Mark 等级。
+This upgrade will increase the mark level of Triari Hunter.
+* [TechUpgrade|ApkalluWarGolemHastatiShip|display_name]
+><color=#ff7bb3>Apkallu:</color> Hastati 破坏者
+<![CDATA[<color=#ff7bb3>Apkallu:</color> Hastati Breaker]]>
+* [TechUpgrade|ApkalluWarGolemHastatiShip|description]
+>此升级将提升 Hastati Breaker 的等级。
+This upgrade will increase the mark level of Hastati Breaker.
+* [TechUpgrade|ApkalluWarGolemPrincipesShip|display_name]
+><color=#ff7bb3>Apkallu:</color> Principes 干扰器
+<![CDATA[<color=#ff7bb3>Apkallu:</color> Principes Disruptor]]>
+* [TechUpgrade|ApkalluWarGolemPrincipesShip|description]
+>此升级将提升 Principes Disruptor 的等级。
+This upgrade will increase the mark level of Principes Disruptor.
+* [TechUpgrade|ApkalluRetiarius|display_name]
+><color=#ff7bb3>阿普卡卢：</color>网斗士
+<![CDATA[<color=#ff7bb3>Apkallu:</color> Retiarius]]>
+* [TechUpgrade|ApkalluRetiarius|description]
+>此升级将提升 Retiarius 的等级。
+This upgrade will increase the mark level of Retiarius.
+* [TechUpgrade|ApkalluDimachaerus|display_name]
+><color=#ff7bb3>Apkallu:</color> Dimachaerus
+<![CDATA[<color=#ff7bb3>Apkallu:</color> Dimachaerus]]>
+* [TechUpgrade|ApkalluDimachaerus|description]
+>此升级将提升 Dimachaerus 的等级。
+This upgrade will increase the mark level of Dimachaerus.
+* [TechUpgrade|ApkalluCestus|display_name]
+><color=#ff7bb3>Apkallu:</color> 拳套
+<![CDATA[<color=#ff7bb3>Apkallu:</color> Cestus]]>
+* [TechUpgrade|ApkalluCestus|description]
+>此升级将提升 Cestus 的等级，包括其相位形态。
+This upgrade will increase the mark level of Cestus, including their phased forms.
+* [TechUpgrade|ApkalluCrupellarii|display_name]
+><color=#ff7bb3>阿普卡卢：</color> 重盾步兵
+<![CDATA[<color=#ff7bb3>Apkallu:</color> Crupellarii]]>
+* [TechUpgrade|ApkalluCrupellarii|description]
+>此升级将提升 Crupellarii 的等级。
+This upgrade will increase the mark level of Crupellarii.
+* [TechUpgrade|ApkalluHoplomachus|display_name]
+><color=#ff7bb3>Apkallu:</color> Hoplomachus
+<![CDATA[<color=#ff7bb3>Apkallu:</color> Hoplomachus]]>
+* [TechUpgrade|ApkalluHoplomachus|description]
+>此升级将提升 Hoplomachus 的等级。
+This upgrade will increase the mark level of Hoplomachus.
+* [TechUpgrade|ApkalluParmularius|display_name]
+><color=#ff7bb3>Apkallu:</color> Parmularius
+<![CDATA[<color=#ff7bb3>Apkallu:</color> Parmularius]]>
+* [TechUpgrade|ApkalluParmularius|description]
+>此升级将提升 Parmularius 的等级。
+This upgrade will increase the mark level of Parmularius.
+* [TechUpgrade|ApkalluBustuarius|display_name]
+><color=#ff7bb3>Apkallu：</color> Bustuarius
+<![CDATA[<color=#ff7bb3>Apkallu:</color> Bustuarius]]>
+* [TechUpgrade|ApkalluBustuarius|description]
+>此升级将提升 Bustuarius 的等级，包括其相位形态。
+This upgrade will increase the mark level of Bustuarius, including its phased form.
+* [TechUpgrade|LapisRites|display_name]
+><color=#00ff00>Apkallu:</color> 青金石仪式
+<![CDATA[<color=#00ff00>Apkallu:</color> Lapis Rites]]>
+* [TechUpgrade|LapisRites|description]
+>通过支付 Lapis，Apkallu 可以强化其小型舰船。
+By paying Lapis, the Apkallu can strengthen their small-tier ships.
+* [TechUpgrade|NaphthaMysteries|display_name]
+><color=#ff0000>Apkallu：</color>石脑油之谜
+<![CDATA[<color=#ff0000>Apkallu:</color> Naphtha Mysteries]]>
+* [TechUpgrade|NaphthaMysteries|description]
+>通过支付 Naphtha，Apkallu 可以强化其中级舰船。
+By paying Naphtha, the Apkallu can strengthen their medium-tier ships.
+* [TechUpgrade|IchorApotheosis|display_name]
+><color=#0000ff>Apkallu:</color> 神血升华
+<![CDATA[<color=#0000ff>Apkallu:</color> Ichor Apotheosis]]>
+* [TechUpgrade|IchorApotheosis|description]
+>通过支付 Ichor，Apkallu 可以强化其最强大的舰船。
+By paying Ichor, the Apkallu can strengthen their mightiest ships.
+* [TechUpgrade|ZigguratRitesOfAssur|display_name]
+><color=#00ff00>Apkallu:</color> 亚述祭礼
+<![CDATA[<color=#00ff00>Apkallu:</color> Rites of Assur]]>
+* [TechUpgrade|ZigguratRitesOfAssur|description]
+>亚述仪式将提升每座 Ziggurat 的等级。
+>
+>提升 Ziggurat 的等级，可让你为 Lamassu 建造更多升级。
+The rites of Assur will raise the mark level of every Ziggurat.
+
+Raising the mark level of your Ziggurats will allow you to build more upgrades for your Lamassu.
+* [TechUpgrade|ZigguratRitesOfNineveh|display_name]
+><color=#ff0000>Apkallu:</color> 尼尼微祭礼
+<![CDATA[<color=#ff0000>Apkallu:</color> Rites of Nineveh]]>
+* [TechUpgrade|ZigguratRitesOfNineveh|description]
+>尼尼微仪式将提升每座 Ziggurat 的印记等级。
+>
+>提升 Ziggurat 的印记等级后，你才能为 Lamassu 建造更多升级。
+The rites of Nineveh will raise the mark level of every Ziggurat.
+
+Raising the mark level of your Ziggurats will allow you to build more upgrades for your Lamassu.
+* [TechUpgrade|ZigguratRitesOfKalhu|display_name]
+><color=#6f8cff>Apkallu:</color> 卡尔胡祭礼
+<![CDATA[<color=#6f8cff>Apkallu:</color> Rites of Kalhu]]>
+* [TechUpgrade|ZigguratRitesOfKalhu|description]
+>卡尔胡的仪式将提升所有 Ziggurat 的印记等级。
+>
+>提升 Ziggurat 的印记等级后，你能为 Lamassu 建造更多升级。
+The rites of Kalhu will raise the mark level of every Ziggurat.
+
+Raising the mark level of your Ziggurats will allow you to build more upgrades for your Lamassu.
+* [TechUpgrade|ApkalluDuruDefenses|display_name]
+><color=#ffb37b>防御：</color> Duru 城墙
+<![CDATA[<color=#ffb37b>Defenses:</color> Duru Walls]]>
+* [TechUpgrade|ApkalluDuruDefenses|description]
+>此升级将提升所有 Apkallu 防御结构及其召唤的 Gallu 的等级。
+This upgrade will increase the mark level of every Apkallu defensive structure, and of the Gallu they summon.
+* [TechUpgrade|ApkalluOutguard|display_name]
+><color=#ffb37b>外围警戒：</color>增援
+<![CDATA[<color=#ffb37b>Outguard:</color> Reinforcements]]>
+* [TechUpgrade|ApkalluOutguard|description]
+>此科技将增加大多数 Outguard 召唤出的舰船数量。部分 Outguard 在更高等级或更高标记等级时会获得新的舰船类型。详情请参阅各个 Outguard 群组的说明。
+This tech will increase the number of ships in most Outguard summons. Some Outguard gain new ship types at higher levels, or higher mark levels. See each Outguard group for details.
+* [TechUpgrade|ApkalluSpireFrigate|display_name]
+><color=#a89433>Spire:</color> 护卫舰
+<![CDATA[<color=#a89433>Spire:</color> Frigate]]>
+* [TechUpgrade|ApkalluSpireFrigate|description]
+>此升级将提升尖塔护卫舰的等级。
+This upgrade will increase the mark level of Spire Frigates.
+* [TechUpgrade|ApkalluSpireCruiser|display_name]
+><color=#a89433>Spire:</color> 巡洋舰
+<![CDATA[<color=#a89433>Spire:</color> Cruiser]]>
+* [TechUpgrade|ApkalluSpireCruiser|description]
+>此升级将提升尖塔巡洋舰的等级。
+This upgrade will increase the mark level of Spire Cruisers.
+* [TechUpgrade|ApkalluSpireBattleship|display_name]
+><color=#a89433>Spire:</color> 战列舰
+<![CDATA[<color=#a89433>Spire:</color> Battleship]]>
+* [TechUpgrade|ApkalluSpireBattleship|description]
+>此升级将提升尖塔战列舰的等级。
+This upgrade will increase the mark level of Spire Battleships.
+* [TechUpgrade|ApkalluSpireGrudgebearer|display_name]
+><color=#a89433>尖塔：</color> Grudgebearer
+<![CDATA[<color=#a89433>Spire:</color> Grudgebearer]]>
+* [TechUpgrade|ApkalluSpireGrudgebearer|description]
+>此升级将提升 Renegade Grudgebearer 的等级。
+This upgrade will increase the mark level of Renegade Grudgebearers.
+* [TechUpgrade|ApkalluSpireAcidifier|display_name]
+><color=#a89433>尖塔：</color>酸化器
+<![CDATA[<color=#a89433>Spire:</color> Acidifier]]>
+* [TechUpgrade|ApkalluSpireAcidifier|description]
+>此升级将提升叛军酸化器的等级标记。
+This upgrade will increase the mark level of Renegade Acidifiers.
+* [TechUpgrade|ApkalluSpireSkulker|display_name]
+><color=#a89433>尖塔：</color>潜行者
+<![CDATA[<color=#a89433>Spire:</color> Skulker]]>
+* [TechUpgrade|ApkalluSpireSkulker|description]
+>此升级将提升叛军潜伏者及其尖塔碎片的标记等级。
+This upgrade will increase the mark level of Renegade Skulkers and their Spire Slivers.
+* [TechUpgrade|ApkalluDarkSpireWraith|display_name]
+><color=#a89433>尖塔：</color>幽灵
+<![CDATA[<color=#a89433>Spire:</color> Wraith]]>
+* [TechUpgrade|ApkalluDarkSpireWraith|description]
+>此升级将提升 Dark Spire Wraith 的等级。
+This upgrade will increase the mark level of Dark Spire Wraiths.
+* [TechUpgrade|ApkalluSpireRailDestroyer|display_name]
+><color=#a89433>Spire:</color> 磁轨驱逐舰
+<![CDATA[<color=#a89433>Spire:</color> Rail Destroyer]]>
+* [TechUpgrade|ApkalluSpireRailDestroyer|description]
+>此升级将提升叛军磁轨驱逐舰的等级。
+This upgrade will increase the mark level of Renegade Rail Destroyers.
+* [TechUpgrade|ApkalluSpireGrudgeSkulker|display_name]
+><color=#a89433>尖塔：</color>怨恨潜行者
+<![CDATA[<color=#a89433>Spire:</color> Grudge Skulker]]>
+* [TechUpgrade|ApkalluSpireGrudgeSkulker|description]
+>此升级将提升叛军复仇潜行者（Renegade Grudge Skulkers）的等级。
+This upgrade will increase the mark level of Renegade Grudge Skulkers.
+* [TechUpgrade|ApkalluDarkSpireSpecter|display_name]
+><color=#a89433>Spire：</color> 幽灵
+<![CDATA[<color=#a89433>Spire:</color> Specter]]>
+* [TechUpgrade|ApkalluDarkSpireSpecter|description]
+>此升级将提升黑暗尖塔幽灵的标记等级。
+This upgrade will increase the mark level of Dark Spire Specters.
+* [TechUpgrade|ApkalluRenegadeSpireBattleship|display_name]
+><color=#a89433>Spire：</color>叛军战列舰
+<![CDATA[<color=#a89433>Spire:</color> Renegade Battleship]]>
+* [TechUpgrade|ApkalluRenegadeSpireBattleship|description]
+>此升级将提升叛军战列舰的等级。
+This upgrade will increase the mark level of Renegade Battleships.
+* [TechUpgrade|ApkalluDarkSpireEidolon|display_name]
+><color=#a89433>尖塔：</color>幻象
+<![CDATA[<color=#a89433>Spire:</color> Eidolon]]>
+* [TechUpgrade|ApkalluDarkSpireEidolon|description]
+>此升级将提升 Dark Spire Eidolon 的等级。
+This upgrade will increase the mark level of Dark Spire Eidolons.
+* [TechUpgrade|ApkalluHersir|display_name]
+><color=#c77dff>黑暗天顶：</color>Hersir
+<![CDATA[<color=#c77dff>Dark Zenith:</color> Hersir]]>
+* [TechUpgrade|ApkalluHersir|description]
+>此升级将提升所有家族 Hersir 的标记等级。
+This upgrade will increase the mark level of all clans' Hersirs.
+* [TechUpgrade|ApkalluSkald|display_name]
+><color=#c77dff>黑暗天顶：</color> Skald
+<![CDATA[<color=#c77dff>Dark Zenith:</color> Skald]]>
+* [TechUpgrade|ApkalluSkald|description]
+>此升级将提升所有派系 Skald 的标记等级。
+This upgrade will increase the mark level of all clans' Skalds.
+* [TechUpgrade|ApkalluHuskarl|display_name]
+><color=#c77dff>Dark Zenith:</color> Huskarl
+<![CDATA[<color=#c77dff>Dark Zenith:</color> Huskarl]]>
+* [TechUpgrade|ApkalluHuskarl|description]
+>此升级将提升所有派系 Huskarl 的 Mark 等级。
+This upgrade will increase the mark level of all clans' Huskarls.
+* [TechUpgrade|ApkalluDregil|display_name]
+><color=#c77dff>暗极：</color> Dregil
+<![CDATA[<color=#c77dff>Dark Zenith:</color> Dregil]]>
+* [TechUpgrade|ApkalluDregil|description]
+>此升级将提升所有派系 Dregil 的等级。
+This upgrade will increase the mark level of all clans' Dregils.
+* [TechUpgrade|ApkalluUlfsark|display_name]
+><color=#c77dff>黑暗天顶：</color> Ulfsark
+<![CDATA[<color=#c77dff>Dark Zenith:</color> Ulfsark]]>
+* [TechUpgrade|ApkalluUlfsark|description]
+>此升级将提升所有氏族 Ulfsarks 的标记等级。
+This upgrade will increase the mark level of all clans' Ulfsarks.
+* [TechUpgrade|ApkalluMerkismathr|display_name]
+><color=#c77dff>Dark Zenith:</color> Merkismathr
+<![CDATA[<color=#c77dff>Dark Zenith:</color> Merkismathr]]>
+* [TechUpgrade|ApkalluMerkismathr|description]
+>此升级将提升所有派系的 Merkismathr 的 Mark 等级。
+This upgrade will increase the mark level of all clans' Merkismathrs.
+* [TechUpgrade|ApkalluDreng|display_name]
+><color=#c77dff>Dark Zenith:</color> Dreng
+<![CDATA[<color=#c77dff>Dark Zenith:</color> Dreng]]>
+* [TechUpgrade|ApkalluDreng|description]
+>此升级将提升所有氏族的 Dreng 的等级。
+This upgrade will increase the mark level of all clans' Drengs.
+* [TechUpgrade|ApkalluEinherjar|display_name]
+><color=#c77dff>暗天顶：</color>英灵战士
+<![CDATA[<color=#c77dff>Dark Zenith:</color> Einherjar]]>
+* [TechUpgrade|ApkalluEinherjar|description]
+>此升级将提升所有氏族 Einherjar 的标记等级。
+This upgrade will increase the mark level of all clans' Einherjar.
+* [TechUpgrade|ApkalluCoerl|display_name]
+><color=#c77dff>黑暗天顶：</color> Coerl
+<![CDATA[<color=#c77dff>Dark Zenith:</color> Coerl]]>
+* [TechUpgrade|ApkalluCoerl|description]
+>此升级将提升所有派系 Coerl 的 mark 等级。
+This upgrade will increase the mark level of all clans' Coerls.
+* [TechUpgrade|ApkalluJarl|display_name]
+><color=#c77dff>暗天顶：</color> Jarl
+<![CDATA[<color=#c77dff>Dark Zenith:</color> Jarl]]>
+* [TechUpgrade|ApkalluJarl|description]
+>此升级将提升所有氏族 Jarl 的标记等级。
+This upgrade will increase the mark level of all clans' Jarls.
+* [TechUpgrade|ApkalluYmir|display_name]
+><color=#c77dff>黑暗天顶：</color> Ymir
+<![CDATA[<color=#c77dff>Dark Zenith:</color> Ymir]]>
+* [TechUpgrade|ApkalluYmir|description]
+>此升级将提升所有派系 Ymir 的等级。
+This upgrade will increase the mark level of all clans' Ymirs.
+* [TechUpgrade|ScourgeSpireBattler|display_name]
+><color=#c8d4ff>Scourge:</color> 尖塔
+<![CDATA[<color=#c8d4ff>Scourge:</color> Spire]]>
+* [TechUpgrade|ScourgeSpireBattler|description]
+>此升级将提升 Spire Battler 的等级。
+This upgrade will increase the mark level of Spire Battlers.
+* [TechUpgrade|SpireBurlustBattler|display_name]
+><color=#c8d4ff>灾祸：</color> Spire-Burlust
+<![CDATA[<color=#c8d4ff>Scourge:</color> Spire-Burlust]]>
+* [TechUpgrade|SpireBurlustBattler|description]
+>此升级将提升 Spire-Burlust Battler 的等级。
+This upgrade will increase the mark level of Spire-Burlust Battlers.
+* [TechUpgrade|SpireNeinzulBattler|display_name]
+><color=#c8d4ff>灾祸：</color>Spire-Neinzul
+<![CDATA[<color=#c8d4ff>Scourge:</color> Spire-Neinzul]]>
+* [TechUpgrade|SpireNeinzulBattler|description]
+>此升级将提升 Spire-Neinzul 战士的等级。
+This upgrade will increase the mark level of Spire-Neinzul Battlers.
+* [TechUpgrade|SpireThoraxianBattler|display_name]
+><color=#c8d4ff>灾祸：</color> Spire-Thoraxian
+<![CDATA[<color=#c8d4ff>Scourge:</color> Spire-Thoraxian]]>
+* [TechUpgrade|SpireThoraxianBattler|description]
+>此升级将提升 Spire-Thoraxian Battler 的等级。
+This upgrade will increase the mark level of Spire-Thoraxian Battlers.
+* [TechUpgrade|SpirePeltianBattler|display_name]
+><color=#c8d4ff>Scourge：</color> Spire-Peltian
+<![CDATA[<color=#c8d4ff>Scourge:</color> Spire-Peltian]]>
+* [TechUpgrade|SpirePeltianBattler|description]
+>此次升级将提升 Spire-Peltian Battler 的等级。
+This upgrade will increase the mark level of Spire-Peltian Battlers.
+* [TechUpgrade|SpireEvuckBattler|display_name]
+><color=#c8d4ff>Scourge：</color> Spire-Evuck
+<![CDATA[<color=#c8d4ff>Scourge:</color> Spire-Evuck]]>
+* [TechUpgrade|SpireEvuckBattler|description]
+>此升级将提升 Spire-Evuck Battler 的等级。
+This upgrade will increase the mark level of Spire-Evuck Battlers.
+* [TechUpgrade|ScourgeZenithBattler|display_name]
+><color=#c8d4ff>Scourge:</color> Zenith
+<![CDATA[<color=#c8d4ff>Scourge:</color> Zenith]]>
+* [TechUpgrade|ScourgeZenithBattler|description]
+>此升级将提升 Zenith Battlers 的等级。
+This upgrade will increase the mark level of Zenith Battlers.
+* [TechUpgrade|ZenithBurlustBattler|display_name]
+><color=#c8d4ff>Scourge：</color> Zenith-Burlust
+<![CDATA[<color=#c8d4ff>Scourge:</color> Zenith-Burlust]]>
+* [TechUpgrade|ZenithBurlustBattler|description]
+>此升级将提升 Zenith-Burlust Battler 的等级。
+This upgrade will increase the mark level of Zenith-Burlust Battlers.
+* [TechUpgrade|ZenithNeinzulBattler|display_name]
+><color=#c8d4ff>Scourge:</color> Zenith-Neinzul
+<![CDATA[<color=#c8d4ff>Scourge:</color> Zenith-Neinzul]]>
+* [TechUpgrade|ZenithNeinzulBattler|description]
+>此升级将提升 Zenith-Neinzul 战斗兵的等级。
+This upgrade will increase the mark level of Zenith-Neinzul Battlers.
+* [TechUpgrade|ZenithThoraxianBattler|display_name]
+><color=#c8d4ff>天灾：</color> Zenith-Thoraxian
+<![CDATA[<color=#c8d4ff>Scourge:</color> Zenith-Thoraxian]]>
+* [TechUpgrade|ZenithThoraxianBattler|description]
+>此升级将提升 Zenith-Thoraxian Battler 的等级。
+This upgrade will increase the mark level of Zenith-Thoraxian Battlers.
+* [TechUpgrade|ZenithPeltianBattler|display_name]
+><color=#c8d4ff>Scourge：</color> Zenith-Peltian
+<![CDATA[<color=#c8d4ff>Scourge:</color> Zenith-Peltian]]>
+* [TechUpgrade|ZenithPeltianBattler|description]
+>此升级将提升 Zenith-Peltian Battler 的等级（Mark）。
+This upgrade will increase the mark level of Zenith-Peltian Battlers.
+* [TechUpgrade|ZenithEvuckBattler|display_name]
+><color=#c8d4ff>Scourge：</color> Zenith-Evuck
+<![CDATA[<color=#c8d4ff>Scourge:</color> Zenith-Evuck]]>
+* [TechUpgrade|ZenithEvuckBattler|description]
+>此升级将提升 Zenith-Evuck Battler 的标记等级。
+This upgrade will increase the mark level of Zenith-Evuck Battlers.
+* [TechUpgrade|TerranArrow|display_name]
+><color=#ffb37b>Terran:</color> 霰
+<![CDATA[<color=#ffb37b>Terran:</color> Sleet]]>
+* [TechUpgrade|TerranArrow|description]
+>此升级将提升地球人 Sleet 的等级。
+This upgrade will increase the mark level of Terran Sleets.
+* [TechUpgrade|TerranPhantom|display_name]
+><color=#ffb37b>Terran:</color> 尘暴
+<![CDATA[<color=#ffb37b>Terran:</color> Haboob]]>
+* [TechUpgrade|TerranPhantom|description]
+>此升级将提升地球人 Haboob 的等级。
+This upgrade will increase the mark level of Terran Haboobs.
+* [TechUpgrade|TerranScryer|display_name]
+><color=#ffb37b>地球人：</color> Sounder
+<![CDATA[<color=#ffb37b>Terran:</color> Sounder]]>
+* [TechUpgrade|TerranScryer|description]
+>此升级将提升地球人 Sounder 的标记等级。
+This upgrade will increase the mark level of Terran Sounders.
+* [TechUpgrade|TerranSabre|display_name]
+><color=#ffb37b>地球人：</color>冰雹
+<![CDATA[<color=#ffb37b>Terran:</color> Hailstone]]>
+* [TechUpgrade|TerranSabre|description]
+>此升级将提升地球人 Hailstones 的等级。Hailstones 是通过入侵敌方舰船制造出来的。
+This upgrade will increase the mark level of Terran Hailstones. Hailstones are created hacking enemy ships.
+* [TechUpgrade|TerranWraith|display_name]
+><color=#ff7bb3>地球人：</color>暗流
+<![CDATA[<color=#ff7bb3>Terran:</color> Undertow]]>
+* [TechUpgrade|TerranWraith|description]
+>此升级将提升地球人 Undertow 的等级。
+This upgrade will increase the mark level of Terran Undertows.
+* [TechUpgrade|TerranScimatar|display_name]
+><color=#ff7bb3>地球人：</color> Fogbank
+<![CDATA[<color=#ff7bb3>Terran:</color> Fogbank]]>
+* [TechUpgrade|TerranScimatar|description]
+>此升级将提升地球人 Fogbank 的品级。
+This upgrade will increase the mark level of Terran Fogbanks.
+* [TechUpgrade|TerranBanshee|display_name]
+><color=#ff7b10>地球人：</color> Thunderhead
+<![CDATA[<color=#ff7b10>Terran:</color> Thunderhead]]>
+* [TechUpgrade|TerranBanshee|description]
+>此升级将提升地球人 Thunderhead 的等级。
+This upgrade will increase the mark level of Terran Thunderheads.
+* [TechUpgrade|TerranGladius|display_name]
+><color=#ff7b10>Terran:</color> 漩涡
+<![CDATA[<color=#ff7b10>Terran:</color> Maelstrom]]>
+* [TechUpgrade|TerranGladius|description]
+>此升级将提升地球人角斗士级的等级。
+This upgrade will increase the mark level of Terran Gladii.
+* [TechUpgrade|KilrathiDralthi|display_name]
+><color=#b7b3ff>Skarrith:</color> Snarl
+<![CDATA[<color=#b7b3ff>Skarrith:</color> Snarl]]>
+* [TechUpgrade|KilrathiDralthi|description]
+>此升级将提升 Skarrith Snarls 的 Mark 等级。
+This upgrade will increase the mark level of Skarrith Snarls.
+* [TechUpgrade|KilrathiShoklar|display_name]
+><color=#b7b3ff>Skarrith:</color> 断筋
+<![CDATA[<color=#b7b3ff>Skarrith:</color> Hamstring]]>
+* [TechUpgrade|KilrathiShoklar|description]
+>此升级将提升 Skarrith Hamstrings 的等级。
+This upgrade will increase the mark level of Skarrith Hamstrings.
+* [TechUpgrade|KilrathiAvicenna|display_name]
+><color=#b7b3ff>Skarrith：</color> Denkeeper
+<![CDATA[<color=#b7b3ff>Skarrith:</color> Denkeeper]]>
+* [TechUpgrade|KilrathiAvicenna|description]
+>此升级将提升 Skarrith Denkeepers 的等级。
+This upgrade will increase the mark level of Skarrith Denkeepers.
+* [TechUpgrade|KilrathiJrathek|display_name]
+><color=#ff23ff>Skarrith:</color> Jawlock
+<![CDATA[<color=#ff23ff>Skarrith:</color> Jawlock]]>
+* [TechUpgrade|KilrathiJrathek|description]
+>此升级将提升 Skarrith Jawlocks 的 Mark 等级。
+This upgrade will increase the mark level of Skarrith Jawlocks.
+* [TechUpgrade|KilrathiGrikath|display_name]
+><color=#ff23ff>Skarrith：</color> 棘背
+<![CDATA[<color=#ff23ff>Skarrith:</color> Bristleback]]>
+* [TechUpgrade|KilrathiGrikath|description]
+>此升级将提升 Skarrith Bristlebacks 的等级。
+This upgrade will increase the mark level of Skarrith Bristlebacks.
+* [TechUpgrade|KilrathiKorLarh|display_name]
+><color=#2723ff>Skarrith:</color> 鬃毛
+<![CDATA[<color=#2723ff>Skarrith:</color> Mane]]>
+* [TechUpgrade|KilrathiKorLarh|description]
+>此升级将提升 Skarrith Manes 的等级。
+This upgrade will increase the mark level of Skarrith Manes.
+* [TechUpgrade|KilrathiGoran|display_name]
+><color=#2723ff>Skarrith：</color> Bloodgiver
+<![CDATA[<color=#2723ff>Skarrith:</color> Bloodgiver]]>
+* [TechUpgrade|KilrathiGoran|description]
+>此升级将提升 Skarrith Bloodgivers 的标记等级。
+This upgrade will increase the mark level of Skarrith Bloodgivers.
+* [TechUpgrade|AprahantiMonarch|display_name]
+><color=#4444ff>Vrykar:</color> 君主
+<![CDATA[<color=#4444ff>Vrykar:</color> Monarch]]>
+* [TechUpgrade|AprahantiMonarch|description]
+>此升级将提升 Vrykar Monarchs 的等级。
+This upgrade will increase the mark level of Vrykar Monarchs.
+* [TechUpgrade|AprahantiBlighter|display_name]
+><color=#4444ff>Vrykar:</color> Blighter
+<![CDATA[<color=#4444ff>Vrykar:</color> Blighter]]>
+* [TechUpgrade|AprahantiBlighter|description]
+>此升级将提升 Vrykar Blighters 的 Mark 等级。
+This upgrade will increase the mark level of Vrykar Blighters.
+* [TechUpgrade|AprahantiDreadnaught|display_name]
+><color=#4444ff>Vrykar:</color> 超级战列舰
+<![CDATA[<color=#4444ff>Vrykar:</color> Dreadnought]]>
+* [TechUpgrade|AprahantiDreadnaught|description]
+>此升级将提升 Vrykar 超级战列舰的等级。
+This upgrade will increase the mark level of Vrykar Dreadnoughts.
+* [TechUpgrade|SkrinBuzzer|display_name]
+><color=#ff4444>Tarkesh:</color> 破坏者
+<![CDATA[<color=#ff4444>Tarkesh:</color> Wrecker]]>
+* [TechUpgrade|SkrinBuzzer|description]
+>此升级将提升 Tarkesh Wreckers 的等级。
+This upgrade will increase the mark level of Tarkesh Wreckers.
+* [TechUpgrade|SkrinFirehawk|display_name]
+><color=#ff4444>Tarkesh:</color> 焰鹰
+<![CDATA[<color=#ff4444>Tarkesh:</color> Pyrehawk]]>
+* [TechUpgrade|SkrinFirehawk|description]
+>此升级将提升 Tarkesh Pyrehawks 的等级。
+This upgrade will increase the mark level of Tarkesh Pyrehawks.
+* [TechUpgrade|SkrinEradicator|display_name]
+><color=#ff4444>Tarkesh：</color>撕裂者
+<![CDATA[<color=#ff4444>Tarkesh:</color> Sunderer]]>
+* [TechUpgrade|SkrinEradicator|description]
+>此升级将提升 Tarkesh Sunderers 的等级。
+This upgrade will increase the mark level of Tarkesh Sunderers.
+* [TechUpgrade|ReaperHusk|display_name]
+><color=#44ff44>Reaper：</color>空壳
+<![CDATA[<color=#44ff44>Reaper:</color> Hollow]]>
+* [TechUpgrade|ReaperHusk|description]
+>此升级将提升 Reaper Hollows 的标记等级。
+This upgrade will increase the mark level of Reaper Hollows.
+* [TechUpgrade|ReaperScion|display_name]
+><color=#44ff44>Reaper:</color> Mourner
+<![CDATA[<color=#44ff44>Reaper:</color> Mourner]]>
+* [TechUpgrade|ReaperScion|description]
+>此升级将提升 Reaper Mourners 的 Mark 等级。
+This upgrade will increase the mark level of Reaper Mourners.
+* [TechUpgrade|ReaperPraetorian|display_name]
+><color=#44ff44>Reaper:</color> Sexton
+<![CDATA[<color=#44ff44>Reaper:</color> Sexton]]>
+* [TechUpgrade|ReaperPraetorian|description]
+>此升级将提升 Reaper Sextons 的等级。
+This upgrade will increase the mark level of Reaper Sextons.
+* [TechUpgrade|AcutianAuditor|display_name]
+><color=#cc00cc>Acutian:</color> 审计员
+<![CDATA[<color=#cc00cc>Acutian:</color> Auditor]]>
+* [TechUpgrade|AcutianAuditor|description]
+>此升级将提升 Acutian Auditors 的等级。
+This upgrade will increase the mark level of Acutian Auditors.
+* [TechUpgrade|AcutianImperator|display_name]
+><color=#cc00cc>Acutian：</color> Imperator
+<![CDATA[<color=#cc00cc>Acutian:</color> Imperator]]>
+* [TechUpgrade|AcutianImperator|description]
+>此升级将提升 Acutian Imperator 的等级。
+This upgrade will increase the mark level of Acutian Imperators.
+* [TechUpgrade|AcutianExecutor|display_name]
+><color=#cc00cc>Acutian:</color> 执行者
+<![CDATA[<color=#cc00cc>Acutian:</color> Executor]]>
+* [TechUpgrade|AcutianExecutor|description]
+>此升级将提升 Acutian Executors 的等级。
+This upgrade will increase the mark level of Acutian Executors.
+* [TechUpgrade|MetalMines|display_name]
+><color=#ffb37b>水雷：</color>金属
+<![CDATA[<color=#ffb37b>Mine:</color> Metal]]>
+* [TechUpgrade|MetalMines|description]
+>此升级将增加金属矿场产生的金钱。
+This upgrade will increase the money generated by Metal Mines.
+* [TechUpgrade|ScienceMines|display_name]
+><color=#ffb37b>水雷：</color>科学
+<![CDATA[<color=#ffb37b>Mine:</color> Science]]>
+* [TechUpgrade|ScienceMines|description]
+>此升级将提高科学水雷产生的科研值。
+This upgrade will increase the science generated by Science Mines.
+* [TechUpgrade|HackingMines|display_name]
+><color=#ffb37b>水雷：</color> 破解
+<![CDATA[<color=#ffb37b>Mine:</color> Hacking]]>
+* [TechUpgrade|HackingMines|description]
+>此升级将提高黑客水雷产生的黑客点数。
+This upgrade will increase the hacking points generated by Hacking Mines.
+* [TechUpgrade|ArmadaDefenses|display_name]
+><color=#ffb37b>防御：</color>
+<![CDATA[<color=#ffb37b>Defenses:</color>]]>
+* [TechUpgrade|ArmadaDefenses|description]
+>此升级将强化你的防御。
+This upgrade will strengthen your defenses.
+* [TechUpgrade|TerranRangers|display_name]
+><color=#ffb37b>地球人：</color>游骑兵
+<![CDATA[<color=#ffb37b>Terran:</color> Rangers]]>
+* [TechUpgrade|TerranRangers|description]
+>此升级将强化你的地球人游骑兵。
+This upgrade will strengthen your Terran Rangers.
+* [TechUpgrade|KilrathiRangers|display_name]
+><color=#ccb3cc>Skarrith:</color> 游骑兵
+<![CDATA[<color=#ccb3cc>Skarrith:</color> Rangers]]>
+* [TechUpgrade|KilrathiRangers|description]
+>此升级将强化你的 Skarrith 游骑兵。
+This upgrade will strengthen your Skarrith Rangers.
+* [TechUpgrade|AprahantiRangers|display_name]
+><color=#4444ff>Vrykar：</color>游骑兵
+<![CDATA[<color=#4444ff>Vrykar:</color> Rangers]]>
+* [TechUpgrade|AprahantiRangers|description]
+>此升级将强化你的 Vrykar 游骑兵。
+This upgrade will strengthen your Vrykar Rangers.
+* [TechUpgrade|SkrinRangers|display_name]
+><color=#ff4444>Tarkesh:</color> 游骑兵
+<![CDATA[<color=#ff4444>Tarkesh:</color> Rangers]]>
+* [TechUpgrade|SkrinRangers|description]
+>此升级将强化你的 Tarkesh Rangers。
+This upgrade will strengthen your Tarkesh Rangers.
+* [TechUpgrade|ReaperRangers|display_name]
+><color=#44ff44>Reaper:</color> 游骑兵
+<![CDATA[<color=#44ff44>Reaper:</color> Rangers]]>
+* [TechUpgrade|ReaperRangers|description]
+>此升级将强化你的 Reaper Rangers。
+This upgrade will strengthen your Reaper Rangers.
+* [TechUpgrade|AcutianRangers|display_name]
+><color=#cc00cc>Acutian：</color>游骑兵
+<![CDATA[<color=#cc00cc>Acutian:</color> Rangers]]>
+* [TechUpgrade|AcutianRangers|description]
+>此升级将强化你的 Acutian Rangers。
+This upgrade will strengthen your Acutian Rangers.
+* [TechUpgrade|TerranLocusts|display_name]
+><color=#ffb37b>地球人：</color>蝗虫
+<![CDATA[<color=#ffb37b>Terran:</color> Locusts]]>
+* [TechUpgrade|TerranLocusts|description]
+>此升级将强化你的地球人蝗虫。
+This upgrade will strengthen your Terran Locusts.
+* [TechUpgrade|KilrathiLocusts|display_name]
+><color=#ccb3cc>Skarrith：</color>蝗虫
+<![CDATA[<color=#ccb3cc>Skarrith:</color> Locusts]]>
+* [TechUpgrade|KilrathiLocusts|description]
+>此升级将强化你的 Skarrith Locusts。
+This upgrade will strengthen your Skarrith Locusts.
+* [TechUpgrade|AprahantiLocusts|display_name]
+><color=#4444ff>Vrykar：</color>蝗虫
+<![CDATA[<color=#4444ff>Vrykar:</color> Locusts]]>
+* [TechUpgrade|AprahantiLocusts|description]
+>此升级将强化你的 Vrykar 蝗虫。
+This upgrade will strengthen your Vrykar Locusts.
+* [TechUpgrade|SkrinLocusts|display_name]
+><color=#ff4444>Tarkesh：</color>蝗虫
+<![CDATA[<color=#ff4444>Tarkesh:</color> Locusts]]>
+* [TechUpgrade|SkrinLocusts|description]
+>此升级将强化你的 Tarkesh Locusts。
+This upgrade will strengthen your Tarkesh Locusts.
+* [TechUpgrade|ReaperLocusts|display_name]
+><color=#44ff44>Reaper:</color> 蝗虫
+<![CDATA[<color=#44ff44>Reaper:</color> Locusts]]>
+* [TechUpgrade|ReaperLocusts|description]
+>此升级将强化你的 Reaper Locusts。
+This upgrade will strengthen your Reaper Locusts.
+* [TechUpgrade|AcutianLocusts|display_name]
+><color=#cc00cc>Acutian：</color>蝗虫
+<![CDATA[<color=#cc00cc>Acutian:</color> Locusts]]>
+* [TechUpgrade|AcutianLocusts|description]
+>此升级将强化你的 Acutian Locusts。
+This upgrade will strengthen your Acutian Locusts.
+* [TechUpgrade|DysonSpireDistrict|display_name]
+><color=#ffb37b>区域：</color>尖塔
+<![CDATA[<color=#ffb37b>Districts:</color> Spire]]>
+* [TechUpgrade|DysonSpireDistrict|description]
+>此升级将提升尖塔的区划等级，从而解锁新的舰船与建筑。（必须升级要塞才能建造更高等级区划的舰船）
+This upgrade will increase the District Level for the Spire. This will unlock new ships and structures. (Strongholds must be upgraded to build higher-District ships)
+* [TechUpgrade|DysonNeinzulDistrict|display_name]
+><color=#7bb3ff>区域：</color> Neinzul
+<![CDATA[<color=#7bb3ff>Districts:</color> Neinzul]]>
+* [TechUpgrade|DysonNeinzulDistrict|description]
+>此升级将提升 Neinzul 的区域等级，从而解锁新的舰船与建筑。（必须升级要塞才能建造更高区域等级的舰船）
+This upgrade will increase the District Level for the Neinzul. This will unlock new ships and structures. (Strongholds must be upgraded to build higher-District ships)
+* [TechUpgrade|DysonZenithDistrict|display_name]
+><color=#b3ff73>区域：</color> Zenith
+<![CDATA[<color=#b3ff73>Districts:</color> Zenith]]>
+* [TechUpgrade|DysonZenithDistrict|description]
+>此升级将提升 Zenith 的区域等级，从而解锁新的舰船与建筑。（必须升级要塞才能建造更高区域等级的舰船）
+This upgrade will increase the District Level for the Zenith. This will unlock new ships and structures. (Strongholds must be upgraded to build higher-District ships)
+* [TechUpgrade|DysonTemplarDistrict|display_name]
+><color=#cccccc>区域：</color> Templar
+<![CDATA[<color=#cccccc>Districts:</color> Templar]]>
+* [TechUpgrade|DysonTemplarDistrict|description]
+>此升级将提升 Templar 的区划等级，从而解锁新的舰船与建筑。（必须升级要塞才能建造更高区划等级的舰船）
+This upgrade will increase the District Level for the Templar. This will unlock new ships and structures. (Strongholds must be upgraded to build higher-District ships)
+* [TechUpgrade|DysonSpireTierOne|display_name]
+><color=#ffb37b>尖塔：</color>第一区
+<![CDATA[<color=#ffb37b>Spire:</color> District One]]>
+* [TechUpgrade|DysonSpireTierOne|description]
+>此升级将提升第一区尖塔舰船的等级。
+This upgrade will increase the mark level of District One Spire Ships.
+* [TechUpgrade|DysonNeinzulTierOne|display_name]
+><color=#7bb3ff>Neinzul:</color> 第一区
+<![CDATA[<color=#7bb3ff>Neinzul:</color> District One]]>
+* [TechUpgrade|DysonNeinzulTierOne|description]
+>此升级将提升第一区 Neinzul 舰船的等级。
+This upgrade will increase the mark level of District One Neinzul Ships.
+* [TechUpgrade|DysonZenithTierOne|display_name]
+><color=#b3ff7b>Zenith：</color>第一区
+<![CDATA[<color=#b3ff7b>Zenith:</color> District One]]>
+* [TechUpgrade|DysonZenithTierOne|description]
+>此升级将提升第一区天顶舰船的等级。
+This upgrade will increase the mark level of District One Zenith Ships.
+* [TechUpgrade|DysonTemplarTierOne|display_name]
+><color=#cccccc>圣殿骑士：</color>第一区
+<![CDATA[<color=#cccccc>Templar:</color> District One]]>
+* [TechUpgrade|DysonTemplarTierOne|description]
+>此升级将提升第一区圣殿骑士舰船的等级。
+This upgrade will increase the mark level of District One Templar Ships.
+* [TechUpgrade|DysonSpireTierTwo|display_name]
+><color=#ffb37b>尖塔：</color>第二区
+<![CDATA[<color=#ffb37b>Spire:</color> District Two]]>
+* [TechUpgrade|DysonSpireTierTwo|description]
+>此升级将提升第二区尖塔舰船的等级。
+This upgrade will increase the mark level of District Two Spire Ships.
+* [TechUpgrade|DysonNeinzulTierTwo|display_name]
+><color=#7bb3ff>Neinzul:</color> 第二区
+<![CDATA[<color=#7bb3ff>Neinzul:</color> District Two]]>
+* [TechUpgrade|DysonNeinzulTierTwo|description]
+>此升级将提升第二区 Neinzul 舰船的等级。
+This upgrade will increase the mark level of District Two Neinzul Ships.
+* [TechUpgrade|DysonZenithTierTwo|display_name]
+><color=#b3ff7b>天顶：</color>第二区
+<![CDATA[<color=#b3ff7b>Zenith:</color> District Two]]>
+* [TechUpgrade|DysonZenithTierTwo|description]
+>此升级将提升 District Two Zenith 舰船的等级。
+This upgrade will increase the mark level of District Two Zenith Ships.
+* [TechUpgrade|DysonTemplarTierTwo|display_name]
+><color=#cccccc>Templar:</color> 第二区
+<![CDATA[<color=#cccccc>Templar:</color> District Two]]>
+* [TechUpgrade|DysonTemplarTierTwo|description]
+>此升级将提升第二区圣殿舰船的等级。
+This upgrade will increase the mark level of District Two Templar Ships.
+* [TechUpgrade|DysonSpireTierThree|display_name]
+><color=#ffb37b>尖塔：</color>第三区
+<![CDATA[<color=#ffb37b>Spire:</color> District Three]]>
+* [TechUpgrade|DysonSpireTierThree|description]
+>此升级将提升第三区尖塔舰船的等级。
+This upgrade will increase the mark level of District Three Spire Ships.
+* [TechUpgrade|DysonNeinzulTierThree|display_name]
+><color=#7bb3ff>Neinzul:</color>第三区
+<![CDATA[<color=#7bb3ff>Neinzul:</color> District Three]]>
+* [TechUpgrade|DysonNeinzulTierThree|description]
+>此升级将提升第三区 Neinzul 舰船的等级。
+This upgrade will increase the mark level of District Three Neinzul Ships.
+* [TechUpgrade|DysonZenithTierThree|display_name]
+><color=#b3ff7b>Zenith：</color>第三区
+<![CDATA[<color=#b3ff7b>Zenith:</color> District Three]]>
+* [TechUpgrade|DysonZenithTierThree|description]
+>此升级将提升 District Three Zenith 舰船的等级。
+This upgrade will increase the mark level of District Three Zenith Ships.
+* [TechUpgrade|DysonTemplarTierThree|display_name]
+><color=#cccccc>圣殿骑士：</color>第三区
+<![CDATA[<color=#cccccc>Templar:</color> District Three]]>
+* [TechUpgrade|DysonTemplarTierThree|description]
+>此升级将提升第三区圣殿骑士舰船的等级。
+This upgrade will increase the mark level of District Three Templar Ships.
+* [TechUpgrade|DysonSpireDefenses|display_name]
+><color=#ffb37b>尖塔：</color>防御
+<![CDATA[<color=#ffb37b>Spire:</color> Defenses]]>
+* [TechUpgrade|DysonNeinzulDefenses|display_name]
+><color=#7bb3ff>Neinzul:</color> 防御
+<![CDATA[<color=#7bb3ff>Neinzul:</color> Defenses]]>
+* [TechUpgrade|DysonZenithDefenses|display_name]
+><color=#b3ff7b>Zenith:</color> 防御
+<![CDATA[<color=#b3ff7b>Zenith:</color> Defenses]]>
+* [TechUpgrade|DysonTemplarDefenses|display_name]
+><color=#cccccc>Templar:</color> 防御
+<![CDATA[<color=#cccccc>Templar:</color> Defenses]]>
+* [TechUpgrade|DysonForcefields|display_name]
+><color=#ffcc33>力场</color>
+<![CDATA[<color=#ffcc33>Forcefields</color>]]>
+* [TechUpgrade|DysonEconomy|display_name]
+><color=#23dd43>经济：</color>
+<![CDATA[<color=#23dd43>Economy:</color>]]>
+* [TechUpgrade|DysonEconomy|description]
+>此升级将提高资源生成器的额外收入。
+This upgrade will increase the bonus income from your resource generators.
+* [TechUpgrade|DysonDrill|display_name]
+><color=#dd3243>钻头：</color>
+<![CDATA[<color=#dd3243>Drills:</color>]]>
+* [TechUpgrade|DysonDrill|description]
+>此升级将使你的钻机和运输船更加耐打。
+This upgrade will make your drills and transports more tanky.
+* [TechUpgrade|DysonHybrid|display_name]
+><color=#2343d1>混合：</color>
+<![CDATA[<color=#2343d1>Hybrid:</color>]]>
+* [TechUpgrade|DysonHybrid|description]
+>此升级将提升混合舰船的等级。(混合舰船需要两个种族的 District 2，且可在等级 IV 或更高的要塞中建造)
+This upgrade will increase the mark level of Hybrid ships. (Hybrid ships require District 2 of both races, and can be built at a Stronghold at Mark IV or above)
+* [TechUpgrade|DysonSphereWeapon|display_name]
+><color=#dd2343>球体：</color>
+<![CDATA[<color=#dd2343>Sphere:</color>]]>
+* [TechUpgrade|DysonSphereWeapon|description]
+>此升级将提升你的戴森球的威力。达到 7 级时，戴森球将全面启用，并引发与 Reaper-AI 联盟的大战。
+This upgrade will increase the power of your Dyson Spheres. At mark 7 they will come fully online and trigger a major battle with a Reaper-AI alliance.
+* [TechUpgrade|ScourgeBurlustUnlock|display_name]
+><color=#ff2323>Burlust:</color>
+<![CDATA[<color=#ff2323>Burlust:</color>]]>
+* [TechUpgrade|ScourgeBurlustUnlock|description]
+>此升级将解锁 Burlust 堡垒和军械库。Burlust 战士以战斗为荣，生命值越低造成的伤害越高。1 级解锁战士，2 级解锁混合体。
+>                     Burlust 可与 Evuck、Neinzul、Zenith 和 Spire 混合。
+This upgrade will unlock Burlust Fortresses and Armories. Burlust warriors glory in combat, doing more damage at low health. Level 1 unlocks warriors, level 2 unlocks hybrids.
+                     Burlust can hybridize with Evuck, Neinzul, Zenith and Spire.
+* [TechUpgrade|ScourgeEvuckUnlock|display_name]
+><color=#7bb3ff>Evuck：</color>
+<![CDATA[<color=#7bb3ff>Evuck:</color>]]>
+* [TechUpgrade|ScourgeEvuckUnlock|description]
+>此升级将解锁 Evuck 的堡垒和军械库。Evuck 战士处于隐形状态，且极擅长摧毁建筑。1 级解锁战士，2 级解锁混合体。
+>                     Evuck 可与 Burlust、Peltian 和 Spire 进行混合。
+This upgrade will unlock Evuck Fortresses and Armories. Evuck warriors are cloaked and excellent at destroying structures. Level 1 unlocks warriors, level 2 unlocks hybrids.
+                     Evuck can hybridize with Burlust, Peltian and Spire.
+* [TechUpgrade|ScourgeNeinzulUnlock|display_name]
+><color=#7b52a2>Neinzul:</color>
+<![CDATA[<color=#7b52a2>Neinzul:</color>]]>
+* [TechUpgrade|ScourgeNeinzulUnlock|description]
+>此升级将解锁 Neinzul 堡垒和军械库。Neinzul 战士拥有吸血能力并能制造僵尸。
+>                     等级 1 解锁战士，等级 2 解锁混合体。
+>                     Neinzul 可与 Thoraxian、Burlust、Zenith 和 Spire 进行混合。
+This upgrade will unlock Neinzul Fortresses and Armories. Neinzul warriors have vampirism and create zombies. Level 1 unlocks warriors, level 2 unlocks hybrids.
+                     Neinzul can hybridize with Thoraxian, Burlust, Zenith and Spire.
+* [TechUpgrade|ScourgeZenithUnlock|display_name]
+><color=#696969>Zenith：</color>
+<![CDATA[<color=#696969>Zenith:</color>]]>
+* [TechUpgrade|ScourgeZenithUnlock|description]
+>此升级将解锁 Zenith 堡垒和军械库。Zenith 战士拥有快速再生能力，并对敌人施加伤害增幅。1 级解锁战士，2 级解锁混合体。
+>                     Zenith 可与 Burlust 和 Neinzul 进行混合
+This upgrade will unlock Zenith Fortresses and Armories. Zenith warriors have rapid healing and cause damage amplification to enemies. Level 1 unlocks warriors, level 2 unlocks hybrids.
+                     Zenith can hybridize with Burlust and Neinzul
+* [TechUpgrade|ScourgePeltianUnlock|display_name]
+><color=#2265ff>Peltian:</color>
+<![CDATA[<color=#2265ff>Peltian:</color>]]>
+* [TechUpgrade|ScourgePeltianUnlock|description]
+>此升级将解锁 Peltian 堡垒和军械库。Peltian 战士擅长远程伤害。1 级解锁战士，2 级解锁混合体。
+>                     Peltian 可与 Thoraxian、Evuck 和 Spire 进行混合
+This upgrade will unlock Peltian Fortresses and Armories. Peltian warriors specialize in long range damage. Level 1 unlocks warriors, level 2 unlocks hybrids.
+                     Peltian can hybridize with Thoraxian, Evuck and Spire 
+* [TechUpgrade|ScourgeThoraxianUnlock|display_name]
+><color=#23ffff>Thoraxian:</color>
+<![CDATA[<color=#23ffff>Thoraxian:</color>]]>
+* [TechUpgrade|ScourgeThoraxianUnlock|description]
+>此升级将解锁 Thoraxian 堡垒和军械库。Thoraxian 战士威力强大，擅长近战。1 级解锁战士，2 级解锁混合体。
+>                     Thoraxian 可与 Peltian、Neinzul 和 Spire 进行混合。
+This upgrade will unlock Thoraxian Fortresses and Armories. Thoraxian warriors are powerful and melee. Level 1 unlocks warriors, level 2 unlocks hybrids.
+                     Thoraxian can hybridize with Peltian, Neinzul and Spire.
+* [TechUpgrade|ScourgeSpireUnlock|display_name]
+><color=#c0c0c0>尖塔：</color>
+<![CDATA[<color=#c0c0c0>Spire:</color>]]>
+* [TechUpgrade|ScourgeSpireUnlock|description]
+>此升级将解锁 Spire 堡垒和军械库。Spire 战士拥有巨大的该死激光。1 级解锁战士，2 级解锁混合体。
+>                     Spire 可与 Burlust、Evuck、Neinzul、Peltian 和 Thoraxian 进行混合。
+This upgrade will unlock Spire Fortresses and Armories. Spire warriors have a huge frickin' laser. Level 1 unlocks warriors, level 2 unlocks hybrids.
+                     Spire hybridizes with Burlust, Evuck, Neinzul, Peltian and Thoraxian.
+* [TechUpgrade|SpireRangers|display_name]
+><color=#cc00cc>Spire：</color>游骑兵
+<![CDATA[<color=#cc00cc>Spire:</color> Rangers]]>
+* [TechUpgrade|SpireRangers|description]
+>此升级将强化你的 Spire Rangers。
+This upgrade will strengthen your Spire Rangers.
+* [TechUpgrade|Direct_OrmrFlagships|display_name]
+><color=#ffb37b>升级：</color>旗舰
+<![CDATA[<color=#ffb37b>Upgrade:</color> Flagship]]>
+* [TechUpgrade|Direct_SpireSidekickGolems|display_name]
+><color=#ffb37b>升级：</color> Golem
+<![CDATA[<color=#ffb37b>Upgrade:</color> Golem]]>
+* [TechUpgrade|Direct_SpireSidekickFrigates|display_name]
+><color=#ffb37b>升级：</color> 护卫舰
+<![CDATA[<color=#ffb37b>Upgrade:</color> Frigate]]>
+* [TechUpgrade|DZFortress|display_name]
+><color=#ffb37b>升级：</color>堡垒
+<![CDATA[<color=#ffb37b>Upgrade:</color> Fortress]]>
+* [TechUpgrade|Direct_DZMoons|display_name]
+><color=#ffb37b>升级：</color>月球
+<![CDATA[<color=#ffb37b>Upgrade:</color> Moon]]>
+* [TechUpgrade|Direct_BaneFlagships|display_name]
+><color=#ffb37b>升级：</color>旗舰
+<![CDATA[<color=#ffb37b>Upgrade:</color> Flagship]]>
+* [TechUpgrade|SpireSidekickRangers|display_name]
+><color=#cc00cc>Spire：</color> Warden
+<![CDATA[<color=#cc00cc>Spire:</color> Warden]]>
+* [TechUpgrade|SpireSidekickRangers|description]
+>此升级将强化你的 Spire Warden 舰船
+This upgrade will strengthen your Spire Warden Ships.
+
+

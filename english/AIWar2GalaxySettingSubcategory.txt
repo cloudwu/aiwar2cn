@@ -1,0 +1,201 @@
+* [AIWar2GalaxySettingSubcategory|ScoutingCoreMechanics|display_name]
+>核心侦察机制
+Core Scouting Mechanics
+* [AIWar2GalaxySettingSubcategory|ScoutingCoreMechanics|description]
+>地图内容最初是如何被揭示的？
+How are the contents of the map revealed in the first place?
+* [AIWar2GalaxySettingSubcategory|FogOfWar|display_name]
+>战争迷雾
+Fog Of War
+* [AIWar2GalaxySettingSubcategory|FogOfWar|description]
+>在之前侦察过的敌方领土中，你能看到多少内容？
+How much is visible to you in enemy territory that you have previously scouted?
+* [AIWar2GalaxySettingSubcategory|Spoilers|display_name]
+>剧透（Roguelike元素）
+Spoilers (Roguelike Elements)
+* [AIWar2GalaxySettingSubcategory|Spoilers|description]
+>在遇到敌人之前，有多少关于敌人的信息会被隐藏？
+How much information about enemies is hidden from you until you encounter them?
+* [AIWar2GalaxySettingSubcategory|MajorChallenges|display_name]
+>主要挑战
+Major Challenges
+* [AIWar2GalaxySettingSubcategory|MajorChallenges|description]
+>这些选项将显著影响游戏玩法，使游戏难度大幅提升。
+These options will significantly impact gameplay to make it much harder.
+* [AIWar2GalaxySettingSubcategory|CommonFeatures|display_name]
+>通用特性
+Common Features
+* [AIWar2GalaxySettingSubcategory|CommonFeatures|description]
+>这些行为视为标准，但您可以调整它们。
+These behaviors are considered standard, but you can tweak them.
+* [AIWar2GalaxySettingSubcategory|AdvancedDangers|display_name]
+>高级危险
+Advanced Dangers
+* [AIWar2GalaxySettingSubcategory|AdvancedDangers|description]
+>这些行为远非标准，但你可以开启它们以获得额外挑战。
+These behaviors are not at all standard, but you can turn them on for an extra challenge.
+* [AIWar2GalaxySettingSubcategory|Sandbox|display_name]
+>沙盒
+Sandbox
+* [AIWar2GalaxySettingSubcategory|Sandbox|description]
+>这些行为与标准模式完全不同，但你可以启用它们来...尽情享受乐趣，尝试各种不同的情景。其中许多选项会大幅降低难度，但并非所有选项都如此。
+These behaviors are not at all standard, but you can enable them to... just have fun and play around with different scenarios.  Many of these make the game far easier, but not all of them.
+* [AIWar2GalaxySettingSubcategory|YourUnitIntelligence|display_name]
+>单位情报
+Your Unit Intelligence
+* [AIWar2GalaxySettingSubcategory|YourUnitIntelligence|description]
+>您的单位应如何处理某些情况> /think
+How should your units handle certain situations>
+* [AIWar2GalaxySettingSubcategory|AlliedUnitIntelligence|display_name]
+>盟友单位情报
+Allied Unit Intelligence
+* [AIWar2GalaxySettingSubcategory|AlliedUnitIntelligence|description]
+>盟军单位应如何处理特定情况？
+How should allied units handle certain situations?
+* [AIWar2GalaxySettingSubcategory|ExperimentalBehavior|display_name]
+>实验行为
+Experimental Behavior
+* [AIWar2GalaxySettingSubcategory|ExperimentalBehavior|description]
+>实验性选项：低级别行为
+Experimental Options for Low-level Behavior
+* [AIWar2GalaxySettingSubcategory|Economics|display_name]
+>经济
+Economics
+* [AIWar2GalaxySettingSubcategory|Economics|description]
+>我们与盟友（NPC或其他玩家）之间存在怎样的经济关系？
+What sort of economic relationship do we have with allies (NPC or other player)?
+* [AIWar2GalaxySettingSubcategory|NPCScouting|display_name]
+>NPC 侦察
+NPC Scouting
+* [AIWar2GalaxySettingSubcategory|NPCScouting|description]
+>我们与NPC盟友之间有什么样的侦察关系？
+What sort of scouting relationship do we have with NPC allies?
+* [AIWar2GalaxySettingSubcategory|NPCBalance|display_name]
+>NPC平衡 /
+NPC Balance
+* [AIWar2GalaxySettingSubcategory|NPCBalance|description]
+>NPC盟友如何影响我们与整体游戏的平衡？
+How do NPC allies affect the balance of the overall game with us?
+* [AIWar2GalaxySettingSubcategory|Cosmetic|display_name]
+>外观
+Cosmetic
+* [AIWar2GalaxySettingSubcategory|Cosmetic|description]
+>这些设置会影响名称及其他非游戏性内容。
+These settings affect names and other non-gameplay bits.
+* [AIWar2GalaxySettingSubcategory|PlanetGravWellSizes|display_name]
+>星球引力井尺寸
+Planet Grav-Well Sizes
+* [AIWar2GalaxySettingSubcategory|PlanetGravWellSizes|description]
+>这些设置影响不同种类行星上的空间大小。
+These settings affect how large the space is at various kinds of planets.
+* [AIWar2GalaxySettingSubcategory|RoguelikeAdditions|display_name]
+>roguelike增补
+Roguelike Additions
+* [AIWar2GalaxySettingSubcategory|RoguelikeAdditions|description]
+>这些设置添加了随机化功能，使体验更具有Roguelike特性。
+These settings add in randomized features that make the experience more roguelike in nature.
+* [AIWar2GalaxySettingSubcategory|FactionPositioning|display_name]
+>阵营定位
+Faction Positioning
+* [AIWar2GalaxySettingSubcategory|FactionPositioning|description]
+>这些设置会影响派系在地图上相对于彼此的位置。
+These settings affect how factions are positioned relative to one another on the map.
+* [AIWar2GalaxySettingSubcategory|ExtraSeededItems|display_name]
+>额外生成物品
+Extra Seeded Items
+* [AIWar2GalaxySettingSubcategory|ExtraSeededItems|description]
+>这些设置会添加或移除地图上随机生成的额外物品，这些物品在正常情况下可能不存在。这些设置可能会对游戏平衡产生重大影响。
+These settings add or remove extra things that are seeded around the map that may or may not normally be there.  These can have profound effects on game balance.
+* [AIWar2GalaxySettingSubcategory|ExtremeAdjustments|display_name]
+>极端调整
+Extreme Adjustments
+* [AIWar2GalaxySettingSubcategory|ExtremeAdjustments|description]
+>这些设置会极大地影响银河系的生成方式，可能会使游戏变得更容易或更困难。
+These settings affect how the galaxy is populated in MAJOR ways, and may make things much easier or harder.
+* [AIWar2GalaxySettingSubcategory|CapturableDensity|display_name]
+>可捕获目标密度
+Capturable Target Density
+* [AIWar2GalaxySettingSubcategory|CapturableDensity|description]
+>这些设置会影响各种可捕获物的数量平衡，从而对游戏整体平衡产生重大影响。
+These settings affect the balance of how many capturables there are of various sorts, which can have a major effect on the balance of the game.
+* [AIWar2GalaxySettingSubcategory|DestroyablesDensity|display_name]
+>可摧毁目标密度
+Destroyable Target Density
+* [AIWar2GalaxySettingSubcategory|DestroyablesDensity|description]
+>这些设置会影响各种可摧毁物的数量平衡，这可能会对游戏的整体平衡性产生重大影响。
+These settings affect the balance of how many destroyables there are of various sorts, which can have a major effect on the balance of the game.
+* [AIWar2GalaxySettingSubcategory|GlobalModifiers|display_name]
+>全局修饰符
+Global Modifiers
+* [AIWar2GalaxySettingSubcategory|GlobalModifiers|description]
+>这些设置会影响所有舰船，并且会大幅改变整体体验和节奏。
+These settings change all ships, but also wind up changing the feel and flow a lot.
+* [AIWar2GalaxySettingSubcategory|HumanBalance|display_name]
+>人类平衡
+Human Balance
+* [AIWar2GalaxySettingSubcategory|HumanBalance|description]
+>这些设置会调整人类玩家总体的平衡性，但不会针对多玩家中的任何特定帝国或类型的人类玩家。
+These settings change up some of the balance to human players in general, but not any one particular empire or type of human player in multiplayer.
+* [AIWar2GalaxySettingSubcategory|OutguardBalance|display_name]
+>Outguard 平衡
+Outguard Balance
+* [AIWar2GalaxySettingSubcategory|OutguardBalance|description]
+>这些设置会调整Outguard的部分平衡性。
+These settings change up some of the balance to Outguard.
+* [AIWar2GalaxySettingSubcategory|Permadeath|display_name]
+>永久死亡
+Permadeath
+* [AIWar2GalaxySettingSubcategory|Permadeath|description]
+>这些设置允许你通过让某些单位永久死亡，使游戏的某些部分更加紧张激烈，而非让它们死亡后以可重建的残骸形式存在。
+These settings allow you to make certain parts of the game far more intense by allowing permadeath for units that would otherwise die to remains that can be rebuilt.
+* [AIWar2GalaxySettingSubcategory|UnitStyleRelativeStrengths|display_name]
+>单位风格相对优势
+Unit Style Relative Strengths
+* [AIWar2GalaxySettingSubcategory|UnitStyleRelativeStrengths|description]
+>这些设置会改变哪些单位组更强大或较弱，从而为游戏带来多种不同的风格。
+These settings change which unit groups are more or less powerful, to give the game various different flavors.
+* [AIWar2GalaxySettingSubcategory|Hidden|display_name]
+>隐藏
+Hidden
+* [AIWar2GalaxySettingSubcategory|VictoryConditions|display_name]
+>胜利条件
+Victory Conditions
+* [AIWar2GalaxySettingSubcategory|VictoryConditions|description]
+>与触发游戏胜利屏幕相关的设置。
+Settings related to triggering the victory screen of the game.
+* [AIWar2GalaxySettingSubcategory|AIP|display_name]
+>AIP /
+AIP
+* [AIWar2GalaxySettingSubcategory|AIP|description]
+>与AIP及AIP获取相关的设置
+Settings related to AIP and AIP gain.
+* [AIWar2GalaxySettingSubcategory|Resources_Hacking|display_name]
+>黑客点数
+Hacking Points
+* [AIWar2GalaxySettingSubcategory|Resources_Hacking|description]
+>与黑客及黑客收益相关的设置。
+Settings related to Hacking and Hacking gain.
+* [AIWar2GalaxySettingSubcategory|Resources_Science|display_name]
+>科学点数
+Science Points
+* [AIWar2GalaxySettingSubcategory|Resources_Science|description]
+>与科学及科学获取相关的设置
+Settings related to Science and Science gain.
+* [AIWar2GalaxySettingSubcategory|Resources_Fuel|display_name]
+>燃料
+Fuel
+* [AIWar2GalaxySettingSubcategory|Resources_Fuel|description]
+>燃料相关设置。
+>
+>这些设置主要用于简化平衡调整，未来可能会进行修改或删除。
+Settings related to Fuel.
+
+These settings mostly exist to make balancing easier, they will likely be changed or removed in the future.
+* [AIWar2GalaxySettingSubcategory|EnergyAndMetal|display_name]
+>能量和金属
+Energy and Metal
+* [AIWar2GalaxySettingSubcategory|EnergyAndMetal|description]
+>调整整体金属和能源的稀缺性
+Adjust overall metal and energy scarcity.
+
+

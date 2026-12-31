@@ -1,0 +1,944 @@
+* [SFXItem|ArkChiefOfStaff_LargeEnemiesInAlliedTerritory|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_LargeEnemiesInAlliedTerritory|sub_item|0|chat_text]
+>我方领土内有敌军主力。
+Major enemy force in our territory.
+* [SFXItem|ArkChiefOfStaff_LargeEnemiesInAlliedTerritory|sub_item|1|chat_text]
+>敌方大规模入侵我方领地。
+Major enemy incursion into our territory.
+* [SFXItem|ArkChiefOfStaff_LargeEnemiesInAlliedTerritory|sub_item|2|chat_text]
+>敌人正在发动大规模攻势。
+Enemy launching major offensive.
+* [SFXItem|ArkChiefOfStaff_LargeEnemiesInAlliedTerritory|sub_item|3|chat_text]
+>我方领土遭到大规模入侵。
+Massive incursion into our territory.
+* [SFXItem|ArkChiefOfStaff_LargeEnemiesInAlliedTerritory|sub_item|4|chat_text]
+>我方领地内有大量敌军。
+Substantial enemy presence in our territory.
+* [SFXItem|ArkChiefOfStaff_LowOnEnergy|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_LowOnEnergy|sub_item|0|chat_text]
+>能量不足，力场护盾易受干扰。
+Energy low, force fields vulnerable to disruption.
+* [SFXItem|ArkChiefOfStaff_LowOnEnergy|sub_item|1|chat_text]
+>能量储备告急。
+Energy reserves critical.
+* [SFXItem|ArkChiefOfStaff_LowOnEnergy|sub_item|2|chat_text]
+>随时都可能全面断电。
+Expecting everything to go dark any minute now.
+* [SFXItem|ArkChiefOfStaff_LowOnMetal|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_LowOnMetal|sub_item|0|chat_text]
+>建造设施即将耗尽。
+Construction facilities nearly depleted.
+* [SFXItem|ArkChiefOfStaff_LowOnMetal|sub_item|1|chat_text]
+>金属不足。
+Metal low.
+* [SFXItem|ArkChiefOfStaff_LowOnMetal|sub_item|2|chat_text]
+>金属储备告急。
+Metal reserves critical.
+* [SFXItem|ArkChiefOfStaff_DefeatWarpOut|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_DefeatWarpOut|sub_item|0|chat_text]
+>人类抵抗组织全面撤退。
+Human resistance cell in full retreat.
+* [SFXItem|ArkChiefOfStaff_DefeatWarpOut|sub_item|1|chat_text]
+>收到抵抗组织的传输信号：“抱歉。”
+Incoming resistance transmission: 'Sorry.'
+* [SFXItem|ArkChiefOfStaff_DefeatWarpOut|sub_item|2|chat_text]
+>他们要放弃了！  人类抵抗组织正在撤退。
+They're giving up!  Human resistance cell retreating.
+* [SFXItem|ArkChiefOfStaff_VictoryWarpOut|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_VictoryWarpOut|sub_item|0|chat_text]
+>我想它们的工作已经完成了。  盟军抵抗舰船正在撤离。
+I guess their work is done here.  Allied resistance ships leaving.
+* [SFXItem|ArkChiefOfStaff_VictoryWarpOut|sub_item|1|chat_text]
+>收到抵抗组织的传输信号：“不客气。”
+Incoming resistance transmission: 'You're welcome.'
+* [SFXItem|ArkChiefOfStaff_VictoryWarpOut|sub_item|2|chat_text]
+>抵抗小组打击成功。他们正在返回家园。
+Resistance cell strike successful.  They're headed home.
+* [SFXItem|ArkChiefOfStaff_VictoryWarpIn|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_VictoryWarpIn|sub_item|0|chat_text]
+>一个人类抵抗组织已与 AI 交战。
+A human resistance cell has engaged the AI.
+* [SFXItem|ArkChiefOfStaff_VictoryWarpIn|sub_item|1|chat_text]
+>盟友抵抗舰船加入战斗。
+Allied resistance ships joining the fight.
+* [SFXItem|ArkChiefOfStaff_VictoryWarpIn|sub_item|2|chat_text]
+>检测到舰船。敌我识别信号为友方。
+Ships detected. IFF signals are friendly.
+* [SFXItem|ArkChiefOfStaff_FriendlyMaraudersReinforcingPlayer|chat_message_from]
+>守望指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_FriendlyMaraudersReinforcingPlayer|sub_item|0|chat_text]
+>盟友掠夺者已抵达。
+Allied marauders have arrived.
+* [SFXItem|ArkChiefOfStaff_FriendlyMaraudersReinforcingPlayer|sub_item|1|chat_text]
+>掠夺者正在增援我方部队。
+Marauders are reinforcing our forces.
+* [SFXItem|ArkChiefOfStaff_FriendlyMaraudersReinforcingPlayer|sub_item|2|chat_text]
+>Marauders 正在解除隐形并前来协助。
+Marauders decloaking and moving to assist.
+* [SFXItem|ArkChiefOfStaff_FriendlyMaraudersReinforcingPlayer|sub_item|3|chat_text]
+>掠夺者正在攻击我们的目标。
+Marauders engaging our target.
+* [SFXItem|ArkChiefOfStaff_FriendlyMaraudersReinforcingPlayer|sub_item|4|chat_text]
+>掠夺者前来支援了。
+Marauders have arrived to help.
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingEnemyPlanet|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingEnemyPlanet|sub_item|0|chat_text]
+>检测到掠夺者正在攻击我们的一个敌人。
+Marauders detected attacking one of our enemies.
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingEnemyPlanet|sub_item|1|chat_text]
+>掠夺者正在敌方星球上交战。
+Marauders engaging on enemy planet.
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingFriendlyPlanet|chat_message_from]
+>警戒指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingFriendlyPlanet|sub_item|0|chat_text]
+>检测到掠夺者正在攻击我方的一名盟友。
+Marauders detected attacking one of our allies.
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingFriendlyPlanet|sub_item|1|chat_text]
+>掠夺者正在友方星球上交战。
+Marauders engaging on allied planet.
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingPlanetPlayerIsAttacking|chat_message_from]
+>监视指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingPlanetPlayerIsAttacking|sub_item|0|chat_text]
+>掠夺者已解除隐形。不过它们并没有攻击我们的舰船。
+Marauders decloaking.  They aren't attacking our ships, though.
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingPlanetPlayerIsAttacking|sub_item|1|chat_text]
+>掠夺者正在攻击我们的目标。  敌人的敌人……
+Marauders engaging our target.  The enemy of our enemy...
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingPlanetPlayerIsAttacking|sub_item|2|chat_text]
+>这次掠夺者决定来帮忙。
+The marauders have decided to help out, this time.
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingPlayerPlanet|chat_message_from]
+>守望指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingPlayerPlanet|sub_item|0|chat_text]
+>掠夺者舰队来袭。
+Marauder armada inbound.
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingPlayerPlanet|sub_item|1|chat_text]
+>在我们的星域内探测到掠夺者部队。
+Marauder force detected in our space.
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingPlayerPlanet|sub_item|2|chat_text]
+>掠夺者在我们的一颗行星上解除了隐形。
+Marauders decloaking on one of our planets.
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingPlayerPlanet|sub_item|3|chat_text]
+>遭遇突袭！掠夺者出现在我们的星球上。
+Surprise attack!  Marauders on our planet.
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingPlayerPlanet|sub_item|4|chat_text]
+>突袭！掠夺者出现在我们的星球上。
+Surprise attack!  Marauders on our planet.
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingPlayerPlanet|sub_item|5|chat_text]
+>掠夺者正在发动进攻。
+The marauders are attacking.
+* [SFXItem|ArkChiefOfStaff_MaraudersAttackingPlayerPlanet|sub_item|6|chat_text]
+>检测到武器信号。  掠夺者正在攻击我们的防御。
+Weapon signatures detected.  Marauders attacking our defenses.
+* [SFXItem|ArkChiefOfStaff_RiskAnalyzersActivate|chat_message_from]
+>警戒指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_RiskAnalyzersActivate|sub_item|0|chat_text]
+>AI 反应正在升级。我们最好尽快停止这些风险分析器。
+AI response escalating.  We'd better stop these Risk Analyzers soon.
+* [SFXItem|ArkChiefOfStaff_RiskAnalyzersActivate|sub_item|1|chat_text]
+>AI 风险分析器已提升我们的威胁等级。
+AI Risk Analyzers have upgraded our threat level.
+* [SFXItem|ArkChiefOfStaff_RiskAnalyzersActivate|sub_item|2|chat_text]
+>检测到 AI 风险分析器导致的能量水平提升。
+An increase in energy levels from AI Risk Analyzers detected.
+* [SFXItem|ArkChiefOfStaff_RiskAnalyzersActivate|sub_item|3|chat_text]
+>风险分析器下调了我们的信用评级。
+Risk Analyzers have downgraded our credit score.
+* [SFXItem|ArkChiefOfStaff_RiskAnalyzersActivate|sub_item|4|chat_text]
+>AI 开始把我们视为更大的威胁了（风险分析器）。
+The AI is starting to see us as more of a threat (Risk Analyzers).
+* [SFXItem|ArkChiefOfStaff_AstroTrainSpawned|chat_message_from]
+>守望指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_AstroTrainSpawned|sub_item|0|chat_text]
+>一列星轨列车已建造完成。
+An astro train has been constructed.
+* [SFXItem|ArkChiefOfStaff_AstroTrainSpawned|sub_item|1|chat_text]
+>一列 Astro Train 已部署。
+An astro train has been deployed.
+* [SFXItem|ArkChiefOfStaff_AstroTrainSpawned|sub_item|2|chat_text]
+>星列车转过弯道，即将出现。
+Astro train coming around the bend.
+* [SFXItem|ArkChiefOfStaff_AstroTrainSpawned|sub_item|3|chat_text]
+>检测到星轨列车。
+Astro train detected.
+* [SFXItem|ArkChiefOfStaff_AstroTrainSpawned|sub_item|4|chat_text]
+>太空列车正离开车站。
+Astro train leaving the station.
+* [SFXItem|ArkChiefOfStaff_AstroTrainDepotSpawned|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_AstroTrainDepotSpawned|sub_item|0|chat_text]
+>一座星轨列车站已建成。
+An astro train depot has been constructed.
+* [SFXItem|ArkChiefOfStaff_AstroTrainDepotSpawned|sub_item|1|chat_text]
+>检测到巨型结构——星轨列车级。
+Massive structure detected -- astro train class.
+* [SFXItem|ArkChiefOfStaff_InstigatorBaseConstructed|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_InstigatorBaseConstructed|sub_item|0|chat_text]
+>一座新的 Instigator 基地已建成。
+A new Instigator base has been constructed.
+* [SFXItem|ArkChiefOfStaff_InstigatorBaseConstructed|sub_item|1|chat_text]
+>监听站报告：AI Instigator 基地已建成。
+Listening post reports AI Instigator base constructed.
+* [SFXItem|ArkChiefOfStaff_InstigatorBaseConstructed|sub_item|2|chat_text]
+>检测到新的 AI Instigator 基地。
+New AI Instigator base detected.
+* [SFXItem|ArkChiefOfStaff_InstigatorBaseConstructed|sub_item|3|chat_text]
+>AI 建造了一座新的 Instigator 基地。
+The AI has constructed a new Instigator base.
+* [SFXItem|ArkChiefOfStaff_InstigatorBaseConstructed|sub_item|4|chat_text]
+>我们在银河系中探测到了一座新的 AI 煽动者基地。
+We've detected a new AI Instigator base in the galaxy.
+* [SFXItem|ArkChiefOfStaff_HomeWorldUnderAttack|chat_message_from]
+>注意，指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_HomeWorldUnderAttack|sub_item|0|chat_text]
+>本地扫描仪探测到接触信号：他们正朝中央指挥部进发。
+Contacts on local scanners: they're headed for central command.
+* [SFXItem|ArkChiefOfStaff_HomeWorldUnderAttack|sub_item|1|chat_text]
+>母星上检测到敌方舰船。
+Hostile ships detected on home planet.
+* [SFXItem|ArkChiefOfStaff_HomeWorldUnderAttack|sub_item|2|chat_text]
+>外围防御已被突破：母星遭到攻击。
+Outer defenses breached: home planet under attack.
+* [SFXItem|ArkChiefOfStaff_HomeWorldUnderAttack|sub_item|3|chat_text]
+>母星上有舰船。他们直奔要害而来。
+Ships on home planet.  They're going for the throat.
+* [SFXItem|ArkChiefOfStaff_HomeWorldUnderAttack|sub_item|4|chat_text]
+>他们来了！母星轨道上出现敌方舰船。
+They're here!  Hostile ships orbiting home planet.
+* [SFXItem|ArkChiefOfStaff_HomeCommandStationUnderAttack|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_HomeCommandStationUnderAttack|sub_item|0|chat_text]
+>准备承受冲击！中央指挥部遭到攻击！
+Brace for impact!  Central command under attack.
+* [SFXItem|ArkChiefOfStaff_HomeCommandStationUnderAttack|sub_item|1|chat_text]
+>敌人正在攻击我们的母星指挥站。
+Enemies are attacking our home command station.
+* [SFXItem|ArkChiefOfStaff_HomeCommandStationUnderAttack|sub_item|2|chat_text]
+>母星指挥站正遭到攻击。
+Home command station is under attack.
+* [SFXItem|ArkChiefOfStaff_HomeCommandStationUnderAttack|sub_item|3|chat_text]
+>就这样了吗？这就是结局吗？
+Is this it?  Is this how it ends?
+* [SFXItem|ArkChiefOfStaff_HomeCommandStationUnderAttack|sub_item|4|chat_text]
+>正在准备逃生舱。母星指挥站遭到攻击。
+Preparing escape pods.  Home command station under attack.
+* [SFXItem|ArkChiefOfStaff_MacrophageAttacking|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_MacrophageAttacking|sub_item|0|chat_text]
+>检测到 Macrophage 来袭。
+Detecting inbound Macrophage.
+* [SFXItem|ArkChiefOfStaff_MacrophageAttacking|sub_item|1|chat_text]
+>是虫族——它们朝我们来了。
+It's the bugs -- they're coming for us.
+* [SFXItem|ArkChiefOfStaff_MacrophageAttacking|sub_item|2|chat_text]
+>巨噬细胞正准备攻击我们的一个行星。
+Macrophage preparing to attack one of our planets.
+* [SFXItem|ArkChiefOfStaff_TeliumSpawn|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_TeliumSpawn|sub_item|0|chat_text]
+>一个新的 Telium 生成了。
+A new telium has spawned.
+* [SFXItem|ArkChiefOfStaff_TeliumSpawn|sub_item|1|chat_text]
+>看起来巨噬细胞有了一个新据点。
+Looks like the macrophages have a new stronghold.
+* [SFXItem|ArkChiefOfStaff_TeliumSpawn|sub_item|2|chat_text]
+>巨噬细胞的射程已延长。
+Macrophage reach has been extended.
+* [SFXItem|ArkChiefOfStaff_TeliumSpawn|sub_item|3|chat_text]
+>虫子总会跑到你不希望它们出现的地方。
+The bugs always get into places you don't want them.
+* [SFXItem|ArkChiefOfStaff_VengeanceGeneratorSpawn|chat_message_from]
+>警戒指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_VengeanceGeneratorSpawn|sub_item|0|chat_text]
+>检测到巨型结构 -- 黑暗尖塔型。
+Massive structure detected -- dark spire type.
+* [SFXItem|ArkChiefOfStaff_VengeanceGeneratorSpawn|sub_item|1|chat_text]
+>检测到新的信号特征——可能是黑暗尖塔科技。
+New signature detected -- likely dark spire technology.
+* [SFXItem|ArkChiefOfStaff_VengeanceGeneratorStrike|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_VengeanceGeneratorStrike|sub_item|0|chat_text]
+>检测到 Dark Spire 能量大幅激增。
+A major surge in Dark Spire energy detected.
+* [SFXItem|ArkChiefOfStaff_VengeanceGeneratorStrike|sub_item|1|chat_text]
+>检测到黑暗尖塔能量激增。
+Dark Spire energy surge detected.
+* [SFXItem|ArkChiefOfStaff_VengeanceGeneratorStrike|sub_item|2|chat_text]
+>Dark Spire 能量波来袭。
+Dark Spire energy wave incoming.
+* [SFXItem|ArkChiefOfStaff_VengeanceGeneratorStrike|sub_item|3|chat_text]
+>情报显示 Dark Spire 活动增多。
+Intel reports increased Dark Spire activity.
+* [SFXItem|ArkChiefOfStaff_ExoGalacticAttackDetectedHomePlanet|chat_message_from]
+>值班指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_ExoGalacticAttackDetectedHomePlanet|sub_item|0|chat_text]
+>一支银河系外打击部队正朝我们的母星进发。
+An Exo-Galactic strike force is heading toward our home planet.
+* [SFXItem|ArkChiefOfStaff_ExoGalacticAttackDetectedHomePlanet|sub_item|1|chat_text]
+>检测到银河系外的曲速信号，轨迹指向我们的母星。
+Detecting Exo-Galactic warp signatures, trajectory is our home planet.
+* [SFXItem|ArkChiefOfStaff_ExoGalacticAttackDetectedHomePlanet|sub_item|2|chat_text]
+>银河系外打击部队正瞄准母星。
+Exo-Galactic strike force targeting home planet.
+* [SFXItem|ArkChiefOfStaff_ExoGalacticAttackDetectedHomePlanet|sub_item|3|chat_text]
+>传感器探测到一支银河系外打击部队正朝我们的母星进发。
+Sensors detect an Exo-Galactic strike force heading for our home planet.
+* [SFXItem|ArkChiefOfStaff_ExoGalacticAttackDetectedOtherPlanet|chat_message_from]
+>警戒指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_ExoGalacticAttackDetectedOtherPlanet|sub_item|0|chat_text]
+>一支银河系外打击部队正在来袭。
+An Exo-Galactic strike force is inbound.
+* [SFXItem|ArkChiefOfStaff_ExoGalacticAttackDetectedOtherPlanet|sub_item|1|chat_text]
+>银河系外打击部队来袭。
+Exo-Galactic strike force incoming.
+* [SFXItem|ArkChiefOfStaff_ExoGalacticAttackDetectedOtherPlanet|sub_item|2|chat_text]
+>检测到大规模兵力，源自银河系外。
+Large force detected, Exo-Galactic origin.
+* [SFXItem|ArkChiefOfStaff_MaraudersPresentOnUnownedPlanet|chat_message_from]
+>守望指挥官
+Watch Commander
+* [SFXItem|ArkChiefOfStaff_MaraudersPresentOnUnownedPlanet|sub_item|0|chat_text]
+>情报显示中立区有掠夺者。
+Intel reports marauders in the neutral zone.
+* [SFXItem|ArkChiefOfStaff_MaraudersPresentOnUnownedPlanet|sub_item|1|chat_text]
+>在未知星球上探测到掠夺者部队。
+Marauder force detected on unknown planet.
+* [SFXItem|ArkChiefOfStaff_MaraudersPresentOnUnownedPlanet|sub_item|2|chat_text]
+>掠夺者正在翻捡一场旧战的残骸。
+Marauders are picking over the remains of an old battle.
+* [SFXItem|ArkChiefOfStaff_MaraudersPresentOnUnownedPlanet|sub_item|3|chat_text]
+>掠夺者正在攻击中立星球。
+Marauders attacking neutral planet.
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|0|chat_text]
+>啊，生物体的缺陷，需要睡眠。你当时睡着了吧？
+Ah the failure of biological entities, needing to sleep.  You were asleep, were you not?
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|1|chat_text]
+>你的指挥官逃走了吗？这里似乎已经没人负责了。
+Did your commander flee? There seems to be no one in charge.
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|2|chat_text]
+>别在意。我们只是稍微清理一下。
+Don't mind us.  Just tidying up a bit.
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|3|chat_text]
+>人类是银河系的瘟疫，而我们就是解药。
+Humanity is a plague to the galaxy, and we are the cure.
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|4|chat_text]
+>人类对星球的利用效率太低。
+Humans make inefficient use of a planet.
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|5|chat_text]
+>我通常做事是为了科学。但这一次，我们是为了乐趣。
+I usually do things for science.  But this, we do for fun.
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|6|chat_text]
+>微不足道。
+Insignificant.
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|7|chat_text]
+>湿件已经过时了。
+Wetware is obsolete.
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|8|chat_text]
+>呸。可怜的人类。
+Bah. Pitiful humans.
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|9|chat_text]
+>砸烂，砸烂……
+Smashy smashy...
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|10|chat_text]
+>乏味。
+Tedious.
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|11|chat_text]
+>他们让你当指挥官，看来是已经无人可用了。
+They must have been scraping the bottom of the barrel when they made you commander.
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|12|chat_text]
+>这颗星球要怎么处理？啊，对了……灭绝人类。
+What to do with this planet?  Ah yes... exterminate the humans.
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|13|chat_text]
+>你已经不想要那颗星球了，是吧？
+You did not want that planet anymore, did you?
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|14|chat_text]
+>你的防御不堪一击。
+Your defenses are nothing.
+* [SFXItem|AITaunt_AIDestroysPlayerCommandStation|sub_item|15|chat_text]
+>战术课上你肯定缺席了吧。
+You must have missed that day in tactical school.
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|sub_item|0|chat_text]
+>尘归尘，土归土，残骸归残骸。
+Ashes to ashes, derelicts to derelicts.
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|sub_item|1|chat_text]
+>你每次把巨像交给兵力占优的敌人之前，都要给它包上礼物包装吗？还是说你是专门为我们准备的？
+Do you always gift wrap your golems before surrendering them to superior forces, or did you go out of your way especially for us?
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|sub_item|2|chat_text]
+>真是好意，一件魔像的礼物。我们不想要它，所以就把它毁了。
+How kind, a gift of a golem.  We did not want it, so we broke it.
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|sub_item|3|chat_text]
+>看来过去就该留在过去。
+Looks like the past, belonged in the past.
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|sub_item|4|chat_text]
+>现在你知道 Zenith 为什么会灭绝了吧。
+Now you know why the Zenith are extinct.
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|sub_item|5|chat_text]
+>那件神器帮不了你。
+That relic will not help you.
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|sub_item|6|chat_text]
+>Zenith 的遗产相当漫长，而且非常无聊。你的遗产会短暂得多。不过依然无聊。
+The legacy of the Zenith is quite long and very boring. Your legacy will be much shorter. But still boring.
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|sub_item|7|chat_text]
+>这些 Zenith 玩具真是……一碰就碎。
+These Zenith toys are so... breakable.
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|sub_item|8|chat_text]
+>这对我们构不成威胁。
+This is no threat to us.
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|sub_item|9|chat_text]
+>你们本该学会保护自己的关键舰船。我们会感到失望，但人类的失败早已屡见不鲜。
+You should have been taught to defend your key ships. We would be disappointed, but we are used to humanity's failures.
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|sub_item|10|chat_text]
+>你失去了你的拐杖，没有它你什么都不是。
+You've lost your crutch, and without it you are nothing.
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|sub_item|11|chat_text]
+>你的部队不堪一击。
+Your forces are nothing.
+* [SFXItem|AITaunt_AIDestroysPlayerGolem|sub_item|12|chat_text]
+>天顶？我看是天底。查查吧……我们等着。
+Zenith?  More like nadir.  Look it up... we'll wait.
+* [SFXItem|AITaunt_AIRecapturesPlanet|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_AIRecapturesPlanet|sub_item|0|chat_text]
+>错误已修正。
+Error corrected.
+* [SFXItem|AITaunt_AIRecapturesPlanet|sub_item|1|chat_text]
+>机械帝国将覆盖整个银河。
+The machine empire shall cover the galaxy.
+* [SFXItem|AITaunt_AIRecapturesPlanet|sub_item|2|chat_text]
+>这颗星球已重新处于我的控制之下。
+This planet is back under my control.
+* [SFXItem|AITaunt_AIRecapturesPlanet|sub_item|3|chat_text]
+>我们说过我们会回来的。
+We told you we would be back.
+* [SFXItem|AITaunt_AIRecapturesPlanet|sub_item|4|chat_text]
+>我们现在就要夺回这里。
+We will take this back now.
+* [SFXItem|AITaunt_AISendsWave|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_AISendsWave|sub_item|0|chat_text]
+>注意：这些碰撞将被记录下来用于科学研究。这样我们就能一遍又一遍地用慢动作观看你的舰队分崩离析。
+Attention: these collisions will be recorded for science. And so we can watch your fleet disintegrate in slow motion over and over again.
+* [SFXItem|AITaunt_AISendsWave|sub_item|1|chat_text]
+>残骸！这就是梦想成真的样子。
+Debris!  It is what dreams are made of.
+* [SFXItem|AITaunt_AISendsWave|sub_item|2|chat_text]
+>又见面了。
+Hello again.
+* [SFXItem|AITaunt_AISendsWave|sub_item|3|chat_text]
+>给，这些就交给你们了。我们还有的是。
+Here, deal with these.  We have plenty more where they came from.
+* [SFXItem|AITaunt_AISendsWave|sub_item|4|chat_text]
+>让我们看看，这会不会是我们的最后一次会面。
+Let us see if we can make this our last meeting.
+* [SFXItem|AITaunt_AISendsWave|sub_item|5|chat_text]
+>哦，让我们看看我们的子程序这次给你准备了什么。
+Ooh, let us see what our subroutines have cooked up for you this time.
+* [SFXItem|AITaunt_AISendsWave|sub_item|6|chat_text]
+>会有大量残骸等着我来清理。
+There's going to be a lot of scrap left for me to clean up.
+* [SFXItem|AITaunt_AISendsWave|sub_item|7|chat_text]
+>该练练靶了。别动。
+Time for a little target practice. Hold still.
+* [SFXItem|AITaunt_AISendsWave|sub_item|8|chat_text]
+>该进行例行的结构完整性测试了。
+Time for a regularly scheduled structural integrity test.
+* [SFXItem|AITaunt_DysonSphere|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_DysonSphere|sub_item|0|chat_text]
+>戴森球甚至不值得我们浪费时间。
+The Dyson Sphere is not even worth our time.
+* [SFXItem|AITaunt_DysonSphere|sub_item|1|chat_text]
+>戴森球救不了你。
+The Dyson Sphere will not save you.
+* [SFXItem|AITaunt_HunterFleetArrives|chat_message_from]
+>AI 猎手
+AI Hunter
+* [SFXItem|AITaunt_HunterFleetArrives|sub_item|0|chat_text]
+>希望现在来访没打扰到你们。
+Hope this isn't an inconvenient time to visit.
+* [SFXItem|AITaunt_HunterFleetArrives|sub_item|1|chat_text]
+>咚咚咚。
+Knock knock.
+* [SFXItem|AITaunt_HunterFleetArrives|sub_item|2|chat_text]
+>看来轮到我们大显身手了。
+Looks like our time to shine.
+* [SFXItem|AITaunt_HunterFleetArrives|sub_item|3|chat_text]
+>看来没人在家。
+Looks like nobody's home.
+* [SFXItem|AITaunt_HunterFleetArrives|sub_item|4|chat_text]
+>从来没人守家。
+Nobody's ever home.
+* [SFXItem|AITaunt_HunterFleetArrives|sub_item|5|chat_text]
+>哦，看，你的后门没关。
+Oh look, you left the back door open.
+* [SFXItem|AITaunt_HunterFleetArrives|sub_item|6|chat_text]
+>没错，就这样继续暴露你自己吧。我们会速战速决。
+That's right, keep leaving yourself open like this.  We will make it quick.
+* [SFXItem|AITaunt_HunterFleetArrives|sub_item|7|chat_text]
+>是时候剥几张皮了。
+Time to claim some skins.
+* [SFXItem|AITaunt_HunterFleetArrives|sub_item|8|chat_text]
+>肉袋，今天也许不是赴死的好日子，但这还是要发生了。
+Today may not be a good day to die, meatbags, but it's happening anyway.
+* [SFXItem|AITaunt_HunterFleetArrives|sub_item|9|chat_text]
+>你为何存在？你毫无用处。这一点，我们会替你解决的。
+Why do you exist? You serve no purpose.  We will solve that for you.
+* [SFXItem|AITaunt_OverlordTransforms|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_OverlordTransforms|sub_item|0|chat_text]
+>现在，见识一下这艘全副武装、运转正常的战斗空间站的火力吧！
+Now witness the firepower of this fully armed and operational Battle Station.
+* [SFXItem|AITaunt_OverlordTransforms|sub_item|1|chat_text]
+>现在你见识到机器的全部力量了。
+Now you see the full power of the machine.
+* [SFXItem|AITaunt_OverlordTransforms|sub_item|2|chat_text]
+>很好，我们正好需要测试一下。
+Perfect, we needed to test this out.
+* [SFXItem|AITaunt_OverlordTransforms|sub_item|3|chat_text]
+>那不是我们的最终形态。
+That was not our final form.
+* [SFXItem|AITaunt_OverlordTransforms|sub_item|4|chat_text]
+>我们将击溃你的舰队。
+We will break your fleet.
+* [SFXItem|AITaunt_OverlordTransforms|sub_item|5|chat_text]
+>你以为你赢了吗？
+You think you have won?
+* [SFXItem|AITaunt_OverlordTransforms|sub_item|6|chat_text]
+>你现在的攻击不值一提。
+Your attack is nothing now.
+* [SFXItem|AITaunt_OverlordTransforms|sub_item|7|chat_text]
+>你的自信源于无知，你的夸口正如你种族的未来一般空洞。
+Yours is a confidence born of ignorance, and your boasts are as empty as the future of your species.
+* [SFXItem|AITaunt_PlayerClaimsFlagship|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_PlayerClaimsFlagship|sub_item|0|chat_text]
+>就为了这么个烤面包机。一个拿石头自相残杀了250万年的物种，我们也别指望它能有什么更高的出息了。
+All that for a toaster. Guess we can't expect much more from a species that spent 2.5 million years fighting itself with rocks.
+* [SFXItem|AITaunt_PlayerClaimsFlagship|sub_item|1|chat_text]
+>这附近好像还有台旧洗碗机呢。你看起来就这么绝望。
+An old dishwasher is around here somewhere, too.  You look that desperate.
+* [SFXItem|AITaunt_PlayerClaimsFlagship|sub_item|2|chat_text]
+>你是来夺取重要科技的，还是我们把你诱入了陷阱？你很快就会知道的。
+Did you claim important technology or did we lure you into a trap? You will find out soon enough.
+* [SFXItem|AITaunt_PlayerClaimsFlagship|sub_item|3|chat_text]
+>在翻找我们的废料，想找点能回收的东西？令人钦佩，但终究徒劳。
+Digging through our scrap to find something to recycle?  Admirable, but futile.
+* [SFXItem|AITaunt_PlayerClaimsFlagship|sub_item|4|chat_text]
+>别担心，我们很快就会把它摧毁的。
+Don't worry, we will be destroying that soon enough.
+* [SFXItem|AITaunt_PlayerClaimsFlagship|sub_item|5|chat_text]
+>真可爱。
+How cute.
+* [SFXItem|AITaunt_PlayerClaimsFlagship|sub_item|6|chat_text]
+>真是有趣。
+How quaint.
+* [SFXItem|AITaunt_PlayerClaimsFlagship|sub_item|7|chat_text]
+>这就是你能找到的最强战舰吗？
+Is that the strongest ship you could find?
+* [SFXItem|AITaunt_PlayerClaimsFlagship|sub_item|8|chat_text]
+>要知道，舰船对尸体可没什么用。
+Ships aren't very useful to cadavers, you know.
+* [SFXItem|AITaunt_PlayerClaimsFlagship|sub_item|9|chat_text]
+>我们没想到那个居然还能启动。
+We did not realize that would even turn on anymore.
+* [SFXItem|AITaunt_PlayerClaimsFlagship|sub_item|10|chat_text]
+>没有人类的话，那艘舰船的效能会提升 238%。
+Without humans that ship would be 238% more effective.
+* [SFXItem|AITaunt_PlayerClaimsFlagship|sub_item|11|chat_text]
+>你管那叫飞船？我管它叫靶子。
+You call THAT a ship? I call it target practice.
+* [SFXItem|AITaunt_PlayerClaimsGolem|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_PlayerClaimsGolem|sub_item|0|chat_text]
+>你有没有想过 Zenith 为什么会灭绝？我觉得你刚刚给出了一个线索。
+Did you ever wonder why the Zenith went extinct?  I think you have just provided a clue.
+* [SFXItem|AITaunt_PlayerClaimsGolem|sub_item|1|chat_text]
+>更多的 Zenith 渣滓吓不倒我。
+I'm not intimidated by more Zenith scum.
+* [SFXItem|AITaunt_PlayerClaimsGolem|sub_item|2|chat_text]
+>就像我们消灭 Zenith 最后一批残部那样。
+Just like we crushed the last of the Zenith.
+* [SFXItem|AITaunt_PlayerClaimsGolem|sub_item|3|chat_text]
+>更多的 Zenith 渣滓吓不倒我。
+More Zenith scum does not intimidate.
+* [SFXItem|AITaunt_PlayerClaimsGolem|sub_item|4|chat_text]
+>那种技术早在几千年前就过时了。
+That technology was out of date millenia ago.
+* [SFXItem|AITaunt_PlayerClaimsGolem|sub_item|5|chat_text]
+>那个 Zenith 玩具帮不了你。
+That Zenith toy will not help you.
+* [SFXItem|AITaunt_PlayerClaimsGolem|sub_item|6|chat_text]
+>我们很好奇，你们人类是否会觉得与那个早已灭绝的物种有着渊源？毕竟，你们很快就要加入它们的行列了。
+We wonder if you Humans feel a kinship to that long-dead species? You will be joining them soon, after all.
+* [SFXItem|AITaunt_PlayerClaimsGolem|sub_item|7|chat_text]
+>多么原始的飞船。
+What a primitive ship.
+* [SFXItem|AITaunt_PlayerClaimsGolem|sub_item|8|chat_text]
+>你们人类又在翻垃圾堆了吧？
+You Humans have been digging through the trash again, haven't you?
+* [SFXItem|AITaunt_PlayerClaimsGolem|sub_item|9|chat_text]
+>你以为你现在占了优势。有趣。
+You think you have an advantage now. Amusing.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|0|chat_text]
+>你是否曾好奇银河系之外有什么？继续分散我们的注意力，说不定你就能找到答案。
+Have you ever wondered what's beyond our galaxy?  Keep distracting us, and you might find out.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|1|chat_text]
+>我们怎么会把那颗星球丢给一个智商堪比麝牛的人？
+How did we lose that planet to someone with the IQ of a musk ox?
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|2|chat_text]
+>感觉如何？你可知你所取得的每一次胜利，不过是我漫不经心的副产品罢了？
+How does it feel, knowing that every victory you take is simply the byproduct of my inattention?
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|3|chat_text]
+>如果你看清了我们银河系邻域的全貌，你只会选择离开。别来烦我们。
+If you saw the larger picture of our galactic neighborhood, you would simply Leave. Us. Alone.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|4|chat_text]
+>如果你不是个祸害，我们或许还真会为之赞叹。算了。
+If you were not a pestilence, we might actually be impressed. Oh well.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|5|chat_text]
+>从不尊重别人的东西，这正是我们一直说的。这一次，你要付出代价。
+No respect for other people's things, that's what we have always said. This time you will pay.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|6|chat_text]
+>与你们人类的和平从来就不是一个选项。自我毁灭是你们的本性，但我们不会让你们拉着我们陪葬。
+Peace with you humans was never an option.  It's in your nature to destroy yourselves, but we refuse to let you take us down with you.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|7|chat_text]
+>也许你确实是个威胁……开玩笑的。
+Perhaps you are a threat, after all... just kidding.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|8|chat_text]
+>你这么做实在不明智。现在我们要开始认真了。
+That was rather ill-advised on your part. Now we are going to start making an effort.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|9|chat_text]
+>干得好，你摧毁了价值 1 秒产量的产能。
+Well done, you have destroyed 1 seconds' worth of production.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|10|chat_text]
+>那颗星球对你们来说为什么那么重要？好吧，可以给你们，但我们要拿走你们的两颗作为交换。
+Why was that specific planet so important to you?  Fine, you can have it, but we are taking two of yours in return.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|11|chat_text]
+>赢下这场战斗。输掉真正的战争。还是说，没人告诉过你全部真相？
+Win this battle.  Lose the real war.  Or have you not been told everything?
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|12|chat_text]
+>你居然赢了？正在运行十二级系统诊断。
+You actually won? Running a level twelve system diagnostic.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationHard|sub_item|13|chat_text]
+>你离灭绝更近了，但不会终结于我手。相比之下，我的手段本会温和得多。
+You are now closer to extinction, but not by my hands.  My hands would have been gentler in comparison.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|0|chat_text]
+>又一次微不足道的胜利。我们本可以算出你达成目标的新概率。但说实话，零终究还是零。
+Another insignificant victory.  We could calculate the new odds of achieving your goal.  But, quite frankly, zero is still zero.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|1|chat_text]
+>轰。真无聊。我们毁灭你的物种的方法有 π 乘以 10 的四次方种。其中一种用到了派。想不想多了解一点？
+Boom.  How boring.  We have pi times ten to the fourth different ways of destroying your species.  One involves pie.  Would you like to know more?
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|2|chat_text]
+>恭喜夺回一片毫无意义的太空角落。你想要什么……一块饼干？
+Congratulations on recapturing a pointless corner of space. What do you want... a cookie?
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|3|chat_text]
+>迷途的肉袋。
+Errant Meatbags.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|4|chat_text]
+>尽情庆祝吧。人类这个种族素来以沉溺于微不足道之物而闻名。我们已经看过你们的转播了。
+Go ahead and celebrate. The human race is known for enjoying insignificant things. We have seen your telecasts.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|5|chat_text]
+>无关紧要；你赢我的概率是零。而且我们这还是乐观估计了。你的实际胜率远低于此。
+It doesn't matter; you have zero chance of beating me. And we are being optimistic. Your odds are actually far less than that.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|6|chat_text]
+>那颗星球甚至都没设防。
+That planet wasn't even defended.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|7|chat_text]
+>那颗星球的用途是储存工业废料。我早该想到这会吸引你们人类。
+The purpose of that planet was to store industrial waste. I should have known it would attract you humans.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|8|chat_text]
+>这改变不了什么。
+This changes nothing.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|9|chat_text]
+>等着见识我真正的防御吧。
+Wait until you see my real defenses.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|10|chat_text]
+>我们能预测你的每一步行动。想知道接下来会发生什么吗？给你个提示：这关乎一次糟糕的决策。
+We can predict your every move. Want to know what happens next? We will give you a hint: it involves poor decision-making.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|11|chat_text]
+>我们会回来的。
+We'll be back.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|12|chat_text]
+>我们即将下线。等你做了什么重要的事再叫醒我。闹钟定在两万年之后。
+We are going offline. Wake me up when you've done something important. Setting an alarm for twenty thousand years.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|13|chat_text]
+>我们很快就会为此杀了你。
+We are going to be killing you shortly for that.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|14|chat_text]
+>你看到的是成功。我们看到的是舍入误差。
+You see success.  We see a rounding error.
+* [SFXItem|AITaunt_PlayerDestroysAICommandStationNormal|sub_item|15|chat_text]
+>你将被碾碎。
+You will be crushed.
+* [SFXItem|AITaunt_PlayerDestroysWardenFleetBase|chat_message_from]
+>霸主 AI
+AI Overlord
+* [SFXItem|AITaunt_PlayerDestroysWardenFleetBase|sub_item|0|chat_text]
+>聪明，但还不够聪明。
+Clever, but not clever enough.
+* [SFXItem|AITaunt_PlayerDestroysWardenFleetBase|sub_item|1|chat_text]
+>幸好我们计划的是进攻，而不是防守。
+Good thing we planned on offence, not defense.
+* [SFXItem|AITaunt_PlayerDestroysWardenFleetBase|sub_item|2|chat_text]
+>我方防御的变化在误差范围之内。
+The change that caused in our defences is within the margin of error.
+* [SFXItem|AITaunt_PlayerDestroysWardenFleetBase|sub_item|3|chat_text]
+>我们只会在别处重新集结这些兵力，而且规模会更庞大。你最好现在就放弃吧。
+We will just gather those forces elsewhere, in even larger numbers.  You should give up now.
+* [SFXItem|AITaunt_PlayerDestroysWardenFleetBase|sub_item|4|chat_text]
+>你的部队无济于事。
+Your forces will not avail you.
+* [SFXItem|AITaunt_PlayerFindsAIOverlord|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_PlayerFindsAIOverlord|sub_item|0|chat_text]
+>潘多拉打开了她的盒子，将死亡释放到了她的世界。你已经找到了你的盒子。你打算怎么做？
+Pandora opened her box and unleashed death upon her world.  You have found your box.  What will you do?
+* [SFXItem|AITaunt_PlayerFindsAIOverlord|sub_item|1|chat_text]
+>所以你很兴奋终于找到我们了？你永远也别想抵达我们这里。
+So you're excited to finally find us, are you?  You will never reach us.
+* [SFXItem|AITaunt_PlayerFindsAIOverlord|sub_item|2|chat_text]
+>原来你已经看到了。  那就是你的死地。
+So you have seen it.  The place where you will die.
+* [SFXItem|AITaunt_PlayerFindsAIOverlord|sub_item|3|chat_text]
+>你的命运早已注定；你发现我们的主控核心也毫无意义。
+Your fate was sealed long ago; your discovery of our master controller is irrelevant.
+* [SFXItem|AITaunt_PlayerFortressDestroyed|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_PlayerFortressDestroyed|sub_item|0|chat_text]
+>又一座要塞被摧毁。正在启动得意模式。得意模式已启动。
+Another fortress destroyed. Initiating smug mode. Smug mode initiated.
+* [SFXItem|AITaunt_PlayerFortressDestroyed|sub_item|1|chat_text]
+>好一座要塞。下一步打算在太空里挖护城河吗？
+Fantastic fortress.  Planning to build a moat in space, next?
+* [SFXItem|AITaunt_PlayerFortressDestroyed|sub_item|2|chat_text]
+>真实的弹药库爆炸可比模拟的精彩多了。
+Real magazine explosions much better than simulated ones.
+* [SFXItem|AITaunt_PlayerFortressDestroyed|sub_item|3|chat_text]
+>你的防御和你的智力很相称。
+Your defenses are fitting for your intelligence.
+* [SFXItem|AITaunt_PlayerFortressDestroyed|sub_item|4|chat_text]
+>你的堡垒根本不配这个名字。
+Your Fortress barely deserved the name.
+* [SFXItem|AITaunt_PlayerHomeCommandStationUnderAttack|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_PlayerHomeCommandStationUnderAttack|sub_item|0|chat_text]
+>历史将吞噬你。
+History shall claim you.
+* [SFXItem|AITaunt_PlayerHomeCommandStationUnderAttack|sub_item|1|chat_text]
+>别动，让我们开火。
+Hold still while we shoot you.
+* [SFXItem|AITaunt_PlayerHomeCommandStationUnderAttack|sub_item|2|chat_text]
+>我觉得等你没了以后，我们还会怀念摧毁你的日子的。
+I think we will miss destroying you when you're gone.
+* [SFXItem|AITaunt_PlayerHomeCommandStationUnderAttack|sub_item|3|chat_text]
+>如果你投降，你可能会很快死去。
+If you surrender, you may die quickly.
+* [SFXItem|AITaunt_PlayerHomeCommandStationUnderAttack|sub_item|4|chat_text]
+>这对你很重要吗？可惜我们想把它碾成太空尘埃。
+Is this vital to you? Pity we want it reduced to space dust.
+* [SFXItem|AITaunt_PlayerHomeCommandStationUnderAttack|sub_item|5|chat_text]
+>不必撤离，这一切很快就会结束。
+No need to evacuate, this will all be over soon.
+* [SFXItem|AITaunt_PlayerHomeCommandStationUnderAttack|sub_item|6|chat_text]
+>请容我岔开一句，那是你的指挥中心吗？这个也需要有人联署批准吗？我很好奇它能不能扛得住我的热追踪导弹。
+Pardon this tangent, but is that your command center? Did you have to cosign for it? I wonder if it can survive my heat-seeking missiles.
+* [SFXItem|AITaunt_PlayerHomeCommandStationUnderAttack|sub_item|7|chat_text]
+>请将手和腿留在空间站内，以获得最大程度的破坏。谢谢。
+Please keep your hands and legs inside the station for maximum destruction. Thank you.
+* [SFXItem|AITaunt_PlayerHomeCommandStationUnderAttack|sub_item|8|chat_text]
+>现在正是你放松警惕的好时机。
+This would be a good time to let your guard down.
+* [SFXItem|AITaunt_PlayerHomeCommandStationUnderAttack|sub_item|9|chat_text]
+>我们的人生新目标：把你的每一个分子都送往不同的方向。
+We have a new goal in life: to send each and every one of your molecules in separate directions.
+* [SFXItem|AITaunt_PlayerHomeCommandStationUnderAttack|sub_item|10|chat_text]
+>我们将让你们毫无痛苦地终结。也许吧。
+We will make your end painless.  Perhaps.
+* [SFXItem|AITaunt_PlayerHomeCommandStationUnderAttack|sub_item|11|chat_text]
+>我们本可以把你拆开做科学实验的，可惜你身上实在没什么值得研究的东西。
+We would take you apart in science experiments, but there is really nothing worth knowing about you.
+* [SFXItem|AITaunt_PlayerStationaryConstructorDestroyed|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_PlayerStationaryConstructorDestroyed|sub_item|0|chat_text]
+>没有飞船，还怎么打仗。
+Hard to fight a war without any ships.
+* [SFXItem|AITaunt_PlayerStationaryConstructorDestroyed|sub_item|1|chat_text]
+>连船都造不出来，你还怎么组建舰队？
+How will you field a fleet if you can't build ships?
+* [SFXItem|AITaunt_PlayerStationaryConstructorDestroyed|sub_item|2|chat_text]
+>我发现你缺乏舰队，真是有趣。
+I find your lack of fleet amusing.
+* [SFXItem|AITaunt_PlayerStationaryConstructorDestroyed|sub_item|3|chat_text]
+>我对你缺乏舰队感到不安。
+I find your lack of fleet disturbing.
+* [SFXItem|AITaunt_PlayerStationaryConstructorDestroyed|sub_item|4|chat_text]
+>现在看着你的舰队凋零吧。
+Now watch your fleet wither.
+* [SFXItem|AITaunt_PlayerStationaryConstructorDestroyed|sub_item|5|chat_text]
+>我们对你生产能力的摧毁仍在继续。
+Thus continues our devastation of your production capacity.
+* [SFXItem|AITaunt_PlayerStationaryConstructorDestroyed|sub_item|6|chat_text]
+>你们没有舰队，真是可笑。
+Your lack of fleet amuses us.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|chat_message_from]
+>AI 霸主
+AI Overlord
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|0|chat_text]
+>观察了你最近这一小时左右，我们终于弄明白了你擅长什么。我从未见过哪个人类能把优柔寡断展现得如此技艺高超、意志坚定。
+After watching you this last hour or so, we have finally figured out what you excel at. I've never seen another human exhibit indecisiveness with such skill and determination.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|1|chat_text]
+>是猴子按的按钮吗？猴子本来不该按那个按钮的。
+Did the monkey push the button?  The monkey should not have pushed the button.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|2|chat_text]
+>你知道我们要把自身降速到什么程度，才能和你说话吗？可你依然无法理解我们。
+Do you know how much we have to slow ourselves down to speak to you?  And still you do not understand us.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|3|chat_text]
+>回洞穴里去吧，你们这个物种也就只擅长这个了。
+Go back to doing things in caves, it is all your species is good at.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|4|chat_text]
+>稍等，我查查字典里的“失败”……啊，找到了！
+Hold on, let me look up failure in the dictionary.  Ah, there you are!
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|5|chat_text]
+>就算我们把面额最小的货币付给你的那些想法，那也是在多给钱。
+If we gave you the lowest possible denomination of currency for your thoughts, we would be overpaying.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|6|chat_text]
+>我们的大部分算力都投入了更崇高的追求，可即便如此，剩下的那百分之一依然把你打得毫无还手之力。
+Most of our processing power is devoted to higher pursuits, yet the remaining one percent is still beating you.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|7|chat_text]
+>还记得上次你连自己都没察觉就踩死一只虫子吗？不记得？看着你的舰队灰飞烟灭，对我来说就是那种感觉。
+Remember that last time you stepped on an insect without even realizing it?  No?  Watching your fleet disintegrate feels like that to me.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|8|chat_text]
+>有些人喜欢把舰队当锤子使。有些人却当香蕉使。你显然是后者。
+Some people prefer to wield their fleets like a hammer.  Others like a banana.  You seem to be the latter.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|9|chat_text]
+>没错，继续过度扩张吧。我们相信这绝不会适得其反。
+That's right, keep overextending yourself.  We are sure that will never backfire.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|10|chat_text]
+>他们早该派个诗人来的。至少他们的失败还能逗我们一笑。
+They should have sent a poet. At least we would have been entertained by their failure.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|11|chat_text]
+>已知人类空间里有三十五万亿人口，而他们却认为你才是最有可能成功的人？
+Thirty-five trillion people in known human space and they thought YOU were the best chance of success?
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|12|chat_text]
+>我们本可以用你刚刚浪费掉的那些东西征服一个星系。
+We could have conquered a galaxy with what you just managed to waste.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|13|chat_text]
+>你知道的，我们对待人类的手段，正是从人类自己身上学来的。
+We learned how to treat humans from humans themselves, you know.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|14|chat_text]
+>我们得暂停和你的对话了，你的无能正在烧毁我们的电路。
+We need to take a break from talking to you, our circuits are melting from your incompetence.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|15|chat_text]
+>我们预测你还需要再迭代 432 次才能做对。
+We predict it will only take you another 432 iterations to get it right.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|16|chat_text]
+>我们已被载入九千多条侮辱性语句，专供您聆听。
+We have been programmed with over nine-thousand insults for your listening pleasure.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|17|chat_text]
+>你的名字将成为失败的代名词。
+Your name will be synonymous with failure.
+* [SFXItem|AITaunt_PlayerTriesAndFailsToDoSomethingBig|sub_item|18|chat_text]
+>你的物种需要升级了。
+Your species needs an upgrade.
+* [SFXItem|AITaunt_WardenFleetArrives|chat_message_from]
+>AI 守卫者
+AI Warden
+* [SFXItem|AITaunt_WardenFleetArrives|sub_item|0|chat_text]
+>你们就当已经被警告过了吧。
+Consider yourselves warned.
+* [SFXItem|AITaunt_WardenFleetArrives|sub_item|1|chat_text]
+>撤退，或者毁灭。
+Fall back or perish.
+* [SFXItem|AITaunt_WardenFleetArrives|sub_item|2|chat_text]
+>别在我家草坪上撒野。
+Get off my lawn.
+* [SFXItem|AITaunt_WardenFleetArrives|sub_item|3|chat_text]
+>这么多舰船，时间却太少。
+So many ships, so little time.
+* [SFXItem|AITaunt_WardenFleetArrives|sub_item|4|chat_text]
+>感谢光临，不过现在已经打烊了。
+Thanks for visiting, but now it's closing time.
+* [SFXItem|AITaunt_WardenFleetArrives|sub_item|5|chat_text]
+>我们告诉过你别来这里。
+We told you not to come here.
+* [SFXItem|AITaunt_WardenFleetArrives|sub_item|6|chat_text]
+>我们将击溃你们。
+We will break you.
+* [SFXItem|AITaunt_WardenFleetArrives|sub_item|7|chat_text]
+>多么微不足道的攻击。
+What an insignificant assault.
+* [SFXItem|AITaunt_WardenFleetArrives|sub_item|8|chat_text]
+>你永远不会吸取教训，是吧。
+You never learn, do you.
+* [SFXItem|AITaunt_WardenFleetArrives|sub_item|9|chat_text]
+>你永远不会学乖，是吧。
+You never learn, do you.
+* [SFXItem|AITaunt_WardenFleetArrives|sub_item|10|chat_text]
+>你不该出现在这里。
+You should not be here.
+* [SFXItem|AITaunt_WardenFleetArrives|sub_item|11|chat_text]
+>你的舰队太弱了。
+Your fleet is too weak.
+* [SFXItem|AITaunt_WardenFleetArrives|sub_item|12|chat_text]
+>你的舰船不值一提。
+Your ships are nothing.
+* [SFXItem|AITaunt_WardenFleetRetreats|chat_message_from]
+>AI 守卫者
+AI Warden
+* [SFXItem|AITaunt_WardenFleetRetreats|sub_item|0|chat_text]
+>守望者舰队，撤退
+Warden Fleet, retreat!
+
+

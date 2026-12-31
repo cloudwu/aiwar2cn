@@ -1,0 +1,38 @@
+* [AISentinelAlertLevel|Alert1|display_name]
+>最低警戒
+Lowest Readiness
+* [AISentinelAlertLevel|Alert1|description]
+>该星球的哨兵指挥未察觉到在银河系内针对自身的任何可信威胁。
+Sentinel command at this planet is unaware of any credible threat to itself within the galaxy.
+* [AISentinelAlertLevel|Alert1|extra_notes]
+>在AI失去几个星球之前，这通常是大多数星球的情况。
+This is most planets until the AI has lost a few planets.
+* [AISentinelAlertLevel|Alert2|display_name]
+>远程战备
+Distant Readiness
+* [AISentinelAlertLevel|Alert2|description]
+>此星球的哨兵指挥部已察觉银河系其他区域的威胁，但认为此处无需采取特别预防措施。
+Sentinel command at this planet is aware of threats elsewhere in the galaxy, but does not judge that any special precautions need to be taken at this location.
+* [AISentinelAlertLevel|Alert2|extra_notes]
+>此时大多数星球在AI失去几个星球之后。
+This is most planets after the AI has lost a few planets.
+* [AISentinelAlertLevel|Alert3|display_name]
+>常规战备
+General Readiness
+* [AISentinelAlertLevel|Alert3|description]
+>该星球上的哨兵指挥官并未察觉到任何直接威胁，但认为自己有责任保持警惕，以应对可能发生的意外情况。
+Sentinel command at this planet is not aware of any direct threats to itself, but feels that it has a general duty to remain prepared for the unexpected.
+* [AISentinelAlertLevel|Alert3|extra_notes]
+>由行星上的某些AI设施触发，例如{}、{}或{}。
+This is triggered by certain AI structures on planets, such as troop accelerators, raid engines, or an AI overlord.
+* [AISentinelAlertLevel|Alert4|display_name]
+>高度戒备
+High Readiness
+* [AISentinelAlertLevel|Alert4|description]
+>该星球的哨兵指挥已察觉到直接且可信的威胁，并请求援助以自卫或修复过去袭击造成的损害。
+Sentinel command at this planet is aware of direct and credible threats, and requests aid to defend itself or repair from past assaults.
+* [AISentinelAlertLevel|Alert4|extra_notes]
+>基于最近遭受攻击，或处于对抗敌方星球（例如人类，不仅限于人类）的前线
+This is based on having been attacked recently, or being on the front lines against an enemy planet (such as humans, not only humans).
+
+

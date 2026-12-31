@@ -1,0 +1,803 @@
+* [AIType|FullEnsemble|display_name]
+>完整编组
+Full Ensemble
+* [AIType|FullEnsemble|abbreviation]
+>编队
+Ensemble
+* [AIType|FullEnsemble|description]
+>AI的行星类型极为多样。然而，它通常不会使用任何小众战术……
+Hugely varied AI in terms of what its planets are like. However, it doesn't use any niche tactics... usually.
+* [AIType|SimpleEnsemble|display_name]
+>简易编队
+Simple Ensemble
+* [AIType|SimpleEnsemble|abbreviation]
+>简易编队
+Simple
+* [AIType|SimpleEnsemble|description]
+>在大多数方面与完整编队相似，但缺少一些更复杂的飞船变种。这里有很多内容，但探索时不会发现那么多令人眼花缭乱的奇观。
+Like the full ensemble in most respects, but minus some of the more esoteric ship variants. There's plenty going on here, but not quite so much craziness to discover as you explore.
+* [AIType|Tutorial_01|display_name]
+>教程 01
+Tutorial 01
+* [AIType|Tutorial_01|abbreviation]
+>教程01
+Tutorial01
+* [AIType|Tutorial_01|description]
+>一个基于完整系统但更为简化的AI，只是……去掉了最令人困扰的部分。
+A much more simplified AI that is based around the full ensemble, but just... minus the most distressing stuff.
+* [AIType|Tsunami|display_name]
+>海啸
+Tsunami
+* [AIType|Tsunami|abbreviation]
+>海啸
+Tsunami
+* [AIType|Tsunami|description]
+>专注于向你发动大量波次攻击。同时拥有相当强大的边境侵略能力。
+Focuses on sending lots of Waves against you. Also have quite powerful border aggression.
+* [AIType|WormholeMaster|display_name]
+>虫洞主宰
+Wormhole Master
+* [AIType|WormholeMaster|abbreviation]
+>虫洞大师
+Wormhole Master
+* [AIType|WormholeMaster|description]
+>专精于通过在防御后方生成的异星虫洞传送部队。
+Specializes in sending forces in via Exogalactic Wormholes that spawn behind your defenses.
+* [AIType|Quadratic|display_name]
+>二次型
+Quadratic
+* [AIType|Quadratic|abbreviation]
+>二次
+Quadratic
+* [AIType|Quadratic|description]
+>每次发送普通波次时，它会将自己愿意发送的波次的最小强度翻倍。这通常会导致充能时间大幅延长的波次（在宣布之前），但最终会导致非常巨大的波次。
+With every normal wave it sends, it doubles the minimum strength of wave that it is willing to send. This tends to lead to waves that take much longer to 'charge' (before being announced), but eventually leads to VERY large waves.
+* [AIType|WardenMaster|display_name]
+>特种部队大师
+Special Forces Master
+* [AIType|WardenMaster|abbreviation]
+>守卫大师
+WardenMaster
+* [AIType|WardenMaster|description]
+>获得非常强大的Warden和Hunter舰队。
+Gets very strong Warden and Hunter fleets.
+* [AIType|Sniper|display_name]
+>狙击
+Sniper
+* [AIType|Sniper|abbreviation]
+>狙击手
+Sniper
+* [AIType|Sniper|description]
+>专注于远程舰船和炮塔。
+Focuses on long range ships and turrets.
+* [AIType|ShieldHater|display_name]
+>盾牌憎恨者
+Shield Hater
+* [AIType|ShieldHater|abbreviation]
+>盾牌憎恶者
+Shield Hater
+* [AIType|ShieldHater|description]
+>偏好对防御效果良好的单位。
+Likes units that are good against defenses.
+* [AIType|Thief|display_name]
+>盗贼
+Thief
+* [AIType|Thief|abbreviation]
+>盗贼
+Thief
+* [AIType|Thief|description]
+>偷取你的东西，伙计！
+Steals your stuff, man!
+* [AIType|Zombifyier|display_name]
+>僵尸化装置
+Zombifyier
+* [AIType|Zombifyier|abbreviation]
+>感染者
+Zombifyier
+* [AIType|Zombifyier|description]
+>专注于将你的单位转化为僵尸。
+Focuses on turning your stuff into zombies.
+* [AIType|Ensnarer|display_name]
+>诱捕者
+Ensnarer
+* [AIType|Ensnarer|abbreviation]
+>诱捕者
+Ensnarer
+* [AIType|Ensnarer|description]
+>专注于配备牵引光束的舰船和炮塔。
+Focuses on ships and turrets with tractor beams.
+* [AIType|Turtle|display_name]
+>乌龟
+Turtle
+* [AIType|Turtle|abbreviation]
+>乌龟
+Turtle
+* [AIType|Turtle|description]
+>对自身星球进行严密防御，但对玩家发动的进攻波次极少。拥有庞大的CPAs，可将其防御力量转化为进攻力量。
+Heavily defends its planets, but sends minimal waves against the player. Has large CPAs to turn its defense to offense.
+* [AIType|Reconquista|display_name]
+>Reconquista
+Reconquista
+* [AIType|Reconquista|abbreviation]
+>收复失地
+Reconquista
+* [AIType|Reconquista|description]
+>将几乎所有资源用于反击和从你手中夺回星球。
+Allocates almost all of its resources into counterattacks and recapturing planets from you.
+* [AIType|BarFighter|display_name]
+>Bar战斗机
+Bar Fighter
+* [AIType|BarFighter|abbreviation]
+>Bar战斗机
+BarFighter
+* [AIType|BarFighter|description]
+>对任何攻击其星球的行为做出激烈反应。
+Reacts violently to any attacks on its planets.
+* [AIType|Overreactive|display_name]
+>反应过度型
+Overreactive
+* [AIType|Overreactive|abbreviation]
+>过度反应
+Overreactive
+* [AIType|Overreactive|description]
+>当人类飞船在它的星球上长时间无效死亡时，会发动规模更大的反击。
+Sends much larger Counterattacks when human ships spend a lot of time ineffectually dying on its planets.
+* [AIType|Ghost|display_name]
+>幽灵
+Ghost
+* [AIType|Ghost|abbreviation]
+>幽灵
+Ghost
+* [AIType|Ghost|description]
+>专注于配备隐形技术的舰船和防御设施
+Focuses on ships and defenses with cloaking.
+* [AIType|SledgeHammer|display_name]
+>铁锤
+Sledge Hammer
+* [AIType|SledgeHammer|abbreviation]
+>铁锤
+SledgeHammer
+* [AIType|SledgeHammer|description]
+>发送一波需要更长时间，但波浪规模也更大。
+Takes much longer to send a wave, but as a consequence the waves are also much larger.
+* [AIType|Golemite|display_name]
+>Golemite
+Golemite
+* [AIType|Golemite|abbreviation]
+>戈莱米特 / 缩写
+Golemite
+* [AIType|Golemite|description]
+>在部分星球上使用AI Golems。令人痛苦。
+Uses AI Golems on some of its planets. Painful.
+* [AIType|ViciousRaider|display_name]
+>凶猛突袭者
+Vicious Raider
+* [AIType|ViciousRaider|abbreviation]
+>凶猛突袭者
+ViciousRaider
+* [AIType|ViciousRaider|description]
+>极其注重进攻，且非常热衷于突袭单位。波次预算获得2.2倍加成。
+Extremely offensive orientated, and very keen on raiding units.  Gets a 2.2x bonus to wave budgets.
+* [AIType|Swarmer|display_name]
+>集群体
+Swarmer
+* [AIType|Swarmer|abbreviation]
+>蜂群
+Swarmer
+* [AIType|Swarmer|description]
+>非常喜欢拥有大量群聚型单位，以及那些在死亡时会生成更多单位的单位。
+Rather fond of having lots of swarmer type units, as well as those which spawn more on death.
+* [AIType|FortressBaron|display_name]
+>堡垒男爵
+Fortress Baron
+* [AIType|FortressBaron|abbreviation]
+>堡垒男爵
+FortressBaron
+* [AIType|FortressBaron|description]
+>重型防御，使用额外的堡垒以及稀有的超级堡垒。
+Defends planets heavily, using extra Fortresses as well as the rare Super Fortress in addition.
+* [AIType|PeaceMaker|display_name]
+>和平缔造者
+Peace Maker
+* [AIType|PeaceMaker|abbreviation]
+>和平者
+PeaceMaker
+* [AIType|PeaceMaker|description]
+>拥有比正常情况下更多的轨道质量驱动器和少量额外的离子炮，用于守护他们的星球，同时还有额外的常规防御。
+Has far more Orbital Mass Drivers and a few more Ion Cannons than normal guarding their planets, alongside additional normal defenses.
+* [AIType|Royal|display_name]
+>皇家
+Royal
+* [AIType|Royal|abbreviation]
+>皇家
+Royal
+* [AIType|Royal|description]
+>使用远强于普通单位的Guardians，且总体数量更多。
+Uses far stronger Guardians, plus has more of them in general compared to normal.
+* [AIType|OneWayDoormaster|display_name]
+>单向门主控
+One-Way Doormaster
+* [AIType|OneWayDoormaster|abbreviation]
+>单向门控
+Doormaster
+* [AIType|OneWayDoormaster|description]
+>拥有大量黑洞装置，可在未被破坏的情况下阻止大多数飞船离开。
+Has many Black Hole Machines on its planets, which prevent most ships from leaving while intact.
+* [AIType|Random|display_name]
+>随机
+Random
+* [AIType|Random|abbreviation]
+>随机
+Random
+* [AIType|Random|description]
+>选择一个完全随机的AI类型
+Picks a completely random AI type
+* [AIType|RandomEasier|display_name]
+>随机更简单
+Random Easier
+* [AIType|RandomEasier|abbreviation]
+>随机简易
+Random Easier
+* [AIType|RandomEasier|description]
+>随机选择一个简单AI类型
+Picks a random Easy AI type
+* [AIType|RandomModerate|display_name]
+>随机中等
+Random Moderate
+* [AIType|RandomModerate|abbreviation]
+>随机适中
+Random Moderate
+* [AIType|RandomModerate|description]
+>随机选择一个中等AI类型
+Picks a random Moderate AI type
+* [AIType|RandomHard|display_name]
+>随机困难难度
+Random Hard
+* [AIType|RandomHard|abbreviation]
+>随机困难难度
+Random Hard
+* [AIType|RandomHard|description]
+>随机选择一个困难难度AI类型
+Picks a random Hard AI type
+* [AIType|RandomBrutal|display_name]
+>随机残暴
+Random Brutal
+* [AIType|RandomBrutal|abbreviation]
+>随机残暴
+Random Brutal
+* [AIType|RandomBrutal|description]
+>随机选择一个残暴AI类型
+Picks a random Brutal AI type
+* [AIType|Adaptive|display_name]
+>自适应 AI 完整
+Adaptive Full
+* [AIType|Adaptive|abbreviation]
+>自适应 F
+Adaptive F
+* [AIType|Adaptive|description]
+>在完全随机的AI类型之间循环切换
+Cycles between completely random AI types
+* [AIType|AdaptiveEasier|display_name]
+>自适应简易
+Adaptive Easier
+* [AIType|AdaptiveEasier|abbreviation]
+>自适应简易
+Adaptive E
+* [AIType|AdaptiveEasier|description]
+>在自适应简单AI类型之间循环切换
+Cycles between adaptive Easy AI types
+* [AIType|AdaptiveModerate|display_name]
+>自适应 中等
+Adaptive Moderate
+* [AIType|AdaptiveModerate|abbreviation]
+>自适应 M
+Adaptive M
+* [AIType|AdaptiveModerate|description]
+>在自适应中等AI类型之间循环切换
+Cycles between adaptive Moderate AI types
+* [AIType|AdaptiveHard|display_name]
+>自适应困难难度
+Adaptive Hard
+* [AIType|AdaptiveHard|abbreviation]
+>自适应困难
+Adaptive H
+* [AIType|AdaptiveHard|description]
+>在自适应困难难度AI类型之间循环切换
+Cycles between adaptive Hard AI types
+* [AIType|AdaptiveBrutal|display_name]
+>自适应残暴
+Adaptive Brutal
+* [AIType|AdaptiveBrutal|abbreviation]
+>自适应 B
+Adaptive B
+* [AIType|AdaptiveBrutal|description]
+>在自适应残暴型AI类型之间循环切换
+Cycles between adaptive Brutal AI types
+* [AIType|Geneticist|display_name]
+>基因学家
+Geneticist
+* [AIType|Geneticist|abbreviation]
+>基因学家
+Geneticist
+* [AIType|Geneticist|description]
+>可使用Scourge单位以及常规AI单位。非常危险。
+Has access to Scourge units as well as regular AI units. Very dangerous.
+* [AIType|SpireHammer|display_name]
+>尖塔战锤
+Spire Hammer
+* [AIType|SpireHammer|abbreviation]
+>尖塔战锤
+Spire Hammer
+* [AIType|SpireHammer|description]
+>可使用Fallen Spire和Dark Spire单位以及常规AI单位。
+Has access to Fallen Spire and Dark Spire units as well as regular AI units.
+* [AIType|Vengeful|display_name]
+>复仇者
+Vengeful
+* [AIType|Vengeful|abbreviation]
+>复仇
+Vengeful
+* [AIType|Vengeful|description]
+>每次摧毁其哨站、虫洞门、指挥站、数据中心等设施时，会发动规模相对较小的星系外攻击。实际上，它对很多东西都十分执着。不善于接受批评。
+ This AI retaliates with (relatively) small exogalactic attacks every time you destroy one of its guard posts, warp gates, command stations, data centers... it's kind of attached to a lot of things, actually. Doesn't take criticism well.
+* [AIType|PraetorHard|display_name]
+>市政官
+Aedile
+* [AIType|PraetorHard|abbreviation]
+>元老
+Aedile
+* [AIType|PraetorHard|description]
+>该AI拥有额外射程和强度的护军
+This AI has a Praetorian Guard with a bit of extra range and strength.
+* [AIType|PraetorBrutal|display_name]
+>残暴执政官
+Praetor
+* [AIType|PraetorBrutal|abbreviation]
+>大将
+Praetor
+* [AIType|PraetorBrutal|description]
+>此AI拥有额外范围和强度的近卫军。在小型或高度连接的地图上，若起始位置距离AI母星过近，可能会变得几乎无法克服。
+This AI has a Praetorian Guard with a lot of extra range and strength. 
+
+Can be almost impossible on small or very connected maps where you start too close to the AI homeworld.
+* [AIType|Reservist|display_name]
+>预备役
+Reservist
+* [AIType|Reservist|abbreviation]
+>预备役
+Reservist
+* [AIType|Reservist|description]
+>此AI具有极强的防御性。他们拥有额外的增援部队，其AI储备会比平常更早发现你的深空打击。 
+>
+>随后，该AI会利用这些增援部队发动特别大规模的跨星球攻击。
+This AI is very defensive. They have extra reinforcements, and their AI Reserves will detect your deepstrikes earlier than usual. 
+
+This AI then uses its reinforcements for offense with particularly large Cross Planet Attacks.
+* [AIType|Gladiator|display_name]
+>角斗士
+Gladiator
+* [AIType|Gladiator|abbreviation]
+>角斗士
+Gladiator
+* [AIType|Gladiator|description]
+>可使用Zenith Architrave单位以及常规AI单位。
+Has access to Zenith Architrave units as well as regular AI units.
+* [AIType|Ragnarok|display_name]
+>Ragnarok
+Ragnarok
+* [AIType|Ragnarok|abbreviation]
+>诸神黄昏
+Ragnarok
+* [AIType|Ragnarok|description]
+>可使用黑暗联盟单位（Dark Zenith 和 Dark Spire）以及常规AI单位。
+Has access to Dark Alliance units (Dark Zenith and Dark Spire) as well as regular AI units.
+* [AIType|Beast|display_name]
+>野兽
+The Beast
+* [AIType|Beast|abbreviation]
+>野兽
+Beast
+* [AIType|Beast|description]
+>可使用纳米灾厄单位以及普通AI单位。这种AI极其危险，因为它能在摧毁你的单位后夺取其控制权。
+Has access to Nanocaust units as well as regular AI units. This AI is incredibly dangerous, since it can take control of your units after killing them..
+* [AIType|Jabberwock|display_name]
+>Jabberwock
+Jabberwock
+* [AIType|Jabberwock|abbreviation]
+>咕噜咕噜
+Jabberwock
+* [AIType|Jabberwock|description]
+>可使用来自多种派系的飞船，包括基础游戏及所使用的任何扩展包中的派系。这些可能包括Nanocaust、Scourge、Spire、Dark Zenith和Zenith Architrave。可能还有更多。\n\n这可能是游戏中最难的AI类型。
+Has access to ships from a large variety of factions, from the base game and any expansions you are using. These can include Nanocaust, Scourge, Spire, Dark Zenith and Zenith Architrave. Possibly more.
+
+This may be the hardest AI type in the game.
+* [AIType|Aggressor|display_name]
+>侵略者
+Aggressor
+* [AIType|Aggressor|abbreviation]
+>侵略者
+Aggressor
+* [AIType|Aggressor|description]
+>投入大量资源用于边境侵略。
+Devotes a lot of resources to border aggression.
+* [AIType|Skirmisher|display_name]
+>遭遇战模式
+Skirmisher
+* [AIType|Skirmisher|abbreviation]
+>遭遇战
+Skirmisher
+* [AIType|Skirmisher|description]
+>游戏开始时即可使用Venators。Venators是非常强大的Guardian和Dire Guardian飞船，专门设计用于强力克制特定舰船类型或派系。\n同时拥有强大的边境侵略能力。
+Has access to Venators from the start. Venators are very powerful Guardian and Dire Guardian ships designed to be strong counters to certain ship types or factions.
+
+Also has powerful border aggression.
+* [AIType|Orbital|display_name]
+>轨道
+Orbital
+* [AIType|Orbital|abbreviation]
+>轨道
+Orbital
+* [AIType|Orbital|description]
+>其所有哨站均围绕引力井轨道运行，并可能由轨道炮塔保护。利用额外的轨道防御。
+All of its guardposts orbit around the gravity well and may be protected by orbiting turrets. Makes use of additional orbital defenses.
+* [AIType|Vanguard|display_name]
+>先锋
+Vanguard
+* [AIType|Vanguard|abbreviation]
+>先锋
+Vanguard
+* [AIType|Vanguard|description]
+>高度专注于守护者而非打击载具。类似于皇家，但只能获得普通守护者，而非皇家守护者。
+Heavily focused on Guardians instead of strikecraft. Similar to the Royal, but it only gets regular Guardians, not Royal Guardians.
+* [AIType|Heroic|display_name]
+>英雄
+Heroic
+* [AIType|Heroic|abbreviation]
+>英勇型
+Heroic
+* [AIType|Heroic|description]
+>可使用Templar和Elderling单位以及常规AI单位。危险。 
+>
+>大多数Heroic AI的舰船不会与Necromancer发生任何特殊互动。
+Has access to Templar and Elderling units as well as regular AI units. Dangerous. 
+
+Most of the Heroic AI's ships will not have any special interactions with the Necromancer.
+* [AIType|Panopticon|display_name]
+>全景监狱
+Panopticon
+* [AIType|Panopticon|abbreviation]
+>全景监狱
+Panopticon
+* [AIType|Panopticon|description]
+>几乎每颗星球都有AI之眼，迫使玩家以小股部队谨慎突袭。
+Has an AI Eye on almost every planet, forcing careful raids with small forces.
+* [AIType|Speedster|display_name]
+>速度型
+Speedster
+* [AIType|Speedster|abbreviation]
+>速度型
+Speedster
+* [AIType|Speedster|description]
+>使用快速飞船进行攻击，所有行星上均配备速度放大器。
+Attacks with fast ships and has Speed Magnifiers on all planets.
+* [AIType|NeinzulEnthusiast|display_name]
+>内因苏尔狂热者
+Neinzul Enthusiast
+* [AIType|NeinzulEnthusiast|abbreviation]
+>Neinzul / 狂热者
+Neinzul
+* [AIType|NeinzulEnthusiast|description]
+>使用Neinzul Younglings和Clanlings积极进攻，并在多个星球上拥有Neinzul Clusters和Nests。\n预计会持续遭受围攻。
+Attacks aggressively with Neinzul Younglings and Clanlings, and has Neinzul Clusters and Nests on many planets.  Expect to be constantly swarmed.
+* [AIType|Flenserite|display_name]
+>弗伦泽石
+Flenserite
+* [AIType|Flenserite|abbreviation]
+>弗伦赛rite
+Flenserite
+* [AIType|Flenserite|description]
+>该AI在游戏初期的近卫军中配备有Flenser，并拥有专为突破你的防线而设计的新舰船。
+>
+>它具有异常强烈的边境侵略性，且更倾向于使用CPAs而非波次（波次虽不频繁但强度很高）。
+>
+><color=#ffa132>由于Flenser的强度，没有一两个Spire级盟友的情况下不建议对抗。</color>
+<![CDATA[This AI has a Flenser in its Praetorian Guard at the beginning of the game, and some new ships designed to slice through your defenses.
+
+It has exceptional border aggression, and also prefers CPAs to Waves (which are infrequent but strong).
+
+<color=#ffa132>Not recommended without a Spire-Tier ally or two due to the strength of the Flenser.</color>]]>
+* [AIType|Ametor|display_name]
+>阿梅托尔
+Ametor
+* [AIType|Ametor|abbreviation]
+>Ametor
+Ametor
+* [AIType|Ametor|description]
+>此AI在游戏开始时会获得一艘母舰加入其护军，并且会共享来自Flenserite的舰船。对于认为Flenser过于夸张的玩家而言。
+>
+>它拥有异常强烈的边境侵略性，并且偏好CPAs而非波次（波次虽不频繁但强度较高）。总体而言略弱于Flenserite。
+This AI gets a Mothership in its Praetorian Guard at game start, and also shares ships from the Flenserite. For those who find the Flenser a bit excessive.
+
+It has exceptional border aggression, and also prefers CPAs to Waves (which are infrequent but strong). Overall a bit weaker than the Flenserite.
+* [AIType|Miskatonic|display_name]
+>米斯卡托尼克
+Miskatonic
+* [AIType|Miskatonic|abbreviation]
+>米斯卡托尼克
+Miskatonic
+* [AIType|Miskatonic|description]
+>AI已与意图撕裂现实的克苏鲁恐怖存在结盟，并与众多其他派系并肩作战。\n他们专注于通过常规空间进行跨星球攻击。准备好迎接一场恐怖的战斗吧！
+The AI has allied itself with Lovecraftian horrors intent on shattering reality, alongside many other factions.
+
+They focus on cross planet attacks through normal space. Be prepared for a horrifying battle!
+* [AIType|Shadowen|display_name]
+>影能
+Shadowen
+* [AIType|Shadowen|abbreviation]
+>沙多温
+Shadowen
+* [AIType|Shadowen|description]
+>此AI在游戏开始时其元老卫队中拥有Ravenous Shadow，并拥有多款强大的Shadow舰船。
+>
+>此AI更侧重于使用炮塔和警卫哨站对星球进行重兵防守。
+This AI has a Ravenous Shadow in its Praetorian Guard at the beginning of the game, and a variety of other powerful Shadow Ships.
+
+This AI focuses more on heavily defending its planets with turrets and guard posts.
+* [AIType|Lernean|display_name]
+>勒纳
+Lernaean
+* [AIType|Lernean|abbreviation]
+>勒纳
+Lernaean
+* [AIType|Lernean|description]
+>使用多种Hydra风格单位。还会获得额外的轨道质量驱动器和离子炮。\n其波次会伴随Hydra登陆舰。
+Uses a number of Hydra style units. Also gets additional Orbital Mass Drivers and Ion Cannons.
+
+Their waves come with Hydra Beachheading ships.
+* [AIType|Bandersnatch|display_name]
+>Bandersnatch
+Bandersnatch
+* [AIType|Bandersnatch|abbreviation]
+>Bandersnatch
+Bandersnatch
+* [AIType|Bandersnatch|description]
+>该AI类型会从所有Sidekick Mod AI类型获取单位，并喜欢集中攻击你的指挥站。\n\n该AI类型的工作方式与更危险的Sidekick AI类型（如Miskatonic等）非常相似，但相比它们被大幅削弱。因此你仍能体验新内容，而无需面对太多挑战。
+Gets units from all the Sidekick Mod AI Types, and likes to focus your command stations.
+
+This AI Type works very similarly to the scarier Sidekick AI Types (Miskatonic et al), but it's significantly nerfed from them. So you can still see the new goodies without as many challenges.
+* [AIType|Chivalric|display_name]
+>骑士派
+Chivalric
+* [AIType|Chivalric|abbreviation]
+>骑士
+Chivalric
+* [AIType|Chivalric|description]
+>这种仁慈的AI倾向于最后才攻击你的旗舰。
+>
+>如果你对旗舰被摧毁感到沮丧，这个AI正是你的对手。
+This kindhearted AI prefers to leave your flagships till last.
+
+If you get frustrated with your flagships getting crippled, this AI is for you.
+* [AIType|Deepstriker|display_name]
+>深域打击者
+Deepstriker
+* [AIType|Deepstriker|abbreviation]
+>深击者
+Deepstriker
+* [AIType|Deepstriker|description]
+>此AI的霸主将始终有AI Reserves协助，无论是否处于Deepstrike状态。
+This AI's Overlord will always have the AI Reserves help it regardless of whether it is in Deepstrike
+* [AIType|JubJubBird|display_name]
+>朱布朱布鸟
+Jub Jub Bird
+* [AIType|JubJubBird|abbreviation]
+>JJB / 欢乐鸟
+JJB
+* [AIType|JubJubBird|description]
+>小心‘朱布朱布鸟’！这是一只贾伯沃克，但同时也拥有‘泰坦熔炉’的舰船。这可能比贾伯沃克更难对付。
+Beware the Jub Jub Bird! This is the Jabberwock, but also has ships from Forge of Titans. This might be harder than the Jabberwock.
+* [AIType|Wraith|display_name]
+>幽灵
+Wraith
+* [AIType|Wraith|abbreviation]
+>幽灵
+Wraith
+* [AIType|Wraith|description]
+>此AI类型在其子舰队中使用多种不同类型的舰船。他们在守卫舰队中使用 scourge，在边境侵略中使用tyderian-infused舰船，在元老卫队中使用templar。
+>
+>此外，他们还拥有一支特别强大的猎手舰队，专注于隐形舰船。
+This AI type uses a variety of different ship types in their sub-fleets. They use Scourge in the Warden Fleet, Tyderian-infused ships in the Border Aggression and Templar in the Praetorian Guard.
+
+In addition, they have a particularly powerful Hunter fleet focused on cloaked ships.
+* [AIType|Wanderer_DysonSidekick|display_name]
+>漫游者 / DysonSidekick
+Wanderer
+* [AIType|Wanderer_DysonSidekick|abbreviation]
+>漫游者
+Wander
+* [AIType|Wanderer_DysonSidekick|description]
+>此AI类型的所有Bastion Worlds均位于Nomad Planets，且使用多种单位。\n尤其在游戏早期阶段强调波次战术。
+This AI type has all its Bastion Worlds on Nomad Planets, and uses a wide variety of units.
+
+Has an emphasis on waves in the early game especially.
+* [AIType|Kzinti|display_name]
+>猫科
+Feline
+* [AIType|Kzinti|abbreviation]
+>猫科
+Feline
+* [AIType|Kzinti|description]
+>此AI使用来自Armada帝国的飞船。拥有相当强大的波次攻击。
+This AI uses ships from the Armada Empire. Has pretty powerful waves.
+* [AIType|Tiberian|display_name]
+>泰达尔
+Tidal
+* [AIType|Tiberian|abbreviation]
+>潮汐
+Tidal
+* [AIType|Tiberian|description]
+>该AI使用的飞船被Tiberian强化；被摧毁时通常会生成较弱的飞船，导致持久战。拥有强大的波次攻击
+This AI uses ships infused with Tyderian; they often spawn weaker ships when destroyed, leading to protracted battles. Has powerful waves
+* [AIType|TurretMaster|display_name]
+>炮塔统领
+Turret Master
+* [AIType|TurretMaster|abbreviation]
+>编组
+Ensemble
+* [AIType|TurretMaster|description]
+>对炮塔极度痴迷。
+>
+>在更高难度下，这种AI类型会触发“too many turrets”警告；但不是你报名参加的原因吗？
+Is an excessive fan of turrets.
+
+On higher difficulties, this AI type will trigger the 'too many turrets' warnings; but isn't that what you signed up for?
+* [AIType|Hateful|display_name]
+>憎恨型
+Hateful
+* [AIType|Hateful|abbreviation]
+>憎恨
+Hateful
+* [AIType|Hateful|description]
+>恨之有理！这种AI类型包含玩家最不受欢迎的AI舰船，以及其他令人不快的惊喜。\n您若不喜欢这种AI类型，包退！\n感谢Discord上的一些朋友提供的想法，包括Lord of Nothing、CRCGamer和The Grand Mugwump
+Haters gotta hate! This AI type extensively features players' least favourite AI ships, along with other nasty surprises.
+
+You will hate this AI type or your money back.
+
+Thanks to a number of Discord folks for ideas, including Lord of Nothing, CRCGamer and The Grand Mugwump
+* [AIType|Huntrix|display_name]
+>亨特里克斯
+Huntrix
+* [AIType|Huntrix|abbreviation]
+>Huntrix
+Huntrix
+* [AIType|Huntrix|description]
+>此AI拥有特别强大的猎手舰队。它专为配合猎手难度“Swarm Rush”而设计；要使用该难度，需要禁用“通用难度”并手动设置守卫者和猎手难度。\n\n{}
+This AI has an especially powerful Hunter fleet. It is intended to be paired with the Hunter Difficulty 'Swarm Rush'; to use that, you will need to disable 'Universal Difficulty' and set the Warden and Hunter difficulties manually.
+* [AIType|AdaptiveTurtle|display_name]
+>自适应乌龟
+Adaptive Turtle
+* [AIType|AdaptiveTurtle|abbreviation]
+>自适应乌龟 / Trtl
+Adaptive Trtl
+* [AIType|AdaptiveTurtle|description]
+>在多种优秀防御者AI类型之间切换
+Cycles between AI types that are excellent defenders.
+* [AIType|AdaptiveAggressor|display_name]
+>自适应侵略者
+Adaptive Aggressor
+* [AIType|AdaptiveAggressor|abbreviation]
+>自适应侵略者
+Adaptive Aggr
+* [AIType|AdaptiveAggressor|description]
+>在具有无情攻击的AI类型之间循环切换。
+Cycles between AI types that have relentless attacks.
+* [AIType|AdaptiveLongRange|display_name]
+>自适应远程AI
+Adaptive Long-Range
+* [AIType|AdaptiveLongRange|abbreviation]
+>自适应LR
+Adaptive LR
+* [AIType|AdaptiveLongRange|description]
+>在AI类型之间循环切换，这些AI类型会从远距离对你发动攻击。
+Cycles between AI types that will fight you from long range.
+* [AIType|AdaptiveInfiltrator|display_name]
+>自适应渗透者
+Adaptive Infiltrator
+* [AIType|AdaptiveInfiltrator|abbreviation]
+>自适应渗透者
+Adaptive Inf
+* [AIType|AdaptiveInfiltrator|description]
+>在AI类型之间切换，能够绕过你的前线。
+Cycles between AI types that will sneak past your front lines.
+* [AIType|AdaptiveDenial|display_name]
+>自适应拒绝
+Adaptive Denial
+* [AIType|AdaptiveDenial|abbreviation]
+>自适应犬舍
+Adaptive Den
+* [AIType|AdaptiveDenial|description]
+>在AI类型之间循环切换，这些AI类型会对你的经济或机动性发动攻击。
+Cycles between AI types that will strike against your economy or mobility.
+* [AIType|AdaptivePossessed|display_name]
+>自适应被占据的
+Adaptive Possessed
+* [AIType|AdaptivePossessed|abbreviation]
+>自适应被占
+Adaptive Poss
+* [AIType|AdaptivePossessed|description]
+>在拥有来自其他单一派系舰船的AI类型之间循环切换。
+Cycles between AI types that also have ships from a single other faction.
+* [AIType|AdaptiveChimera|display_name]
+>自适应奇美拉
+Adaptive Chimera
+* [AIType|AdaptiveChimera|abbreviation]
+>自适应奇美拉
+Adaptive Chim
+* [AIType|AdaptiveChimera|description]
+>在AI类型之间循环切换，同时拥有来自多个其他派系的飞船。
+Cycles between AI types that also have ships from multiple other factions.
+* [AIType|AdaptiveVirulent|display_name]
+>自适应恶性AI
+Adaptive Virulent
+* [AIType|AdaptiveVirulent|abbreviation]
+>自适应恶性AI
+Adaptive Vir
+* [AIType|AdaptiveVirulent|description]
+>在受深腐败影响的AI类型之间循环
+Cycles between AI types touched by deep corruption.
+* [AIType|AdaptiveOnslaught|display_name]
+>自适应猛攻
+Adaptive Onslaught
+* [AIType|AdaptiveOnslaught|abbreviation]
+>自适应猛攻
+Adaptive Onsl
+* [AIType|AdaptiveOnslaught|description]
+>在来自DLC2的AI类型之间循环切换。
+Cycles between AI types from DLC2.
+* [AIType|AdaptiveAbyss|display_name]
+>自适应深渊
+Adaptive Abyss
+* [AIType|AdaptiveAbyss|abbreviation]
+>自适应深渊
+Adaptive Abys
+* [AIType|AdaptiveAbyss|description]
+>在DLC3中的AI类型之间循环切换。
+Cycles between AI types from DLC3.
+* [AIType|Cthonic|display_name]
+>冥界
+Cthonic
+* [AIType|Cthonic|abbreviation]
+>克托尼科斯
+Cthonic
+* [AIType|Cthonic|description]
+>该AI会得到来自Malware派系的舰船支援。准备好面对大量daemons！
+This AI is joined by ships from the Malware faction. Expect to see a lot of daemons!
+* [AIType|Tiamat|display_name]
+>提亚马特
+Tiamat
+* [AIType|Tiamat|abbreviation]
+>提亚马特
+Tiamat
+* [AIType|Tiamat|description]
+>该AI使用来自Apkallu玩家类型的舰船。通过其边境侵略施加大量压力。
+This AI wields ships from the Apkallu Player Type. Provides lots of pressure from its Border Aggression.
+* [AIType|Cruel|display_name]
+>残酷
+Cruel
+* [AIType|Cruel|abbreviation]
+>残酷
+Cruel
+* [AIType|Cruel|description]
+>该AI将不择手段狙击你的旗舰。\n还会大量使用远程舰船。
+This AI will stop at nothing to snipe down your flagships. Also uses a lot of long range ships.
+* [AIType|Castellan|display_name]
+>卡斯泰拉
+Castellan
+* [AIType|Castellan|abbreviation]
+>卡斯泰拉
+Castellan
+* [AIType|Castellan|description]
+>该AI会使用岗哨来加固其许多指挥站
+This AI fortifies many of its command stations with Guard Posts.
+
+

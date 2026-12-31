@@ -1,0 +1,56 @@
+* [StateOfMatter|Normal|display_name]
+>普通
+Normal
+* [StateOfMatter|Normal|description_short]
+>实空间中的物体，存在于三个空间维度中，并沿着第四维度（时间）的轴行进。也就是大部分可观测宇宙。
+Objects in realspace, existing in three spatial dimensions and traveling along the axis of the fourth dimension (time).  Aka, most of the observable universe.
+* [StateOfMatter|Normal|description_full]
+>实空间中的物体，存在于三个空间维度中，并沿着第四维度（时间）的轴行进。也就是可观测宇宙的大部分内容。
+Objects in realspace, existing in three spatial dimensions and traveling along the axis of the fourth dimension (time).  Aka, most of the observable universe.
+* [StateOfMatter|5thDimension|display_name]
+>第五维度
+5th Dimension
+* [StateOfMatter|5thDimension|description_short]
+>处于该存在状态的单位无法看见或与实空间中的单位互动，反之亦然。
+Units in this state of existence cannot see or interact with those in realspace, and vice-versa.
+* [StateOfMatter|5thDimension|description_full]
+>处于这一存在状态的单位无法看见或干预真实空间中的单位，反之亦然。极少数单位能够在第三维度与第五维度的空间平面之间穿行。这一高维平面与我们常规平面之间的关系极难理解，而我们才刚刚开始探索它。
+Units in this state of existence cannot see or interact with those in realspace, and vice-versa.  Very few units can pass between the spatial planes of the 3rd and 5th dimensions.  The relationship of this higher plane to our normal one is extremely hard to comprehend, and we are just starting to explore it.
+* [StateOfMatter|DarkEnergy|display_name]
+>暗能量
+Dark Energy
+* [StateOfMatter|DarkEnergy|description_short]
+>由暗能量构成的单位仍然存在于实空间中，但其本质仍鲜为人知。
+Units made up of dark energy still exist within realspace, but their nature is very poorly understood.
+* [StateOfMatter|DarkEnergy|description_full]
+>由暗能量构成的单位仍然存在于实空间中，但其本质仍知之甚少。我们能探测到彼此，但穿越过去却很困难。暗能量占可观测宇宙的68%，暗物质占27%，而普通物质仅占5%。大多数星际航行都得益于暗物质反应堆。
+Units made up of dark energy still exist within realspace, but their nature is very poorly understood.  We can detect one another, but crossing over is hard.  Dark Energy makes up 68% of the observable universe, while dark matter makes up 27%, while normal matter is a mere 5%.  Most space travel is made possible by dark matter reactors.
+* [StateOfMatter|SoloPhase|display_name]
+>Solo 阶段
+Solo-Phase
+* [StateOfMatter|SoloPhase|description_short]
+>物体暂时无法被触及，无论敌方还是友方。
+Objects temporarily beyond all reach, both hostile and friendly.
+* [StateOfMatter|SoloPhase|description_full]
+>暂时脱离一切触及范围的物体，无论敌友。我们的仪器可以探测到它们，甚至能向其下达命令，但在大多数时候，它们只能等待和自我修复。不过，也可以在相位回归正常现实的那一刻将其部署，发动突袭。
+Objects temporarily beyond all reach, both hostile and friendly.  They can be detected by our instruments, and even given orders, but for the most part all they can do is wait and heal.  They could be deployed for a surprise attack on phasing back in to normal reality, as well, however.
+* [StateOfMatter|MultiPhase|display_name]
+>多相态
+Multi-Phase
+* [StateOfMatter|MultiPhase|description_short]
+>处于另一种物质状态的对象，只能与其他多相对象交互。
+Objects in an alternate state of matter that can only interact with other multi-phase objects.
+* [StateOfMatter|MultiPhase|description_full]
+>处于另一种物质状态的对象只能与其他多相对象交互。处于该状态的单位可能只是暂时处于此状态——甚至可能是不情愿的——也可能被有意且永久地设定为守卫这一实空间边带。
+Objects in an alternate state of matter that can only interact with other multi-phase objects.  Units in this state may be in such a state temporarily -- even unwillingly -- or may intentionally and permanently be set to guard this side-band of realspace.
+* [StateOfMatter|SphereShielded|display_name]
+>球形护盾
+Sphere-Shielded
+* [StateOfMatter|SphereShielded|description_short]
+>受球体强化的物体，无法被常规手段锁定。
+Objects empowered by a Sphere in such a way that they cannot be targeted by natural means.
+* [StateOfMatter|SphereShielded|description_full]
+>被球体强化的物体，无法通过常规手段被选为目标
+Objects empowered by a Sphere in such a way that they cannot be targeted by natural means.
+
+

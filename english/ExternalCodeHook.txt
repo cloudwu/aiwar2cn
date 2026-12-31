@@ -1,0 +1,47 @@
+* [ExternalCodeHook|OnJournalFirstQueued|description]
+>当特定最终日志条目首次被排队时触发。即使该日志可能多次发生，也仅会执行一次。
+Executed the first time a specific final journal entry is queued. Will only ever execute once, even if the journal can occur multiple times.
+* [ExternalCodeHook|OnJournalQueued|description]
+>每当有日志条目被加入队列时执行。可能在每个战役中多次发生，但前提是该日志条目可以多次发生。
+Executed whenever a journal entry is queued.  Can occur multiple times per campaign, but only if the journal can occur multiple times.
+* [ExternalCodeHook|OnJournalOpened|description]
+>每当玩家打开日志界面准备阅读时触发，文本显示前执行。
+Executed whenever the journal is opened to be read by the player, just before the text is displayed.
+* [ExternalCodeHook|OnJournalClosed|description]
+>每当日志条目被关闭时执行。
+Executed whenever the journal entry is closed.
+* [ExternalCodeHook|OnCheatCommand|description]
+>模组处理命令消息的机会
+Chance for mods to handle cmd: messages.
+* [ExternalCodeHook|OnUpdateReactiveShipGroups|description]
+>在AI更新其反应性船组后但尚未组合时调用，以便外部代码可以添加更多内容。
+Called after the ai updates its reactive ship groups but before they are composited so external code can add more.
+* [ExternalCodeHook|OnAIPChange|description]
+>当AIP更改时触发
+Called when aip is changed.
+* [ExternalCodeHook|OnEndOfSeeding|description]
+>在星系播种的最后阶段以及当AI重新征服一个星球时被调用。
+Called at the very end of galaxy seeding and when a planet is reconquested by the ai.
+* [ExternalCodeHook|GlobalEntityDescriptionAppender|description]
+>在任何最终状态特定信息结束之前，为任何实体编写工具提示时被调用。
+Called which writting tooltips for any entity, right before any final state-specific messages at the end.
+* [ExternalCodeHook|MainGameVisualsInitialized|description]
+>在ArcenMainGameVisuals存在并完成MainGameCamera设置后立即调用。
+Called immediately after ArcenMainGameVisuals exists and has the MainGameCamera setup.
+* [ExternalCodeHook|LoadExternalData|description]
+>在所有表格初始化之后，于Engine_AIW2.LoadExternalDataLate结束时被调用。
+Called at the end of Engine_AIW2.LoadExternalDataLate after all tables have been initialized.
+* [ExternalCodeHook|ReloadSelectData|description]
+>在 Engine_AIW2.ReloadSelectDataFromXml 结束时被调用，其他表格被调用之后。
+Called at the end of Engine_AIW2.ReloadSelectDataFromXml after other tables have been called.
+* [ExternalCodeHook|PostAllTableInitialize|description]
+>在所有表格调用结束后，于Engine_AIW2.DoPostAllTableInitializeWork的末尾被调用。
+Called at the end of Engine_AIW2.DoPostAllTableInitializeWork after all tables have been called.
+* [ExternalCodeHook|PrepForCompleteReload|description]
+>在mods/DLC更改后重启过程开始时调用。您可以检查它们的'enabled'当前值以确定是否被禁用。
+Called at the beginning the restart process when mods/dlc have been changed. You may check the current value for 'enabled' on them to determine if being disabled.
+* [ExternalCodeHook|OnWorldClear|description]
+>每当调用 ArcenThreading.DoOnWorldClear() 时触发。此事件通常会连续多次被调用，不要用它来初始化内容，仅用于清除内容。当此事件被调用时，World.Instance.IsLoaded 将为 false。与世界一同被清除的所有内容（包括大量基于时间的以及其他池）也将被清除或随后被清除。
+Called whenever ArcenThreading.DoOnWorldClear() is. This is often called multiple times in a row, do not use it to initialize things, just to clear them. World.Instance.IsLoaded will be false when this is called. Everything that is cleared along with the world, which is a fair number of time-based and otherwise pools, will be cleared too or soon after.
+
+

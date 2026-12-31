@@ -1,0 +1,26 @@
+* [Music|Anti-Gravity|description]
+>此曲目来自游戏本体；专为 AI 战争 2 而作
+This track is from the base game; Specifically for AI War 2
+* [Music|Destroyer Of Worlds - Nomad Sunrise-VM|description]
+>此曲目来自游戏本体；由 AIWC 混音改编
+This track is from the base game; Remixed from AIWC
+* [Music|AIRevolution|description]
+>此曲目来自本体游戏；最初出自 AIWC 的 'Ancient Shadows' 扩展包
+This track is from the base game; originally from AIWC's 'Ancient Shadows' expansion
+* [Music|ANewDawn|description]
+>此曲目来自游戏本体；最初出自 AIWC 的“Vengeance of the Machine”扩展包
+This track is from the base game; originally from AIWC's 'Vengeance of the Machine' expansion
+* [Music|Cries of Zenith|description]
+>此曲目来自本体游戏；原出自 AIWC 的“The Zenith Remnant”扩展包
+This track is from the base game; originally from AIWC's 'The Zenith Remnant' expansion
+* [Music|Darkness|description]
+>此曲目来自本体游戏；最初出自 AIWC 的 'Light of the Spire' 扩展包
+This track is from the base game; originally from AIWC's 'Light of the Spire' expansion
+* [Music|Deception|description]
+>此曲目来自本体游戏；最初出自 AIWC 的 'Children of Neinzul' 扩展包
+This track is from the base game; originally from AIWC's 'Children of Neinzul' expansion
+* [Music|Devastator|description]
+>此曲目来自本体游戏；最初出自 AIWC 的“世界毁灭者”扩展包
+This track is from the base game; originally from AIWC's 'Destroyer of Worlds' expansion
+
+

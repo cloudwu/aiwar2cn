@@ -1,0 +1,335 @@
+* [BuildSidebarCategory|Uncategorized|display_name]
+>未分类
+Uncategorized
+* [BuildSidebarCategory|Uncategorized|description]
+>哎呀，看起来有人忘记给这个分类了！请通知开发人员。
+Oops, looks like someone forgot to give this a category!  Please let the devs know
+* [BuildSidebarCategory|Infrastructure|display_name]
+>基础设施
+Infrastructure
+* [BuildSidebarCategory|Infrastructure|description]
+>用于经济和建设目的的无武装设施及单位。
+Unarmed facilities and units that serve economic and construction purposes.
+* [BuildSidebarCategory|Turrets|display_name]
+>炮塔
+Turrets
+* [BuildSidebarCategory|Turrets|description]
+>你需要在行星上部署防御工事！你的移动舰队需要去攻击其他目标，而单个防御工事能够对抗大约十倍数量的移动部队。不过，你也可以在敌方领土建立"滩头阵地"的防御工事，让敌人的生活变得困难，因此请考虑偶尔将Battlestations投送到敌方区域。
+You need turrets on your planets!  Your mobile fleets needs to be off shooting stuff, and turrets are individually able to take on roughly 10x their number in mobile forces.  That said, you can also set up a 'beachhead' of turrets in enemy territory to make their life difficult, so consider bringing Battlestations to the enemy from time to time.
+* [BuildSidebarCategory|OtherDefenses|display_name]
+>其他防御
+Other Defenses
+* [BuildSidebarCategory|OtherDefenses|description]
+>如果你需要保护关键建筑，或在攻击时限制敌方移动，或揭露敌方单位以确认其存在……这就是答案。\n\n{}
+If you want to protect your key structures, or prevent the enemy from moving around too much while you shoot them, or decloak the enemy so you know they're even present... here's the ticket.
+* [BuildSidebarCategory|Minefields|display_name]
+>雷区
+Minefields
+* [BuildSidebarCategory|Minefields|description]
+>想要布置让敌人踩中并引爆的陷阱？这里就是你的选择！
+If you want to lay down traps for enemies to stumble over and blow up in, here you go!
+* [BuildSidebarCategory|StationKeepers|display_name]
+>太空站守卫者
+Station-Keepers
+* [BuildSidebarCategory|StationKeepers|description]
+>大型且危险的移动舰船，但必须停留在本地星球上。
+Large and dangerous mobile ships that nonetheless must stay on the local planet.
+* [BuildSidebarCategory|CommandStations|display_name]
+>指挥站
+Command Stations
+* [BuildSidebarCategory|CommandStations|description]
+>通过将任何一支舰队带到中立星球上，你可以在那里建造一个新的指挥站。
+You can build a new command station on a neutral planet by bringing any of your fleets there.
+* [BuildSidebarCategory|CommandStationUpgrades|display_name]
+>命令升级
+Command Upgrades
+* [BuildSidebarCategory|CommandStationUpgrades|description]
+>如果你解锁了更高级的类型或需求发生变化，可以将指挥站更换为其他类型的指挥站。
+You can swap your command station out for a different one, if you unlock a better type or your needs change.
+* [BuildSidebarCategory|SpireCity|display_name]
+>尖塔城市
+Spire City
+* [BuildSidebarCategory|SpireCity|description]
+>用于建设你的Fallen Spire城的结构 - 随着城市等级提升至7级，每次升级都会解锁更多结构。
+Structures for building up your Fallen Spire city - more unlock with each city level all the way to 7.
+* [BuildSidebarCategory|SpireCityHub|display_name]
+>斯派尔城
+Spire City
+* [BuildSidebarCategory|SpireCityHub|description]
+>建造新的尖塔城市
+Build a new Spire City
+* [BuildSidebarCategory|NecropolisSkeletons|display_name]
+>骷髅
+Skeletons
+* [BuildSidebarCategory|NecropolisSkeletons|description]
+>结构用于改进你的骷髅。
+Structures for improving your skeletons.
+* [BuildSidebarCategory|NecropolisWights|display_name]
+>亡灵
+Wights
+* [BuildSidebarCategory|NecropolisWights|description]
+>用于提升你的 wights 的结构。
+Structures for improving your wights.
+* [BuildSidebarCategory|NecropolisMummies|display_name]
+>木乃伊
+Mummies
+* [BuildSidebarCategory|NecropolisMummies|description]
+>用于提升你的木乃伊的结构。
+Structures for improving your mummies.
+* [BuildSidebarCategory|NecropolisUnitConstructors|display_name]
+>舰船
+Ships
+* [BuildSidebarCategory|NecropolisUnitConstructors|description]
+>用于建造新飞船的结构
+Structures for building new ships.
+* [BuildSidebarCategory|NecromancerUtility|display_name]
+>实用工具 /
+Utility
+* [BuildSidebarCategory|NecromancerUtility|description]
+>用于建造你的Necromancer Necropolis的结构。
+Structures for building up your Necromancer Necropolis.
+* [BuildSidebarCategory|NecromancerDefenses|display_name]
+>防御
+Defenses
+* [BuildSidebarCategory|NecromancerDefenses|description]
+>用于建造防御型结构的结构
+Structures for building defense focused structures.
+* [BuildSidebarCategory|NecromancerNecropoleis|display_name]
+>通灵者死城
+Necropoleis
+* [BuildSidebarCategory|NecromancerNecropoleis|description]
+>建造一座新的亡灵之城。
+Building a new Necropolis.
+* [BuildSidebarCategory|ApkalluLamassuBodies|display_name]
+>拉玛苏躯体
+Lamassu Body
+* [BuildSidebarCategory|ApkalluLamassuBodies|description]
+>为这座Ziggurat的Lamassu选择躯体。一个Lamassu只能拥有一个躯体。
+Selects the Body for this Ziggurat's Lamassu. A Lamassu can have only one body.
+* [BuildSidebarCategory|ApkalluLamassuHeads|display_name]
+>拉玛苏头
+Lamassu Head
+* [BuildSidebarCategory|ApkalluLamassuHeads|description]
+>为这座齐格拉特的拉玛苏选择头颅。头颅可赋予新武器或其他选项。
+Selects Heads for this Ziggurat's Lamassu. Heads grant new weapons or other options.
+* [BuildSidebarCategory|ApkalluLamassuWings|display_name]
+>拉玛苏之翼
+Lamassu Wings
+* [BuildSidebarCategory|ApkalluLamassuWings|description]
+>为本座金字塔的拉玛苏选择翅膀。翅膀赋予新能力。
+Selects Wings for this Ziggurat's Lamassu. Wings grant new abilities.
+* [BuildSidebarCategory|ApkalluDuruGarrisons|display_name]
+>Apkallu驻军
+Apkallu Garrisons
+* [BuildSidebarCategory|ApkalluDuruGarrisons|description]
+>基础阿普卡卢结构
+Basic Apkallu Structures.
+* [BuildSidebarCategory|ApkalluDZPosts|display_name]
+>暗顶据点
+Dark Zenith Posts
+* [BuildSidebarCategory|ApkalluDZPosts|description]
+>为Apkallu授予Dark Zenith舰船
+Grants Dark Zenith ships for the Apkallu.
+* [BuildSidebarCategory|ApkalluSpirePosts|display_name]
+>尖塔哨站
+Spire Posts
+* [BuildSidebarCategory|ApkalluSpirePosts|description]
+>为Apkallu提供尖塔舰船
+Grants Spire ships for the Apkallu.
+* [BuildSidebarCategory|ApkalluZAPosts|display_name]
+>Architrave 哨站
+Architrave Posts
+* [BuildSidebarCategory|ApkalluZAPosts|description]
+>为Apkallu提供Zenith Architrave舰船。
+Grants Zenith Architrave ships for the Apkallu.
+* [BuildSidebarCategory|ApkalluDuruSummoners|display_name]
+>召唤者
+Summoners
+* [BuildSidebarCategory|ApkalluDuruSummoners|description]
+>允许您为Apkallu召唤Outguard。
+Allows you to summon Outguard for the Apkallu.
+* [BuildSidebarCategory|ApkalluDefenses|display_name]
+>Apkallu 防御
+Apkallu Defenses
+* [BuildSidebarCategory|ApkalluDefenses|description]
+>Apkallu的防御结构
+Defensive structures for the Apkallu.
+* [BuildSidebarCategory|ScourgePosts|display_name]
+>灾厄哨站
+Scourge Posts
+* [BuildSidebarCategory|ScourgePosts|description]
+>为Apkallu提供Scourge飞船。
+Grants Scourge ships for the Apkallu.
+* [BuildSidebarCategory|ApkalluTemenShrines|display_name]
+>阿普卡卢神殿
+Temen Shrines
+* [BuildSidebarCategory|ApkalluTemenShrines|description]
+>为您的Temen构造结构。
+Constructs structures for your Temen.
+* [BuildSidebarCategory|ApkalluTemenDefenses|display_name]
+>Temen 防御
+Temen Defenses
+* [BuildSidebarCategory|ApkalluTemenDefenses|description]
+>构造体为你的Temen建造防御结构。
+Constructs defensive structures for your Temen.
+* [BuildSidebarCategory|ApkalluDurus|display_name]
+>要塞
+Strongholds
+* [BuildSidebarCategory|ApkalluDurus|description]
+>建造新的Esangil、Birtu或Duru以获得对这颗星球的控制权。
+Build a new Esangil, Birtu or Duru to grant you control over this planet.
+* [BuildSidebarCategory|ArmadaVaults|display_name]
+>金库
+Vaults
+* [BuildSidebarCategory|ArmadaVaults|description]
+>金库。
+Vaults.
+* [BuildSidebarCategory|ArmadaUtility|display_name]
+>实用工具 /
+Utility
+* [BuildSidebarCategory|ArmadaUtility|description]
+>实用工具。
+Utility.
+* [BuildSidebarCategory|ArmadaDefenses|display_name]
+>防御
+Defenses
+* [BuildSidebarCategory|ArmadaDefenses|description]
+>防御。
+Defenses.
+* [BuildSidebarCategory|ArmadaMinesT1|display_name]
+>水雷
+Mines
+* [BuildSidebarCategory|ArmadaMinesT1|description]
+>建造一个新的水雷。
+Building a new Mine.
+* [BuildSidebarCategory|ArmadaMinesT2|display_name]
+>水雷
+Mines
+* [BuildSidebarCategory|ArmadaMinesT3|display_name]
+>水雷
+Mines
+* [BuildSidebarCategory|ArmadaMinesT4|display_name]
+>水雷
+Mines
+* [BuildSidebarCategory|ArmadaSwarm|display_name]
+>虫群
+Swarm
+* [BuildSidebarCategory|ArmadaSwarm|description]
+>与Swarm相关的结构
+Structures related to the Swarm.
+* [BuildSidebarCategory|ArmadaStarbases|display_name]
+>星际基地
+Starbases
+* [BuildSidebarCategory|ArmadaStarbases|description]
+>建造新的星际基地。
+Building a new Starbase.
+* [BuildSidebarCategory|DysonSpire|display_name]
+>戴森尖塔
+Spire
+* [BuildSidebarCategory|DysonSpire|description]
+>Spire 结构。
+Spire Structures.
+* [BuildSidebarCategory|DysonZenith|display_name]
+>巅峰
+Zenith
+* [BuildSidebarCategory|DysonZenith|description]
+>巅峰结构。
+Zenith Structures.
+* [BuildSidebarCategory|DysonNeinzul|display_name]
+>戴森内兹尔
+Neinzul
+* [BuildSidebarCategory|DysonNeinzul|description]
+>Neinzul 结构
+Neinzul Structures.
+* [BuildSidebarCategory|DysonTemplar|display_name]
+>圣殿骑士
+Templar
+* [BuildSidebarCategory|DysonTemplar|description]
+>圣殿骑士结构。
+Templar Structures.
+* [BuildSidebarCategory|DysonHybrid|display_name]
+>混合型
+Hybrid
+* [BuildSidebarCategory|DysonHybrid|description]
+>混合结构。
+Hybrid Structures.
+* [BuildSidebarCategory|DysonSpireDefenses|display_name]
+>戴森尖塔防御
+Spire Defenses
+* [BuildSidebarCategory|DysonSpireDefenses|description]
+>尖塔防御建筑
+Spire Defensive Structures.
+* [BuildSidebarCategory|DysonZenithDefenses|display_name]
+>Dyson 巅峰防御
+Zenith Defenses
+* [BuildSidebarCategory|DysonZenithDefenses|description]
+>Zenith防御建筑
+Zenith Defensive Structures.
+* [BuildSidebarCategory|DysonNeinzulDefenses|display_name]
+>Neinzul 防御
+Neinzul Defenses
+* [BuildSidebarCategory|DysonNeinzulDefenses|description]
+>Neinzul 防御建筑
+Neinzul Defensive Structures.
+* [BuildSidebarCategory|DysonTemplarDefenses|display_name]
+>戴森圣殿骑士防御
+Templar Defenses
+* [BuildSidebarCategory|DysonTemplarDefenses|description]
+>Templar防御建筑
+Templar Defensive Structures.
+* [BuildSidebarCategory|DysonUtility|display_name]
+>实用工具 /
+Utility
+* [BuildSidebarCategory|DysonUtility|description]
+>实用结构。
+Utility Structures.
+* [BuildSidebarCategory|DysonUpgrades|display_name]
+>升级
+Upgrades
+* [BuildSidebarCategory|DysonUpgrades|description]
+>用于升级您的要塞以解锁新舰船类别的结构。
+Structures that will upgrade your Stronghold to grant new ship classes.
+* [BuildSidebarCategory|DysonEconomy|display_name]
+>经济
+Economy
+* [BuildSidebarCategory|DysonEconomy|description]
+>经济结构
+Economic Structures.
+* [BuildSidebarCategory|DysonStrongholds|display_name]
+>堡垒
+Strongholds
+* [BuildSidebarCategory|DysonStrongholds|description]
+>建造新的戴森要塞。
+Building a new Stronghold.
+* [BuildSidebarCategory|DysonDrills|display_name]
+>戴森钻机
+Drills
+* [BuildSidebarCategory|DysonDrills|description]
+>用于建造钻机。
+For building Drills.
+* [BuildSidebarCategory|DysonSphere|display_name]
+>戴森球 /
+Sphere
+* [BuildSidebarCategory|DysonSphere|description]
+>用于建造戴森球。
+For building a Dyson Sphere.
+* [BuildSidebarCategory|DysonOverloaders|display_name]
+>超载器
+Overloader
+* [BuildSidebarCategory|DysonOverloaders|description]
+>用于建造Overloaders。
+For building Overloaders.
+* [BuildSidebarCategory|ScourgeVassalBuild|display_name]
+>灾厄附庸建造
+Scourge
+* [BuildSidebarCategory|ScourgeVassalBuild|description]
+>建造Scourge结构。
+Building Scourge Structures.
+* [BuildSidebarCategory|SpireSidekickCity|display_name]
+>Spire City Sidekick
+Spire City Sidekick
+* [BuildSidebarCategory|SpireSidekickCity|description]
+>用于建造你的Spire城市的各种结构；每提升一个城市等级，可解锁更多结构，最多7种。
+Structures for building up your Spire city; more unlock with each city level, up to 7.
+
+

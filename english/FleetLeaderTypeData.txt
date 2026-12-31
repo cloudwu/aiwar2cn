@@ -1,0 +1,53 @@
+* [FleetLeaderTypeData|Transport|display_name]
+>运输舰
+Transport
+* [FleetLeaderTypeData|Officer|display_name]
+>军官
+Officer
+* [FleetLeaderTypeData|Battlestation|display_name]
+>战斗要塞
+Battlestation
+* [FleetLeaderTypeData|Citadel|display_name]
+>要塞
+Citadel
+* [FleetLeaderTypeData|MobileSupport|display_name]
+>支援工厂
+Support Factory
+* [FleetLeaderTypeData|SpireLostFrigate|display_name]
+>斯派尔失落护卫舰
+Spire Lost Frigate
+* [FleetLeaderTypeData|HomeArk|display_name]
+>方舟
+Ark
+* [FleetLeaderTypeData|ArmoredGolem|display_name]
+>装甲石像鬼
+Armored Golem
+* [FleetLeaderTypeData|ArtilleryGolem|display_name]
+>炮兵哥布林
+Artillery Golem
+* [FleetLeaderTypeData|RegeneratorGolem|display_name]
+>再生者哥姆
+Regenerator Golem
+* [FleetLeaderTypeData|CursedGolem|display_name]
+>被诅咒的戈雷姆
+Cursed Golem
+* [FleetLeaderTypeData|BotnetGolem|display_name]
+>Botnet 戈雷姆
+Botnet Golem
+* [FleetLeaderTypeData|BlackWidowGolem|display_name]
+>黑寡妇戈莱姆
+Black Widow Golem
+* [FleetLeaderTypeData|HiveGolem|display_name]
+>蜂巢石像鬼
+Hive Golem
+* [FleetLeaderTypeData|DysonZenithMoon|display_name]
+>戴森月球
+Dyson Moon
+* [FleetLeaderTypeData|DarkZenithMoon|display_name]
+>暗顶月
+Dark Zenith Moon
+* [FleetLeaderTypeData|SpireSidekickCommandVessel|display_name]
+>尖塔指挥舰
+Spire Command Vessel
+
+

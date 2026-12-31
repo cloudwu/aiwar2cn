@@ -1,0 +1,86 @@
+* [SettingCategory|Game|display_name]
+>游戏
+Game
+* [SettingCategory|Game|description]
+>游戏本身的基础设置。
+Basic settings for the game itself.
+* [SettingCategory|Expansions|display_name]
+>扩张
+Expansions
+* [SettingCategory|Expansions|description]
+>开启或关闭你所拥有游戏的官方扩展内容。与没有相同内容的多人联机时非常有用。
+Turn on and off official expansions for the game that you own.  Useful for playing multiplayer with friends who don't have the same content.
+* [SettingCategory|Mods|display_name]
+>模组
+Mods
+* [SettingCategory|Mods|description]
+>开启或关闭已安装的非官方玩家模组。适用于与好友联机，或只是想尝试一些不同的内容。
+Turn on and off unofficial player mods for the game that you have installed.  Useful for playing multiplayer with friends, or just trying out different things.
+* [SettingCategory|Performance|display_name]
+>性能
+Performance
+* [SettingCategory|Performance|description]
+>提供多种提升性能的方式，甚至能让配置不足的设备运行游戏。
+A wide variety of ways to improve performance or even let the game run on under-specced machines.
+* [SettingCategory|Automation|display_name]
+>自动化
+Automation
+* [SettingCategory|Automation|description]
+>有时，让你的单位自动完成一些事情，而不必由你手动设置，会更方便。
+Sometimes it's nice to have your units do a few things without you having to set it up.
+* [SettingCategory|Display|display_name]
+>显示
+Display
+* [SettingCategory|Display|description]
+>对游戏画面外观的多项调整。
+Many different adjustments to how the game looks.
+* [SettingCategory|Audio|display_name]
+>音频
+Audio
+* [SettingCategory|Audio|description]
+>控制游戏声音的设置。
+Settings to control how the game sounds.
+* [SettingCategory|Camera|display_name]
+>摄像机
+Camera
+* [SettingCategory|Camera|description]
+>控制摄像机如何运作和显示内容的设置。
+Settings for how the cameras work and display things.
+* [SettingCategory|Networking|display_name]
+>网络
+Networking
+* [SettingCategory|Networking|description]
+>与多人游戏相关的设置。
+Settings relevant for when you are playing multiplayer.
+* [SettingCategory|TooltipCustomization|display_name]
+>提示框自定义
+Tooltip Customization
+* [SettingCategory|TooltipCustomization|description]
+>自定义工具提示显示的选项。
+Options for customizing the tooltips displayed.
+* [SettingCategory|Custom|display_name]
+>自定义
+Custom
+* [SettingCategory|Custom|description]
+>来自模组及其他来源的自定义设置。
+Custom settings from mods and otherwise.
+* [SettingCategory|Debug|display_name]
+>调试
+Debug
+* [SettingCategory|Debug|description]
+>提供大量用于记录日志和调试游戏信息的选项。
+Lots of options for logging and otherwise debugging info about the game.
+* [SettingCategory|Invisible|display_name]
+>隐形
+Invisible
+* [SettingCategory|Invisible|description]
+>不会向玩家显示的隐藏设置，通常从其他位置保存而来。
+Invisible settings that we don't show to the players and are usually saved from somewhere else.
+* [SettingCategory|Apkallu|display_name]
+>Apkallu
+Apkallu
+* [SettingCategory|Apkallu|description]
+>Malware 和 Apkallu 的设置
+Settings for the Malware and Apkallu.
+
+

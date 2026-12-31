@@ -1,0 +1,110 @@
+* [RandomFactionType|PureRandom|display_name]
+>纯随机
+Pure Random
+* [RandomFactionType|PureRandom|description]
+>并且可以在此选择随机派系
+And randomly selectable faction can be chosen here
+* [RandomFactionType|EmpireBuilders|display_name]
+>帝国建造者
+Empire Builders
+* [RandomFactionType|EmpireBuilders|description]
+>这些派系可以征服银河系
+These factions can conquer the galaxy
+* [RandomFactionType|AIEmpowerer|display_name]
+>AI 赋能者
+AI Empowerer
+* [RandomFactionType|AIEmpowerer|description]
+>这些派系会使 AI 更加强大
+These factions make the AI stronger
+* [RandomFactionType|Chaotician|display_name]
+>混乱信徒
+Chaotician
+* [RandomFactionType|Chaotician|description]
+>这些派系能在地图上制造大量混乱，但无法征服银河系
+These factions can cause a lot of chaos on the map, but can't conquer the galaxy
+* [RandomFactionType|MapAlterer|display_name]
+>地图修改器
+Map Alterer
+* [RandomFactionType|MapAlterer|description]
+>这些派系将改造银河地图
+These factions will transform the galaxy map
+* [RandomFactionType|SpireRelated|display_name]
+>螺旋干扰
+Spiral Interference
+* [RandomFactionType|SpireRelated|description]
+>这些派系与 Spire 在银河系中的存在有关
+These factions are related to the Spire's presence in the Galaxy
+* [RandomFactionType|ZenithGalaxy|display_name]
+>天顶星系
+Zenith Galaxy
+* [RandomFactionType|ZenithGalaxy|description]
+>这些派系与 Zenith 种族有关
+These factions are related to the Zenith Race
+* [RandomFactionType|NeinzulAbyss|display_name]
+>Neinzul 深渊
+Neinzul Abyss
+* [RandomFactionType|NeinzulAbyss|description]
+>这些派系与 Neinzul 种族有关
+These factions are related to the Neinzul Race
+* [RandomFactionType|Swarms|display_name]
+>虫群
+Swarms
+* [RandomFactionType|Swarms|description]
+>依靠压倒性的数量而非一场决定性的战斗；这些派系必须主动清剿，否则会滚雪球般失控
+Overwhelming numbers rather than a single decisive fight; these factions need active culling or they'll snowball out of control
+* [RandomFactionType|PassiveWildcards|display_name]
+>被动百搭牌
+Passive Wildcards
+* [RandomFactionType|PassiveWildcards|description]
+>非扩张型派系，通过情境而非领土或战斗来影响游戏局势
+Non-expansionist factions that affect the game situationally rather than through territory or combat
+* [RandomFactionType|DreadConcord|display_name]
+>恐惧协约
+Dread Concord
+* [RandomFactionType|DreadConcord|description]
+>用于为 Balanced Beacons 生成敌对势力的阵营池。
+The pool of factions used to spawn hostile factions for Balanced Beacons.
+* [RandomFactionType|Supportive|display_name]
+>辅助型
+Supportive
+* [RandomFactionType|Supportive|description]
+>极擅长支援盟友的阵营。其中许多需要有一名盟友才能加入。
+Factions that are excellent at supporting allies. Many of them need an ally to join.
+* [RandomFactionType|MalwareOnly|display_name]
+>仅限恶意软件
+Malware Only
+* [RandomFactionType|MalwareOnly|description]
+>单成员池，这样 ComboSlot 就能专门锁定 Malware，而不是从更大的池中随机抽取。
+Single-member pool so a ComboSlot can pin Malware specifically rather than drawing it at random from a broader pool.
+* [RandomFactionType|ZenithArchitraveOnly|display_name]
+>仅限 Zenith Architrave
+Zenith Architrave Only
+* [RandomFactionType|ZenithArchitraveOnly|description]
+>单成员池，这样 ComboSlot 才能精确锁定 Zenith Architrave，而不是从更大的池中随机抽取。
+Single-member pool so a ComboSlot can pin Zenith Architrave specifically rather than drawing it at random from a broader pool.
+* [RandomFactionType|TemplarOnly|display_name]
+>仅限圣殿骑士
+Templar Only
+* [RandomFactionType|TemplarOnly|description]
+>单成员池，这样 ComboSlot 才能精确锁定 Templar（依赖 DLC3 的非 Necromancer 专属变体），而不是从更大的池子里随机抽取。
+Single-member pool so a ComboSlot can pin Templar (the DLC3-dependent, non-Necromancer-specific variant) specifically rather than drawing it at random from a broader pool.
+* [RandomFactionType|DarkZenithOnly|display_name]
+>仅限 Dark Zenith
+Dark Zenith Only
+* [RandomFactionType|DarkZenithOnly|description]
+>单成员池，这样 ComboSlot 就能专门锁定 Dark Zenith，而不是从更大的池中随机抽取。
+Single-member pool so a ComboSlot can pin Dark Zenith specifically rather than drawing it at random from a broader pool.
+* [RandomFactionType|RenegadeSpireOnly|display_name]
+>仅限叛军尖塔
+Renegade Spire Only
+* [RandomFactionType|RenegadeSpireOnly|description]
+>单成员池，这样 ComboSlot 就能锁定 Renegade Spire，而不是从更大的池中随机抽取。
+Single-member pool so a ComboSlot can pin Renegade Spire specifically rather than drawing it at random from a broader pool.
+* [RandomFactionType|AlliedToOneAI|display_name]
+>与一个 AI 结盟
+Allied To One AI
+* [RandomFactionType|AlliedToOneAI|description]
+>所有只能与单个 AI 结盟的派系
+Every faction that can be allied to only a single AI.
+
+

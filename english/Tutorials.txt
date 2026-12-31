@@ -1,0 +1,927 @@
+* [Tutorials|BasicPlanetaryControls|display_name]
+>教程 1 - 星球基础控制
+Tutorial 1 - Basic Planetary Controls
+* [Tutorials|BasicPlanetaryControls|description]
+>行星视图中操作的最基础内容。
+The very basics of the controls in the planet view.
+* [Tutorials|BasicPlanetaryControls|tutorial_step||text_to_show]
+>欢迎参加 AI 战争 2 的第一个教程。本教程将介绍如何移动镜头，以及选择单位和下达命令。
+>
+>当前我们看到的是我们的起始星球。先通过移动镜头来观察一下四周。
+>	
+>首先，将鼠标光标移到屏幕边缘。镜头就会朝那个方向移动。不过对某些人来说这可能相当烦人，所以你可以把它关掉。
+>
+>我们来试试更常规的方式：使用 WASD 键移动镜头，这样我们就能进入下一步。
+>
+><color=#999999>额外提示：按住鼠标中键（或滚轮，视情况而定）即可拖拽平移，这非常方便。</color>
+<![CDATA[Welcome to the first tutorial of AI War 2. This one is about moving the camera, plus selecting and ordering units.
+
+Currently we're looking at our starting planet. Let's have a look around, first by moving the camera around.
+	
+First, move the mouse cursor to the edge of your screen. This will move the camera around in that direction. That can be pretty annoying for some people, though, so you can turn it off if you want.
+
+Let's try something more conventional: use the WASD keys to move your camera around so that we can progress to the next step.
+
+<color=#999999>Extra tip: you can grab-pan if you hold down your middle-mouse button (or scroll wheel as the case may be), which is super handy.</color>]]>
+* [Tutorials|BasicPlanetaryControls|tutorial_step||text_to_show#2]
+>现在试试缩放。你可以用鼠标滚轮（推荐），也可以用键盘上的 Page Up 和 Page Down 键。
+>
+>你可以拉近到战场之中，也可以拉远到能看清这颗星球上的全部。
+>
+><color=#999999>额外提示：默认情况下，缩放会以鼠标光标为中心，如果你不喜欢，可以在设置中关闭。</color>
+<![CDATA[Now try zooming in and out.  You can either use the scroll wheel on your mouse (preferred), or the page up and page down keys on your keyboard.
+                   
+You can get fairly close up to the action, or far out, able to see everything on this planet.
+
+<color=#999999>Extra tip: zooming in focuses on your mouse cursor by default, but you can turn that off in the settings if you prefer.</color>]]>
+* [Tutorials|BasicPlanetaryControls|tutorial_step||text_to_show#3]
+>最后，你可以按住键盘上的 Q 键——如果你有 4 个以上按键的鼠标，也可以按住鼠标的第四键——同时移动鼠标来倾斜镜头。
+>                   
+><color=#999999>值得注意：这在实际游戏中并不算太有用，但它能让你非常快速地获得有趣的电影式视角。而且嘛，也许你会从这些角度发现一些换个角度就看不到的东西。</color>
+<![CDATA[Lastly, you can hold Q on your keyboard --or your fourth mouse button if you have a 4+ button mouse -- and move the mouse to tilt the camera.
+                   
+<color=#999999>Worth Noting: This isn't exactly useful in gameplay, but it does give you fun cinematic views very quickly.  And hey, maybe you'll notice something from those angles that you didn't another way.</color>]]>
+* [Tutorials|BasicPlanetaryControls|tutorial_step||text_to_show#4]
+>你可能已经注意到某个看起来像是飞船的东西。这是一个 {c1.EntityName}。要选中它，可以直接左键点击它，或者在附近按住左键并拖动出一个选择框，松开后即可选中框内的所有单位。
+>	
+>选中护卫舰后，就该让它移动了！把鼠标移到行星上你喜欢的位置，然后点击右键。护卫舰就会开始前往那里。
+>
+>重要提示：行星的可活动区域被称为"重力井"，由漂浮的小行星带标示出来。单位永远无法越过该范围。
+>
+><color=#999999>额外提示：想要暂停游戏，可以按下键盘上的空格键，或者直接打开 ESC 菜单。你想暂停多久都可以。</color>
+<![CDATA[You may have noticed what appears to be some form of ship. This is an {c1.EntityName}. To select it, either left click on it directly, or hold left click nearby, and drag to create a selection box, then release to select everything inside.
+	
+When you have selected the Frigate, it's time to make it move! Move the mouse anywhere on the planet you like, and do a right click. The Frigate will start to go there.
+
+Important note: the playable area of a planet is called the 'gravity well', and is marked by the floating asteroid belt. Units can never move beyond that.
+
+<color=#999999>Extra tip: to pause the game, you can press Spacebar on the keyboard, or just open the ESC menu. Feel free to pause as much or as little as you like.</color>]]>
+* [Tutorials|BasicPlanetaryControls|tutorial_step||text_to_show#5]
+>现在，我们需要给护卫舰找些目标。我们事先在这颗行星上、靠近引力井顶部的位置放置了几个靶机（你可能需要再缩小一些视角才能看到它们）。
+>
+>要让护卫舰攻击其中一个，只需右键点击它。摧毁所有靶机。
+>
+><color=#aaaaaa>额外提示 1：以后你会学到更多有关模式的内容，但现在你可以通过按 V 键将这艘船设为追击模式，让它自动追猎靶机。</color>
+>
+><color=#888888>额外提示 2：你可以使用加号和减号键，或屏幕左下角的按钮轻松调整时间流速，让战斗进行得更快。</color>
+<![CDATA[Now, we'll want some targets for our Frigate. There's a few target drones we've set up beforehand on this planet, near the top of the gravity well (you may need to zoom out more to see them).
+	
+To tell your Frigate to attack one, simply right click on it. Destroy all of the drones.
+
+<color=#aaaaaa>Extra tip 1: You'll learn more about modes in the future, but you can put this ship into Pursuit mode by hitting V and have it automatically chase down the drones itself.</color>
+
+<color=#888888>Extra tip 2: You can easily change the speed of time by using the plus and minus keys, or the buttons on the bottom left of the screen, to make the battle go much quicker if you wish.</color>]]>
+* [Tutorials|BasicGalacticControls|display_name]
+>教程 2 - 基础银河控制
+Tutorial 2 - Basic Galactic Controls
+* [Tutorials|BasicGalacticControls|description]
+>查看和移动银河系中单位的最基本操作。
+The very basics of the controls for viewing and moving units around the galaxy.
+* [Tutorials|BasicGalacticControls|tutorial_step||text_to_show]
+>欢迎来到 AI 战争 2 的第二个教程。本教程将介绍如何使用银河地图、将视角切换到不同的星球，以及在星球之间移动我们的单位。
+>	
+>现在我们看到的是我们的起始星球。我们要查看银河地图，可以通过两种不同的方式进入：
+>
+>我们可以按下键盘上的 TAB 键，或者点击最左上角的当前星球名称。
+Welcome to the second tutorial of AI War 2. This one is about using the galaxy map, sending our view to different planets, and moving our units between them.
+	
+Currently, we're looking at our starting planet. We want to look at the galaxy map, which we can get to through two different ways:
+
+We can either press the TAB button on the keyboard, or click the current planet name in the very top left corner.
+* [Tutorials|BasicGalacticControls|tutorial_step||text_to_show#2]
+>这是银河系。目前没什么可看的。你可以像星球视图一样在这个界面中移动。当前选中的星球会以白色圆圈高亮显示。
+>	按住 CTRL 键即可查看星球名称。若想永久开启，可在设置中找到该选项。
+>
+>我们要将视图移动到 {c1.PlanetName}。方法是点击它将其选中，然后按 TAB，或再次点击最左上角。
+>
+><color=#999999>额外提示 1：你也可以通过双击星球来将视图移动到该星球。</color>
+>
+><color=#999999>额外提示 2：还有第三种方式——按住 CTRL 并左键点击星球。结合 CTRL 可显示星球名称这一点，这是前往特定星球的快捷方法。</color>
+<![CDATA[This is the galaxy. There's not much to see right now. You can move around in this screen just like the planet view. The currently selected planet is highlighted in a white circle.
+	
+To see the names of planets, hold the CTRL key. If you wish to have this on permanently, it is an option in the Settings.
+
+We want to take our view to {c1.PlanetName}. To do so, click on it to select it, then either press TAB or click the very top left corner again.
+
+<color=#999999>Extra tip 1: you can also take your view to a planet by double clicking on it.</color>
+
+<color=#999999>Extra tip 2: there is also a third way - hold CTRL and left click the planet. Combined with the fact CTRL shows you the planet names, this can be a quick way to go to specific planets.</color>]]>
+* [Tutorials|BasicGalacticControls|tutorial_step||text_to_show#3]
+>现在我们看到的是一颗由 AI 控制的星球。我们打算进攻它，但首先需要回到 {c1.PlanetName} 并选中我们的护卫舰。
+>	在观察星球时，你可能注意到了旁边的一些东西。这些是虫洞——每颗星球都通过一系列虫洞相连，单位依靠它们在银河系中移动。
+>
+>它们也是切换所查看星球的另一种方式。要用这个方法回到 {c1.PlanetName}，请按住 CTRL 并点击通往那里的虫洞。
+Now we're looking at an AI controlled planet. We're going to try attacking this, but first we need to go back to {c1.PlanetName} and select our Frigates.
+	
+You might have noticed some things to the side when looking around on a planet. These are wormholes - every planet is connected via a chain of these, and units use them to get around the galaxy.
+
+They are also another way of changing what planet we view. To use this to go back to {c1.PlanetName}, hold CTRL and click the wormhole leading there.
+* [Tutorials|BasicGalacticControls|tutorial_step||text_to_show#4]
+>现在选择一艘护卫舰。我们要把它送入虫洞。
+>	
+>有两种方法，一种在当前视角下就能完成，另一种要在银河地图上进行。这艘护卫舰我们就用第一种方法。
+>
+>就像我们用 CTRL + 点击传送视角一样，按住 CTRL 并右键点击虫洞，就能把这个单位送过去。
+>
+>用这个方法把我们选中的护卫舰送往 {c1.PlanetName}，然后传送视角过去等它。
+Now select one of the Frigates. We're going to send it through a wormhole.
+	
+There are two methods, one we can do from this view, and one on the galaxy map. With this Frigate we'll do the first.
+
+Just like how we sent our view through with CTRL and click, we can send this unit through, by holding CTRL and right clicking on the wormhole.
+
+Use this to send the Frigate we selected to {c1.PlanetName}, then send your view through and wait for it.
+* [Tutorials|BasicGalacticControls|tutorial_step||text_to_show#5]
+>这里有一些敌人，所以我们大概需要让其他护卫舰也一起过来。现在我们试试另一种方法，用我们留下的那些护卫舰。
+>	
+>首先把视角送回我们来的那颗行星，选中我们留在那里的全部 3 艘护卫舰，然后回到星系地图。
+>
+>记住，你可以用 TAB 键，或者点击最左上角的当前行星名称，在行星视图和星系地图视图之间来回切换。
+>
+><color=#999999>额外提示：按下键盘上的 M 键会选中当前行星上所有的军事舰船。</color>
+<![CDATA[There are some enemies here, so we'll probably want our other Frigates to come as well. Now we'll try the other method, using the Frigates we left behind.
+	
+First send your view back to the planet we came from, select all 3 Frigates we left there, then go back to the galaxy map.
+
+Remember you can use the TAB button or clicking on the current planet name in the very top left corner to swap from planet to galaxy map view, and vice versa.
+
+<color=#999999>Extra tip: pressing the M button on the keyboard will select all Military ships on the current planet.</color>]]>
+* [Tutorials|BasicGalacticControls|tutorial_step||text_to_show#6]
+>你可能注意到，右下角仍然选中着我们的护卫舰。我们要把它们派往 {c1.PlanetName}，也就是我们派第一艘护卫舰去的那颗由 AI 控制的星球。
+>
+>这里我们只需右键点击 {c1.PlanetName}。护卫舰就会前往虫洞，并从另一端出现。
+>
+><color=#999999>额外提示 1：在选中单位的情况下将鼠标悬停在星球上，会显示如果你下令前往该星球时它们的预定路径。</color>
+>
+><color=#999999>额外提示 2：你还可以这样做——不是直接命令护卫舰前往 {c1.PlanetName}，而是先把视角移过去，再下达移动或攻击命令，即使护卫舰并不在那里。它们会前往该星球，然后在抵达后执行所给的命令。</color>
+<![CDATA[You might notice in the bottom right corner that we still have our Frigates selected. We want to send them to {c1.PlanetName}, the AI controlled planet we sent the first Frigate to.
+	
+All we have to do here, is simply right click on {c1.PlanetName}. Our Frigates will head to the wormhole and pop out on the other side.
+
+<color=#999999>Extra tip 1: if you hover over planets when you have units selected, it will show their intended path if you order them to go there.</color>
+
+<color=#999999>Extra tip 2: one thing you could also do is instead of ordering the Frigates to merely head to {c1.PlanetName}, you could send your view there first, then give a move or attack order, even though the Frigates aren't there. They'll head to the planet, then perform the given orders upon arriving.</color>]]>
+* [Tutorials|BasicFleetsAndBuilding|display_name]
+>教程 3 - 舰队与建筑基础
+Tutorial 3 - Basics of Fleets And Building
+* [Tutorials|BasicFleetsAndBuilding|description]
+>舰队系统与建筑设施的最基础知识。
+The very basics of the Fleet system and building structures.
+* [Tutorials|BasicFleetsAndBuilding|tutorial_step||text_to_show]
+>欢迎来到 AI 战争 2 的第三个教程。本教程介绍舰队系统的基础知识——我们的每个单位都属于某个舰队——以及如何建造这些单位，包括舰船和建筑。
+>	
+>你会在这颗星球上看到两个新单位：一艘运输旗舰，和一座引力战斗站。
+>
+>选中运输旗舰。
+Welcome to the third tutorial of AI War 2. This one is about the basics of the Fleet system, which every unit of ours is in, as well as building those units, both ships and structures.
+	
+You'll see two new units on this planet, a Transport Flagship, and a Gravitic Battlestation.
+
+Select the Transport Flagship.
+* [Tutorials|BasicFleetsAndBuilding|tutorial_step||text_to_show#2]
+>运输旗舰是一支机动作战舰队的领袖，该舰队由诸如我们之前见过的巡防舰等单位组成。为简化起见，这些具体的巡防舰被排除在此系统之外。
+>	
+>将鼠标悬停在其上，你会在描述中看到诸如 V-Wings、聚变轰炸机和震荡护卫舰等内容。这些就是舰队中当前的单位类型、现有数量和最大数量。目前我们还没有建造任何单位。
+>	
+>现在选择引力战斗站。
+The Transport Flagship is the leader of a mobile combat fleet, which is made up of units such as the Frigates we've seen before. For simplicity, those specific Frigates were kept outside of this system.
+	
+By hovering your mouse over it, you will see in the description mention of things such as V-Wings, Fusion Bombers and Concussion Corvettes. These are the unit types, current and maximum amounts that are in this Fleet. Currently, we don't have any built.
+	
+Now select the Gravitic Battlestation.
+* [Tutorials|BasicFleetsAndBuilding|tutorial_step||text_to_show#3]
+>Gravitic Battlestation 是一支防御舰队的领袖，这支舰队由炮塔和雷区之类的单位组成，它们是无法移动的构造物，我们可以用它们来保卫自己的领土。
+>
+>将鼠标悬停在这里，你就能看到几种炮塔类型以及它们当前的数量和最大数量。我们目前还没有建造其中任何一种。
+>
+>最后这个东西在之前的教程里就出现过，但到现在为止一直没什么用，那就是 Home Command Station。
+>
+>现在就选中它。
+The Gravitic Battlestation is the leader of a defensive fleet, which is made up of things like Turrets and Minefields, immobile structures we can use to defend our territory.
+		
+By hovering your mouse over this, you will see mention of several Turret types and their current and maximum amounts. We also don't have any of these built.
+		
+The last thing has been there in previous tutorials, but hasn't been relevant up to now, and that is the Home Command Station.
+
+Select it now.
+* [Tutorials|BasicFleetsAndBuilding|tutorial_step||text_to_show#4]
+>指挥站是我们控制行星、并利用其资源的手段。从某种意义上说，它们就是这颗行星的舰队领袖。
+>
+>这个指挥站就是我们的母星，一旦它被摧毁，我们就输了。它非常像国际象棋里的国王。
+>		
+>把鼠标悬停在上面，你会看到很多东西，比如工程师、工厂，还有它自带的一些炮塔。
+>
+>我们来建造一些这些舰队所含的单位吧？看看屏幕左侧的侧边栏，这里有若干标签页。
+>
+>你可以随意浏览，但准备好之后，请保持“建造”标签页打开——我们要建一座工厂。
+>
+><color=#999999>额外提示：每个侧边栏标签页都有快捷键，即其名称的首字母，比如 B 对应 Build（建造）。</color>
+<![CDATA[Command Stations are how we control a planet, and make use of the resources there. They are essentially the Fleet Leader of the planet, in a way.
+
+This particular Station is our Home, which if it is destroyed, means we lose. It's very much like a king in chess.
+		
+By hovering your mouse over this, you'll see a bunch of other stuff, like Engineers, Factories, and some Turrets of its own.
+
+How about we get building some of the units that these Fleets contain? Take a look at the left side of the screen, at the sidebar. There's a number of tabs here.
+
+Feel free to take a look through, but when you're ready, keep the Build tab open - we're going to set up a Factory.
+
+<color=#999999>Extra tip: each sidebar tab has a hotkey to open it, all being the first letter of their name, i.e. B for Build.</color>]]>
+* [Tutorials|BasicFleetsAndBuilding|tutorial_step||text_to_show#5]
+>这里你会看到一系列可选项目，按基础设施、炮塔、其他防御设施、Station-Keepers 等类别分组。这里的每一项都会告诉你它的名称、它所属的舰队，并在左侧显示图标。
+>	
+>我们要建造一座工厂，它就在列表靠上的位置，属于基础设施类别。点击它，然后点击星球上的任意位置来放置。
+>	
+>很快就能建好。不过你可以随意按几次加号键，把速度提升到 5 倍，让它更快完成。
+>
+><color=#999999>额外提示：有些人喜欢用较高的速度进行游戏，并配合间歇性暂停（按空格键切换），这是他们常用的游戏方式。这种方式在多人游戏中效果不佳，但单人游戏时非常棒。
+<![CDATA[You will see a list of possible options here, grouped under things such as Infrastructure, Turrets, Other Defenses, and Station-Keepers. Every item here tells you the name of it, what Fleet it belongs to under that, and shows the icon to the left.
+	
+We want to build a Factory, which is very near the top, under Infrastructure. Click it, then click anywhere on the planet to place it.
+	
+It won't take long to finish.  But feel free to press the plus key a few times to bump it up to 5x speed to make it go even faster.
+
+<color=#999999>Extra note: Some folks like playing at higher speeds with periodic pausing (press spacebar to toggle) as their general playstyle.  This is not something that works well in multiplayer, but it's great solo.]]>
+* [Tutorials|BasicFleetsAndBuilding|tutorial_step||text_to_show#6]
+>现在工厂建成后，你应该能看到运输旗舰开始产出单位了。工厂的作用就是为我们那些尚未满编的移动作战舰队补充兵力。这个过程完全是自动的：只要舰队所在的星球与工厂位于同一星球或相邻星球，就会自动补充。工厂建造的单位会直接出现在旗舰处。
+>	
+>刚才那座工厂属于“指挥官”舰队。把鼠标悬停在我们刚建成的这座工厂上，提示框顶部会显示它属于哪支舰队（例如“for planet Murdoch”）。如果你把鼠标悬停在旗舰产出的单位上，比如一架 V-Wing，也会看到类似的信息（“fleet Strike Haread”）。
+>
+>我们来试试从“战斗站”建造一些炮塔，它属于另一支舰队。打开建造标签页中的炮塔部分，找到 {c1.EntityName}。
+>
+>注意名称下方会标明它属于哪支舰队（例如 Classic Defenses）。把鼠标悬停在战斗站上，会告诉我们它是 Classic Defenses 的指挥官，同样显示在提示框顶部（“battlestation Classic Defenses”）。
+>
+>建造一些 {c1.EntityName}。
+>
+><color=#999999>额外提示 1：建造时按住 CTRL 可以一次放置 5 个该单位，而不是 1 个。按住 ALT 可放置 10 个，同时按住两者可放置 50 个！</color>
+>
+><color=#999999>额外提示 2：如果想退出建造模式，可以在空白处点击右键。</color>
+>
+><color=#999999>额外提示 3：建造炮塔时，鼠标周围的大圆圈就是它能攻击敌人的射程范围。</color>
+<![CDATA[You should now see units coming out of the Transport Flagship when the Factory is completed. Factories are how we reinforce mobile combat fleets currently not at maximum capacity. This is completely automatic, and occurs whenever such a fleet is on the same planet, or one adjacent to where a Factory is. Units built by the Factory simply appear at the Flagships.
+	
+That Factory was part of the Command Station fleet. If you hover the mouse over the one we just built, it'll tell you what Fleet it is part of, at the top of the tooltip (i.e. 'for planet Murdoch'). If you hover over the units that came out of the Flagship like a V-Wing, you'll see a similar thing ('fleet Strike Haread').
+
+Let's try building some Turrets from our Battlestation, which is a different Fleet. Look under the Turrets part of the Build tab, and look for the {c1.EntityName}.
+
+Note under the name that it says what Fleet it is part of (i.e. Classic Defenses). Hovering over the Battlestation tells us it is the leader of Classic Defenses, again at the top of the tooltip ('battlestation Classic Defenses').
+
+Build some {c1.EntityName}s.
+
+<color=#999999>Extra tip 1: you can hold CTRL while building to place 5 of the unit at once instead of 1. Holding ALT will place 10, and holding both will place 50!</color>
+
+<color=#999999>Extra tip 2: if you want to leave building mode, you can right click on empty space.</color>
+
+<color=#999999>Extra tip 3: the big circle around your mouse when building a Turret is the range it can attack enemies in.</color>]]>
+* [Tutorials|BasicFleetsAndBuilding|tutorial_step||text_to_show#7]
+>虽然工厂和炮塔这类建筑无法移动，但战斗站（以及后来的要塞，它和战斗站非常相似）可以移动。这一点很重要，因为只有当领袖在场时，我们才能从舰队中建造建筑。之后，领袖可以离开并前往任何地方。而指挥站自然无法移动，因此只能在它自己的星球上建造建筑。
+>	我们来试试在另一个星球上建造一些炮塔。将战斗站派往左上角的 {c1.PlanetName}，并建造一些 {c1.EntityName}。
+>
+><color=#999999>额外提示：你可以在银河地图上选中舰队领袖。只需点击他们所在星球附近的图标，或者像星球视图中选择单位那样拖拽框选。舰队领袖和可占领目标等重要事物的图标通常会显示在银河地图上。</color>
+<![CDATA[While structures such as the Factory and Turrets cannot move, Battlestations (and later Citadels, a very similar thing to Battlestations) can. This is important, because we can only build structures from a Fleet if the Leader is present. After, the Leader can leave and go anywhere. Naturally, Command Stations cannot move and thus can only ever have structures on its own planet.
+	
+Let's try building some Turrets on a different planet. Send the Battlestation to {c1.PlanetName}, at the top left corner, and build some {c1.EntityName}s.
+
+<color=#999999>Extra tip: You can select Fleet Leaders on the galaxy map. Just click on their icon near the planet they're on or drag select, same as selecting units in the planet view. Icons for important things, such as Fleet Leaders and capturables are often visible on the galaxy map.</color>]]>
+* [Tutorials|BasicFleetsAndBuilding|tutorial_step||text_to_show#8]
+>嗯，既然我们看这里，就能发现另一艘运输旗舰，不过它目前是中立状态。不如我们把它夺过来，好增强我们的机动兵力？
+>
+>只有在我们真正控制这颗行星时，才能夺取这类目标。幸运的是，这颗行星已经是中立状态，我们可以不费一兵一卒就建起我们的空间站。如果这颗行星属于 AI，我们就得先摧毁它的空间站。
+>
+>不过，只有机动作战舰队的旗舰才能建造指挥空间站，所以我们需要把运输旗舰调到这里来。
+>
+>完成之后，建造标签页就会显示指挥空间站一栏。选择一艘 Logistical，把它造出来。建造完成后，它就会夺取（或者说占领）这艘新旗舰。
+>
+><color=#999999>额外提示：由于这里没有工程师帮忙，这可能需要一段时间，所以请记住，你可以用加号和减号键，或者屏幕左下角的按钮轻松调整时间流速。</color>
+<![CDATA[Hm, now that we're looking here, we can see another Transport Flagship, but it's currently neutral. How about we capture this so we can strengthen our mobile forces?
+	
+We can only capture things like this if we actually control the planet. Luckily, this planet is neutral already, and we can build our Station without a fight. If the AI owns the planet, we have to destroy their Station first.
+
+However, only the Flagship of a mobile combat fleet can build a Command Station, so we need to bring our Transport Flagship over here.
+
+When you've done that, the Build tab will now show a Command Station section. Pick a Logistical, and build it. When it is finished, it will capture, or claim, the new Flagship.
+
+<color=#999999>Extra tip: this might take a while as we have no Engineers here to help right now, so remember you can easily change the speed of time by using the plus and minus keys, or the buttons on the bottom left of the screen.</color>]]>
+* [Tutorials|BasicFleetsAndBuilding|tutorial_step||text_to_show#9]
+>我们现在有了第二支舰队！我们的机动兵力大幅提升。
+>
+>银河中还有其他可夺取的好东西，夺取方式完全相同。比如这里的金属采集器，它们能给我们带来大部分金属资源。
+>
+>当旗舰修复完成后，舰队中的单位应该就会开始出现，因为我们之前建造的工厂正在运转。
+>
+>不过我们并不需要舰队留在这里，所以现在正是查看舰队标签页的好时机。
+>
+><color=#999999>额外提示：就像 B 键用于建造一样，你可以按键盘上的 F 键打开舰队标签页。</color>
+<![CDATA[Now we have a second Fleet! This is a notable jump in our mobile force strength.
+	
+There are other types of capturable goodies in the galaxy, and they are taken the exact same way. Things such as the Metal Harvesters, of which there are a few here and give us the majority of one of our resources, metal.
+	
+When the Flagship is repaired, the units in the Fleet should start appearing, as the Factory we built earlier is working away.
+
+We have no need for our Fleets to be here, however, so now is a good time to look at the Fleets tab.
+
+<color=#999999>Extra tip: just like B for Build, you can press F on the keyboard to open the Fleets tab.</color>]]>
+* [Tutorials|BasicFleetsAndBuilding|tutorial_step||text_to_show#10]
+>此标签页显示了你当前拥有的所有舰队，它们按当前星球、机动打击、战斗站和指挥站等类别分组。
+>
+>我们的两艘运输旗舰都出现在机动打击类别下，第一艘名为 Strike Haread，新的一艘为 Strike Holent。将鼠标悬停在它们上面会显示一些详细信息，例如当前单位数与最大单位数、范围内是否有工厂，以及其他一些内容。
+>
+>右键点击其中之一，会为我们选中整支舰队。这样我们就能一起指挥它们。左键点击则会打开该舰队的管理界面。
+>
+>左键点击某支机动打击舰队时，会出现一些选项，例如停止工厂为该舰队生产单位、销毁或删除当前位于旗舰以外星球上的单位，或者切换运输模式。我们关注的是运输模式。
+>
+>在此菜单中右键点击新舰队（Strike Holent）将其选中。
+>
+><color=#999999>额外提示 1：你也可以用快捷键选中舰队。每个机动舰队领袖的图标上都会显示其当前快捷键。你可以在管理界面中更改。</color>
+>
+><color=#999999>额外提示 2：按住 C 键然后点击领袖，即可非常快速地打开特定舰队的管理界面。</color>
+<![CDATA[This tab shows all of the Fleets you currently have, grouped under things such as Current Planet, Mobile Strike, Battlestations, and Command Stations.
+	
+Both of our Transport Flagships show up under Mobile Strike, the first one called Strike Haread, and the new one Strike Holent. Hovering over them will give you some details, such as current and maximum unit count, if a Factory is in range, and some other little bits.
+
+If you right click one of these, it will select the entire Fleet for us. This lets us order it around together. Left click will open up the Management screen for that particular Fleet.
+
+If you left click on one of the Mobile Strike Fleets, options such as to stop Factories from producing units for this Fleet, to scrap or delete units currently on different planets to the Flagship, or to toggle Transport Mode will be available. We're interested in the Transport Mode.
+
+Select the new Fleet (Strike Holent) in this menu by right clicking it.
+
+<color=#999999>Extra tip 1: you can select Fleets with hotkeys as well. Each mobile Fleet Leader displays its current hotkey on the icon. You can change this in the Management screen.</color>
+
+<color=#999999>Extra tip 2: you can very quickly get to the Management screen for a specific Fleet by holding C then clicking on the Leader.</color>]]>
+* [Tutorials|BasicFleetsAndBuilding|tutorial_step||text_to_show#11]
+>现在启用运输模式。当前已建造的所有单位都会进入旗舰，启用期间新建的单位也会自动存入其中。
+>
+>将舰队带回 {c1.PlanetName}。你可以尝试关闭运输模式，看看单位是否会出来。
+>
+><color=#999999>额外提示 1：如果选中了舰队或旗舰，可以按 L 键装载。同样，按 U 键即可卸载，完全不需要用到舰队标签页。不过该标签页在选中舰队时仍然很方便！</color>
+>
+><color=#999999>额外提示 2：运输有什么好处？它能让舰队移动得更快，具体取决于旗舰。它还能保护单位免遭敌方火力，如果你打算快速越过 AI 星球去攻击某个目标，这会很有用。</color>
+<![CDATA[Now enable Transport Mode. All of the currently built units will enter the Flagship, and any more that are built while this is enabled are stored inside automatically for us.
+	
+Bring the Fleet back to {c1.PlanetName}. You can try disabling Transport Mode to see the units come out.
+
+<color=#999999>Extra tip 1: if you have the Fleet, or the Flagship selected, you can hit the L button to load. Similarly, you can hit the U button to unload, all without needing the Fleets tab. It can still be handy for selecting the Fleets, though!</color>
+
+<color=#999999>Extra tip 2: what's the benefit of transporting? It means you can move the Fleet around faster, depending on the Flagship. It also protects the units from enemy fire, which is handy if you're planning to rush past AI planets to something you want to attack.</color>]]>
+* [Tutorials|BasicResourcesTechnologyAndHacking|display_name]
+>教程 4 - 资源、技术与黑客基础
+Tutorial 4 - Basics of Resources, Technology, and Hacking
+* [Tutorials|BasicResourcesTechnologyAndHacking|description]
+>可用资源、技术系统以及黑客机制的最基础知识。
+The very basics of the usable resources, the Technology system, as well as how Hacking works.
+* [Tutorials|BasicResourcesTechnologyAndHacking|tutorial_step||text_to_show]
+>欢迎参加《AI 战争 2》的第四个教程。本教程将介绍主要资源、科技的运作方式，以及黑客系统。
+>	
+>首先，让我们再来看一下建造菜单。
+Welcome to the fourth tutorial of AI War 2. This one covers the main resources, how technology works, as well as the hacking system.
+	
+First, let's take another look at the Build menu.
+* [Tutorials|BasicResourcesTechnologyAndHacking|tutorial_step||text_to_show#2]
+>将鼠标悬停在建造标签页中的某个选项上时，会看到一些与我们经济相关的数字。第一个是 <color=#ccccee>金属</color> 消耗，由铁块图标表示；第二个是 <color=#FFDE00>能量</color> 占用，由黄色电池图标表示。
+>	
+><color=#ccccee>金属</color> 用于建造一切。它会随时间由 <color=#ccccee>金属</color> 采集器、人类定居点、可占领建筑和指挥站等产生。建造物品时会随时间持续消耗金属，直到建造完成。<color=#ccccee>金属</color> 来源永远不会枯竭。
+>
+><color=#FFDE00>能量</color> 不是一种被采集、储存和消耗的资源，而是一个可供分配的固定额度。指挥站之类的建筑会提高它，而大多数单位会降低它。如果剩余的 <color=#FFDE00>能量</color> 不足，你就无法建造某些东西。此外，能量耗尽最终会导致力场停止运作。
+>
+>这两种资源的当前数量都显示在屏幕最顶端，旁边就是相同的图标（铁块和黄色电池）。
+>
+>接下来，我们打开科技标签页。
+>
+><color=#999999>额外提示 1：如果你想知道 <color=#ccccee>金属</color> 都花到哪里去了，可以点击屏幕顶部的数量，查看 <color=#ccccee>金属</color> 流向列表。</color>
+>
+><color=#999999>额外提示 2：建造标签页中，建造选项的右侧也会显示 <color=#ccccee>金属</color> 消耗。</color>
+<![CDATA[When you mouse over one of the options in the Build tab, there's some numbers related to our economy. The first is <color=#ccccee>Metal</color> cost, represented by the iron blocks, and the second is <color=#FFDE00>Energy</color> usage, represented by the yellow battery icon.
+	
+<color=#ccccee>Metal</color> is used to construct everything. It's generated over time by things like <color=#ccccee>Metal</color> Harvesters, Human Settlements, Capturable structures, and Command Stations. Metal is spent over time when constructing things until they're complete. <color=#ccccee>Metal</color> sources will never run out.
+
+<color=#FFDE00>Energy</color> is a resource that is not gathered, stored and consumed but rather consist of a set amount that is avaliable for allocation. Things like Command Stations increase it, while most units decrease it. If you don't have enough <color=#FFDE00>Energy</color> left for something, you can't build it. Furthermore, running out of energy will eventually cause forcefields to stop functioning.
+
+Both of these resources current amounts are visible on the very top of the screen, with the same icons nearby (iron blocks and yellow batteries).
+
+Next, let's open the Tech tab.
+
+<color=#999999>Extra tip 1: if you ever wonder where your <color=#ccccee>Metal</color> is going, you can click on the amount on the top of the screen to get a list of <color=#ccccee>Metal</color> flows.</color>
+
+<color=#999999>Extra tip 2: the Build tab also shows the <color=#ccccee>Metal</color> cost to the right of the construction option.</color>]]>
+* [Tutorials|BasicResourcesTechnologyAndHacking|tutorial_step||text_to_show#3]
+>我们能用到的几乎所有东西，都会受到这里某项<color=#7CE9FF>技术</color>的影响。
+>\t
+>有一点非常重要：这些<color=#7CE9FF>技术</color>并不按单位类型划分。多个单位可以同时受益于同一项<color=#7CE9FF>技术</color>，事实上我们就有一个这样的例子。
+>\t
+>将鼠标悬停在每项<color=#7CE9FF>技术</color>上，它会告诉你当前哪些单位会受到影响，以及舰队中哪些你可以夺取的单位也会受到影响。
+>\t
+>研究这些所使用的资源是<color=#7CE9FF>科学</color>，由蓝色的原子图标表示。你可以在顶部看到当前的数量，就像<color=#ccccee>金属</color>和<color=#FFDE00>能量</color>一样。获得<color=#7CE9FF>科学</color>有几种途径，但最主要的一种是从我们已占领的行星中开采。不过它并不是无限的，每颗行星只有有限的储量，尽管可以花费代价重新分配。
+>\t
+>我们来试着升级点什么吧！将核心、穿刺和火炮<color=#7CE9FF>技术</color>各升级一次。
+>\t
+><color=#999999>额外提示：将鼠标悬停在屏幕顶部的<color=#7CE9FF>科学</color>数量上，会显示你哪些行星正在开采科学。</color>
+<![CDATA[Almost everything we can use is affected by one of the <color=#7CE9FF>Technologies</color> in here.
+	
+One very important fact is these <color=#7CE9FF>Technologies</color> are not per unit type. Multiple units can benefit from the same <color=#7CE9FF>Technology</color>, and in fact we have one of those examples.
+
+If you hover over each <color=#7CE9FF>Technology</color>, it will tell you what units you currently have that it will affect, and what units in Fleets you could capture that it would also affect.
+
+The resource used for these is <color=#7CE9FF>Science</color>, represented by the blue atomic icon. You can see your current amount on the top, just like <color=#ccccee>Metal</color> and <color=#FFDE00>Energy</color>. We have a few ways of gaining <color=#7CE9FF>Science</color>, but the main one is extracting it from planets we have captured. However, it is not infinite, and each planet only has a finite amount, although it can be re-allocated for a cost.
+
+Let's try upgrading something! Upgrade Core, Piercing and Artillery <color=#7CE9FF>Technologies</color> once.
+
+<color=#999999>Extra tip: hovering over the <color=#7CE9FF>Science</color> amount on the top of the screen will show you which of your planets are currently extracting science.</color>]]>
+* [Tutorials|BasicResourcesTechnologyAndHacking|tutorial_step||text_to_show#4]
+>刚才你所做的升级，提升的是相关单位的等级（Mark）。等级有一个范围，最低为 1，最高为 7。
+>
+>单位每拥有一个等级，就会提升生命值、伤害等属性，有时还会带来特殊效果，例如牵引光束或资源产量。科技等级还会影响可建造单位的数量上限，比如我们的 V-Wings，但像 <color=#ccccee>金属</color>采集器这类单位则不会。
+>
+>每个拥有等级的单位旁边都会显示一个数字，其颜色随等级不同而变化。从低到高依次为：<color=#fbffbd>I</color>、<color=#ffba00>II</color>、<color=#00deff>III</color>、<color=#60ff00>IV</color>、<color=#ff3000>V</color>、<color=#ff0036>VI</color> 和 <color=#ff00ea>VII</color>
+>
+>游戏策略的一部分，就是根据局势升级合适的科技。举例来说，升级能让许多单位受益的<color=#7CE9FF>科技</color>，可能比只让少数单位受益的<color=#7CE9FF>科技</color>更好，但从长远来看，后者也完全可能更有用。
+>
+>关于升级，最后还有一点需要看看。首先，打开“舰队”标签页。
+<![CDATA[What upgrading those has just done is upgraded the Mark of the relevant units. There is a range, starting from 1 at the lowest, to 7 at highest.
+	
+Each Mark a unit has increases things like health, damage, and sometimes special effects such as tractor beams, or resource production. The technology level also affects the maximum cap of buildable units, like our V-Wings, but things such as <color=#ccccee>Metal</color> Harvesters will not.
+
+Each unit that has Marks has a numeral next to it, which has a different color depending on the Mark. Starting from lowest to highest, they are <color=#fbffbd>I</color>, <color=#ffba00>II</color>, <color=#00deff>III</color>, <color=#60ff00>IV</color>, <color=#ff3000>V</color>, <color=#ff0036>VI</color> and <color=#ff00ea>VII</color>
+
+Part of the strategy of the game is to upgrade the right technology for the situation. For example, upgrading the <color=#7CE9FF>Technology</color> which benefits a lot of your units is probably better than the <color=#7CE9FF>Technology</color> that only benefits a few, but it's entirely possible for the second one to be more useful in the long run.
+
+There's one last bit of upgrading things we should look at. First, open the Fleets tab.]]>
+* [Tutorials|BasicResourcesTechnologyAndHacking|tutorial_step||text_to_show#5]
+>现在我们已经到了这里，请像在上一个教程中操作机动打击舰队那样，左键点击 'Murdoch Cmd' 舰队。你会在靠近顶部的位置看到 '用科学提升舰队等级'。
+>
+>这个功能可以让你花费一些科学资源，永久性地升级这支舰队中的所有单位——即使你失去了这颗星球后又重新夺回、更换了这里的空间站等等，升级依然保留。
+>
+>当你需要提升一点收入或能量时，这会很有用，而且通常非常划算。
+>
+>你也可以对战斗空间站舰队和堡垒舰队做同样的操作，这会同时升级堡垒以及随舰队而来的所有炮塔和工程师。这极其有用。
+>
+>机动舰队也可以升级，但只会升级旗舰。这主要在你拥有军官旗舰时才有用——军官旗舰是一艘强大的 Ark 或 Golem，可以与其他单位并肩作战。
+>
+>现在我们来讲最后一种资源。但首先，你应该用这里的战斗空间站建造一些防御设施——我们可不希望母星毫无防备！
+>
+>然后，我们需要把舰队移动到 {c1.PlanetName}。舰队抵达后，将视角移过去并打开 <color=#3DE799>黑客</color> 标签页。务必把全部舰队都带上！
+>
+><color=#999999>额外提示：在游戏早期用这种方式升级母星，可以带来大量额外收入！</color>
+<![CDATA[Now that we're here, left click on the 'Murdoch Cmd' Fleet, just like you did in the previous tutorial with the Mobile Strike Fleets. You'll see near the top, 'Fleet Levels From Science'.
+
+What this allows you to do is spend a bit of Science to upgrade everything in this Fleet, permanently, even if you lose the planet then retake it, swap what Station is there, and so on.
+
+This can be handy if you need a bit of an income or energy boost, and is usually a great value.
+
+You can do the same to Battlestation and Citadel Fleets, which will upgrade both the Citadels and all of the turrets and engineers which comes with the fleet. This is immensely useful.
+
+Mobile Fleets can also be upgraded, but this will only upgrade the flagship. This is mainly useful if you have an Officer flagship, which is a powerful Ark or Golem that can fight alongside your other units.
+
+Now we'll go on to the last resource. But first, you should build some defenses here from your Battlestation - we don't want to leave our homeworld undefended!
+
+Then, we need to move our Fleet to {c1.PlanetName}. Once it's there, send your view there and open the <color=#3DE799>Hacks</color> tab. Make sure to bring all of it!
+
+<color=#999999>Extra tip: upgrading your homeworld this way early on can give a lot of extra income!</color>]]>
+* [Tutorials|BasicResourcesTechnologyAndHacking|tutorial_step||text_to_show#6]
+>这里有几个选项。每个选项都会显示所需的 <color=#3DE799>黑客点数</color> 和持续时间。将鼠标悬停在上面即可查看它们的作用。有些针对星球上的特定单位，并会说明是哪个单位；其余的则是对星球本身生效。
+>
+><color=#3DE799>黑客点数</color> 是执行 <color=#3DE799>黑客</color> 所用的资源，由顶部可见的绿色芯片图标表示。与 <color=#7CE9FF>科研</color> 一样，获取它有两种途径，但主要途径同样是从已占领的星球中抽取，每颗星球的总量有限。
+>
+>我们要执行 <color=#3DE799>窃取 AI 舰船生产线黑客</color>。这里有一座高级研究站，可以为 <color=#3DE799>黑客</color> 舰队提供一种新型单位。
+>
+>我们把整支舰队都带到了这里，因为大多数 <color=#3DE799>黑客</color> 都会引来反击——AI 不会坐视不管。在黑客完成之前，敌人会周期性地生成并试图阻止你。这个 <color=#3DE799>黑客</color> 目前难度不高，也有极少数黑客不会引来任何反击。
+>
+>你可以将鼠标悬停在顶部的资源数量上，查看 AI 反击的强度。你对同一个 AI 进行 <color=#3DE799>黑客</color> 的次数越多，反击就越强。像 Nanocaust 这样的阵营，反应方式略有不同。你还能看到反击强度的大致估计，由一个盾牌表示。
+>
+>开始 <color=#3DE799>黑客</color>，等 <color=#3DE799>黑客</color> 完成后我们继续。
+>
+><color=#999999>额外提示 1：<color=#3DE799>黑客</color> 由距离目标最近的旗舰执行。在 <color=#3DE799>黑客</color> 进行期间，旗舰不能离开该星球。</color>
+>
+><color=#999999>额外提示 2：左键点击屏幕顶部的 <color=#3DE799>黑客</color> 通知即可取消它。当反击势不可挡时，这会很有用。</color>
+<![CDATA[A few options here. Each shows the cost in <color=#3DE799>Hacking Points</color> and the duration. Hovering over them tells us what they do. Some target a specific unit on the planet and say what it is, otherwise it's something done to the planet.
+
+<color=#3DE799>Hacking Points</color> are the resource used to perform <color=#3DE799>Hacks</color>, represented by the green microchip icon, visible on the top. Like <color=#7CE9FF>Science</color>, there's 2 ways of getting this, but the main one is also extracting it from captured planets, with a finite amount from each.
+
+We want to do the <color=#3DE799>Steal AI Ship Line Hack</color>. There is an Advanced Research Station here, which can grant the <color=#3DE799>Hacking</color> Fleet a new type of unit.
+
+We brought the entire Fleet here because most <color=#3DE799>Hacks</color> have a response to them - the AI isn't happy. Until completed, enemies will periodically spawn and try to stop you. This <color=#3DE799>Hack</color> is currently not too difficult, and a rare few have no response.
+
+You can hover over the resource amount on the top to see how strong the AI response is. This increases the more you <color=#3DE799>Hack</color> that same AI. Factions like the Nanocaust respond a bit differently. You can also see an estimation for the strength of the response, represented by a shield. 
+
+Begin the <color=#3DE799>Hack</color>, and we'll continue when the <color=#3DE799>Hack</color> is complete.
+
+<color=#999999>Extra tip 1: <color=#3DE799>Hacking</color> is done by the closest Flagship to the target. While the <color=#3DE799>Hack</color> is in progress, it cannot leave the planet.</color>
+
+<color=#999999>Extra tip 2: left clicking on the <color=#3DE799>Hacking</color> notification at the top of the screen will allow you to cancel it. This can be useful if the response is overwhelming.</color>]]>
+* [Tutorials|BasicResourcesTechnologyAndHacking|tutorial_step||text_to_show#7]
+>现在你的这支舰队多了一种新的单位类型。接下来我们要讲的是最后一样东西，它并不完全算是一种资源：<color=#FF5454>AI 进度</color>，也就是 <color=#FF5454>AIP</color>。
+>	
+><color=#FF5454>AIP</color> 是衡量 AI 对你的 aware 程度的主要指标。它越高，AI 投入到你身上的兵力就越多，最终它还会展现出新的行为，比如在你的后方打开虫洞。
+>
+>当前的 <color=#FF5454>AIP</color> 数值同样显示在顶栏上，就是那个红色的独眼图标。
+>
+>做出诸如摧毁 AI 指挥站这类事情会提高它。也有一些办法可以降低它，比如摧毁数据中心这类建筑。
+>
+> managing 好这一点对于生存乃至最终取胜至关重要。你必须确保，任何让你付出 <color=#FF5454>AIP</color> 代价的事情都是值得的，否则你终将被客户淹没。
+>
+>会提高 <color=#FF5454>AIP</color> 的单位会在其提示框中注明这一点。不过总的来说，你的单位绝不会自动攻击会提高它的目标。
+>
+>试着摧毁一座 AI 指挥站，看看有什么变化。
+>
+><color=#999999>额外提示 1：将鼠标悬停在 <color=#FF5454>AIP</color> 数值上，可以获得更多相关信息。</color>
+><color=#999999>额外提示 2：点击 <color=#FF5454>AIP</color> 数值，可以查看整局游戏中每一次变动的记录。</color>
+<![CDATA[Now you have an extra unit type for this Fleet. Now we'll move on to the very last thing, which isn't exactly a resource: <color=#FF5454>AI Progress</color>, or <color=#FF5454>AIP</color>.
+	
+<color=#FF5454>AIP</color> is the main indicator of how aware of you the AI is. The higher it is, the more forces it will devote to your presence, and eventually it'll have new behaviours, such as opening up wormholes to your backline.
+
+The current <color=#FF5454>AIP</color> value is shown on the top bar yet again, with the red mono-eye icon.
+
+Doing things such as destroying an AI Command Station will increase this. There are also ways to decrease it, such as destroying structures like Data Centers.
+
+Managing this is crucial to surviving, and eventually winning. You must make sure whatever you pay the price in <color=#FF5454>AIP</color> for is worth it, else eventually you will be overwhelmed.
+
+Units that increase <color=#FF5454>AIP</color> will state so in their tooltip. In general though, your units will never automatically attack something that would increase it.
+
+Try destroying the AI Command Station to see the change.
+
+<color=#999999>Extra tip 1: hovering the mouse over the <color=#FF5454>AIP</color> amount will give you some more information about it.</color>
+<color=#999999>Extra tip 2: clicking on the <color=#FF5454>AIP</color> amount will give you a log of every single change to it in the entire game.</color>]]>
+* [Tutorials|BasicBasicsScoutingVision|display_name]
+>教程 5 - 侦察与视野基础
+Tutorial 5 - Basics of Scouting And Vision
+* [Tutorials|BasicBasicsScoutingVision|description]
+>侦察银河系、追踪敌方动向以及情报标签页的最基础知识。
+The very basics of how to scout the galaxy, keep track of enemy movements as well as the Intel tab.
+* [Tutorials|BasicBasicsScoutingVision|tutorial_step||text_to_show]
+>欢迎参加 AI 战争 2 的第五个教程。本教程将介绍如何侦察银河以探明其中的事物、不同类型的视野，以及情报标签页。
+>	
+>首先，前往银河地图。
+Welcome to the fifth tutorial of AI War 2. This one covers scouting the galaxy to find what's out there, the different types of vision, and the Intel tab.
+	
+First, head to the galaxy map.
+* [Tutorials|BasicBasicsScoutingVision|tutorial_step||text_to_show#2]
+>此前完全没有派上用场的概念，就是行星的已探索、已监视和永久监视状态。
+>	
+>看一下与我们母星相邻的行星。把鼠标悬停在它们上面，提示框会显示"永久监视"；而打开行星视图，我们就能实时看到这里的一切。
+>
+>"永久监视"意味着我们永远都能获得这里最新的情况，无论是有战斗，还是有什么需要应对的可怕威胁，等等。在任何一局游戏中，与母星相邻的行星始终是永久监视的。
+>
+>如果你没有回到该界面，请再次前往星系地图。
+>
+><color=#999999>额外提示：行星旁边的数字代表那里兵力的<color=#FFB74B>强度</color>，包括你的机动部队（左上）和固定部队（左下），以及敌方驻守（右上）和进攻性威胁（右下）。你可以查看行星的提示框了解更多信息。</color>
+<![CDATA[Something that hasn't been relevant at all is the concept of Explored, Watched, and Permanently Watched planets.
+	
+Take a look at the planets adjacent to our homeworld. If you hover the mouse over them, the tooltip will say Permanently Watched, and if we look at the planet view, we can see everything here in real time.
+
+Permanently Watched means we will always have up to date information as to what's going on here forever, if there's a battle, a scary threat we need to deal with, whatever. The planets next to our homeworld are always Permanently Watched in any game.
+
+If you aren't on it again, head to the galaxy map.
+
+<color=#999999>Extra tip: the numbers beside planets represent the <color=#FFB74B>strength</color> of the forces there, including your mobile (top left) and immobile forces (bottom left), and enemy guarding (top right) and aggressive threat (bottom right). You can read the tooltip of the planet for more.</color>]]>
+* [Tutorials|BasicBasicsScoutingVision|tutorial_step||text_to_show#3]
+>现在我们来看看稍远一些的星球。将鼠标悬停在提示框上会告诉我们，这些星球处于已探索状态。查看星球视图时，我们得到的似乎仍是实时画面，只是比较模糊。
+>	\n
+>这里的关键区别在于，我们只能看到过去在这颗星球上发现过的东西。我们知道它们还在这里，因此可以追踪，但一旦它们离开这颗星球，我们就完全不知道它们去了哪里。同样，如果有任何新的到来者，我们也不会知道。
+>
+>与母星附近的永久监视星球类似，任何距离母星 2 个连接或“跳跃”的星球，一开始都处于已探索状态。
+>
+>现在正好可以提一下已监视。如果我们在某颗通常处于已探索状态的星球上拥有单位，它就会变成已监视。只要我们的单位在那里，我们就能看到最新的实时信息，就像永久监视一样，至少在该单位死亡或离开之前是这样。另一个来源是后勤站，它们拥有侦察（RECON）能力，可以监视几跳范围内的星球。这个能力可以升级。
+>
+>还是那句话，如果你现在没有实际操作，请前往银河地图。
+>
+><color=#999999>额外提示：如果一颗星球只是被探索，那么前面提到的<color=#FFB74B>强度</color>数字旁边会有一个 ?，星球图标中会有一条横线。</color>
+<![CDATA[Now let's look at the planets a bit further out. Hovering over the tooltip for these tells us they are Explored. Looking at the planet view gives us what seems to be still a real time view, if grainy.
+	
+The key difference here is we can only see things that we've spotted here in the past. We know they're still here, and can thus track them, but as soon as they leave the planet, we have no idea where they are. Similarly, we don't know about any new arrivals if there are any.
+
+Similar to the Permanently Watched planets near our homeworld, any planets that are 2 connections or 'hops' away from our homeworld start out as Explored.
+
+Now's a good time to mention Watched. If we have a unit on a planet that is normally Explored, it becomes Watched. While our units are there, we can see everything up to date just like Permanently Watched, at least until the unit dies or leaves. An extra source of this is Logistics Stations, which have a RECON ability to watch planets within a few hops.  That can be upgraded.
+
+Yet again, if you aren't on it, head to the galaxy map.
+
+<color=#999999>Extra tip: if a planet is only explored, then the <color=#FFB74B>strength</color> numbers mentioned earlier will have a ? next to them, and the planet icon will have a dash in it.</color>]]>
+* [Tutorials|BasicBasicsScoutingVision|tutorial_step||text_to_show#4]
+>比已探索星球更靠外的星球属于未探索星球。我们完全不知道那里有什么，甚至不知道究竟有没有东西。查看星球视图只会给我们一个严重失真的图像——没什么用处。
+>	
+>这种状态还有一个关键之处：我们的单位甚至无法前往这些星球——我们基本上被拒之门外。让我们来想办法解决！
+>
+>我们的初始舰队在这段时间里应该一直在建造。前往星球 {c1.PlanetName}，摧毁那里的指挥中心。
+>
+>执行此操作后，本窗口底部会显示一些信息。
+The planets further out than the Explored ones are Unexplored. We have absolutely no idea what's here, if anything. Looking at the planet view gives us a very distorted image - not of much use.
+	
+A critical part of this status is that our units can't even go to these planets - we're essentially locked out. Let's do something about that!
+
+Our starting Fleet should've been constructing during this time. Head to the planet {c1.PlanetName} and destroy the Command Station there.
+
+Some information will appear at the bottom of this window when you do so.
+* [Tutorials|BasicBasicsScoutingVision|tutorial_step||text_to_show#5]
+>你可能已经看到过星球被探索的提示。这是由于 AI 指令站被摧毁所导致的，也是我们通常揭示银河系的方式。
+>	
+>这样做会使若干与已探索星球直接相邻的未探索星球变为已探索。因此，通过扩张领土、夺取目标，我们的情报会随时间逐步扩大。
+>
+>现在，一些我们原本完全无法看到的未探索星球被揭示给了我们。
+>
+>嗯，我们怎样才能让一颗星球被永久监视呢？为此，请前往 {c1.PlanetName} 并打开 <color=#3DE799>黑客</color> 标签页。
+<![CDATA[You may have seen the mention of planets being Explored. This was caused by the AI Command Station being destroyed, and is how we usually reveal the galaxy.
+	
+Doing that causes a number of Unexplored planets, directly adjacent to already Explored planets, to become Explored. Thus, by taking territory and capturing things, our information gradually expands over time.
+
+Now a few of the Unexplored planets we could see nothing on are revealed to us.
+
+Hmm, how do we make a planet Permanently Watched? For this, head to {c1.PlanetName} and open the <color=#3DE799>Hacks</color> tab.]]>
+* [Tutorials|BasicBasicsScoutingVision|tutorial_step||text_to_show#6]
+>这里我们可以对这个星球执行<color=#3DE799>监视星球黑客</color>。与大多数<color=#3DE799>黑客</color>不同，这一操作不需要旗舰在场，甚至不需要我们拥有任何单位。
+>
+>	此操作只能对已探索的星球进行，并且会使该星球被永久监视。
+>
+>现在就执行吧。
+<![CDATA[Here we have the option of doing a <color=#3DE799>Watch Planet Hack</color> on this planet. Unlike most <color=#3DE799>Hacks</color>, this can be done without having a Flagship present, or indeed any of our units.
+	
+This can only be done to an Explored planet, and will make this planet Permanently Watched.
+
+Do so now.]]>
+* [Tutorials|BasicBasicsScoutingVision|tutorial_step||text_to_show#7]
+>现在这里的信息将始终保持最新，数字上的 ? 和图标里的横线也都消失了。
+>                   
+>或者，我们也可以先建造一座后勤或军事指挥站，用它造出一个间谍单位，再把这个间谍部署在这里，当作一个隐形摄像头。
+>
+>现在我们来试试另一种类似的<color=#3DE799>黑客</color>，用来探索星球。它是摧毁 AI 指令站的另一种手段。只能对与已探索星球相邻的未探索星球使用，方式与摧毁指令站类似。
+>
+>在这颗星球上试试：{c1.PlanetName}。
+<![CDATA[Now we will always have up to date information here, and both the ? on the numbers and the dash in the icon are gone.  Alternatively, we could have built a logistical or military command station, built a spy unit from them, and positioned the spy here as a cloaked camera.
+                   
+Now let's try the other similar <color=#3DE799>Hack</color>, used to Explore planets.  This is an alternative to destroying AI Command Stations. It can only be done on Unexplored planets adjacent to Explored, in a similar manner to destroying Stations.
+
+Try it on the planet {c1.PlanetName}.]]>
+* [Tutorials|BasicBasicsScoutingVision|tutorial_step||text_to_show#8]
+>现在我们来看看在银河系地图上一个很实用的标签页。
+>	
+>打开“情报”标签页。
+>
+><color=#999999>额外提示：它的快捷键就是 I。</color>
+<![CDATA[Now we'll have a look at a useful tab for when on the galaxy map.
+	
+Open the Intel tab.
+
+<color=#999999>Extra tip: hotkey for this is simply I.</color>]]>
+* [Tutorials|BasicBasicsScoutingVision|tutorial_step||text_to_show#9]
+>这里列出了我们已知的各种事项，并按主要目标、炮塔、新舰队、资源采集和新手提示等类别分组。
+>
+>其中包括对我们而言重要的可夺取目标，比如新舰队，或外星科技之类的东西。此外还包括重要的 AI 目标，例如霸主——它们版本的国王。
+>
+>最后，这里还会标出你尚未收集的<color=#7CE9FF>科研</color>或<color=#3DE799>黑客</color>点数，以及一些行动建议。
+>
+>一般来说，当你需要制定计划，或者不知道该做什么时，这个标签页是个不错的选择。和许多其他标签页一样，将鼠标悬停在条目上会显示更多信息，并在适用时于银河系地图上高亮所指的目标。
+>
+>请注意，你可以在情报侧边栏中为不同目标设置优先级，这些优先级会显示在银河系地图上。
+>
+><color=#999999>额外提示：对于可夺取目标或敌方目标之类的条目，将鼠标悬停在该条目上会大致估算前往该处的难度。</color>
+<![CDATA[Here we have a list of things we know about, grouped into categories such as Prime Objectives, Turrets, New Fleets, Resource Gathering and Beginner Tips.
+
+Such things include important capturables for us like a new Fleet, or things like alien technology. Also included are important AI targets, such as the Overlord - their version of the King.
+
+Lastly, this notes any bits of <color=#7CE9FF>Science</color> or <color=#3DE799>Hacking</color> points you still have left to collect, as well as some tips on things to do.
+
+In general, this is a good tab to look at if you need to plan, or are a bit lost as to what to do. Like many other tabs, hovering over the things here will give you more information, and if applicable, highlight the thing being referred to on the galaxy map.
+
+Note that you can set Priorities on different objectives in the Intel Sidebar that will be reflected on the galaxy map.
+
+<color=#999999>Extra tip: for things like capturables or enemy targets, hovering over that entry will give a rough estimate of how hard/difficult it would be to get there.</color>]]>
+* [Tutorials|ConqueringAPlanet|display_name]
+>教程 6 - 征服星球
+Tutorial 6 - Conquering a Planet
+* [Tutorials|ConqueringAPlanet|description]
+>如何攻占并防守 AI 占领的行星：摧毁它们的指挥中心，建造你自己的指挥中心以据为己有，然后加固通往紧邻区域的虫洞。
+How to take conquer and defend an AI-held planet: destroy their Command Station, build your own to claim it, then fortify the wormhole leading to whatever's still next door.
+* [Tutorials|ConqueringAPlanet|tutorial_step||text_to_show]
+>欢迎进入 AI 战争 2 的第六个教程。本教程讲解如何真正从 AI 手中夺走一颗星球，并守住它。
+>
+>{c1.PlanetName} 是一颗紧邻母星的 AI 控制星球，防守较为薄弱。把你的战斗舰队派过去（就像你在教程 2 中学到的那样）：按 1 选中舰队，然后通过星图或按住 CTRL 右键点击虫洞，将其派往该星球。
+>
+>在主动寻找战斗之前，先给你的工厂一点时间来扩充你的舰队。
+>
+><color=#999999>额外提示：如果你性子急，可以随时查看舰队标签页（F），了解舰队的数量增长情况。</color>
+<![CDATA[Welcome to the sixth tutorial of AI War 2. This covers actually taking a planet away from the AI, and holding onto it.
+
+{c1.PlanetName} is an AI-held planet right next to home, and it's lightly defended. Get your Combat Fleet moving there (as you learned in Tutorial 2); select your fleet by hitting 1, then send it to the planet via the galaxy map or by holding CTRL and right clicking the wormhole.
+
+Give your Factory a little time to finish building up your Fleet before you go looking for a fight.
+
+<color=#999999>Extra tip: if you're impatient, you can always check in on the Fleets tab (F) to see how your Fleet's numbers are coming along.</color>]]>
+* [Tutorials|ConqueringAPlanet|tutorial_step||text_to_show#2]
+>是时候从 AI 手中夺走 {c1.PlanetName} 了。按 1 选中舰队中的所有舰船（按 M 可选中所有作战单位，效果类似），然后右键点击指挥站下达攻击命令。摧毁它。
+>
+><color=#999999>额外提示：摧毁 AI 指挥站会提升 AIP，就像你在教程 4 中看到的那样。夺取星球总要付出代价。</color>
+<![CDATA[Time to take {c1.PlanetName} away from the AI. Hit 1 to select all the ships in your fleet (Hitting M to select all your combat units works similarly), then right-click on the Command Station to order an attack. Destroy it.
+
+<color=#999999>Extra tip: destroying an AI Command Station raises AIP, same as you saw back in Tutorial 4. Taking a planet always costs something.</color>]]>
+* [Tutorials|ConqueringAPlanet|tutorial_step||text_to_show#3]
+>{c1.PlanetName} 已不再属于 AI，但也不属于你。这与你在教程 3 中夺取中立旗舰时的情况相同：你需要在这里建造自己的指挥站，才能真正取得所有权。
+>
+>这次我们建造一座军事指挥站。军事指挥站非常适合防守与 AI 接壤的关键星球。
+>
+><color=#999999>额外提示：后勤指挥站是更均衡、偏向经济的选择，教程 3 中我们用的就是它。</color>
+<![CDATA[{c1.PlanetName} doesn't belong to the AI anymore, but it doesn't belong to you either. This is the same situation as the neutral Flagship you claimed back in Tutorial 3: you need to build your own Command Station here to actually take ownership.
+
+This time, we'll build a Military Command Station. Military command stations are ideal for defending critical planets bordering the AI.
+
+<color=#999999>Extra tip: a Logistical Command Station is the more balanced, economy-leaning choice, and is what we used back in Tutorial 3.</color>]]>
+* [Tutorials|ConqueringAPlanet|tutorial_step||text_to_show#4]
+>你的新指挥中心正在为你占领 {c1.PlanetName}，就像教程 3 中后勤型指挥中心占领中立旗舰的星球那样。请等待占领完成。
+>
+><color=#999999>额外提示：如果 AI 摧毁了你的指挥中心，{c1.PlanetName} 会重新变为无主星球。最好防守住那些 AI 能够发动攻击的星球。</color>
+<![CDATA[Your new Command Station is claiming {c1.PlanetName} for you now, the same way a Logistical one claimed the neutral Flagship's planet in Tutorial 3. Wait for that to finish.
+
+<color=#999999>Extra tip: if the AI destroys your Command Station, {c1.PlanetName} goes back to being unowned. It's a good idea to defend planets that the AI can strike.</color>]]>
+* [Tutorials|ConqueringAPlanet|tutorial_step||text_to_show#5]
+>{c1.PlanetName} 归你了。但一颗没有设防的新星球紧邻 AI 势力，可能不会属于你太久。我们要向你展示一种加固星球的技巧：在虫洞处进行防御。
+>
+>注意通往 {c1.PlanetName2} 的虫洞——那仍是一颗 AI 星球，而且很强。别去那里；只要注意到任何麻烦都会从那个方向来即可。
+>
+>在那个虫洞附近建造 10 个牵引阵列。你可以在建造标签页的“其他防御”下找到它们，就是教程 3 提到的那个分类。它们自身没有武器；取而代之的是，牵引光束会抓住任何穿过来的东西并将其定住。一两个挡不住多少；真正的瓶颈需要足够多的数量，才能让任何东西都溜不过去。
+>
+><color=#999999>额外提示 1：建造时按住 CTRL 可一次放置 5 个，CTRL+ALT 可放置 50 个——你在教程 3 中学到过。</color>
+>
+><color=#999999>额外提示 2：这种配置——虫洞附近放一个牵引阵列，再配上炮塔支援——可以在敌人造成伤害之前非常有效地将其狙杀。</color>
+<![CDATA[{c1.PlanetName} is yours. But an unguarded new planet adjacent to AI forces may not yours for long. We're going to show you one technique for fortifying a planet: defending at the wormhole.
+
+Look at the wormhole leading to {c1.PlanetName2} — that's still an AI planet, and a strong one. Don't go there; just notice it's the direction any trouble is going to come from.
+
+Build 10 Tractor Arrays close to that wormhole. You'll find them under Other Defenses in the Build tab, the same section Tutorial 3 mentioned. They have no weapon of their own; instead, their Tractor Beams grab anything coming through and hold it in place. One or two won't hold much back; a real chokepoint needs enough of them that nothing slips through.
+
+<color=#999999>Extra tip 1: hold CTRL while building to place 5 at once, or CTRL+ALT for 50 — you learned this back in Tutorial 3.</color>
+
+<color=#999999>Extra tip 2: This setup: a Tractor Array near a wormhole, backed up by turrets, can be very effective at sniping enemies before they can do damage.</color>]]>
+* [Tutorials|ConqueringAPlanet|tutorial_step||text_to_show#6]
+>现在在附近建造 10 座伏击炮塔；你可以在炮塔分类下找到它们，与教程 3 中的 Pike 和 Concussion 炮塔属于同一分类。伏击炮塔非常擅长摧毁刚刚抵达星球的舰船。请查看它们的悬停提示中的伤害修正值：任何在 {c1.PlanetName} 上停留不足 15 秒的目标，受到该炮塔的伤害都是正常伤害的 12 倍。被牵引阵列固定住的目标正是最理想的靶子。
+>
+>你不必把这些炮塔直接建在虫洞上；炮塔只需能覆盖到虫洞即可，而它的射程足以从稍靠后的位置轻松覆盖虫洞。
+>
+>按住 Z 可以以圆圈形式显示所选舰船或悬停舰船的射程；按住 Shift+Z 则可一次查看星球上所有单位的射程。
+>
+><color=#999999>额外提示：许多舰船和炮塔都有类似的伤害修正值；阅读舰船的提示说明有助于理解它们的运作方式。</color>
+<![CDATA[Now build 10 Ambush Turrets nearby; you'll find them under Turrets, the same section as the Pike and Concussion Turrets from Tutorial 3. Ambush turrets are excellent at destroying ships that have just arrived on the planet. Take a look at their hovertext for their Damage Modifier'; anything that's been on {c1.PlanetName} less than 15 seconds takes 12 times normal damage from this turret. Anything your Tractor Arrays are holding in place is the perfect target for that.
+
+You don't need to place these turrets right on top of the wormhole; turrets just need to have the wormhole in range, and this one's range reaches comfortably from a bit further back.
+
+You can hold Z to see the range of your selected or hovered ships as a circle, and holding Shift+Z instead to see the ranges of everything on the planet at once.
+
+<color=#999999>Extra tip: Many ships and turrets have similar damage modifiers; it's a good idea to read the tooltips on ships to understand how they work.</color>]]>
+* [Tutorials|ConqueringAPlanet|tutorial_step||text_to_show#7]
+>要夺取并守住一颗敌方星球：摧毁其指挥站，建立你自己的指挥站，然后用炮塔和其他防御设施加固该星球。建造静态防御还有其他策略，但在虫洞处设防是一个必须了解的重要策略。
+To claim and hold an enemy planet: destroy their Command Station, build your own Command Station, then fortify the planet with turrets and other defenses. There are other strategies for building static defenses, but fortifying at the wormhole is an important one to be aware of.
+* [Tutorials|TechUnlocksAndFleets|display_name]
+>教程 7 - 科技解锁与舰队
+Tutorial 7 - Tech Unlocks and Fleets
+* [Tutorials|TechUnlocksAndFleets|description]
+>如何既通过科技页签又直接为舰队消耗科学点数，用黑客能力提升己方单位而非从 AI 处窃取，并同时管理多支舰队。
+How to spend Science both through the Tech tab and directly on Fleets, use Hacking to buff your own units instead of stealing from the AI, and manage multiple Fleets at once.
+* [Tutorials|TechUnlocksAndFleets|tutorial_step||text_to_show]
+>欢迎来到 AI 战争 2 的第七个教程。本教程将介绍两种消耗科学的方式、一种新型黑客手段，以及同时管理多支舰队。内容较多，请慢慢来。
+>
+>在运输旗舰旁边，你还有一艘军官旗舰 {c1.EntityName}。军官旗舰是强大而稀有的单位，必须将其占领。
+>
+><color=#999999>额外提示：通常你需要夺取军官舰队所在的行星，才能占领该舰队。</color>
+<![CDATA[Welcome to the seventh tutorial of AI War 2. This one covers spending Science two different ways, a new flavor of Hacking, and managing more than one Fleet at once. It's a big one, so take your time.
+
+Alongside your Transport Flagship you have an Officer Flagship, {c1.EntityName}. Officer Flagships are powerful, rare units that must be claimed.
+
+<color=#999999>Extra tip: normally you have to claim an Officer Fleet by capturing the planet it is on.</color>]]>
+* [Tutorials|TechUnlocksAndFleets|tutorial_step||text_to_show#2]
+>现在打开<color=#7CE9FF>科技标签页</color>，花费科学升级一条舰船系列，就像你在教程 4 中所做的那样。
+>
+><color=#7CE9FF>科技</color>菜单里内容很多；我们先来把鼠标悬停在<color=#7CE9FF>突袭</color>科技上。
+>
+>它会显示你有 2 条舰船系列可以通过这项科技升级。
+>
+>现在左键点击它，升级到 Mark II。
+>
+><color=#999999>额外提示：升级能同时惠及多条舰船/炮塔系列的科技非常高效。</color>
+<![CDATA[Now open the <color=#7CE9FF>Tech tab</color> and spend Science to upgrade a ship line, same as you did in Tutorial 4.
+
+There's a lot in the <color=#7CE9FF>Tech</color> menu; lets start by hovering over the <color=#7CE9FF>Raid</color> tech.
+
+It will show you that you have 2 ship lines upgradable from this Tech.
+
+Lets Left-Click on it and go up to Mark II.
+
+<color=#999999>Extra tip: It's very efficient to upgrade Techs that benefit multiple ship/turret lines.</color>]]>
+* [Tutorials|TechUnlocksAndFleets|tutorial_step||text_to_show#3]
+>一些强力舰船（如 Ark 和 Golem）可以通过黑客入侵获得永久强化。打开<color=#3DE799>黑客入侵</color>菜单，你会看到 Ark One 可以被入侵以升级其护盾。
+>
+>左键点击即可入侵。注意，这类升级型入侵可能需要在我方星球、或没有敌人的星球上进行。
+>
+><color=#999999>额外提示：这类入侵通常可以在一艘军官旗舰上多次使用，不过每次的费用都会更高。</color>
+<![CDATA[Some powerful ships like Arks and Golems can be hacked for a permanent upgrade. Open the <color=#3DE799>Hacking</color> menu and you'll see that Ark One can be hacked to upgrade its shields.
+
+Go ahead and hack it by left-clicking. Note that this sort of upgrading hack may need to be on a friendly planet, or a planet without enemies.
+
+<color=#999999>Extra tip: this type of hack can often be used multiple times on an Officer Flagship, though it gets expensive each time.</color>]]>
+* [Tutorials|TechUnlocksAndFleets|tutorial_step||text_to_show#4]
+>打开舰队标签页（F）；你会看到你的打击旗舰（运输旗舰）、军官旗舰（Ark One）、战斗工厂和指挥站。
+>
+>左键点击指挥站，打开它的管理界面，就像教程 3 中为运输模式所做的那样。在靠近顶部的位置你会找到“科技等级”；在这里消耗科技即可永久提升该舰队。
+>
+>用左键点击以此方式将你的母星舰队（'Murdoch Cmd'）升级两次。每个等级都会为你的整颗星球带来可观的<color=#ccccee>金属</color>和<color=#FFDE00>能量</color>收入。早期的两级能以较低代价为你的经济带来强力提升。
+>
+>然后升级你的<color=#7CE9FF>战斗工厂</color>舰队；像这样升级一支支援舰队，能让你在战斗中更快地重建和修复损失。
+>
+>然后升级你的<color=#7CE9FF>Ark One</color>舰队，为军官舰队提供一些直接的战斗能力。
+>
+><color=#999999>额外提示：与科技标签页中的升级不同，这些升级只影响你消耗科技的那支特定舰队。移动舰队的升级通常只影响旗舰本身。战斗空间站或指挥站则会升级其舰队中的所有单位。</color>
+<![CDATA[Open the Fleets tab (F); you'll see your Strike Flagship (the Transport Flagship), your Officer Flagship (Ark One), your Combat Factory and your Command Station.
+
+Left click the Command Station to open its Management screen, same as you did for Transport Mode back in Tutorial 3. Near the top you'll find 'Levels From Science'; spend Science here and it permanently upgrades the fleet.
+
+Upgrade your home Fleet ('Murdoch Cmd') this way twice by left-clicking. Each Mark level adds significant <color=#ccccee>Metal</color> and <color=#FFDE00>Energy</color> income for your whole planet. Two early levels will give your economy a cheap but powerful boost.
+
+Then upgrade your <color=#7CE9FF>Combat Factory</color>'s Fleet; upgrading a Support Fleet like this will allow you to rebuild and repair your losses in combat much more quickly.
+
+Then and your <color=#7CE9FF>Ark One</color>'s Fleet, granting the Officer fleet some straightforward combat power.
+
+<color=#999999>Extra tip: unlike Tech tab upgrades, these only affect the specific Fleet you spend Science on. A Mobile Fleet upgrade normally only affects the flagship itself. Battlestations or Command Stations upgrade all of the units in its fleet.</color>]]>
+* [Tutorials|TechUnlocksAndFleets|tutorial_step||text_to_show#5]
+>最后是舰队管理的最后一环。
+>
+>打开你的突袭舰队的管理界面。在 Velociraptor 那一行旁边，你会看到一个 <color=#7CE9FF>'交换'</color> 按钮。用它把 Velociraptor 转移到你的 Ark One 舰队中。
+>
+>既然两支舰队已经共用了部分舰船，把它们放在一起指挥就更合理了。在舰队的管理界面中，你还会在顶部看到一个 <color=#7CE9FF>舰队按键绑定索引</color> 下拉菜单。
+>
+>把你的突袭舰队和 Ark One 舰队都设为按键 1。这样你就能用一个数字键同时选中并指挥它们，尽管它们仍是两支独立的舰队。
+>
+><color=#999999>额外提示：任何舰队都可以这样设置，不只是这两支。合理组织一套共用的舰队按键绑定，是你能养成的最能提升体验的习惯之一。</color>
+<![CDATA[One last piece of Fleet management.
+
+Open your Raid Fleet's Management screen. Next to your Velociraptor line you'll see a <color=#7CE9FF>'Swap'</color> button. Use it to transfer the Velociraptor onto your Ark One's Fleet instead.
+
+Now that both Fleets share some ships, it makes sense to control them together. While you're in a Fleet's Management screen, you'll also see a <color=#7CE9FF>Fleet Keybind Index</color> dropdown near the top.
+
+Set both your Raid Fleet and your Ark One's Fleet to keybind 1. This way you can select and command them together with a single number key, even though they're separate Fleets.
+
+<color=#999999>Extra tip: you can do this for any Fleets, not just these two. A well-organized set of shared Fleet keybinds is one of the biggest quality-of-life habits you can build.</color>]]>
+* [Tutorials|TechUnlocksAndFleets|tutorial_step||text_to_show#6]
+>以上内容涵盖了花费科学的两种方式（科技页解锁与直接升级舰队）、黑客入侵自己的单位而非 AI 的单位，以及用“交换全部成员”和舰队快捷键来编排多支舰队。
+>
+>母星指挥站的升级、支援工厂，以及像 Ark One 这样配置得当的军官旗舰，都是游戏前期最值得的投资。每当你占领一个新的此类目标时，都可以重新查看本页。
+That covers spending Science two different ways (Tech tab unlocks and direct Fleet upgrades), hacking your own units instead of the AI's, and organizing multiple Fleets with Swap All Members and Fleet Keybinds.
+
+Your Home Command Station's upgrades, your Support Factory, and a properly kitted-out Officer Flagship like the Ark One are some of the best investments available early on. Revisit this whenever you capture another one.
+* [Tutorials|ReadHowToPlay|display_name]
+>教程 99 - 阅读《如何游戏》了解更多信息！
+Tutorial 99 - Read 'How To Play' For Way More Info!
+* [Tutorials|ReadHowToPlay|description]
+>这其实并不是一个你必须运行的教程，尽管你确实可以运行它。它只是强调了游戏中"玩法说明"部分（位于主菜单和游戏内 Esc 菜单中）的重要性，那部分内容就像一份完整的百科指南。
+>        
+>说真的，里面连各种小型策略指南都有。对于某些建议来说，这是获取信息最简洁的途径。尤其是当你作为回归玩家，想知道本作与前作有何不同时。
+This isn't really a tutorial you need to run, although you can.  All it does is point out the importance of the 'How to Play' section of the game (on the main menu and in the in-game escape menu), which is like a full-fledged wiki.
+        
+Seriously, there are little mini strategy guides in there and everything.  For certain kinds of advice, it's the most concise way to get the info.  Particularly if you're a returning player wanting to know what is different compared to the first game.
+* [Tutorials|ReadHowToPlay|tutorial_step||text_to_show]
+>欢迎来到《AI 战争 2》的最后一个教程，它其实算不上完整的教程，更像是一则通知。
+>                   
+>无论我们今后再添加多少个交互式教程，这都会是最后一个。
+Welcome to the last tutorial of AI War 2, which really isn't a full tutorial so much as a notice.
+                   
+No matter how many other interactive tutorials we add, this will always be the last one.
+* [Tutorials|ReadHowToPlay|tutorial_step||text_to_show#2]
+>说实话，这是一款体量很大的游戏——我们很想把很多概念教给你，但其中不少概念都高度依赖具体局势，而且如果做成互动教程，解释起来会相当冗长。
+>                   
+>我们意识到不同的信息最适合用不同的方式呈现，因此做了一个类似内置百科的功能。它叫做 'How To Play'，你可以在主菜单以及游戏中的暂停菜单里找到它。
+Let's be honest, this is a big game -- and a lot of the concepts that we'd love to teach you are really situation-specific as well as lengthy to explain if we tried to make them interactive tutorials.
+                   
+Recognizing that different pieces of information are best presented different ways, we have an in-game wiki of sorts.  It's called 'How To Play', and you can see it on the main menu as well as in the escape menu in-game.
+* [Tutorials|ReadHowToPlay|tutorial_step||text_to_show#3]
+>部分“玩法指南”条目是简短的策略攻略，你可以随时调出查看，无需退出游戏。
+>
+>另一些则是对某个特定主题的深入讲解，随着游戏进程的推进，你可能会对这些内容产生疑问。
+>
+>还有一些是关于本作与前作差异的简要说明，帮助老玩家快速上手。
+>
+>更有少数条目会介绍某些机制背后的设计思路，以及你如何利用它们占据优势；此外还有诸如此类的常见问题解答等等。
+Some of the 'How To Play' entries are little strategy guides that you can pull up anytime without exiting the game.
+                   
+Others are deep-dive explanations of some specific topic that you may have questions about as you get further into the game.
+
+Yet others are quick explanations about what is different between this game and the first one, for returning players to get up to speed quickly.
+
+A few even go into the design decisions behind certain mechanics, and how you can use them to your advantage; common questions along those lines, etc.
+* [Tutorials|ReadHowToPlay|tutorial_step||text_to_show#4]
+>游戏本身也设置了提示框和针对当前情境的高亮显示，几乎无处不在，或者说我们已经尽可能做到了无处不在。
+>
+>有些提示框可以展开，从而显示比最初呈现的更多信息；还有些带提示框的内容，在按住 C 键的同时点击它们，可以获得 MORE 更多信息。
+>
+>侧边栏上的“情报”标签页也是巨大的信息来源，其中包含你在地图上发现的潜在短期、中期和长期目标。凡是能在地图上看到的，都能在那里看到，而且分类清晰，通常还附有一些关于其用途的说明。
+The game itself is also set up to have tooltips and context-specific highlighting EVERYWHERE, or as close to everywhere as we can make it.
+                   
+Some tooltips can be expanded to have even more info than they originally show, and some things that have tooltips can be clicked while you hold down C in order to get even MORE information.
+
+The Intel tab on the sidebar is also a huge resource for information about potential short-term, middle-term, and long-term objectives that you've found on the map.  Anything you can see on the map you can see there, nicely categorized and with usually a few notes about utility.
+* [Tutorials|ReadHowToPlay|tutorial_step||text_to_show#5]
+>许多玩家也制作过视频教程或文字攻略，还有实况视频；如果你的风格更偏向这些，它们同样可以作为快速上手游戏的资源。
+>                   
+>我们的目标是，无论你偏好哪种学习方式，都能有一条出色的途径让你尽快上手这款游戏。
+>
+>如果你抱着“输了也没关系”的心态，并在游戏过程中为每一次胜利而庆祝，那么我们的互动教程和内置百科就足以满足几乎所有需求了
+Various players have also created video tutorials or written tutorials, and video Let's Plays; these things can also be a resource for quickly learning the game if that's more to your style.
+                   
+The goal is for there to be an awesome way for everyone to get into the game as quickly as possible regardless of their preferred learning style.
+
+If you approach it with the attitude that losing is okay, and celebrate the victories that you have along the way as you play, then our interactive tutorials and in-game wiki should be sufficient for pretty much all purposes.
+
+

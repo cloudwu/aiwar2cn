@@ -1,0 +1,1889 @@
+* [Tips|SubFleets|display_name]
+>AI 分舰队
+The AI Sub-Fleets
+* [Tips|SubFleets|full_text]
+>AI 拥有若干分舰队，它们在游戏中各有不同用途。每个分舰队都有自己的预算、优势和弱点。
+The AI has a number of subfleets that it uses for various different purposes in the game. Each subfleet has its own budget, strengths and weaknesses.
+* [Tips|WardenFleet|display_name]
+>Warden 舰队
+Warden Fleet
+* [Tips|WardenFleet|full_text]
+>守望者舰队是一支纯粹的防御力量。它驻守在 AI 拥有的星球或中立星球上。
+The Warden Fleet is a purely defensive force. It stays on planets owned by the AI or neutral planets.
+* [Tips|HunterFleet|display_name]
+>猎手舰队
+Hunter Fleet
+* [Tips|HunterFleet|full_text]
+>猎杀舰队是 AI 使用的主要进攻性舰队，用于寻找你防御中的弱点并发起攻击。在紧急情况下它也可用于防御。猎杀舰队是一个非常强大而狡猾的对手。
+>
+>AI 获得猎杀舰队舰船的方式有多种，包括以下几种：
+>- 当 AI 的守卫舰船从你手中逃走时，它们会加入威胁舰队。威胁舰队是一群组织松散的 AI 舰船，试图反击你。如果它们在几分钟内没有找到合适的攻击目标，这些舰船就会加入猎杀舰队。
+>- 在较高难度下，AI 也可能将其部分资源直接投入猎杀舰队舰船。
+>- 每当 AI 的部队摧毁一座指挥站时，AI 就会突然获得一批猎杀舰队舰船。
+>- 当你与强大的次要派系盟友作战时，AI 会生成额外的猎杀舰队舰船；这些舰船可能从一些意想不到的地方出现，去追击你的盟友。它们也会攻击你。
+>
+>AI 同样会派出猎杀舰队舰船去对付强大派系，以及 Nanocaust 或 Marauders 这类非玩家盟友派系。这些舰船不会特意去攻击你，但如果你挡了它们的路，它们就会与你交战。如果某些星球位于 AI 与其敌人之间，这可能会使这些星球极难守住。
+The Hunter Fleet is a primarily offensive fleet used by the AI to find weaknesses in your defenses and attack. It can also be used for defense in an emergency. The Hunter is a very powerful and cunning foe.
+
+There are a number of ways the AI gets Hunter Fleet ships. These include the following:
+- When the AI's guarding ships flee from you, they will join the Threat Fleet. The Threat Fleet is a poorly organized group of AI ships looking to counterattack against you. If they don't find a good place to attack in a few minutes, those will join the Hunter Fleet. 
+- The AI may also direct some of its resources directly into Hunter Fleet ships on higher difficulties.
+- The AI will get a sudden burst of Hunter Fleet ships whenever their forces kill a Command Station.
+- The AI will spawn additional Hunter Fleet ships when you are playing with powerful minor faction allies; those ships can spawn from some unexpected places to go after your allies. They can also attack you.
+
+The AI will also send Hunter Fleet ships against powerful factions, non-player-allied factions like the Nanocaust or Marauders. These ships will not go out of their way to attack you, but will fight you if you get in their way. This can make some planets very hard to hold if they are between the AI and its enemies.
+* [Tips|PraetorianGuard|display_name]
+>禁卫军
+Praetorian Guard
+* [Tips|PraetorianGuard|full_text]
+>禁卫军是 AI 霸主的贴身护卫。它们的出现仅限于 AI 霸主附近的星球，不过对星球的归属方不加限制。因此，如果你占领了 AI 母星附近的星球，就可以期待禁卫军对此有所反应。
+The Praetorian Guard is the bodyguard of the AI Overlord. It is limited to planets near the AI Overlord, though they have no restriction on who owns the planets. So if you capture a planet near the AI Homeworld you can expect the Praetorians to have something to say about it.
+* [Tips|Instigators|display_name]
+>煽动者
+Instigators
+* [Tips|Instigators|full_text]
+>每小时左右，AI 煽动者就会在银河系中生成一座基地。每座基地的作用各不相同：有的会强化 AI 部队，有的会生产 AIP，有的会生成单位，等等……你需要尽快摧毁这些煽动者基地。
+Every hour or so, the AI Instigators will spawn a base in the Galaxy. Each base does a different thing; some will buff the AI forces, others will generate AIP, others will spawn units, etc... You want to kill the Instigator bases quickly.
+* [Tips|Reserves|display_name]
+>预备队
+Reserves
+* [Tips|Reserves|full_text]
+>如果你在进行“深袭”（Deepstrike），也就是在远离自己任何星球的地方与 AI 作战，AI 会以越来越庞大的规模生成看似无穷无尽的舰队。它们会击退你所有深袭的舰队，但一旦你撤离，它们的舰队就会全部撤回。
+>
+>你可以使用星图搜索栏（位于底部中央）来查看哪些星球会触发深袭。
+If you are 'Deepstriking', aka fighting the AI far from any of your planets, the AI will spawn a seemingly endless flood of ships in ever-greater numbers. They will chase away all your deepstriking ships, but once you are gone their ships will all pull back.
+
+You can use the galaxy map search bar (at the bottom center) to show which planets would trigger a deepstrike.
+* [Tips|AIMechanisms_Waves|display_name]
+>波次
+Waves
+* [Tips|AIMechanisms_Waves|full_text]
+>AI 会定期向你发动一波（Wave）单位进攻。每个 AI 星球都有一组特定的单位组合，而每次进攻到来前几分钟你都会收到预警（除非你关闭了波次预警）。
+>		
+>如果你有多个 AI，每个 AI 都会派出自己的波次，且目标不一定相同。
+>
+>只有拥有完整跃迁门的 AI 星球才能发动波次，且波次只能以与该星球直接相邻的行星为目标。突袭并摧毁特定星球的跃迁门有助于防守你领土的某些区域，但请注意：<color=#ffa1a1>AI 的波次预算绝不会因此减少</color>：它无法派出的波次会被积攒下来，使后续的波次更加强大。
+<![CDATA[On a regular basis, the AI will try to send a 'Wave' of units at you. Each AI planet has a specific set of units it'll try to use, and you are always warned of these attacks a few minutes before they hit (unless you disable Wave Warnings).
+		
+If you have multiple AIs, each AI will be sending Waves of their own, and do not necessarily need to be on the same target.
+
+Only AI worlds that have an intact Warp Gate can initiate Waves, and Waves can only target planets directly adjacent to such a world. Raiding particular planets to destroy their gates can be helpful in defending certain areas of your territory, but note that <color=#ffa1a1>the AI's wave budget is never reduced by this</color>: waves it cannot send are saved up, making future waves stronger.]]>
+* [Tips|AIMechanisms_CPA|display_name]
+>跨星球攻击 (CPA)
+Cross Planet Attack (CPA)
+* [Tips|AIMechanisms_CPA|full_text]
+>经过一段较长的时间（单个 AI 大约 2 小时）后，会宣布一次“跨星球攻击”（CPA）。
+>
+>AI 会抽调大量守卫其星球的飞船前来进攻你；这些飞船不会生成新的单位。这些飞船可能来自任意等级的星球，因此你可能会迎来一些等级极高的飞船。
+>
+>与波次不同，这次进攻并非针对某个特定的星球。
+>
+>这类攻击规模可能非常庞大，比波次危险得多。
+After a long period of time (roughly 2 hours for a single AI), a 'Cross Planet Attack' (CPA) will be announced.
+
+The AI will take a large number of the ships guarding its planets and send them to attack you; these do not create new units. These ships can be from any mark planet, so you might get some very high mark ships headed at you. 
+
+Unlike waves, this isn't against any specific planet.
+
+These can be very large, and are much more dangerous than Waves.
+* [Tips|AIMechanisms_BorderAggression|display_name]
+>边境侵略
+Border Aggression
+* [Tips|AIMechanisms_BorderAggression|full_text]
+>在间隔半随机的时间后，一支 AI 部队会出现在他们的某颗行星上，并穿越常规空间去攻击你防御较弱的一颗行星。此举意在制造不可预测性，让你时刻保持警惕。
+At semi-random intervals, an AI force will appear on one of their planets and fly through normal space to attack one of your weaker planets. This is intended to be unpredictable and keep you on your toes.
+* [Tips|AIMechanisms_Reconquest|display_name]
+>再征服
+Reconquest
+* [Tips|AIMechanisms_Reconquest|full_text]
+>当 AIP 足够高时，AI 就能派出“再征服波次”。
+>
+>这些波次的派出方式与普通波次完全相同，但不会按固定周期出现。它们只会在足以击败该星球防御时才会派出。
+>
+>每个再征服波次都只包含一个 Usurper 单位。如果该星球上的敌对单位被清除干净，Usurper 就会被消耗，开始重建 AI 在此处的所有防御设施，包括指挥站和曲速门。
+>
+>不过，如果你之前已经为摧毁指挥站或曲速门支付过 AIP，那么再次摧毁它们时不会增加 AIP。
+Once the AIP is high enough, the AI can send 'Reconquest Waves'.
+		
+These are sent in an identical manner to normal Waves, but are not on a regular basis. Instead, they are only ever sent if it would be strong enough to defeat the defenses on that planet.
+
+Each of these contains a single Usurper unit. If the planet is cleared of hostiles, the Usurper will then be consumed to start reconstructing all of the AIs defenses there, including the Command Station and Warp Gate.
+
+However, if you already paid the AIP for destroying the Station or Warp Gate previously, it won't increase it if you destroy them again.
+* [Tips|AIMechanisms_WormholeInvasion|display_name]
+>虫洞入侵模式
+Wormhole Invasion
+* [Tips|AIMechanisms_WormholeInvasion|full_text]
+>这些仅在更高难度下可用。当 AIP 足够高时，AI 可以发动“虫洞入侵”。
+>
+>对于这种入侵，AI 会在其某颗行星上生成一座虫洞投影仪，从该行星向战线后方的某颗行星创建一个临时虫洞。AI 部队会在投影仪处生成并向你发起进攻。不过虫洞是通用的，你也可以派自己的部队通过虫洞去进攻。投影仪被摧毁后，虫洞将在 60 秒后消失。
+These are only usable on the higher difficulties. When the AIP gets high enough, the AI can send 'Wormhole Invasions'.
+                  
+For these, the AI will spawn a Wormhole Projector on one of its planets, which will create a temporary wormhole from that planet to a planet behind your lines. AI forces will spawn at the projector to attack you. The wormhole is general purpose though, so you can send your forces back through the wormhole to attack. When the projector is destroyed the wormhole will vanish in 60 seconds.
+* [Tips|AIMechanisms_Reinforcements|display_name]
+>增援
+Reinforcements
+* [Tips|AIMechanisms_Reinforcements|full_text]
+>AI 会定期尝试为星球提供“增援”。
+>
+>其基本含义是：任何与中立星球相邻、或上面有敌人的 AI 星球，都会随时间推移获得更多防御。会出现更多炮塔、哨站里有更多守卫、还有更多守卫者进行巡逻。
+>
+>如果你放任某个高 Mark 等级的世界无人干扰地发展一段时间，它会变得凶狠得多。
+>
+>不过，你可以在一定程度上影响这一点。摧毁诸如守卫哨站之类的东西，会降低该星球防御的最高数量；而将你的星球分散铺开，也会反过来让 AI 把增援分散得更开。
+>
+>如果你打算永远不去某些星球，也可以故意把它们放着不管，这样就能把增援预算从那些对你构成威胁的地方抽走。
+On a regular basis, the AI will try to 'Reinforce' planets.
+		
+Essentially what this means is, any AI planet that is currently next to a non-AI one, or has enemies on it, will start to gain more defenses over time. More Turrets will appear, more guards in the Posts, and more Guardians patrolling.
+
+Higher Mark worlds will be much nastier with this, if you let one grow uncontested for a while.
+
+However, you can influence this to some degree. Destroying things such as the Guard Posts will lower the maximum amount of defenses that planet can have, and spreading out your planets can cause the AI to spread the reinforcements out much more in turn.
+
+You can also intentionally leave some planets alone if you don't intend to ever go there, so it starts to drain the Reinforcement Budget from places where it'd be dangerous to you.
+* [Tips|AIMechanisms_Exos|display_name]
+>银河外打击
+Exo-Galactic Strikes
+* [Tips|AIMechanisms_Exos|full_text]
+>这些是 AI 仅会在回应少数特定情况时才发动的攻击。
+>
+>它类似于一波攻势，但并不使用固定的单位组合。它来自随机邻近的 AI 世界，直奔某个特定目标，无视其他一切，并以高于常规的速度移动直至抵达。
+>
+>通常这些攻击会针对你的母星，但由大型数据中心生成的会针对数据中心，而由风险分析器生成的则可能针对你的母星，也可能针对你当前拥有的任意分析器。
+These are attacks that the AI will only ever use in response to a few specific things.
+		
+It's something similar to a wave, but doesn't use a specific set of units. It's also from a random nearby AI world, and heads straight for a particular target, ignoring everything else and moving at a higher speed than normal until it arrives.
+
+In general these go for your Homeworld, but the ones generated by Major Data Centers will go for those, and the ones from Risk Analyzers can be either against your Homeworld, or against any Analyzers you currently own.
+* [Tips|AIMechanisms_CA|display_name]
+>反击
+Counter Attacks
+* [Tips|AIMechanisms_CA|full_text]
+>这些机制只会在你在 AI 星球上遭受损失时触发。
+>
+>本质上，你在某颗星球上损失的每一个单位，都会增加 AI 的“反击预算”。一旦损失足够多，AI 就会动用这笔预算制造单位来准备一次反击，同时出现一个带倒计时的通知。
+>
+>如果你在这颗星球上的兵力足以对抗该反击，反击就可以被“拖延”，倒计时不会减少。但一旦倒计时归零，反击中的单位就会出现在那颗星球上，并可以随意行动，比如攻击你的星球。
+>
+>反击中的单位与生成它的星球拥有相同的 Mark 等级，因此等级越高的星球生成的反击越可怕。
+>
+>不过，如果该星球上的每一个守卫哨站都被摧毁，反击就会被彻底取消，此后不再生成反击。
+>
+>最后补充一点：如果一支舰队的领袖被重创，它们同样会加入反击，尤其是 Golem 这类单位。
+These are something only triggered when you are taking losses on AI worlds.
+		
+Essentially, each unit you have lost on a planet is adding to the AIs 'Counter Attack Budget'. Once you have lost enough, a Counter Attack is prepared as the AI spends that budget on units, and a notification appears with a timer.
+
+If you have enough strength on the planet compared to how strong the Counter Attack is, it can be 'stalled', and the timer won't count down. Once the timer hits 0 however, the units in the Counter Attack will appear on that planet, and be free to do whatever they wish, such as attacking your worlds.
+
+Units in the Counter Attack are the same Mark level of the planet that spawned it, so higher Mark worlds generate much scarier Counter Attacks.
+
+However, if every Guard Post on the planet is destroyed, the Counter Attack is completely canceled, and no more can be generated there.
+
+As a last note, if the leader of a Fleet is crippled, they also add to the Counter Attack, particularly things such as Golems.
+* [Tips|AIMechanisms_Reserves|display_name]
+>AI 预备队与深潜打击
+AI Reserves and Deepstriking
+* [Tips|AIMechanisms_Reserves|full_text]
+>如果你的单位距离你所控制的任何星球都非常遥远（至少 5 次跳跃以外），AI 预备队就有一定几率跃迁到它们所在的位置。
+>
+>这本质上是一支庞大的 AI 部队，专门用来终结你在远离领土之处搞的那些偷偷摸摸的把戏。你离那个 5 次跳跃的界限越远，它的规模就越大。
+>
+>如果你想进行这样的“深入打击”行动而不被打扰，就必须偶尔占领更远处的星球，以此扩大安全区域。
+>
+>你深入打击得越久，预备队就会以越来越庞大的数量生成出看似无穷无尽的舰船。不过一旦你撤退，它们就会全部撤回自己的虫洞并消失。
+>
+>你可以使用银河地图搜索栏（底部中央）来查看哪些星球会触发深入打击。
+If you have units really far away from any planet you control, 5 hops minimum, there's a chance the AI Reserves will warp in to their location.
+
+This is essentially a large AI force that aims to stop whatever sneaky shenanigans you're up to, being that far away from your territory. It gets larger as you move beyond that 5 hop minimum.
+
+If you want to do such 'deepstrike' operations without them interrupting, you'll have to capture the occasional planet farther out, which extends the safe area.
+
+The reserves spawn a seemingly endless flood of ships in greater and greater numbers the longer you deepstrike. Once you retreat though, they will all pull back to their wormholes and vanish.
+
+You can use the galaxy map search bar (at the bottom center) to show which planets would trigger a deepstrike.
+* [Tips|Defensive_GateRaiding|display_name]
+>突袭闸门以控制波次到达位置
+Gate-Raid To Control Where Waves Arrive
+* [Tips|Defensive_GateRaiding|full_text]
+>敌人会定期从其跃迁闸门派出舰船波次进攻你，而波次只会以紧邻存活闸门所在星球的星球为目标。因此，每一座与你领土相邻的跃迁闸门都是一个敌方攻击点。
+>
+>弥补这一弱点最简单的办法，就是突袭那些 AI 星球，只摧毁跃迁闸门（而非指挥站），这会产生 AI 进度（AIP）代价，但远不如摧毁指挥站那样严重。
+>
+>这样做很可能会让该星球对你产生强烈仇恨，所以要做好准备：它们可能通过实体空间反击你的星球（即非波次进攻），或者更糟的是加入猎手舰队并增加威胁计数。预计日后你会在极不希望它们出现的时候，看到它们被并入你正在应付的其他麻烦之中。
+>
+>另一点需要考虑：如果你摧毁了紧邻你领土的所有跃迁闸门，AI 就完全无法再向你发动常规波次进攻了。然而，<color=#ffa1a1>它的波次预算从未减少，只是被积攒起来</color>，一旦再次出现有效目标（例如你刚占领了一座紧邻存活闸门的星球），<color=#ffa1a1>下一波抵达的敌人就会庞大得多</color>。一种可能的策略是，在某个防守严密的星球旁保留一座闸门，让波次持续出现在可预测的位置，而不是堆积起来留待后用。
+>
+>银河外打击部队可以来自跃迁闸门，但其他 AI 攻击力量（跨星球攻击、猎手舰队、边境侵犯）不使用跃迁闸门，因此不受闸门突袭的影响。
+>
+>当你摧毁一座紧邻己方星球的跃迁闸门后，从该 AI 星球通往你星球的虫洞连接会显示为格外细。
+<![CDATA[Enemies will regularly send waves of ships against you from their warp gates, and waves can only be aimed at planets directly next to a planet with a surviving gate.  So every warp gate adjacent to your territory is a enemy attack point.
+
+The easiest way to shore up that weakness is to raid those AI planets and destroy just the warp gate (not the command station), which will incur an AI Progress (AIP) cost, but not nearly so severe of one as destroying the command station would.
+
+You're likely to aggro the planet pretty heavily when you do this, so be prepared either for them to counterattack your planet traveling through physical space (aka not a wave), or, possibly worse, to join the Hunter Fleet and increment the threat counter.  Expect to then see them in the future at a time when you least want to have them added to something else you're dealing with.
+
+One additional consideration: if you destroy ALL the warp gates next to your territory, the AI can no longer send normal waves against you at all.  However, <color=#ffa1a1>its wave budget is never reduced, only saved up</color>, and the moment a valid target exists again (for example, right after you capture a planet next to a surviving gate) <color=#ffa1a1>the next wave that arrives will be much larger</color>.  One potential strategy is to leave one gate up next to a well-defended planet, so that waves keep arriving somewhere predictable instead of piling up for later.
+
+Exogalactic Strikeforces can come from Warp Gates, but other AI attack forces Cross Planet Attacks, the Hunter Fleet, Border Aggression) don't use warp gates and are unaffected by gate raiding.
+
+Once you destroy a warp gate adjacent to your planets, the wormhole link from the AI planet to your planets will be shown as extra thin.]]>
+* [Tips|Defensive_CPAs|display_name]
+>跨星球攻击（CPA）终将发生
+Cross Planet Attacks (CPAs) Happen Eventually
+* [Tips|Defensive_CPAs|full_text]
+>视难度等级、AI 进度（AIP）以及其他局势因素而定，你迟早会遇到跨星球攻击（CPA）。
+>
+>这时，大批 AI 舰船会放弃纯粹的防守姿态，汇成一场规模庞大的“快闪”，可能同时从多个方向对你发起猛烈打击……
+>
+>你会得到一些预警，知道这事即将发生，但提前知道它“有可能”发生本身就很有用。基本上，如果你觉得某一边突袭了传送门、又在那边布置了一些中等规模的防御就万事无忧了……那很可能这正是 CPA（或者干脆是猎手舰队）看中并在日后加以利用的薄弱点。
+>
+>当然，这把双刃剑也朝你这边开：你可以故意留下一颗看似薄弱的星球，而它有个强大的邻居愿意出手，碾碎来犯的敌人。猎手舰队对这种把戏尤其警惕，会把它纳入自己决定何时何地进攻的考量之中。但这招依然有其用处，值得你去尝试。
+Depending on the difficulty level, AI Progress (AIP), and other situational factors, sooner or later you're going to see a Cross Planet Attack (CPA).
+        
+This is when a whole bunch of ships of the AI abandon their strictly-defensive postures and band together into one giant flash mob that hits you from potentially multiple directions at once... hard.
+
+You'll get some warning that this is about to happen, but knowing in advance that it CAN happen is pretty useful.  Basically if you think you're perfectly protected because you gate-raided one side of your empire and have some moderate defenses over there... it could be that's just the weak point that the CPA (or, heck, even the Hunter Fleet) sees and exploits later.
+
+Of course, that cuts both ways: you can leave a planet that looks intentionally weak but which has a strong neighbor willing to step in and crush the foes that show up.  The Hunter Fleet is particularly wise to this sort of trick and factors it into its decisions on when and where to attack.  But it still has some utility, and is worth experimenting with.
+* [Tips|Defensive_WormholeInvasions|display_name]
+>难度 5+ 时，虫洞入侵是一种威胁
+Wormhole Invasions Are A Danger On Difficulty 5+
+* [Tips|Defensive_WormholeInvasions|full_text]
+>这些是 AI 发动的、突然出现在你防线后方的袭击。它们的设计目的就是令人恐惧、难以预测、难以防守。不过它们出现的频率很低，大约每小时一次。
+>
+>AI 为虫洞入侵新增了一种预算类型（与波次、增援等并列）。这笔预算有几种使用方式，可在银河设置中更改。
+>
+>第一种是星球链接型虫洞入侵。在这种模式下，AI 会在其某颗星球上生成一座虫洞投射器，从该星球到你防线后方的某颗星球之间开启一个临时虫洞。AI 部队会在投射器处生成并向你发起进攻。不过这个虫洞是双向通用的，你也可以派部队穿过它去反攻。投射器被摧毁后，虫洞会在 60 秒后消失。
+>
+>第二种是系外虫洞。在这种模式下，AI 会生成一座无法摧毁的系外虫洞，出现在某位玩家的星球上。这个虫洞不稳定，几分钟后就会消失。AI 会通过它发动多次进攻。有时是大量较弱的进攻，有时是次数较少但规模更大的进攻。
+>
+>更糟的是：系外虫洞还能用来生成常规波次！
+>
+>无论是星球链接型还是即时型入侵，你都会收到通知。虫洞入侵会优先选择你防线后方防守薄弱的星球，但绝不会在你的母星上生成。
+>
+>最后一种选项是“将此预算用作额外波次”。这只会让 AI 获得额外的波次，但这些都是“普通”波次，不涉及任何额外机制。
+>
+>只有当 AI 进度（AIP）达到一定水平后，虫洞入侵才会开始出现（具体取决于难度等级，且仅在难度 7 及以上时生效）。如果难度低于 9，它们也不会生成在与你母星相邻的星球上。
+These are sudden Behind-Your-Lines assaults by the AI. They are intended to be scary, unpredictable and hard to defend against. They are also infrequent, perhaps once per hour.
+
+The AI has a new budget type for Wormhole Invasions (to go with Waves, Reinforcements, etc). There are several ways the budget can be spent, which are changeable in the Galaxy Settings. 
+
+The first option is Planet Linking wormhole invasions. For these, the AI will spawn a Wormhole Projector on one of its planets, which will create a temporary wormhole from that planet to a planet behind your lines. AI forces will spawn at the projector to attack you. The wormhole is general purpose though, so you can send your forces back through the wormhole to attack. When the projector is destroyed the wormhole will vanish in 60 seconds.
+
+The second option is Exogalactic Wormhole. For this, the AI will spawn an indestructible Exogalactic Wormhole that will appear on a player's planet. This wormhole is unstable and will disappear in a few minutes. The AI will launch a number of attacks through it. Sometimes it will launch lots of weaker attacks, other times fewer but larger attacks.
+
+Even worse: Exogalactic Wormholes can also be used to spawn regular waves!
+
+For both Planet Linking and Immediate invasions, you will get a Notification. Wormhole Invasions will prefer weakly defended planets behind your front lines, but won't ever spawn on your homeworld.
+
+The final option is 'Spend this budget as additional waves'. This just causes the AI to get extra waves, but they will be 'normal' waves and use no additional mechanics.
+
+Wormhole Invasions only start happening once the AI Progress (AIP) has reached a certain level (depending on the difficulty level, and only on difficulty 7+).  If the difficulty is less than 9, then they also can't spawn on planets adjacent to your homeworld.
+* [Tips|Defensive_MilitaryCommand|display_name]
+>军事指挥站至关重要！
+Military Command Stations Matter!
+* [Tips|Defensive_MilitaryCommand|full_text]
+>人们很容易只想尽可能多地建造经济指挥站，把经济最大化。
+>
+>但请考虑一下：军事指挥站拥有更多、往往也更强的炮塔，因此当它们位于孤立的星球上，或位于边境星球上时非常有用。
+>
+>你随时可以在后期切换指挥站类型，但在进入新的危险区域时，这类指挥站往往很有用。
+>
+>即便是炮塔图纸服务器和其他防御建筑服务器（TSS 和 ODSS——那些你入侵后能提供更多炮塔或其他防御的新设施）所提供的炮塔和结构，军事指挥站获得的数量也是后勤指挥站的 2 倍、经济指挥站的 4 倍。
+It's tempting to just use as many economic command stations as possible, to maximize your economy.
+        
+But consider: your military command stations get more and often stronger turrets, and so are very useful when they are planets out on their own, or planets on your border.
+
+You can always switch command station types later on if you need to, but these are often useful when you're in new and dangerous territory.
+
+Even when it comes to the turrets and structures granted by Turret Schematic Servers and Other Defensive Structure Servers (TSSs and ODSSs -- those new things that give you more turrets or other defenses if you hack them), military command stations get 2x what logistical command stations get, and 4x what economic command stations get.
+* [Tips|Defensive_NeuteringPlanets|display_name]
+>中和星球可降低 AI 在你边境的作战效率
+Neutering Planets Reduces The AI's Effectiveness On Your Borders
+* [Tips|Defensive_NeuteringPlanets|full_text]
+>AI 究竟如何获得增援加成……很复杂。但基本上，你拥有领地的行星紧邻的行星越多（因而惊动的行星也越多），AI 就会往越多你最终不得不去攻打的行星中投放增援。
+>        
+>不过，AI 增援中的单位数量会随其哨站数量而增减。而摧毁哨站并不会增加 AI 进度（AIP）！
+>
+>所以，如果有些行星紧邻着你，而你打算长期把它们留在 AI 手中，因为你不想因攻占它们而导致 AIP 增加……那就考虑削弱它们吧。
+>
+>所谓削弱，就是打进去摧毁所有哨站，但保留指挥站不动，跃迁门则随你处置。这会让该行星的增援虚弱得多，同时也会大幅降低 AI 在该行星的舰船上限。
+>
+>从某种程度上说，这相当于让 AI 浪费掉一部分自身预算，因为你与其交界处的行星会变得不那么好用，从长远来看这往往非常划算。
+Exactly how the AI goes about getting a reinforcement bonus is... complicated.  But basically, the more planets you are owning territory next to (and thus alerting), the more planets the AI will pump reinforcements into that you'll eventually have to fight.
+        
+However, AIs get more or fewer units in their reinforcements depending on how many guard posts they have.  And guard posts don't cost AI Progress (AIP) to destroy!
+
+So if there are some planets that are next to you, and which you are planning on leaving in AI hands for the long haul because you don't want the AIP increase that taking them would cause... consider neutering them instead.
+
+Neutering means to go in and destroy all the guard posts, but leave the command station intact, and up-to-you about the warp gate.  This will make any reinforcements at that planet much more anemic, and makes the ship cap for the AI at that planet also far lower.
+
+In some ways its a way to make the AI waste part of its own budget by making their planets simply not as effective on the border between you and them, and that can really pay off long-term.
+* [Tips|Defensive_Bottlenecks|display_name]
+>瓶颈是你的朋友！
+Bottlenecks Are Your Friend!
+* [Tips|Defensive_Bottlenecks|full_text]
+>如果你被大量 AI 星球团团包围，你可能永远无法确切知道猎杀舰队会从何处发动打击，CPA 会从何处冒出来，甚至无法确定进攻波次会从哪里出现。
+>
+>这会在 AI 进度（AIP）增长方面付出代价，但一种流行的策略是在银河系中划出一小块角落作为帝国的核心腹地，并且只留一到两个虫洞通向该区域、或从该区域通向外界。
+>
+>随后你可以把瓶颈之外的更多指挥站改造成经济指挥站，从而提振经济；但拿下那些星球也意味着 AI 会变得更强大。
+>
+>不过换个角度看，你可以把远为更多的兵力集中到那个瓶颈星球上，然后再通过星球跳跃（深入打击）杀向银河系，少占一些核心帝国之外的星球。
+>
+>和任何会提升 AIP 的策略一样，这都有利有弊。但对新手玩家或较低难度下的玩家而言，它确实可能是一大福音。
+If you are constantly surrounded by a ton of AI planets, you may never know exactly where the Hunter Fleet will strike from, or where a CPA will come in, or even where waves might come from with full certainty.
+        
+It can be costly in terms of AI Progress (AIP) increases, but a popular strategy is to carve out a small corner of the galaxy to be the main heart of your empire, and have only one or two wormholes leading into or out of that section.
+
+You can then make more of the command stations away from the bottleneck into economic command stations and thus boost your economy, but having taken all those planets will also mean the AI is stronger.
+
+But on the flip side, you're free to focus a lot more of your forces on that bottleneck planet, and then planet-hop (deep-striking) out into the galaxy and take fewer planets outside of your core empire.
+
+As with any strategy that involves increasing AIP, there are pros and cons.  But it definitely can be a boon for new players or players on lower difficulty levels in particular.
+* [Tips|Defensive_GCAs|display_name]
+>通过炮塔图纸服务器（TSS）和其他防御图纸服务器（ODSS）获取防御设施
+Obtain Defenses via Turret Schematic Servers (TSS) and Other Defensive Schematic Servers (ODSS)
+* [Tips|Defensive_GCAs|full_text]
+>AI 建立了炮塔图纸服务器（TSS）和其他防御图纸服务器（ODSS），用于研发各种防御设施。你可以入侵这些建筑，夺取其中保存的蓝图，从而在自己的世界上建造防御设施。此外，TSS 和 ODSS 都有一个特殊机制：如果你摧毁了它们所在星球上的 AI 指挥站，入侵价格和入侵反制都会降低。这就给你出了一个选择题：是支付更多的黑客点数、同时提高 AI 对你的入侵反制？还是承受 AIP 损失，大幅降低入侵成本？无论哪种方式，入侵 TSS 或 ODSS 都是为你的星球获取专属防御的唯一途径，从而解放舰队去发动进攻。
+>
+>炮塔图纸服务器——正如其名——为你提供炮塔。炮塔分为大型炮塔和小型炮塔：大型炮塔消耗更多的能量和金属，数量上限更低，但单体极为强力；小型炮塔的数量上限高得多，消耗的金属和能量更少，但威力较弱。
+>
+>其他防御图纸服务器为你提供各种用于保卫星球的小道具和装置，例如各型雷区、牵引光束阵列和 Stationkeeper。此外，入侵 ODSS 比入侵 TSS 更便宜。
+>
+>TSS 和 ODSS 入侵的另一个方面是，你可以选择让所有指挥站、战斗站和堡垒都获得这些防御结构，或者让单个战斗站或堡垒获得 3 倍数量的同种入侵结构。后一种入侵方式对滩头登陆非常有用，而且成本更低！
+The AI has set up Turret Schematic Servers (TSS) and Other Defensive Schematic Servers (ODSS) in order to conduct research and development on various defenses. You can hack these structures in order to obtain the blueprints they house, in order to build defenses on your world. Additionally, both the TSS and ODSS have a unique dynamic where if you destroy the AI Command Station on the planet that they are on, both the hack price and hack response are decreased. This opens up a decision for you: Pay a greater amount of hack points and increase the AI's hack response to you? Or eat the AIP and greatly reduce the cost of hacking it? Either way, hacking a TSS or ODSS is the only way to get dedicated defenses for your planets, freeing up fleets to go on the attack.
+
+Turret Schematic Servers--as their name implies--give you turrets to work with. Turrets are divided into Big and Small turrets, with Big turrets costing more energy and metal, and having a lower cap, but are exceptionally strong on their own, while Small turrets are much more numerous in cap and cost less metal and energy, but are weaker.
+
+Other Defensive Schematic Servers give you various other knickknacks and doodads to defend your planets with, such as various types of minefields, or tractor beam arrays and stationkeepers. Additionally, hacking an ODSS is cheaper than a TSS.
+
+Another facet of TSS and ODSS Hacking is that you can choose between giving all your command stations, Battlestations and Citadels the defensive structures, or giving a single Battlestation or Citadel 3x the number of the same hacked structure. The latter hack can be very useful for beachheading, and is cheaper to boot!
+* [Tips|UnderstandingWaves|display_name]
+>理解波次构成
+Understanding Wave Compositions
+* [Tips|UnderstandingWaves|full_text]
+>AI 向你发动的波次编成，取决于该波次源自哪颗星球。每颗 AI 星球都有自己偏好的单位组合。
+The compositions of waves that the AI sends against you is based on the planet that is the source of the wave. Each AI planet has a preferred set of units it likes to use.
+* [Tips|FuelOverview|display_name]
+>燃料有什么用？
+What Does Fuel Do?
+* [Tips|FuelOverview|full_text]
+>如果你选择启用燃料，银河系中会分布若干可占领的燃料站，玩家初始也会获得一定数量的燃料。燃料共有三种：氡（Radon）用于炮塔及其他固定防御设施，氩（Argon）用于移动舰船，氙（Xenon）用于 Outguard、Arks 和 Golems。当玩家燃料不足时，该类别下的所有单位效能都会下降。此惩罚会同时作用于船体、护盾和伤害。建议在必要时停用或摧毁部分单位，使单位规模控制在你当前可用燃料储备的范围内。
+>
+>只有在游玩 Logistician 或 Deathwish 战役类型时燃料才是必需的，但其他任何战役类型都可以启用燃料。其他派系从不使用燃料，他们会完全无视燃料。
+>
+>-Strategic Sage
+If you choose to play with fuel, a number of capturable fuel stations throughout the galaxy and the player will be given a starting complement of fuel as well. There are three kinds of fuel; Radon for turrets and other fixed defenses, Argon for mobile ships, and Xenon for Outguard, Arks, and Golems. If the player runs low on fuel, all units in that category will have their Effectiveness reduced. This penalty will be applied to hull, shields, and damage. It is advised to deactivate/destroy units if needed to stay within the current amount of fuel reserves you have available.
+
+Fuel is mandatory only when playing the Logistician or Deathwish campaign types, but is available to be activated in any of the others as well. Fuel is never used by other factions, who will completely ignore it.
+
+-Strategic Sage
+* [Tips|AnyRecommendedSettingsForFuel|display_name]
+>启用燃料游玩时有推荐的设置吗？
+Are there any recommended settings for playing with Fuel on?
+* [Tips|AnyRecommendedSettingsForFuel|full_text]
+>没错！建议启用相对较少数量的其他派系，或者干脆只与 AI 对抗。同时也建议在“半开放”地图类型上游玩，并选择咽喉要道相对较少的地图。
+>
+>AI 战争 2 中可用地图与派系的丰富多样性和动态潜力是这款游戏最大的优势之一，但在平衡这类挑战时，它同时也构成了巨大的障碍。燃料机制的作用是为 AI 提供玩家领土内的额外攻击目标，这些目标是玩家不得不关注并防守的。而咽喉要道密集的地图会大幅限制通往玩家帝国的路径，从而使这一机制变得毫无意义。
+>
+>其他派系之间会以动态且不可预测的方式相互作用，导致地图局势混乱，而这可能非常有趣。然而，要设计出一种能够兼顾所有这些可能性、并提供恰当挑战难度的机制是不可能的，更不用说还要以有趣的方式实现。我们已经尽了一切合理的努力来适配特定派系；例如，在 Dark Zenith 领土中会额外放置一个 Argon 空间站。但对于喜欢使用大量派系的玩家，建议在那些玩法下关闭燃料，因为它不会起到预期的效果。
+>
+>燃料同样不推荐用于涉及 Fallen Spire（或 Spire-Infused Empire）或 Necromancer 的战役，也不推荐用于多人游戏。
+>
+>-Strategic Sage
+Yes! It is advised to play with a relatively minimal number of other factions active, or even just against the AI(s) by themselves. It is also suggested to play on a 'semi-open' map type with a relative minimum of chokepoints.
+
+The wide variety and dynamic potential of the available maps and factions in AI War 2 is one of the game's greatest strengths, but it also poses a tremendous obstacle when it comes to balancing this type of challenge. Fuel works by giving the AI additional targets in the player territory to attack, targets the player has to care about and defend. Chokepoint-heavy maps largely trivialize this by limiting access to a player's empire.
+
+The other factions interact in dynamic and unpredictable ways, leading to chaotic maps that can be a great deal of fun to play. However, it is simply not possible to design a mechanic that can account for all of these possibilities and present an appropriate level of challenge, much less do so in an interesting way. Every reasonable effort has been made to accommodate specific factions; for example, an extra Argon station is seeded in Dark Zenith territory. But for players who enjoy using large numbers of factions, it is advised to have fuel off for those styles of play since it will not have the desired effect.
+
+Fuel is also not recommend for campaigns involving the Fallen Spire (or Spire-Infused Empire) or Necromancer, or for multiplayer games.
+
+-Strategic Sage
+* [Tips|WhyWasFuelAdded|display_name]
+>为什么在 AI 战争 2 中加入燃料？
+Why was Fuel added to AI War 2?
+* [Tips|WhyWasFuelAdded|full_text]
+>燃料的首要设计目标，是为玩家提供需要防守的具体基础设施，从而相较于高度强调进攻的“人类飞升”体验，在防守与进攻之间实现更好的平衡。其次，这也带来了银河层面更有趣的策略抉择。
+>
+>随着时间推移，大多数玩家要求对 AI 战争 2 的玩法进行多样化改动。这些改动在很大程度上带来了更多的玩家选择、更强的舰队替代方案，以及更少的永久死亡型可占领目标（这类目标一旦被摧毁，会给玩家带来令人不快的负面后果）。当前的人类飞升战役模式，即 AI 战争 2 的默认玩法，正是这些改动的结果。总体而言，人类飞升使游戏难度显著降低，让玩家强大许多。
+>
+>另一部分玩家则更偏好更具策略性与挑战性的体验。特别是 Strategic Sage，他主要负责了燃料功能的设计，并得到了许多人的大量协助；他诚挚地邀请你在 Discord 上就燃料提出建设性反馈。此举旨在延续 AI 战争 2 早期版本中 GCA、IGC 等建筑的传统，以及（对熟悉原作游戏的玩家而言）AI War Classic 中诸如 Fabricators、高级工厂等可占领建筑的传统。经过多次讨论，人们产生了创建不同游戏模式的想法，这样喜欢当前玩法的玩家得以保留原有玩法，同时那些觉得游戏正在把他们抛在脑后的老玩家也有了继续游玩的理由。AI 战争 2 中当前除人类飞升之外的多种战役模式类型，正是这些讨论的直接成果。
+>
+>-Strategic Sage
+The primary design goal of Fuel is to give the player specific infrastructure to defend, in order to facilitate more of a balance between defense and attack compared to the highly aggression-focused Humanity Ascendant experience. Secondarily, this also results in more interesting strategic decisions at the galactic level.
+
+Over time, the majority of players have asked for a variety changes in how AI War 2 plays. These changes have largely resulted in more player choices, more powerful fleet alternatives, and fewer permadeath capturables that result in unpleasant negative consequences for the player if they are destroyed. The current Humanity Ascendant campaign type, the default way to play AI War 2, is the result of these changes. Humanity Ascendant has in general made the game significantly less difficult and the player much more powerful.
+
+Another group of players preferred a more strategic and challenging experience. Strategic Sage in particular is primarily responsible for the design of the fuel feature, along with considerable assistance from many others, and earnestly solicits your constructive feedback about fuel on the Discord. This is intended to be in keeping with the tradition of structures such as GCAs and IGCs that existed in early versions of AI War 2, as well as AI War Classic capturable buildings like the Fabricators, Advanced Factories, and so on for those familiar with the original game. After many discussions, the idea came up to create different game modes so that those who enjoy the current way of playing can keep it, but a group of veteran players who felt the game was leaving them behind would also have a reason to continue playing. The current variety of Campaign Types in AI War 2 beyond Humanity Ascendant is a direct result of those discussions.
+
+-Strategic Sage
+* [Tips|WhyThreeFuel|display_name]
+>为什么会有三种燃料，而不是一种？
+Why are there three kinds of fuel instead of one?
+* [Tips|WhyThreeFuel|full_text]
+>这样做是为了避免燃料机制过于严苛。开发者曾担心，如果燃料像能量一样被合并成单一资源，玩家在保卫星球时会被迫分散精力，无法获得足够的燃料来防守。
+>
+>部分出于这个原因，氡在游戏开始时更加充足，散布在银河系各处的额外燃料站也是如此。这样可以确保玩家拥有坚实的基础，并能在选择时大量投资于炮台和其他防御设施，同时又通过氩对移动舰船保持相对更严格的控制，方舟/魔像/Outguard 则通过氙。这也让上述各个方面的平衡可以在需要时独立调整，而不影响其他资源。
+>
+>-Strategic Sage
+This was done to keep the fuel mechanic from being too punishing. One developer concern was that players would be stretched thin in protecting their planets and unable to acquire more fuel to do so if it was consolidated into a single resource similar to energy. 
+		
+Partly for that reason, Radon is more plentiful at the start of the game and also in the additional fuel stations scattered throughout the galaxy. This ensures the player can have a solid foundation and invest significantly in turrets and other defenses if they choose to do so, while still allowing somewhat tighter controls for mobile ships via Argon, and Arks/Golems/Outguard via Xenon. It also allows the balance for each of these different areas to be tuned independently without affecting the other resources if needed.
+
+-Strategic Sage
+* [Tips|CanIChangeFuelAmountsAvailable|display_name]
+>我可以修改银河系中可用燃料的数量吗？
+Can I change the amount of available fuel in the galaxy?
+* [Tips|CanIChangeFuelAmountsAvailable|full_text]
+>在大厅中可以调整这些设置，路径为：选项 -> 扩展。不过一般而言，建议保持默认值。经测试发现，燃料作为游戏机制真正有效的区间相当狭窄。燃料过多，玩家几乎在任何时候都会有富余，并能轻松承受多个据站的损失而不影响军事行动。燃料过少，扩张又会变得不合理地困难。
+>
+>初始燃料量足以让玩家再夺取三颗行星，而无需操心额外的据站。在此之后，玩家应当有些行星靠燃料夺取，有些则不用。它只是扩张策略中的*一个*因素，而非唯一因素。
+>
+>-Strategic Sage
+There are options to do this in the lobby, under Options -> Extended. In general, it is advised to leave them on the defaults however. Testing determined that there is a pretty narrow range in which fuel is actually effective as a game mechanic. Too much fuel and the player will have excess at almost all times and be able to easily absorb the loss of multiple stations without harming their military efforts. Too little fuel and it becomes unreasonably difficult to expand.
+
+The starting amount of fuel allows the player to claim three additional planets without concerning themselves with additional stations. Beyond that, you are expected to claim some planets with fuel, and some without it. It is *a* factor in expansion strategy, but not the only factor.
+
+-Strategic Sage
+* [Tips|FuelNoBenefitWhy|display_name]
+>与其他可占领目标不同，燃料除了维持玩家单位正常运转外没有任何额外收益。为什么不呢？
+Unlike other capturables, Fuel has no additional benefit beyond keeping player units running properly. Why not?
+* [Tips|FuelNoBenefitWhy|full_text]
+>原因有多个。其一，我们不想重复造轮子，对玩家获取舰船和炮台的方式做出重大改动。这会对整个系统造成更大的冲击，并且需要投入多得多的工作去重新设计诸如可捕获舰队、可被黑客入侵的 ARS 和 TSS 等内容。我们的目标是尽可能少地改变 AI 战争 2 通常的运作方式。
+>
+>另一个原因是，与 AI 战争 2 的早期版本或 AI 战争 1（Classic）相比，人类崛起中的力量平衡明显向玩家倾斜。燃料旨在恢复这种平衡，而实现这一点的唯一方式，就是引入一些相对于人类崛起而言实际上等同于削弱玩家的措施。
+>
+>经常有人建议加强 AI 而不是削弱玩家，但这存在实际的上限——超过这个限度，游戏就无法在大多数玩家使用的电脑上正常运行。这也会使 AI 相对于其他派系的力量失衡，从而引发一系列连锁影响。从 Challenger 及以上的战役类型中，已经通过其他特性做了一些 AI 强化，例如严峻 CPA、被黑客入侵的 exostrike、提高 Exo War 的单位预算等。
+>
+>话虽如此，我们的主要目标是让游戏在策略层面更有趣，而不仅仅是更难。与 Logistician 和 Deathwish 战役的目标相比，玩家力量正是失衡的环节，因此燃料以及其他新战役类型的特性主要在这方面做出了调整。
+>
+>—Strategic Sage
+There are multiple reasons for this. One is that we didn't want to reinvent the wheel and make a major change in how players acquire ships and turrets. This would have been an even greater shock to the system and required a much larger amount of work to reinvent items like capturable fleets, ARS and TSS that are hackable, and so on. The goal was to change as little as necessary from the way AI War 2 usually works.
+
+Another reason is that the balance of power in Humanity Ascendant is significantly tilted in favor the player compared to earlier versions of AI War 2 or AI War 1 (Classic). Fuel seeks to restore that balance, and the only way to do that is to put in place measures that are effectively player nerfs in comparison to Humanity Ascendant.
+
+It is often suggested to boost the AI instead of nerfing the player, but there's a practical limit on how much that can be done and still allow the game to run reasonably on PCs that most players use. It also would have skewed the power of the AI compared to the other factions, resulting in a wide range of knock-on affects. Some AI boosting is present for campaign types from Challenger on up in other features such as Dire CPAs, hacking exostrikes, increased Exo War unit budget, etc. 
+
+Having said that, a major goal was to make the game more strategically interesting, not just more difficult. Player power is the element that was out of balance compared to the goals for Logistician and Deathwish campaigns, so that's where the effort primarily went on Fuel and other features of the new campaign types.
+
+-Strategic Sage
+* [Tips|WormholeLinkColour|display_name]
+>了解虫洞链接颜色
+Understanding Wormhole Link Colors
+* [Tips|WormholeLinkColour|full_text]
+>你在游戏中可能会注意到，不同虫洞之间的连线颜色各不相同，这取决于连线两端行星的归属。
+>
+>如果其中任意一颗行星处于中立状态，连线为灰色。
+>
+>如果连线的两端属于同一派系，连线即为该派系的颜色。
+>
+>如果连线的两端属于友好派系，连线为蓝色。
+>
+>如果两端分属敌对派系，连线为红色。
+You may observe in the game that the links between different wormholes can be different colours, and this is based on whoever controls the planets at either end of the link.
+
+If either planet is neutral then the link is coloured grey.
+
+If both ends of the link are owned by the same faction then the link is the colour of that faction.
+
+If both ends of the link are owned by friendly factions then the link is Blue.
+
+If the ends are owned by factions hostile to each other the link is Red.
+* [Tips|WormholeLinkThickness|display_name]
+>了解虫洞链接厚度
+Understanding Wormhole Link Thickness
+* [Tips|WormholeLinkThickness|full_text]
+>大多数虫洞链接的粗细都相同，但有时会更细或更粗。
+>
+>如果一颗 AI 星球旁边有一颗非 AI 星球，且该 AI 星球拥有跃迁门（这意味着该 AI 星球可以向那颗非 AI 星球发动波次进攻），那么这条链接会显示得格外粗。
+>
+>如果一颗 AI 星球旁边有一颗非 AI 星球，且该 AI 星球没有跃迁门（这意味着 AI 无法发动波次进攻），那么这条链接会显示得格外细。
+>
+>如果你选中了单位并将鼠标悬停在一颗星球上，你的舰船将会使用的链接会显示得格外粗，并显示为你的玩家颜色。
+Most wormhole links are the same thickness, but sometimes they can be thinner or thicker. 
+
+If there is an AI planet next to a non-AI planet and the AI planet has a Warp Gate (which means the AI planet can send Waves against the non-AI planet), the link is shown extra thick. 
+
+If there is an AI planet next to a non-AI planet and the AI planet does not have a warp gate (which means the AI can't send waves) then the link is shown extra thin.
+
+If you have units selected and are hovering a planet, the links that your ships would use are shown extra thick and in your player colour.
+* [Tips|PlanetMarkLevelColors|display_name]
+>额外：星球标记等级颜色的含义
+Extra: The Meanings Behind Planet Mark Level Colors
+* [Tips|PlanetMarkLevelColors|full_text]
+>本游戏中有七个标记等级（I 至 VII），它们的配色在某种程度上暗示了各自的分组：
+>
+>I 是<color=#fbffbd>淡黄色</color>
+>II 是<color=#ffba00>橙色</color>
+>
+>这两个等级非常弱，所以它们看起来也确实很弱，在视觉上被归为一类。你能区分出这两者，这很好，但相比其他一切，它们也明显是"软柿子"。
+>
+>III 是<color=#00deff>蓝色</color>，这是一次相当大的转变。
+>
+>从这里开始，目标变得明显强大了，但蓝色暗示事情还没有到超级难的程度。在查看行星时，这些目标往往是拥有好东西、即使舰队较弱也能在早期夺取的地方，所以用某种方式高亮它们是合理的。
+>
+>IV 是<color=#60ff00>绿色</color>，这是又一次相当大的转变。
+>
+>这些在游戏早期相当可怕，但还没到令人绝望的地步。所以再次高亮它们也有一定道理，因为它们是应当避开的东西。
+>
+>但为什么是绿色？嗯，当你控制自己的单位时，颜色是一样的，而且第 4 个标记通常是一条科技升级线能达到的最高等级。对于中后期而言，它也是一个扎实的"完全升级但不至于压倒性"的等级。是那种用起来让人满意的东西，而不必"为了追求最大成功率而过度强化"。
+>
+>V 是<color=#ff3000>红色</color>
+>VI 是<color=#ff0036>几乎相同的红色</color>
+>VII 是<color=#ff00ea>可怕的紫色</color>
+>
+>它们基本上延续了第一代游戏同样的后期进阶规律，而且数量足够稀少（V 和 VI 的形状也足够不同），所以很容易辨认。它们全都是在游戏早期应当极为畏惧的东西，即使到了后期也应当极为谨慎地对待。
+>
+>这些色彩变化有助于你在星系地图上导航——至少应该如此——尽管它并不是那种从一个色相/暗度渐变到另一个色相/亮度的传统进阶方式。这类进阶乍看之下更直观一些，但尤其在长时间游玩中，它们提供的信息要少得多，也更难区分。
+<![CDATA[There are seven mark levels in this game (I through VII), and the colors to them are broken up in a way that hints at their grouping, so to speak:
+
+I is <color=#fbffbd>pale yellow</color>
+II is <color=#ffba00>orange</color>
+
+These are the ones that are really weak, and so they wind up looking like it, and being kind of grouped together visually. You can tell the two of them apart, which is nice, but they also really stand out as being 'easy pickings' compared to everything else.
+
+III is <color=#00deff>blue</color>, which is a really big shift.
+
+This is where things start getting notably powerful, but the blue hints that things aren't really SUPER hard yet.  These are targets that in the game when looking at planets are often things that have good stuff on them that you can capture early even with weaker fleets, so highlighting them some makes sense.
+
+IV is <color=#60ff00>green</color>, which is another really big shift.
+
+These are pretty darn scary in the early game, but not abject terrifying.  So highlighting these again makes a certain amount of sense, as they're a thing to avoid.
+
+But why green?  Well, the colors are the same when you're controlling your own units, and the 4th mark is typically about the highest you can get via one tech upgrade line.  It's also solidly a 'fully upgraded but not overpowered' level for mid to late game stuff. Something to feel happy about using, without it being 'overdriven for maximum success.'
+
+V is <color=#ff3000>red</color>
+VI is <color=#ff0036>almost the same red</color>
+VII is <color=#ff00ea>scary purple</color>
+
+These basically have the same late-game progression that the first game did, and they are rare enough (and V and VI have a different-enough shape) that they are easy to pick out.  They are ALL things to be very scared of early in the game, and to be very cautious of in the late game even.
+
+The color shifts help you navigate the galaxy map, or should at least, even if it's not a traditional progression of slight color changes from one hue/darkness to a different hue/lightness.  Those sorts of progressions are somewhat more intuitive at a glance, but over extended play in particular give you a lot less info and are harder to distinguish.]]>
+* [Tips|DoIReallyNeedAllThis|display_name]
+><color=#ffd929>我真的需要读完这些吗？？
+<![CDATA[<color=#ffd929>Do I Need To Read All This??]]>
+* [Tips|DoIReallyNeedAllThis|full_text]
+>不了。我们觉得探索和发现本身就很有意思。提示框、情报页签以及其他机制也会特意在你遇到这些东西时教你怎么玩。
+>
+>毫无准备地一头扎进去，你会……嗯，会输。希望你在这个过程中玩得尽兴，而且每一次失败都能激发你自己想出的新点子。
+>
+>毕竟，这份内容更像是一本参考手册，而不是让你坐下来一口气读完的东西。如果某种局面或某种机制让你束手无策，来这里找答案就行。
+>
+>如果你是从其他策略游戏过来的，有些机制（比如 AI 进度（AIP））就比其他机制更容易给你个下马威。所以我们在“入门”部分专门讲了这些内容，帮你稍微提升一下。
+>
+>如果你打算在这款游戏里投入几十甚至上百小时，你或许会发现这些提示是个宝库。
+>
+>这都取决于你想从游戏中获得什么，但我们的目标是让大多数人都能坐下来，在反复尝试中愉快地学习。
+Nah.  We think exploration and discovery is fun.  Tooltips, the Intel tab, and other mechanics also go out of their way to teach you about most things as they come up.
+
+Going in blind, you can expect... well, to lose.  Hopefully you have a grand time doing that, and each loss illuminates a clever new idea that you come up with yourself.
+
+This is meant to be more of a reference guide than something you just sit down and read, anyway.  If you're stumped by how to deal with some situation or some mechanic, here you go.
+
+Some mechanics, like AI Progress (AIP) are more likely to bite you than others if you're coming from other strategy games.  So those are covered in the 'Getting Started' section to give you a bit of a boost.
+
+If you're planning on spending dozens or hundreds of hours with the game, you might find all these tips to be a bit of a treasure trove.
+
+It all depends on what you want to get out of the game, but our goal is for most people to just be able to sit down and have a good time learning through experimentation.
+* [Tips|Explanation101|display_name]
+>AI 战争 2：完整的 101 级说明
+AI War 2: The Full 101-Level Explanation
+* [Tips|Explanation101|full_text]
+>让我们试着用一条词条，简洁地解释所有内容。
+>
+>首先是游戏的核心思路。你一开始只有一颗星球和少量初始部队，其余一切都由 AI 掌握。你会看到顶部有一个符号，旁边标着数字 10。那就是"AI 进度"，它基本上代表了 AI 对你有多了解，以及它有多强。
+>
+>你要在银河系中行动，尽量把这个数值压到最低，同时确保攻占和摧毁正确的目标。如果你不考虑收益就试图攻占每一颗星球，很可能很快就会输掉。你基本上需要确保，为 AI 进度所付出的代价是值得的。
+>
+>最终，你会强大到足以进攻 AI 的母星并取得胜利。如果 AI 摧毁了你的母星，你就输了。
+>
+>---
+>
+>关于单位和建筑，一切都预先编成了"舰队"。每支舰队都有一艘旗舰，以及隶属于它的单位。游戏开始时，你应该能看到三样东西（希望它们可见）：一艘运输旗舰（机动进攻单位）、一座战斗空间站（可以理解为炮塔、雷区）和一座战斗工厂（重建你机动进攻单位的损失）。将鼠标悬停在每一艘上，你会在提示框底部看到其中包含哪些单位（40 架 V 型机、30 座震荡炮塔之类）。
+>
+>舰队大致相当于控制组？也就是一队可以一起下达命令的单位，只不过它是预先编成的组合，并绑定了一个特定的领袖单位（旗舰）。在屏幕左侧的侧边栏中，你应该能看到一个"FLEETS"（舰队）标签页。里面会列出你拥有的每一支舰队。点击其中一支，你可以看到更多信息并更改名称（默认是随机的）。
+>
+>有些舰队的运作方式不同，比如防御炮塔舰队与机动战斗单位就有所区别：
+>
+>对于机动战斗舰队，单位不是通过侧边栏标签页建造的，也不是从界面菜单中订购的。你会在起始星球上看到一个机械臂或吊车的图标——那就是工厂。当某支舰队的旗舰缺少单位时（例如 10/40 架 V 型机），并且它位于工厂所在的星球或与工厂相邻的星球上时，该工厂会自动为舰队建造补充单位，并将其跃迁至旗舰。游戏开始时你就会看到这一过程发生。
+>
+>例如对于拥有炮塔的舰队（通过你一开始就拥有的战斗空间站，或某颗星球的指挥站获得），这些炮塔是通过侧边栏建造的，就像很多 RTS 游戏（比如《命令与征服 3》）中的"BUILD"（建造）标签页一样。只有当旗舰位于该星球上时，你才能从这样的舰队建造炮塔。战斗空间站可以移动，因此能把炮塔部署到任何地方（甚至用炮塔攻击敌人），但指挥站只能在自己的星球上建造。这些规则同样适用于其他支援建筑，比如工厂和能量采集器。
+>
+>---
+>
+>指挥站是你或 AI 控制一颗星球的方式。如果你摧毁了 AI 的指挥站，该星球就会变为中立。如果你随后建造了自己的指挥站，就能控制它，并占领其上的任何东西，比如新舰队（这是获得新舰船或新舰种的主要方式）。要建造新的指挥站，你需要在那里有一艘旗舰，比如前面提到的运输旗舰。然后相关选项就会出现在"BUILD"标签页中。
+>
+>攻占星球是你获取资源的主要途径：金属（信用点、Tyderian 等）、能量（有点像维护费？它相当于一个总人口上限）、科学（用于购买科技升级的点数）和黑客（用于做隐蔽事情的点数，比如削弱 AI 星球、永久获得某种效果，或者干扰戴森球）。当你攻占一颗星球时，所有资源建筑（金属采集器和能量采集器）都会自动建成，指挥站也会自行收集全部的科学和黑客点数。
+>
+>---
+>
+>其他一些零散的快速说明：
+>
+>如果你双击某颗星球上的旗舰图标，就会选中该星球上属于这支舰队的所有单位。
+>
+>如果你按住 C 并点击包含其他舰船的各种舰船/建筑，或者点击科技、敌方波次之类的按钮，就能获得关于其中所含舰船或其他相关内容的更多额外信息。这让规划变得轻松得多！
+>
+>如果你在"FLEETS"标签页中右键点击某支舰队，当你正在查看某颗星球时，它会执行与上面相同的行为；如果你正在查看银河地图，则会选中银河中该舰队的所有单位。这两种方式都能让你更容易地移动和集结它们。
+>
+>如果选中了某支机动舰队的单位，且其旗舰在场，按下"L"会将这些单位装载进去。按"U"则卸载。只有机动单位可以被装载。
+>
+>你可以通过黑客入侵来侦察新世界。黑客是 UI 左侧边栏上的一个标签页。不过，更好的侦察方式就是直接攻占新星球。随着你不断扩张，边境附近的星球会自动显示出来。你或许想把黑客点数留给更有价值的目标。
+>
+>最后，你可能注意到右下角有一些"模式"，比如攻击移动、追击模式等。如果你将旗舰置于其中一种模式下，它的所有补充单位都会继承该模式。
+Let's try to explain everything, concisely, in one entry.
+        
+First the main idea of the game. You start out with one planet, and some starting forces.  The AI holds everything else.  You'll see a symbol at the top with the number 10 next to it. That's 'AI Progress,' and is essentially how aware of you it is, and how powerful it is.
+       
+You want to go about the galaxy, keeping that as low as possible, while making sure to capture and destroy the right things.  If you try to capture every planet without regard as to what benefits it'd give, you'll most likely lose quickly.  You need to make sure what you pay the AIP for is worth it, essentially.
+
+Eventually, you'll become strong enough to attack the AI(s) Homeworld and win.  You lose if the AI is able to destroy yours.
+
+---
+
+For units and structures, everything is pre-organised into 'Fleets.'  They all have a flagship of some kind, as well as units that are part of it.  When you start a game there should be three hopefully-visible things: a Transport Flagship (mobile offensive units), a Battlestation (think turrets, minefields), and a Combat Factory (rebuilds any losses of your mobile offensive stuff). If you hover the mouse over each one, you'll see at the bottom of the tooltip what things are in it (40 V-Wings, 30 Concussion Turrets, things like this).
+
+Fleets are like Control Groups, mostly?  A selection of units that you can order around together, but it's a pre-made composition with a specific Leader unit tied to it (the flagship).  On the left side of the screen, in the sidebar, you should see a 'FLEETS' Tab.  In there will be every single Fleet you have.  If you click on one, you can see some more information and change the name (by default they're randomised).
+
+Some Fleets operate differently, such as the defensive turret ones compared to the mobile combat units:
+
+For mobile combat fleets, units aren't built via a sidebar tab, or ordered from an interface menu or anything.  You'll see a robotic arm or crane icon on your starting planet - that's a Factory.  When the flagship of such a fleet is currently missing units (i.e., 10/40 V-Wings), and is on the same planet or a planet next to a Factory, said Factory will automatically build replacements for the fleet and warp it to the flagship.  When you start a game you'll see this occurring.
+
+For the fleets with Turrets for instance, granted via the Battlestation you start with or the Command Station of a planet, those are built via the sidebar, like a lot of RTS games like Command and Conquer 3 in the 'BUILD' Tab.  You can only build Turrets from such a Fleet if the Flagship is on that planet.  Battlestations can move, and so can put their turrets anywhere (even attacking the enemy with them), but Command Stations can only build on their own planet.  Those rules apply to other support structures, like Factories and Energy Collectors, as well.
+
+---
+
+Command Stations are how you or the AI controls a planet.  If you destroy the AI Station, the planet goes to neutral.  If you then build your own, you take control of it and can capture anything on it, like a new fleet (this is the main way of getting new ships or ship types).  To build a new Station, you need a Flagship there, like the Transport Flagship mentioned earlier.  Then the options appear in the 'BUILD' Tab.
+
+Capturing planets are the main way you get resources: Metal (credits, Tyderian, so on), Energy (kind of an upkeep? it's like a total popcap deal), Science (points you spend on Tech upgrades), and Hacking (points to spend on doing sneaky things, like weakening an AI planet or having the effects of something permanently, or to mess with a Dyson Sphere).  When you capture a planet, all the resource structures (Metal Harvesters and Energy Collectors) are built automatically, and the Station collects all Science and Hacking by itself too.
+
+---
+
+Some other random quick notes:
+
+If you double click on a Flagship icon on a planet, it'll select everything part of that Fleet there.
+
+If you hold C and click various ships/structures that contain other ships, OR click things like tech or enemy-wave buttons, then you can get a lot of extra information on the ships contained inside or otherwise contextually relevant.  It makes planning so much easier! 
+
+If you right-click on a Fleet in the 'FLEETS' Tab, it'll do the same behaviour above if you're viewing a planet, or if you're looking at the Galaxy Map, select everything in the Galaxy.  Both of these let you move and rally them easier.
+
+If units of a Mobile Fleet are selected, and their Flagship is present, pressing 'L' will load those units into it.  'U' to unload.  Only mobile units can be loaded.
+
+You can scout new worlds by hacking them.  Hacking is one of the tabs on the left sidebar of the UI.  However, a better way to scout is simply to capture new planets.  As you do so, planets near your borders are automatically revealed.  You may want to save your hacking points for something more juicy.
+
+Lastly, you might've noticed some 'Modes' in the bottom right corner, like Attack Move, Pursuit Mode and so on.  If you put a Flagship in one of these modes, any replacement units for it will inherit that mode.
+* [Tips|BigPictureObjectives|display_name]
+>大局目标——总体该做什么？
+Big Picture Objectives - What To Do, In General?
+* [Tips|BigPictureObjectives|full_text]
+>你想消灭 AI。做法是摧毁 AI 霸主单位——如果有多个 AI，那么每个 AI 都有一个这样的单位。
+>
+>一旦这些单位全部被摧毁，你就赢得了游戏，所以从非常现实的意义上说，其他一切都不重要。
+>
+>问题在于，你很弱，而它们非常强。它们还控制着整个银河系，而你控制的却很少。
+>
+>所以游戏的整个流程本质上就是：你需要想办法让自己足够强大，但又不能让 AI 变得太强，以至于在半路上就把你碾碎。
+>
+>这意味着，首先你需要积累科研、进攻舰队和防御炮塔，并至少占领几个行星来发展经济。
+>
+>你还有很多其他办法可以让自己更强，但我们这里只讲最基础的东西。
+You want to destroy the AI.  You do this by destroying the AI Overlord unit -- if there are multiple AIs, then they each have one of these.
+        
+You win the game as soon as all of those are destroyed, so in a very real sense nothing else matters.
+
+The problem is, you're weak and they are very strong.  They also control the entire galaxy, and you have very little.
+
+So the ENTIRE flow of the game is essentially that you need to find a way to make yourself strong enough, but without making the AIs so strong that they crush you along the way.
+
+That means, primarily, that you need to gather science, offensive fleets, and defensive turrets, as well as capture at least a few planets to use for your economy.
+
+There's a bunch of other stuff you can also do to make yourself stronger, but we're just talking absolute basics.
+* [Tips|AIProgress|display_name]
+>AI 进度 - AI 如何针对你的行动而成长
+AI Progress - How The AI Grows In Response To You
+* [Tips|AIProgress|full_text]
+>这与大多数策略游戏不同——在那些游戏里，只要敌方兵力薄弱，你就该把他们的一切据为己有。
+>
+>如果你四处扩张、试图征服一切，你注定会失败——除非你玩的难度对你的水平而言太低了。
+>
+>你所采取的种种行动——主要是摧毁 AI 指挥站或跃迁门，也包括其他一些行为——都会使 AI 进度（AIP）上升。
+>
+>在一场数小时的正常对局中，AIP 会上涨数百点，这基本意味着 AI 开始更加注意你，并更有兴趣把你掐灭。游戏开始时你还根本不值得它注意，它正被另一个你尚未察觉的东西牵制着。
+>
+>当你占领星球时——你必须这么做才能获得新的舰队和要塞、获取更多科研点数与黑客点数、改善经济等等——AI 就开始意识到你比它原先估计的更具威胁，于是决定把更多的注意力和资源分配给你，而不是它开局时应付的那个你尚未察觉的威胁。
+>
+>每当 AIP 上涨到足以让 AI 获得新的 Mark Level 时，游戏难度就会显著上升。你可以将鼠标悬停在屏幕顶部资源栏的 AIP 区域，查看这一变化何时发生。
+>
+>从很多非常实际的意义上说，AIP 才是你最重要的资源。通过占领一颗星球并导致 AIP 上涨，你实质上是在让 AI 变得更强大……但你也同时为自己获得了新东西。如果你选对了目标，你的实力提升就会超过相应的 AIP 增长。也就是说，你获得了净收益。不过这一点，我们放到另一个主题里再谈。
+This isn't like most strategy games, where if there's an enemy force that is weak, you should take what they have.
+
+If you go around trying to conquer everything, YOU WILL LOSE -- or you're playing on too low of a difficulty setting for your skill level.
+
+Various actions that you take -- primarily destroying AI command stations or warp gates, but also other things -- cause the AI Progress (AIP) to go up.
+
+The AIP will go up by several hundred over the course of a normal multi-hour game, and that's basically the AI taking more notice of you and being more interested in snuffing you out.  At the start of the game you aren't really worthy of notice, and it's distracted with something else unseen.
+
+As you capture planets -- which you must do to capture new fleets and citadels, get more science and hacking points, improve your economy, and so on -- the AI is basically starting to realize that you're more of a threat than it thought, and decides to allocate more of its attention and resources to you rather than the unseen distraction it starts out dealing with.
+
+The game will get significantly harder whenever the AIP increases enough to grant the AI a new Mark Level. You can see when this will happen by hovering over the AIP section of the Resource Bar at the top of the screen.
+
+AIP is, in a lot of very real ways, your most important resource.  By capturing a planet and incurring an AIP increase, you're essentially making the AI stronger... but you've also just gotten some new stuff for yourself.  If you choose your targets well, then your strength goes up by more than the equivalent AIP.  Aka, you made a net gain.  Let's talk about that in a separate topic, though.
+* [Tips|HowToChooseTargets|display_name]
+>如何选择要攻击的星球
+How To Choose What Planets To Attack
+* [Tips|HowToChooseTargets|full_text]
+>请确保你已经阅读过关于 AI 进度的内容，否则这段说明将毫无意义。
+>
+>这款游戏的核心设定基本上就是：每占领一颗行星都会消耗你的 AIP，因此你必须谨慎选择目标。
+>
+>所以，举例来说，如果你看到一颗极其薄弱、上面没有任何值得夺取之物的行星（没有舰队等等），那么去占领它……就有点值得商榷了。
+>
+>一般来说，你应当只占领那些能提供有趣夺取物的行星（新舰队等），然后再从它们身上榨取科研点和黑客点数。
+>
+>如果你愿意，也可以把占领到的行星作为长期据点保留下来，从而增加金属流量，并获得更多建造能量反应堆的位置。但这取决于行星的位置，有时会很困难。
+>
+>不过，失去这颗行星不会给你带来任何永久性损失，所以你不妨一试——事实上，有时这能为 AI 提供绝佳的牵制：它们会去攻打你在荒郊野岭的那颗行星并夺回它，而不是去攻击你认为对帝国更为关键的目标。
+>
+>占领任何行星都会给你相同数量的科研点和黑客点数（前提是你随后守住这颗行星一段时间），所以无论如何这都是一项收益。而有些行星的金属储量比其他行星更丰富。因此任何行星都总有那么一些收益。
+>
+>有些行星的价值仅仅在于其位置。一颗毫无吸引力、但紧邻你母星的行星，你可能还是会决定去把它端掉，可以说，是为了守住你的后门。或者另一颗行星位于荒郊野外、靠近 AI 的母星，你选择拿下它，是为了获得一个便利的集结区，用来发动对 AI 的攻势。
+>
+>到处都有值得你夺取的好处，所以关键就在于观察它们，看看哪些符合你的打法和战略，然后去拿下那些目标。如果你需要用一些价值较低的行星来填补，为自己争取额外的缓冲地带或集结区，那么随着你进行同一场战役，你会越来越强烈地感受到这种需求。
+>
+>银河系地图界面（按 Tab 打开）和侧边栏的“情报”标签页，都会为你提供大量关于值得夺取目标的 info。一个以空间地图的形式呈现，另一个以列表的形式呈现。
+Make sure that you've already read about AI Progress, or this won't make any sense.
+        
+The key conceit of the game is essentially that planets all cost you AIP when you capture them, and that you need to therefore choose targets wisely.
+
+So if, for example, you see a super weak planet that has no real capturables on it (no fleets, etc), then capturing that is... questionable.
+
+Generally speaking, you want to only capture planets that give you some interesting capturables (new fleets, etc), and then you'll want to mine the science and hacking points off them. 
+
+If you want, you can also try to keep any planet you capture as a long-term holding and thus have an increased metal flow and more places to build energy reactors.  But depending on the positioning of the planet, that can be hard.
+
+Losing the planet won't cost you anything permanent, though, so you may as well try for it -- heck, sometimes that can provide an excellent distraction for the AI, where they attack your planet in the middle of nowhere and take it back rather than attacking something you feel is more critical to your empire.
+
+Capturing ANY planet will give you the same amount of science and hacking points (if you then hold the planet for a while), so that's a benefit no matter what.  And some are richer in metal than others.  So there's always SOME benefit to any planet.
+
+Some planets also have value simply because of their position.  A super uninteresting planet that is next to your homeworld might be something that you decide to go snuff out because you want to guard your back door, so to speak.  Or another planet might be out in the middle of nowhere near the AI's homeworld and you're choosing to take that so that you have a convenient staging area from which to launch attacks against the AI.
+
+There are goodies everywhere for you to capture, so the main thing is to just look at them and see what fits with your playstyle and strategy, and to then go for those.  If you need to fill in with less-valuable planets to give yourself extra buffer or staging area, you'll likely start to feel that need increasingly acutely as you play a given campaign.
+
+Both the galaxy map screen (Tab to get to that), and the Intel tab of the sidebar, give you a ton of info on interesting things to capture.  One in a spatial map format, and the other in a list format.
+* [Tips|HowToGetMoreShips|display_name]
+>如何获得更多舰船
+How To Get More Ships
+* [Tips|HowToGetMoreShips|full_text]
+>获得更多舰船有两种途径：科技与舰队。
+>
+>在科技页中消耗科技点数解锁某项科技，不仅能强化一批舰船（将其等级提升 1 级），还能提高它们的舰船上限。因此你现有的舰队会稍微变大一些。
+>
+>通过夺取各种类型的新舰队（堡垒是防御型的，其余大多是进攻型的），你会立刻获得大量新舰船（通常还有新的舰船类型）。
+>
+>指挥站自带基础舰队，有些规模比其他的大（军事指挥站的舰队最大，但收入最弱）。不过，要真正守住一颗星球，你必须去夺取一些战斗站或堡垒，然后才能以此为据点在星球上建造大量炮塔、雷区以及其他设施。
+>
+>你的机动舰队（军官型或打击型）通常用于进攻，但在紧急时刻也可以用来防守星球。不过，每次遇到小规模入侵都要撤回进攻舰队会很烦人，所以拿下战斗站/堡垒是稳赚不亏的。
+>
+>另外？炮塔比同级别的机动舰船更强（缺点是无法移动且更昂贵）。
+>
+>你可能会遇到一些重大事件，比如跨星球攻击（CPA）或反击，或者在你没有管理好威胁值时遭遇过于强大的猎杀舰队入侵（你现在还不知道这些机制），这些事件虽然少见，但你还是应当撤回进攻舰队，全员上阵进行防守。
+There are two ways to gain more ships: science and fleets.
+        
+By spending science to unlock a tech in the tech tab, you're not only strengthening a bunch of ships (increasing their mark level by 1), but you're also increasing their ship caps.  So your existing fleets get a bit bigger.
+
+By capturing new fleets of whatever sort (citadels are defensive, and the rest are mostly offensive), those come with a massive amount of new ships (and often new ship types) right away.
+
+Command stations have basic fleets, some larger than others (military command stations have the largest fleets, but the weakest income).  But in order to really defend a planet, you MUST go capture some battlestations or citadels, and then from there you can use them to build a bunch of turrets, minefields, and whatever else on your planets.
+
+Your mobile fleets (officer or strike types) are typically used for offense, but they can also be used to defend your planets in a pinch.  It can be annoying to have to withdraw your offensive fleets to defend against every minor incursion, however, so battlestations/citadels are a big win.
+
+Also?  Turrets are stronger than their equivalent mobile ship type (with the disadvantages of being immobile and more expensive).
+
+There are certain major events that you may run into, like Cross Planet Attacks (CPAs) or Counter Attacks, or just an incursion by an overly-strong Hunter Fleet if you haven't been managing your threat (you don't know about these things just yet), and these are rare enough that you'll want to withdraw your offensive fleets to have all hands on deck as you defend yourself.
+* [Tips|HowToBuildShipsGettingStarted|display_name]
+>如何建造舰船与结构
+How To Construct Ships and Structures
+* [Tips|HowToBuildShipsGettingStarted|full_text]
+>舰船总体上分为两大类：一类能在行星之间移动，另一类不能：
+>
+>----
+>
+>你大部分能在行星之间移动的舰船都是某种移动舰队，以一艘运输船作为旗舰，或者在游戏后期使用 Ark、Golem 之类的作为旗舰。这些舰队中的舰船会直接出现在旗舰所在位置，但它们实际上是由工厂建造的——而不是由旗舰本身建造的。
+>
+>工厂建在你自己的行星上（通常如此——不过也有一些特殊的移动工厂可以找到），工程师可以加快它们的建造速度。工厂会将其建造工作量平均分配给所有属于你的舰队中的各类舰船，前提是这些舰队与工厂位于同一行星，或位于工厂的相邻行星上。
+>
+>关键提示：如果舰队要从工厂获得建造支援，其旗舰就不能处于瘫痪状态。不过即使旗舰瘫痪了，你也不会损失正在建造的进度，只是会暂停而已。
+>
+>如果你想让某支舰队的舰船不进行建造——无论是全部还是其中一部分——你应该进入侧边栏的"舰队"标签页，选中相应的舰队，然后关闭该舰队的建造，或关闭特定舰船生产线的建造。这通常不是好主意，但在你的经济暂时一塌糊涂时会很有用。
+>
+>----
+>
+>另一类舰船则被锁定在单一行星上。这些舰船由你手动建造，使用侧边栏的"建造"标签页。你可以按住 Shift 一次放置 5 个，适用于炮塔或雷区这类你想在某片区域堆一大坨的东西。
+>
+>这些行星专属的舰船类型通常属于"死亡后变为残骸"的那一类，也就是说 Pike 炮塔死亡时会变成 Pike 炮塔残骸。当敌人已被清除，或有一段时间没再遭到攻击时，创建它的东西通常会自动开始在原处重建，这样你就不必操心、不必反复重建防御。
+>
+>这类东西大多是炮塔或驻守舰船，由你的指挥站本身建造。
+>
+>不过，除了指挥站之外，战斗空间站和堡垒也能在行星之间移动并建造东西——甚至能在敌方或中立行星上建造。你基本上可以把一座堡垒连同它的所有炮塔搬到你某颗作为特殊咽喉要道的行星上，把它们的东西加到那里指挥站正在进行的工作上。或者，如有需要，你也可以用同一座堡垒在敌方行星上建立一个"滩头阵地"。
+>
+>战斗空间站和堡垒之所以能在行星之间移动，正是为了让你灵活决定加强哪些行星——但它们所建造的构筑物和舰船会限制在建造它们的那颗行星上，不会移动。如果你想把它们放到新的位置，就需要将其拆除（Delete 键）。
+There are two overall kinds of ships: stuff that is able to travel between planets, and stuff that is not:
+        
+----
+      
+Most of your ships that can travel between planets are Mobile Fleets of some sort, with a transport as their flagship, or an Ark or Golem or similar if it's later in the game.  The ships in these fleets appear directly at the flagship, BUT they are actually constructed by Factories -- not the flagships themselves.
+
+Factories are built on your own planets (usually -- there are some special mobile factories you can find), and can be assisted by engineers to speed them up.  They divide their construction workload evenly among all the types of ships in all the fleets that belong to you on the same planet as the factory, or on adjacent planets of the factory.
+
+Key note: the flagship of the fleet can't be crippled if it's going to receive construction help from factories.  But if a flagship is crippled, you don't lose progress on anything that was being built; it just pauses.
+
+If you want to NOT have ships of a fleet build -- either all of them or some of them -- then you should go into the Fleets tab on the sidebar, select the fleet in question, and either turn off construction for the fleet or for specific ship lines.  This is usually not desirable, but helpful if your economy is in the toilet temporarily.
+
+----
+       
+The OTHER kind of ships are those that are locked to a single planet.  These are constructed manually by you, using the Build tab of the sidebar.  You can hold Shift to place 5 of these at a time, if it's something like turrets or minefields where you just want a big blob of them in a general area.
+
+These planet-specific types of ships are usually the sort of thing that 'die to remains,' aka a Pike Turret will turn into Pike Turret Remains when it dies.  When the enemy presence is gone or it hasn't been shot at for a while, then the thing that created it will generally automatically start it rebuilding back where it was so that you don't have to think about that and constantly rebuild your defenses.
+
+Most of these kinds of things are turrets or station-keeper ships, and are built by your command stations themselves.
+
+However, there are Battlestations and Citadels that are able to move between planets and build things in addition to your command stations -- or on enemy or neutral planets.  You can basically take a Citadel and all its turrets and bring it over to some planet of yours that is a special chokepoint, and add its stuff to what the command station there is already doing.  Or you can use that same Citadel to set up a 'beachhead' on an enemy planet if need be.
+
+The Battlestations and Citadels are able to move between planets specifically to give you flexibility in which planets they reinforce -- but the structures and ships that they construct are limited to not moving from whatever planet you build them on.  You'll need to scrap them (delete key) to put them in a new place, if you desire to.
+* [Tips|ReprisalWaves|display_name]
+>报复波次 - 又名：别只想着硬磨一颗星球
+Reprisal Waves - Aka Don't Just Try To Whittle A Planet Down
+* [Tips|ReprisalWaves|full_text]
+>有时你会遇到一颗很有吸引力的星球，但凭你现有的兵力就是打不下来。
+>
+>如果你硬攻那颗星球却失败了，那就等着 AI 发动一场猛烈的反攻吧。
+>
+>偶尔发生一两次完全没问题，但关键在于：当你看到一颗明明远在你能力范围之外的星球，却想着“干脆连打它 30 次，总能拿下吧”——那你最好做好心理准备，AI 的回应会……激烈得多，甚至可能让你直接输掉整局游戏。
+>
+>攻击一个目标却只能打掉它一部分，这确实是游戏的核心玩法之一，这点毫无疑问。但那更接近于对某个你打不动、但也没强到离谱的目标发起 3-5 轮攻势。这种你来我往会招来一些报复波次，而这完全是正常的。
+>
+>总的来说，如果你看到某个东西完全碾压你，那就该先专心变强，然后再回来。
+Sometimes you're going to find a planet that is enticing, but you just aren't strong enough to take it with your current forces.
+        
+If you try to attack that planet, and fail, then expect for the AI to make a strong counterattack.
+
+That's absolutely okay if it happens every so often, but the catch comes when you see a planet that you are just nowhere close to being able to take, and you figure you might just want to attack it 30 times in a row and that ought to do the trick.  Expect the AI's response to that to be... far more extreme, to the point it might cost you the game.
+
+Trying to attack a target and only taking out part of it is absolutely core to the game, to be sure.  But that's more along the lines of taking 3-5 passes against something that's too big for you but not insanely overpowered.  Expect some reprisal waves from this back-and-forth, and that's absolutely okay.
+
+In general if you see something that just absolutely outclasses you, then you should focus on getting stronger and come back.
+* [Tips|Transports|display_name]
+>运输船 - 如何跳过星球
+Transports - How To Skip Planets
+* [Tips|Transports|full_text]
+>你的所有机动作战部队都拥有一艘旗舰，它可能是运输舰、Ark、Golem，或类似的其他舰船。
+>
+>这些旗舰为部队提供关键补给，同时也充当运输舰。选中旗舰后，按下 L 键即可让该舰队的舰船装载进旗舰，或按 U 键从运输舰上卸载舰船。
+>
+>舰船位于运输舰内部时不会受到伤害，也不会意外激怒 AI。此外，这有时是让慢速舰船快速跨越长距离的好办法。舰船在穿越行星表面前往运输舰时甚至能获得 3 倍速度加成。
+>
+>如果你与目标行星之间有几个你不想占领的敌方行星（价值不足），那么你应该把计划使用的舰队装载为运输舰（L 键），必要时将运输舰/Golem/Ark 设为停火模式（N 键），然后飞向目标。接着关闭停火模式（再按 N 键），并卸载这些运输舰（U 键）。
+>
+>注意：如果工厂正在为一支部队生产新舰船，而该部队的旗舰中已装载有舰船，那么所有新舰船都会作为被运输的舰船进入旗舰。你无法只让一支部队中的部分舰船进入其旗舰（除非舰船所在行星与旗舰不同，因而无法执行命令）。也不可能出现舰船误入错误的运输舰、或运输舰被装满溢出的情况。一切井然有序！
+All of your mobile combat forces have a flagship, which might be a transport, an Ark, a Golem, or something else along those lines.
+        
+These flagships provide crucial supply to their forces, but they also act as a transport.  With the flagship selected, just hit the L key to cause ships of the fleet to load into their flagship, or the U key to unload ships from the transport.
+
+While ships are inside the transport, they won't take damage and they also won't accidentally aggro the AI.  Plus sometimes it's a good way to move slow ships more quickly across a long distance.  Ships even get a 3x speed bonus when they are moving across a planet to get into their transport.
+
+If there are a few enemy planets that you DON'T want to capture (not valuable enough) in between you and the planet you have your eye on, then you should take whatever fleets you plan to use, load them up as transports (L key), possibly put the transports/golems/arks into hold fire mode (N key), and fly over to your target.  Then toggle off hold fire mode (N again), and unload those transports (U key).
+
+Note that if Factories are supplying new ships to a fleet while it has ships loaded into its flagship, then all the new ships will go into the flagship as transported ships.  It's not possible to tell only some of your ships in one fleet to get into their flagship (except by default when ships are on a different planet than their flagship and thus can't obey).  It's also not possible to accidentally have ships get into the wrong transport, or for a transport to be full.  All nice and tidy!
+* [Tips|ScoutingBasics|display_name]
+>如何侦察新星球
+How To Scout New Planets
+* [Tips|ScoutingBasics|full_text]
+>你可以通过破解来侦察新的世界。破解是 UI 左侧边栏的选项卡之一。
+>        
+>不过，更好的侦察方式就是直接占领新的星球。随着你不断扩张，边界附近的星球会自动显示出来。你或许该把破解点数留给更有价值的目标。
+>
+>游戏中没有"侦察"单位，你也无法把任何舰船派往尚未通过上述方式侦察过的星球。不过，游戏中有间谍单位，后勤指挥站和军事指挥站可以建造它们。你可以把这些单位送往偏远地区，它们本质上就是隐藏的摄像头，监视着你的敌人正在做什么。
+You can scout new worlds by hacking them.  Hacking is one of the tabs on the left sidebar of the UI.
+        
+However, a better way to scout is simply to capture new planets.  As you do so, planets near your borders are automatically revealed.  You may want to save your hacking points for something more juicy.
+
+There are no 'scout' units, and you can't send any of your ships to planets that you have not scouted by one of the methods above.  However, there are spy units, which logistical and military command stations can build.  You can send these to remote locations as essentially a hidden camera watching what your enemies are up to.
+* [Tips|Automation|display_name]
+>自动化常见任务
+Automating common tasks
+* [Tips|Automation|full_text]
+>你经常会想要对星球设置“始终建造工程师”或“始终建造工厂”。
+>
+>在“设置”中有一个自动化选项卡，可以让你自动处理许多这类事项。
+You will often want to just 'Always build engineers' or 'Always build factories' on your planets. 
+
+Under 'Settings' there is an Automation tab that lets you automate many of these things.
+* [Tips|InGameStats|display_name]
+>了解游戏内单位属性
+Understanding in-game unit stats
+* [Tips|InGameStats|full_text]
+>游戏中的单位拥有多项属性：Albedo、护甲等等……
+>
+>这些属性是用来描述单位的特性；它们本身没有任何机制上的影响。举例来说，单位的速度并不会直接受到其引擎属性的影响。
+>
+>部分武器系统确实会与这些属性产生交互。某些武器可能对拥有特定类型护甲的单位造成额外伤害（或对拥有特定类型护甲的伤害更低），但单位的护甲对游戏中的其他内容没有任何机制上的影响。其他属性也是如此。
+>
+>参见 https://wiki.arcengames.com/index.php?title=AI_War_2:_Units_of_Measurement
+Units in the game have a number of stats; Albedo, armor, etc... 
+
+These stats are properties describing units; they don't have any inherent mechanical impact. A unit's speed isn't directly affected by its engine stat, for example.
+
+Some weapons systems do interact with those stats. Weapons might do bonus damage to units with certain types of armor (or less damage to units with certain types of armor), but a unit's armor has no mechanical impact on anything else in the game. The same is true for the other stats.
+
+See https://wiki.arcengames.com/index.php?title=AI_War_2:_Units_of_Measurement
+* [Tips|PlanetSidebar|display_name]
+>使用星球侧边栏
+Using the Planet Sidebar
+* [Tips|PlanetSidebar|full_text]
+>星球侧边栏有多种数据显示方式，找到你偏好的样式能让游戏体验舒适许多。你可以在星球侧边栏最底部的选项菜单中修改显示格式。
+>
+>打开星球菜单时，舰船既可以以文本形式显示（含名称和图标），也可以只显示图标。
+>
+>你还可以选择舰队显示时的排序方式。可以按派系排序，每个派系单独列出（也可以让按派系划分的视图进一步区分移动单位与静止单位）。你也可以让派系按其与你的关系分组（它们是你的盟友？还是你的敌人？）。
+>
+>最后，你可以选择在此显示部分舰队信息。此侧边栏中的舰队分为两类：本地舰队和监视舰队。本地舰队是指旗舰位于你当前查看的星球上的舰队。监视舰队则无论你在哪个星球上都会始终显示。监视重要舰队是追踪远程战斗的好方法。
+>
+>显示舰队时，左侧会显示其快捷键。中间是舰队名称以及旗舰的当前生命值（若其已受到伤害）。右上角显示舰队的当前战力以及该舰队的存活百分比。右下角显示旗舰当前所在星球上敌方与友军部队的战力（若有敌人）。
+>
+>将鼠标悬停在侧边栏中的舰队上，可获得更多详细信息。
+The Planet Sidebar has a number of ways it can display its data, and finding a style you prefer can make your gameplay experience much more comfortable. You can modify the display format with the Options menu at the very bottom of the planet sidebar.
+
+When you open the Planet Menu it can show either the ships as Text (with names and icons) or as just icons.   
+
+You can also choose how the ships are sorted when being displayed. You can sort them by faction, where each faction is listed individually (you can also have the per-faction view broken out by Mobile vs Stationary). You can also have it group the factions by their relationship with you (are they your allies? Your enemies?).
+
+Finally, you can choose to show some of your Fleet information here. There are two types of Fleets for this sidebar; local fleets and Watched fleets. Local fleets are fleets whose centerpieces are on the planet you are currently looking at. Watched Fleets always appear regardless of which planet you are on. Watching important fleets is a great way to keep track of remote battles. 
+
+When a fleet is displayed it will show its hotkey on the left. In the center is the name of the fleet and the flagship's current health (if it has taken damage). On the top right are the current strength of the fleet and what % of that fleet is still alive. And in the bottom right are the strengths of enemy and friendly forces on the flagship's current planet (if there are any enemies).
+
+Hovering over a fleet in the sidebar will give you additional, more detailed information.
+* [Tips|BattlesAndFleetMetrics|display_name]
+>理解战斗与舰队指标
+Understanding Battles and Fleet Metrics
+* [Tips|BattlesAndFleetMetrics|full_text]
+>战斗中的信息量往往让人难以应付，因此我们提供了“舰队指标”工具，帮助你了解各类舰船的实际效能。
+>
+>在舰队侧边栏中点击某支舰队，然后点击该舰队的“舰队指标”，即可了解舰队在战斗中的表现。
+>
+>你也可以在星球侧边栏中，按住 Alt 和 Control 并将鼠标悬停在一支受监视舰队或本地舰队上，查看更简略的详细信息。
+It can be challenging to process all the things happening during battles, so the Fleet Metrics tool has been provided to get some numbers about how effective different ships are.
+
+You can get some insights into how your fleets are performing in battle by clicking on a specific Fleet in the Fleets Sidebar, and then clicking on Fleet Metrics for that Fleet.
+
+You can also see simpler detail by holding Alt and Control when hovering a Watched or Local Fleet in the Planet Sidebar.
+* [Tips|Hacking_Basic|display_name]
+>黑客基础
+Hacking Basics
+* [Tips|Hacking_Basic|full_text]
+>当你从 AI 手中夺取行星时，你会获得黑客点数——就像你能收集科学点数一样。但科学点数用于科技升级，黑客点数则用于干扰敌人或为你带来新的优势。
+>
+>要执行黑客行动，请查看左侧边栏的"黑客"标签页。那里会显示你当前查看的行星上所有可用的黑客行动。不同行星的可用选项各不相同，具体取决于那里有哪些敌方单位。
+>
+>话虽如此，黑客点数还有其他用途——通常是针对你自己的单位。如果你进入舰队标签页并点击某支舰队，你会看到各种用黑客点数升级傀儡或方舟的选项，或者用同样的方式切换运输舰或战斗工厂的类型。
+>
+>所有"自我黑客"项目基本都在各支舰队的舰队标签页里，而更偏向外部的内容则始终在黑客标签页中。不过——唉——在科学标签页最底部，有一个"取回已花费的科学"按钮，它允许你进行一次非常高级的黑客行动，重新分配你已经解锁的某些科技。所以各处还散落着一些零零碎碎的内容。
+>
+>至于针对敌人的黑客：侧边栏中显示的每个黑客行动都会标明黑客点数花费以及执行所需的时间。时间的颜色会让你大致了解这次黑客行动会引来多大的 AI 反应（文字越红，反应越可怕）。
+>
+>还有一些黑客行动在侧边栏中只写着"立即"，这些会立刻生效，不会引来任何敌方反应。针对你自己的黑客行动同样不会引来 AI 反应。
+>
+>未探索的行星上有一些黑客行动可以让你提前侦察它们，但这可能会大量消耗黑客点数。
+As you capture planets from the AI, you gain hacking points -- same as you are able to gather science.  But while science is spent on tech upgrades, hacking points are spent on disrupting your enemies or giving you new advantages.
+        
+To do a hack, look in the Hacking tab of the left sidebar.  That will show you all of the hacks available at the planet you are currently viewing.  Different planets have different options available, depending on what enemy units are there.
+
+THAT said, there are other ways to spend hacking points -- often times, against your own units.  If you go into the fleets tab and click a fleet, you will see various options for upgrading Golems or Arks via hacking points, or for switching the types of Transports or Combat Factories via the same.
+
+All of the 'hack yourself' items are pretty much in the fleet tab for each fleet, while anything focused more outward is always in the hacks tab.  However -- sigh -- in the science tab, way down at the bottom, there is a Retrieve Spent Science button that lets you do a very fancy hack to re-spec certain technologies you've unlocked.  So there are some various odds and ends around.
+
+As for hacks against enemies: each hack visible in the sidebar will show the cost in hacking points and the time it will take for the hack. Looking at the colour of the time will give you an approximate sense of how much AI response you can expect from your hack (the more red the text, the scarier the response).
+
+There are also a variety of hacks that just say Instant in the sidebar, and those ones happen immediately, without any enemy response.  The hacks against yourself are also AI-response-free.
+
+Unexplored planets have hacks that allow for early scouting of them, but that can be a big hacking-point sink.
+* [Tips|Hacking_GettingMore|display_name]
+>获得更多黑客点数
+Getting More Hacking Points
+* [Tips|Hacking_GettingMore|full_text]
+>黑客点数是不可再生、有限的资源。就像科技点一样！想要获得更多，唯一的办法就是占领更多星球。话虽如此，科技点和黑客点数之间还是有一个区别：花掉的黑客点数永远无法收回，而科技点则可以通过重洗科技来返还。
+>
+>有一个极其划算的方式来获取更多黑客点数，那就是寻找散布在银河地图各处的分发节点。摧毁这些节点，你会一次性获得相当于好几颗星球的黑客点数。
+>
+>黑客点数对于你随时间推移全面升级帝国至关重要，有时对于突破（甚至直接夺取）敌方严密的封锁线也非常重要，所以手头常备充足的黑客点数是个好主意。
+>
+>由于你可以重洗科技花费（代价是消耗一些黑客点数），所以没有必要把科技点“囤积”起来、在游戏中长期不用。通常更好的做法是花掉它，并随着局势变化进行小幅重洗。
+>
+>但黑客点数不同，它没有任何形式的重洗或退款，所以务必留一些额外的黑客点数在手头（或者清楚下一批黑客点数从哪里来，以防你现在就把黑客点数全花光了）。
+>
+>你完全不必害怕花掉黑客点数，因为它们是随时间升级过程中不可或缺的一部分，而且通常总 there 会有更多待你去占领的黑客点数来源。所以，即使你在发现黑客点数后不久就花掉了其中 90%，除非你在非常高的水平上游玩，否则你不会陷入危机。
+>
+>在多人模式的多帝国对局中，值得注意的是，黑客点数（与科技点不同！）可以在帝国之间交易。只需打开暂停菜单中的“查看/编辑阵营”菜单，或按默认快捷键 F2 立即打开。
+Hacking points are a non-renewable, finite resource.  Like science!  The only way to get more is by capturing more planets.  That said, one difference between science and hacking is that there's never any way to retrieve spent hacking points, unlike how you can spend hacking points to re-spec your techs and retrieve spent science.
+        
+One extremely profitable way to get more hacking points is by finding distribution nodes around the galaxy map.  By destroying these, you'll get several planets' worth of hacking points all at once.
+      
+Hacking points are absolutely critical to your ability to fully upgrade your empire over time, and sometimes very important for bypassing (or outright stealing) a tough enemy blockade, so having a good number on hand is a good idea.
+
+Since you can re-spec your science costs (at the cost of some hacking points), there is not a need to 'float' science that you have but just don't use for long stretches of the game.  It's usually better to spend it, and re-spec minorly as the situation evolves.
+
+But with hacking points, since there is no re-spec or refund of any kind, it's absolutely a good idea to keep some extra hacking points on hand (or know where you'll get your next batch of hacking points, if you do need to spend all of your hacking points right now).
+
+You should definitely not be afraid to spend your HaP, because they are something that are integral to your upgrading over time, and there are usually more pockets of HaP waiting for you to capture out there in one fashion or another.  So if you use 90% of the HaP you find close to when you find it, you're not going to hit a crisis point unless you're really playing on a very high level.
+
+In multiplayer, in multi-empire games, it's worth noting that hacking points (unlike science points!) can be traded between empires.  Simply go into the View/Edit Factions menu in the escape menu, or hit F2 as the default hotkey to open it immediately.
+* [Tips|Hacking_Lore|display_name]
+>黑客点数究竟是什么？
+What Are Hacking Points, Really?
+* [Tips|Hacking_Lore|full_text]
+>那么，你对黑客点数感到好奇，指挥官？正如你可能已经猜到的，这些"HaP"/"黑客点数"的概念，是我们为了在 HUD 上呈现而做的过度简化。
+>  
+>首先要说的是：请别惊慌。是的，以现代标准来看，这极其违法，但我们已经动用了最顶尖的人才来处理，一切都在掌控之中。
+>
+>其次，是一些背景。正如我们假定你已知晓的，我们的所有工厂里，制造大多数东西都需要用到制造型纳米机器人。我们在用，AI 在用，所有人都在用。
+>
+>如果出于某种原因你需要一个来自 21 世纪的类比，那它有点像当年的 3D 打印能够逐层堆叠，做出"无法制造"的形状。在 20 世纪及更早的年代，老式的金属成型或铸造工艺中有许多我们做不到的事，而 3D 打印为此打开了大门。
+>
+>回到当下，有了这些制造型纳米机器人，你就能看出其中的相似之处。有些分子以及微观和纳米级的结构，除了依靠纳米机器人，根本无法以任何方式创造出来。所以这些并不是什么稀罕货。但就像 20 世纪和 21 世纪的装配线上常常有极其专机专用的机器人一样（想想汽车制造），这也再次类比了我们大多数制造型纳米机器人的情形。
+>
+>就我们那些普通常见的纳米机器人而言，它们造价高昂、获取困难，但我们只能将就着用。出于安全考虑，也出于成本考虑，这些都不是通用型纳米机器人。哦，呃，还有法律原因。虽然已经没有任何航天时代的政府还在执法了。
+>
+>为什么不用通用型纳米机器人？原因和人类不再使用通用型 AI 一样：这两者都倾向于导致末日。
+>
+>话虽如此，很抱歉这变成了一堂历史课，但显然，这两种情况都不是一向如此。
+>
+>展品 A 是在银河系乃至银河系之外横行、我们不得不想办法杀掉的 AI。那就是旧时代的通用型 AI。
+>
+>展品 B 是一些老式的通用型制造纳米机器人，我们仍然能在虫洞网络上的各个行星周围找到它们。你并不是在宇宙中随便哪颗行星上都能找到它们，但虫洞网络上的所有行星都曾是人类世界，用于贸易、制造，或者只是过日子。它们全都有数百年的太空建设史。而在通用型 AI 彻底失控之前，人们曾用通用型纳米机器人来建造飞船。
+>
+>这些纳米机器人通常处于休眠状态，不是值得担心的东西。如果当今社会还存在的话，它们在当今社会里会各种违法，但我们可以把它们捞起来，用于各种军事目的。末世当头，也顾不了那么多了。
+>
+>呃，顺便说一句。展品 B.1：很久以前发生过一些工业事故，外面存在若干非休眠的通用型纳米机器人集群。它们身上甚至可能运行着某种基础的通用型 AI。我们把这种情况称为纳米浩劫，希望我们实际上不会与它们正面相遇。不过如果真遇上了，这对 AI 来说和我们一样糟糕。
+So, you're curious about Hacking Points, Commander?  As you may have guessed, the concept of these 'HaP'/'Hacking Points' is an over-simplification that we've provided for your HUD.
+  
+The first thing we should say is: please don't freak out.  Yes, this is incredibly illegal by modern standards, but we have our very best minds on this, and it's all under control.
+
+Next, some context.  As we assume you know, there are manufacturing nanobots that are required for building most sorts of things in all our factories.  We use them, the AI uses them, everybody uses them.
+
+If you need an analogy from the 21st century for some reason, it's kind of like how 3D printing back then was able to make 'impossible to manufacture' shapes by building them layer by layer.  Back in the 20th century and prior, in older types of moulding or casting techniques for metalwork, there were many things we couldn't do that 3D printing opened the door on.
+
+Move forward to the present, and with these manufacturing nanobots, you can see the analogue.  There are certain molecules and micro-and-nano structures that just can't be created in any fashion other than by nanobots.  So these are not exactly a rare commodity.  But just like the 20th and 21st centuries often had robots on an assembly lines that were extremely task-specific (think automobile manufacture), that's again analogous to what most of our manufacturing nanobots are like.
+
+In terms of our run-of-the-mill nanobots, they're expensive to make and a challenge to acquire, but we make do.  And partly for safety reasons, partly for cost reasons, these are not general-purpose nanobots.  Oh, uh, also for legal reasons.  Not that there's any spacefaring government left to enforce that.  
+
+Why no general-purpose nanobots?  For the same reason that humans no longer use general-purpose AI: these both tend to lead to apocalypses.
+
+That said, and I apologize that this turned into a history lesson, but obviously this was clearly not always so in either case.
+
+Exhibit A is the AI running wild around the galaxy and even outside it, that we have to somehow kill.  That's general purpose AI from the old times.
+
+Exhibit B are some old-style general-purpose manufacturing nanobots that we can still locate around the various planets on the wormhole network.  You won't find those around just any random planet in the universe, but all of the planets on the wormhole network were human worlds, used for commerce or manufacturing or just living life.  All of them had a several hundred year history of construction in space.  And back before the general-purpose AI was truly out of hand, there were general-purpose nanobots being used to construct spacecraft.
+
+These nanobots are generally dormant, and not something to worry about.  They would be all kinds of illegal in the current society if current society still existed, but we can be scoop them up and use them for various military purposes.  Desperate times, and all that.
+
+Uh, as a side note.  Exhibit B.1: there were some industrial accidents a long time ago, and there are pockets of non-dormant general-purpose nanobots out there.  It's possible they may even have some basic general-purpose AI running on them.  That's what we refer to as a nanocaust, and let's hope we don't actually come face to face with one.  Though if we do, it's at least as bad for the AI as it is for us.
+* [Tips|Hacking_Styles|display_name]
+>五种黑客风格
+The Five Styles of Hacks
+* [Tips|Hacking_Styles|full_text]
+>有几种黑客攻击是针对星球的，通常不需要你在本地部署任何黑客。比如，你可以直接在银河地图上选中一颗未探索的星球，然后从黑客侧边栏标签页部署间谍纳米机器人。
+>
+>不过，大多数黑客攻击是针对舰船/建筑的：你可以干扰某个敌方单位、将其据为己有、削弱它、从中榨取好处……不胜枚举。要执行这类攻击，你需要带上一艘黑客船——也就是你的任何一支机动舰队中的任何一艘旗舰——而且通常需要让这艘黑客船在原地停留一段时间。黑客难度越高，你需要停留的时间就越长。
+>
+>另一类常见的黑客攻击是针对我方舰船的，这类攻击通常是瞬间完成的。这让我们能够动用有限的通用纳米机器人储备，去重新配置或升级那些往往作为舰队核心的舰船。你可以通过在界面上用 C 键点击某支舰队来打开它的舰队管理弹出窗口，也可以从舰队管理侧边栏标签页打开。
+>
+>第四，我们可以花费一些黑客点数来回收已消耗的科学点数（“科学点数”是另一个术语，如果你想了解，HUD 上的科学点数回收部分有详细说明），这样就可以重新分配它们。
+>
+>最后，还有极少数黑客攻击可以持续运行一段时间，然后在你准备停止时取消。超级终端就是最主要的例子：你黑客的时间越长，获得的收益就越多，但袭来的敌方部队也会越来越多。所以你可以hack到自认为能承受的程度，然后取消黑客，去对付那些现在已经对你高度警惕的敌人。
+There are a few hacks that are planet-targeting, and which usually don't require any local hackers on your part.  You can just select an unexplored planet on the galaxy map, and then deploy spy nanites from the hacking sidebar tab, for instance.
+
+Most hacks are ship/structure-targeting, however: there's some enemy unit that you can disrupt, capture for yourself, weaken, extract a benefit from... the list goes on.  For these you need to bring a hacker -- aka any Flagship of any of your mobile fleets -- and usually you need to keep the hacker in place for a short while.  The harder the hack, the longer you have to stick around.
+
+Another common type of hack is against your own ships, and these tend to happen instantly.  This lets you deploy some of our limited cache of general-purpose nanobots for either reconfiguring or upgrading ships that tend to be the centerpieces of fleets.  Check in the fleet management pop-out for a given fleet by C-clicking it on your interface, or by opening it from the fleet management sidebar tab.
+
+Fourth, we can spend some hacking points to retrieve spent science points ('science points' being another term of art that is explained in detail on the science point retrieval part of your HUD if you are interested) so that you can reallocate them.
+       
+Lastly, there are a very few hacks that you can run for a while and then cancel when you're ready to stop.  The SuperTerminal is the main example of this: you gain more and more benefit the longer you hack it, but more and more enemy forces rain down on you.  So you hack for as long as you think you can manage it, then cancel the hack and deal with the enemy that is now VERY aware of you.
+* [Tips|Modding_Basic|display_name]
+>访问 <color=#ffd929>wiki.arcengames.com
+<![CDATA[Visit <color=#ffd929>wiki.arcengames.com]]>
+* [Tips|Modding_Basic|full_text]
+>Wiki 上有 AI 战争 2 的专区，其中不仅有各种模组制作专题，还有一个指向各类模组制作视频教程的链接。
+>
+>我们也会随着时间推移，在这里陆续添加更多提示。
+The wiki has an AI War 2 section, which in turn not only has a variety of topics on modding, but also has a link to video tutorials on how to do various mods.
+        
+We'll also be adding tips in here, over time.
+* [Tips|MakingQuickStarts|display_name]
+>制作你自己的快速开始
+Making your own Quick Starts
+* [Tips|MakingQuickStarts|full_text]
+>自定义一个自定义大厅，把所有设置调成你想要的样子。开始游戏，然后立刻存档（在计时 0 秒时）。
+>
+>现在退出游戏，找到你的存档文件。它位于 ~/AIWar2/PlayerData/Save/Your_campaign_name（假设你把游戏安装在 ~/AIWar2；否则请自行查找游戏的安装位置）。把文件从 Save_Game_File.save（或你保存时使用的任何名称）重命名为 'YourQuickStartName.save'。
+>
+>将该文件复制到 ~/AIWar2/GameData/QuickStarts2/Community。
+>
+>接下来你需要创建一个提示文件，让人们知道他们会进入怎样的对局。提示文件的名称为 YourQuickStartName.tooltip。
+>
+>这样，完成后你就有了 YourQuickStartName.save 和 YourQuickStartName.tooltip 两个文件，位于 ~/AIWar2/GameData/QuickStarts2/Community。现在你就能在“快速开始”菜单的“社区”分类下找到该快速开始了。
+>
+>如果你有一个自己非常喜欢的，就把存档和提示文件上传到论坛，它们可能会被加入游戏本体！
+>
+>另请注意，你也可以制作处于战役进行中的“快速开始”。例如，你可能想看看是否有人能在不利局面中存活下来，那么你就可以做一个名为“背水一战”的快速开始，其提示文件告诉玩家：“我坚持了 10 分钟，你能坚持更久吗？”
+>
+>更多详情请参阅 <color=#ffd929>https://wiki.arcengames.com/index.php?title=AI_War_2:_Making_Quick_Starts
+<![CDATA[Go through the custom lobby and set things up just the way you want. Start the game, then immediately save (at 0 seconds elapsed).
+
+Now quit the game and find your save file. It will be in ~/AIWar2/PlayerData/Save/Your_campaign_name (assuming you've installed the game in ~/AIWar2; otherwise find where the game is installed). Rename the file from Save_Game_File.save (or whatever name you used to save it) to 'YourQuickStartName.save'
+
+Copy the file into ~/AIWar2/GameData/QuickStarts2/Community
+
+Now you'll want to create a tooltip file so people will know what sort of game they're getting into. The tooltip file is named YourQuickStartName.tooltip.
+
+So at the end of this you have a file called YourQuickStartName.save and YourQuickStartName.tooltip in ~/AIWar2/GameData/QuickStarts2/Community. Now you'll be able to find that quick start under the 'Community' section of the Quick Starts menu
+
+If you have one you really like then upload the save and tooltip to the forums and they might get added to the base game!
+
+Note also that you could make 'Quick Starts' that are some time into a campaign. For example, you might want to see if anyone can survive a bad situation, so you could make a Quick Start called 'Last Stand' where the tooltip tells the player 'I lasted 10 minutes; can you last longer?'
+
+
+For more details, see <color=#ffd929>https://wiki.arcengames.com/index.php?title=AI_War_2:_Making_Quick_Starts]]>
+* [Tips|NewPlanetNames|display_name]
+>创建你自己的行星名称文件
+Creating your own planet names file
+* [Tips|NewPlanetNames|full_text]
+>参见 <color=#ffd929>https://wiki.arcengames.com/index.php?title=AI_War_2:_Defining_your_own_planet_names
+<![CDATA[See <color=#ffd929>https://wiki.arcengames.com/index.php?title=AI_War_2:_Defining_your_own_planet_names]]>
+* [Tips|Offensive_Beachheads|display_name]
+>使用作战站或堡垒作为滩头阵地
+Use Battlestations or Citadels for Beachheads
+* [Tips|Offensive_Beachheads|full_text]
+>进攻敌对星球的舰队遇到麻烦了吗？你或许需要炮塔、力场、工程师、移动工厂之类的支援。
+>
+>考虑到这一点，你可以把一座或更多战斗空间站运到敌对星球上，然后使用侧边栏中的“建造”标签页来建造该战斗空间站可用的任何东西。
+>
+>堡垒和战斗空间站本身也是凶猛的战斗力，能够帮助你突破敌方的防御。
+Are your offensive fleets having trouble on an enemy planet?  You may want to enlist the help of some turrets, forcefields, engineers, mobile factories, or otherwise.
+      
+With that in mind, you can take one or more of your battlestations and bring them to the enemy planet, and there you can use the Build tab from the sidebar to construct anything that battlestation has available.
+
+Citadels and Battlestations are also fierce combatants in their own right, and can help to breach enemy defenses.
+* [Tips|Offensive_DeepStriking|display_name]
+>利用运输舰绕过敌方星球
+Bypassing Enemy Planets Using Transports
+* [Tips|Offensive_DeepStriking|full_text]
+>如果你需要跳过几个敌方星球（当攻占这些中间世界带来的 AI 进度（AIP）增长并不划算时，这是非常合理的做法），那么你需要一种既快速又安全的抵达方式。
+>
+>许多舰队都有核心舰（舰队领袖），它们被专门称为运输舰。但实际上，你所有的进攻舰队（包括军官类型，其核心为方舟、魔像及类似舰船）都能充当运输舰，为舰队中较小的成员提供运输。
+>
+>选中舰队中你希望进入其所属核心舰的任意单位，按下 L 键，它们就会全部装载到各自对应的位置上。之后你只需驾驶这些大型核心舰飞往目的地。
+>
+>你可以将这些舰队领袖设为“停止开火”模式（N 键），进一步降低它们沿途吸引敌方火力的可能；抵达目的地后，先将它们解除停止开火模式（再按 N），然后卸载其中的所有舰船（U 键），大肆破坏。
+If you need to skip past a few enemy planets (a very valid thing to do, when it's not worth the AI Progress -- AIP -- increase of taking those intermediate worlds), then you need a way to get there with speed and safety.
+        
+Many of the fleets have centerpieces (fleet leaders) that are specifically called transports.  But actually, ALL of your offensive fleets (officer types included, with Arks and Golems and similar at their core) can act as transports for the smaller members of their fleet.
+
+Select any units of the fleet that you wish to have get into their own fleet centerpiece, and hit the L key to have them all load into their respective proper places.  Then you can fly to your destination with just the big centerpieces.
+
+You can put those fleet leaders into 'hold fire' mode (N key) to make it even less likely they will aggro enemies along the way, and then when you reach the destination both turn them out of hold fire mode (N again), and unload all their ships (U key) to wreak havoc.
+* [Tips|Offensive_DontWhittle|display_name]
+>不要试图靠蚕食高等级星球来投机取巧
+Don't Try To Cheese Things By Whittling A High-Level Planet
+* [Tips|Offensive_DontWhittle|full_text]
+>假设：你的舰队能以相当自动化的方式自我重建，你的经济状况也不错（希望如此），那么为什么不干脆连续进攻那颗 6 级行星 30 次，每次都把它削减一点点呢？尽管用你的 3 级舰队去打，明显处于劣势？
+>
+>答：反击。如果你不断进攻却不断失败，你就会在那颗敌对行星上留下一大堆残骸（你舰船的残骸）。AI 会用这些残骸造出一大堆舰船，并派出反击；如果你这样坚持足够久，反击会造成惨重损失，甚至可能让你输掉整局游戏。
+>
+>进攻失败是游戏的一部分，通常你会想要打上 3-4 次才能摧毁一颗实力略微超出你当前水平的行星。所以这些都没什么问题。
+>
+>但如果你把这一点推得太过头——基本上就是想用现实时间换取对 AI 的优势——那你实际上可能会把自己置于一个满盘皆输的局面。你会注意到反击变得越来越猛烈，希望你能及时收手、停止这种愚蠢行为，但基本上，AI 已经识破了这个把戏。
+Hypothetical: your fleets rebuild themselves in a fairly automated fashion, and your economy is going well (hopefully), so why not just try to attack that mark 6 planet 30 times in a row and get a little bit more whittled down each time, even though you're far outclassed with your mark 3 fleets?
+        
+Answer: Counter Attacks. If you keep attacking and failing, you're leaving a bunch of salvage (wreckage from your ships) on that enemy planet.  The AI will build a messload of ships out of that, and send a counter attack that will seriously hurt and potentially lose you the game if you keep up at it long enough.
+
+Trying and failing to attack a planet is part of the game, and often you will want to take 3-4 passes to go in and destroy a planet that is just slightly out of reach.  So all of that should be quite okay.
+
+But if you try to push that too far -- basically trying to use wall-clock time to get an advantage over the AI -- that could actually be a game-ending situation you place yourself in.  You'll notice the counter attacks getting more intense and hopefully stop that folly in time, but basically the AI is wise to that trick.
+* [Tips|Offensive_BringChaff|display_name]
+>以低等级舰船充当诱饵
+Bring Low-Mark Ships As Chaff
+* [Tips|Offensive_BringChaff|full_text]
+>没有必要刻意在你的舰队中培养低等级舰船，但如果你碰巧让一些低等级舰船与高等级舰船同处一支舰队，它们的造价会变得极其低廉。
+>
+>别把这些舰船留在家里，也别停止建造它们，除非你的经济状况真的很糟糕。带上它们，即使它们造成的伤害不多，也能很好地充当肉盾，让你那些更精良的高等级舰船存活得更久一些。
+There's not a reason to intentionally cultivate low-mark ships in your fleets, but if you happen to have some low-mark ships in a fleet with high-mark ships in them, they will be exceedingly cheap to produce.
+        
+        Don't leave those ships at home, or stop them from constructing, unless you're really hurting economically.  Bring those along and even if they don't do a lot of damage, they will work well as a bullet sponge to make your nicer higher-mark ships last a bit longer.
+* [Tips|Targeting_SpecificUnitTypes|display_name]
+>锁定高价值单位类型
+Targeting High Value Unit Types
+* [Tips|Targeting_SpecificUnitTypes|full_text]
+>你可以通过选中舰船并右键点击某个目标，让我方部队集火特定类型的单位。例如，如果你想让部队集中火力消灭某个 Sabot Guard Post，或一群玻璃大炮型攻击舰，那么只需选中单位并右键点击其中任意一个该类型单位，被选中的舰船就会强烈倾向于射击你所选中的那个单位类型。
+>
+>要取消该设置，只需向这些单位下达移动命令即可。
+You can make your forces focus-fire certain unit types by selecting ships and right clicking a certain target. For example, if you want your units to focus down a Sabot Guard Post or a group of glass cannon attacking ships then selecting units and right clicking on one of those unit types will make the selected ships strongly prefer to shoot the unit type you selected.
+
+To unset this, just issue a move command to those units.
+* [Tips|Offensive_PlanetBitByBit|display_name]
+>谨慎地逐个攻克可怕星球
+Take Scary Planets Out Carefully Bit By Bit
+* [Tips|Offensive_PlanetBitByBit|full_text]
+>有些星球会相当可怕，其强度值远超你所有兵力之和。但是！你打进去时，其中大部分并不会立刻攻击你，只要稍加思考，你依然能赢。
+>		
+>相反，其中很大一部分是守卫哨站和炮塔这类固定防御，还有另外一大块是存放在这些哨站里的驻军。
+>
+>只要小心行事，你就可以逐区推进、将其清剿，避开所有守卫哨站和炮塔的射程，并在准备就绪前不唤醒里面存放的驻军。即便是喜欢巡逻的守护者，你也可以逐个拦截，按自己的方式与之交战。
+>
+>最后，看看你打算攻击的那颗星球。你可能会发现诸如：守护者都有相似的弱点或强项，或者每个驻军单位都速度极快、或者处于隐形状态等等。这能帮你规划带什么出发、什么留在家里。
+Some planets can be fairly scary, their strength value far beyond everything you have combined. But! Most of that won't immediately attack you if you go in, and with a bit of thought, you can still win.
+		
+Instead, a good part of that is in stationary defenses such as Guard Posts and Turrets, then another large chunk are in guards stored inside those Posts.
+
+If you're careful, you can move from area to area and clear them out, avoiding being in the range of any Guard Posts and Turrets, and not waking up the stored guards until ready. Even the Guardians, which like to patrol, you can intercept and fight on your own terms individually.
+
+Lastly, take a look at the planet you're thinking of attacking. You might notice things such as the Guardians all have similar weaknesses or strengths, or every guard unit is something really fast, or is cloaked, etc. This can help you plan what to bring, and what to leave home.
+* [Tips|Factions_DysonSphere|display_name]
+>戴森球
+Dyson Spheres
+* [Tips|Factions_DysonSphere|full_text]
+>包裹整颗恒星以汲取其能量的巨型结构……你最好别去招惹它（大概吧）。无论如何，戴森球是无法被摧毁的，所以一切都取决于你如何与它相处。
+>        
+>戴森球会生成外星舰船，它们会根据自身的归属定期攻击邻近势力（你可以在游戏开始时设置，但默认是它们憎恨所有人）。
+>
+>如果 AI 控制了它们的星球，它们会对 AI 格外愤怒。如果你前来解放它们，它们或许会有一段时间选择在其恒星附近帮助你。
+>
+>而如果你把戴森球星球据为己有……那就准备好承受它们的狂怒，从此不断骚扰你吧。
+>
+>可以同时启用多个戴森球，每个球可以有不同的颜色和强度。启用 X 个戴森球时，单个戴森球的收入会除以 X，这样多个戴森球就不会轻易碾压银河系。
+>
+>戴森球可以被敌对化。若存在戴森敌对者，所有戴森球都会放下手头的事，开始派遣单位攻击你。此前生成的戴森球舰船会保持原有的阵营（所以如果它们之前是友好的，它们会攻击敌对化的舰船）。一旦出现敌对者，你最好优先将其消灭！
+A giant structure enveloping an entire STAR in order to harness its power is not something you want to tangle with... probably.  At any rate, you can't destroy a Dyson Sphere, so it all comes down to how you interact with it.
+        
+These spheres spawn alien ships that will periodically attack neighbors depending on what their allegiance is (you can set this up at the game start, but the default is for them to hate everyone).
+
+If the AI controls their planet, then they will be particularly mad at the AI.  If you come and free them, then they may actually choose to help you out in the vicinity of their star for a while.
+
+If you, on the other hand, capture the Dyson Sphere planet for yourself... prepare for them to be very angry and constantly harassing you from then on.
+
+Multiple Dyson Spheres can be enabled at a time, and each can have a different colour and intensity. Enabling X Dyson Spheres divides the income of a given sphere by X so multiple Dyson Spheres won't be able to just crush the Galaxy.
+
+Dyson Spheres can be Antagonized. If a Dyson Antagonizer exists, all the Dyson Spheres drop what they are doing and start sending units to attack you. Previously created Dyson Sphere ships will keep their previous alignment (so if they were friendly before, they will fight Antagonized ships).  If an Antagonizer shows up, you'll want to make it a priority to get rid of it!
+* [Tips|Factions_DevourerGolem|display_name]
+>吞噬者巨像
+Devourer Golem
+* [Tips|Factions_DevourerGolem|full_text]
+>这些无敌的吞噬世界星体，最好别加进你的战役里——除非你能接受运气对局势产生不小的影响。
+>
+>        
+>如果吞噬者游荡到你的核心星球，游戏可能就此结束，而你几乎无能为力——不过话说回来，你或许可以通过把帝国扩张得更分散一些，给自己做点"防吞噬"措施。它们其实不会摧毁你的母星指挥站，也不会永久停留。
+>
+>另一方面，它们也可能超级有用：它们可能会穿过一堆 AI 星球，替你把这些星球洗劫一空，并给你一个关键的突破口来取得进展。甚至，你或许还能把猎手或看守者的舰队引到吞噬者所在的地方，让它们被啃个精光，而你自己几乎不用费什么力气。
+>
+>这基本上就是在和一个巨大而可怕、如神一般且毫无道德准则的实体同场博弈，如果你没为它带来的后果做好准备，你可能会过得很惨。但如果你处理得当，这也可以成为在高难度下取胜的一种途径——利用它播下的混乱为自己谋利。
+These invincible world-eating planetoids are something to avoid including in your campaigns unless you are okay with a fair bit of luck influencing how things go.
+        
+If the Devourer wanders into your main planets, it could be game over with very little you can do about it -- although, arguably, you could be Devourer-proofing yourself by spreading your empire out a bit more.  They won't actually destroy your home command station, and they won't stay forever.
+
+On the other hand, they can be SUPER helpful in that they might pass through a bunch of AI planets, cleaning them out for you and giving you a critical opening to make some inroads.  Heck, you might even be able to lure the Hunter or Warden fleets over to where the Devourer is, and get those chomped down without you having to directly do all that much work yourself.
+
+This is basically playing with a very large and scary godlike amoral entity roaming around, and if you're not prepared for the fallout of that you might have a very bad time.  But if you're smart about things, then it can be one way to win on the higher difficulties by using the chaos sown to your advantage.
+* [Tips|Factions_Macrophage|display_name]
+>巨噬细胞
+Macrophage
+* [Tips|Factions_Macrophage|full_text]
+>该派系是由巨型有机体巨噬细胞构成的入侵势力。它们以金属为食，吞噬沿途遇到的舰船和建筑，尤其以 AI 为食（因为你还没遇到过它们）。
+>
+>        巨噬细胞生活在称为 Telium 的群落中，这些群落对 AI 是隐藏的。一个 Telium 会派出巨噬细胞，通过摧毁人类或 AI 的舰船来获取金属。当一个殖民地获得足够的金属后，它会制造出隐形且无害的孢子，在银河系中游荡。当孢子遇到来自其他 Telium 的孢子时，它们可以繁殖并产生一个新的 Telium。
+>
+>        默认情况下，它们对人类和 AI 都持敌对态度——但谢天谢地，它们并不怎么聪明。
+>
+>        如果一个 Telium 产生了足够多的巨噬细胞，其中一些巨噬细胞会转变为攻击形态，然后去试图杀死人类玩家。如果一个 Telium 被摧毁，与之关联的所有巨噬细胞都会攻击玩家。
+>
+>        这个派系有点像把 Devourer Golem 重新构想为生态系统的一部分。它们比 Devourer 好对付得多，因为它们没那么该死的铁板一块，但这就好比整个银河系都被感染了……而且只要你牌打得好，这对 AI 来说比对你来说更是个坏消息。
+This faction is an invasion of giant organic Macrophage. They prey on Metal, devouring ships and structures they come across, and in particular they prey on the AI (since you haven't encountered them yet).
+        
+Macrophage live in colonies called Telium, which are hidden from the AI. A Telium sends out Macrophage to harvest metal by destroying human or AI ships. When a Colony has been fed enough metal it will create cloaked and harmless Spores which wander the galaxy. When spores encounter spores from other Telium they can reproduce to spawn a new Telium.
+
+By default, they are hostile to humans and AI alike -- but thankfully they are not very intelligent.
+
+If a Telium produces enough Macrophage, some of the Macrophage will be transformed into an Aggressive form and then go try to kill the human player. If a Telium is destroyed, all of the Macrophages associated with it will attack the player.
+
+This faction is a bit like reimagining the Devourer Golem as a part of an ecosystem.  They are far easier to deal with than the Devourer since they are not so darn monolithic, but it's like the entire galaxy is infected... and mostly that is worse news for the AI than you if you play your cards right.
+* [Tips|Factions_Nanocaust|display_name]
+>纳米天灾
+The Nanocaust
+* [Tips|Factions_Nanocaust|full_text]
+>在银河系某个遥远的角落，一场纳米机器人的瘟疫爆发了。有人说，它们是一群叛变的人类科学家为了摧毁 AI 而做的孤注一掷；也有人说，它们是某个早已灭亡的种族遗留下来的武器。但无论它们源自何处，这些纳米机器人都是永不满足的瘟疫。它们会用僵尸化武器征服一颗又一颗行星，而每征服一颗行星，它们就会制造出更多同类。如果你曾好奇过 AI 在没空和你打仗的时候都在应付什么，那么……
+>
+>        
+>如果你在大厅里把它们的强度调得足够高，这个派系可能会成为 AI 在领土争夺方面最大的竞争对手。这对你来说既可能是好事也可能是坏事，但至少现在变成了一场三方战争。
+>
+>        
+>和其他派系一样，你仍然只需击败 AI 本身即可获胜。而如果你想有个外星伙伴一起并肩作战，也可以在大厅设置中让 Nanocaust 从一开始就与你结盟。
+In some far flung corner of the galaxy, a plague of nanobots has arisen.  Some say they were a last ditch effort to destroy the AI from renegade human scientists; others say they were a forgotten weapon from a long dead race.  But wherever they came from, these nanobots are an insatiable plague.  They will conquer planet after planet with their zombification weapons, and once they conquer a planet they will continue to build more of their race.  If you've ever wondered what the AI were dealing with when it wasn't fighting you, well...
+        
+This faction can be one of the biggest competitors to the AI in terms of outright territory capture if you raise their Strength high enough in the lobby.  This can be both good and bad for you, but at least makes it so that it's now a three-sided war.
+
+As with all the factions, you still only have to defeat the AI itself in order to win.  And if you're feeling like you want an alien buddy to play with, you can make the Nanocaust outright allied to you from the start using the lobby settings.
+* [Tips|Factions_HumanResistanceFighters|display_name]
+>人类抵抗军战斗机
+Human Resistance Fighters
+* [Tips|Factions_HumanResistanceFighters|full_text]
+>仍有一些人类盟友零星地生活在 AI 行星周围的深空中；当你进攻 AI 时，他们有时会现身并与你并肩作战。
+>
+>当你或盟友阵营陷入交战时，人类抵抗军战斗机会跃迁入场协助，持续整场战斗，并在战斗结束后跃迁离场。
+Pockets of human allies still live in deep space around AI planets; when they see you attacking the AI, sometimes they will reveal themselves and join you.
+
+When you or an allied faction are in combat, the Human Resistance Fighters can warp in to help for the duration of a battle, and will warp out at the end of the fight.
+* [Tips|Factions_RiskAnalyzers|display_name]
+>风险解析者
+Risk Analyzers
+* [Tips|Factions_RiskAnalyzers|full_text]
+>AI 会利用风险分析器来探测威胁；AI 每控制一个风险分析器，AI 进度（AIP）每小时都会上升。若你夺下了它们，就可以向 AI 喂送虚假情报，从而降低 AIP。
+>
+>AI 会利用风险分析器提供的情报，为其定期对你发动的 Exostrike（即 Exogalactic Strikeforces，河外星系打击部队）寻找借口。
+The AI uses Risk Analyzers to detect threats; for each Risk Analyzer the AI controls, AI Progress will go up each hour. If you capture them then you can feed the AI bad intel and reduce AIP instead.
+
+The AI uses the information from Risk Analyzers to justify sending periodic Exostrikes (aka Exogalactic Strikeforces) against you.
+* [Tips|Factions_DarkSpire|display_name]
+>黑暗尖塔
+Dark Spire
+* [Tips|Factions_DarkSpire|full_text]
+>在银河系中的 AI 行星上，存在若干神秘而古老的建筑。它们无法受到伤害，也没有任何武器，但当飞船在同一行星上死亡时，它们会吸收能量。吸收过多能量会发生什么？
+>
+>当足够多的单位在拥有黑暗尖塔复仇发生器的行星上死亡时，复仇发生器将释放出一股强大的力量，攻击眼前的一切。
+Several mysterious, ancient structures exist on AI planets throughout the galaxy. They cannot be harmed, and do not have any weapons, but they absorb energy when a ship dies on the same planet. What happens when they absorb too much?
+
+When enough units die on planets with Dark Spire Vengeance Generators, the Vengeance Generator will unleash a powerful force to attack everything in sight.
+* [Tips|Factions_ZenithTrader|display_name]
+>天顶贸易商
+Zenith Trader
+* [Tips|Factions_ZenithTrader|full_text]
+>这些外星商人乐于与任何付得起钱的买家做生意。他们周游银河，向人类和 AI 玩家 alike 提供特殊舰船（需支付高昂费用）。
+These alien traders are happy to do business with anyone who can pay. They travel around the galaxy, providing special ships (for a hefty fee) to both human and AI players alike.
+* [Tips|Factions_Marauders|display_name]
+>掠夺者
+Marauders
+* [Tips|Factions_Marauders|full_text]
+>掠夺者是一股栖居于深空的强大势力，它们会偶尔以传统推进方式袭击人类或 AI 的星球（因此它们是从星系边缘进入，而非通过虫洞）。无人知晓其起源，但它们似乎混用了人类与 AI 的技术。
+>
+>掠夺者能够夺取星球并加以固守。若放任掠夺者长期占据星球，它们就会组建舰队并征服一个帝国。
+Marauders are a powerful force that lives in deep space and will occasionally raid human or AI planets via traditional propulsion methods (and thus come in from the edge of a system, not a wormhole). No one knows their origin, but they seem to use a fusion of human and AI technology.
+
+Marauders are capable of capturing planets and fortifying them. If you allow the Marauders to hold planets long enough then they will build fleets and conquer an empire.
+* [Tips|Factions_AstroTrains|display_name]
+>星际列车
+Astro Trains
+* [Tips|Factions_AstroTrains|full_text]
+>这些机械快递员仅供 AI 使用。它们在火车站点之间随机穿行，最终会前往仓库，在那里协助 AI 的战争行动。
+>
+>仓库有多种不同类型，效果各不相同；该派系的强度越高，仓库所能拥有的效果就越强大。击杀列车可为玩家提供一些资源，并会延缓仓库效果的生效。
+These robotic couriers are used by the AI only. They travel between train Stations at random, eventually heading to a Depot where they will assist in the AI's war effort. 
+
+There are a variety of different Depots with different effects; the higher the Intensity of this faction the more powerful of effects Depots can have. Killing Trains gives the player some resources and will delay the Depot's effect.
+* [Tips|Factions_NoFreePlanets|display_name]
+>禁止利用阵营免费夺取星球！
+No Using Factions To Capture Planets For Free!
+* [Tips|Factions_NoFreePlanets|full_text]
+>某些派系（例如掠夺者和纳米浩劫）在为自己夺取行星的过程中，会摧毁 AI 指挥站。
+>		
+>作为玩家，你要摧毁这些指挥站才能夺取行星，因此看起来这似乎是一颗"免费行星"——行星都已经没了，为什么还要有惩罚呢？然而事实并非如此！
+>
+>AI 仍会注意到你试图侵入它曾经拥有的领土，因此一旦你的指挥站完全建成，你依然会获得 AIP 增长。
+>
+>你可以将鼠标悬停在行星上并查看提示框，以了解夺取该行星需要付出什么代价（如果有的话）。
+Some factions, such as the Marauders and Nanocaust, will destroy AI Command Stations in the process of capturing planets for themselves.
+		
+Since you destroy those Stations, as a player, to be able to capture the planet, it might seem that this is a 'free planet' - it's already gone, why would there be a penalty? However, that's not the case!
+
+The AI will still notice that you tried to move into territory it once had, and you'll get the AIP gain anyway, once your Command Station is fully built.
+
+You can see what it would cost, if anything, to capture a planet by hovering over it and checking the tooltip.
+* [Tips|Returning_MarkLevels|display_name]
+>标记等级可达 7 而非 5
+Mark Levels Go To 7 Instead of 5
+* [Tips|Returning_MarkLevels|full_text]
+>第一代游戏中，你想拿到 Mark 4 和 Mark 5 舰船非常困难，必须去搞到高级工厂、核心制造器之类的东西。
+>        
+>在这款续作中，这类可夺取目标并不存在。取而代之的是夺取舰队，这些舰队里载有各种新式舰船，你可以通过花费科研（在科技侧边栏标签页中）以及花费科研让舰队在舰队侧边栏标签页中升级，来提升它们。
+>
+>换句话说，你要想一路升到 Mark 7 要容易得多，不过分散研究方向也有其好处，因为 Mark 4 以上的舰船等级线收益递减。可夺取目标非常多，但最高等级并不像初代那样被封锁。在这款游戏的测试中，我们觉得那种设定不太对劲。
+>
+>AI 本身使用的是 Mark 7 母星而非 Mark 5，你需要把自己提升到更高的程度才能对抗它们。基本上，这款游戏中你提升自身的途径不同，但可夺取、可升级的东西一样多——实际上更多，考虑到你夺取的舰队具有随机生成特性，还有散布在各地的其他好东西……
+The first game made it really hard for you to get mark 4 and mark 5 ships, making you get things like advanced factories, core fabricators, etc.
+        
+In this sequel, those sorts of capturables don't exist.  Instead you capture fleets, and those have a variety of new ships in them, which you can upgrade through a combination of spending science (at the Tech sidebar tab), and having fleets level up by spending direct science on their fleet sidebar tab.
+
+In other words, it's far easier for you to get all the way to mark 7, although diversifying your research has its benefits as ship lines above mark 4 have diminishing returns.  There are loads of capturables, but the highest marks aren't gated off like they were in the first game.  That just didn't feel right in our testing in this game.
+
+The AI itself uses mark 7 homeworlds instead of mark 5, and you'll need to upgrade yourself far more in order to take them on.  Basically, the way that you upgrade yourself is different in this game, but you have just as many things to capture and upgrade -- more, really, considering the procedural nature of fleets you capture and some of the other goodies out there...
+* [Tips|Returning_Fleets|display_name]
+>你的所有舰船都被编入舰队
+All Your Ships Are Organized Into Fleets
+* [Tips|Returning_Fleets|full_text]
+>初代游戏只有全局舰船上限（适用于大多数舰船）和单星球舰船上限（适用于炮塔），你只能据此建造。这些设定现已取消。
+>
+>现在有了各种舰队，它们可能是“某颗星球的舰队”（相当于旧版的单星球舰船上限），也可能是以一艘强力（将领）旗舰或一艘运输船为核心的进攻打击编队。
+>
+>这有助于组织管理，同时还有许多其他好处，你在游戏过程中会慢慢体会到。从根本上说，它让你能更轻松地把控多条战线，并通过多种方式抑制“舰队抱团”。它还让你能拥有一些有意思的部队，以整体单位的形式选择部署位置，而不必去微操每一个小单位。
+>
+>这实际上省去了初代游戏中大量琐碎的后勤操作，比如集结点之类的东西。现在你的工厂（原太空船坞）只是建造舰船，这些舰船会直接出现在靠近它们的舰队中。
+>
+>在部署位置上你有了更多选择，舰船数量也远多于初代，舰船种类更加多样，但基础机制大幅精简，让你能专注于全局。
+The first game had just a global ship cap (for most ships) and a per-planet ship cap (for turrets) that you could build from.  Those are gone.
+        
+Now there are various fleets, which might be 'the fleet for a planet' (equivalent to the old per-planet ship cap), or which might be offensive strike groups with either a strong (officer) flagship or a transport at the center.
+
+This helps organizationally, but also has many other benefits that you'll notice as you play.  Essentially this lets you manage multiple fronts far more easily, and has a number of ways of discouraging 'fleetballing.'  It also lets you have interesting forces that you choose where to deploy as a unit, versus trying to micro all the small things.
+
+This actually cuts out a lot of the small logistical wrangling that the first game had, where you had things like rally points and whatnot.  Now your factories (formerly space docks) simply build ships that appear at fleets that are near them.
+
+You have a lot more choice in terms of where you deploy things, and you have far more ships than in the first game as well as a larger variety of ships, but the basics are far more streamlined to let you focus on the big picture.
+* [Tips|Returning_BuildQueues|display_name]
+>建造队列已移除，工厂实现自动化
+Build Queues Are Out, Factories Are Automated
+* [Tips|Returning_BuildQueues|full_text]
+>初代游戏中，你需要管理建造队列，才能在银河系的特定区域造出特定数量的单位。
+>        
+>如今单位按舰队来组织，每支舰队对每种舰船都有明确的数量上限，只要舰队在工厂 1 个行星范围内，所有工厂就会自动同时为该舰队建造，一次性完成（没有队列，资源全部平均分配）。
+>
+>这样做的目的是让你能更快捷地“重组舰队”，并让舰队整体更快恢复到满编状态；同时你也可以在舰队管理界面（侧边栏的“舰队”标签页）中关闭特定单位的建造，或关闭整支舰队的建造。
+The first game required you to manage build queues to get specific numbers of units at specific parts of the galaxy.
+        
+Now that things are organized by fleets, each fleet has a specific cap of each type of ship in the fleet, and if it's within 1 planet of a factory, then any factories will automatically simultaneously build for that fleet, all at once (no queue, it's all just divided out evenly).
+
+The idea is to make it vastly quicker for you to 're-fleet' and in general to just get your fleets up to full strength, but you can also turn off specific units from building, or an entire fleet, from the fleet management screen (on the Fleets tab on the sidebar).
+* [Tips|Returning_ControlGroups|display_name]
+>控制组已废除，舰队取而代之
+Control Groups Are Out, Fleets Are In
+* [Tips|Returning_ControlGroups|full_text]
+>初代游戏中，你可以自由编组单位，称为“控制组”，这在策略游戏中相当常见，而且非常重要——否则你所有的舰船就会挤成一团。
+>        
+>本作中，你的所有单位已经按舰队编好了组，进攻型的舰队会在你缴获它们时被分配到快捷键上（就像控制组那样）。
+>
+>不过，你可以进入舰队管理界面（侧边栏的“舰队”标签页），更改哪些舰队使用 10 个数字键中的哪一个。多个舰队可以共用同一个数字键，这样一个键就能同时选中多个舰队。如果你总是把某些舰队一起使用，这会非常有用。
+>
+>舰队的定位是作为一个整体来使用，为不同位置选择合适的舰队是本作的一大关键。部分由于这些改动，你能拥有的舰队数量大幅增加，因此你可以放心地让一些舰队留在后方，在某些攻势中少做点事。你不必每次进攻敌方行星时都“全队齐上”（事实上，AI 的猎人舰队可能会趁你分心时溜过来把你消灭掉）。
+>
+>初代的规模更小，更强调单艘舰船；而续作规模更大，更强调如何在比以往更广的区域内运用更大规模的舰队。
+The first game let you make arbitrary groups of units called 'control groups,' which is pretty common in strategy games, and was really important because you otherwise just had one big lump of ships.
+        
+This game has all of your units already organized into fleets, and your offensive-oriented ones are assigned to hotkeys (like control groups were) as you capture them.
+
+However, you can go into the fleet management screen (Fleets tab on the sidebar) and change which fleet(s) use which of the 10 number keys.  Multiple fleets can share a single number, so that you automatically select multiple fleets just by hitting one key.  Very useful if you always use those ones together.
+
+Fleets are meant to be used as a group, and choosing the right fleet for the location is a big part of the sequel.  Partly because of all these changes, you get access to a lot more fleets, so you can afford to let some hang back and do less during certain offensives.  You shouldn't have to 'fleetball' every time you attack an enemy planet (and in fact, the Hunter Fleet of the AI may exploit your distraction if you do so and come destroy you).
+
+The first game was smaller and had more of an emphasis on individual ships, while the sequel is larger and has an emphasis on how to use larger groups of ships over a wider area than before.
+* [Tips|Returning_MultipleAIs|display_name]
+>不再只有 2 个 AI：共有 1-n 个
+There Are No Longer 2 AIs: There are 1-n
+* [Tips|Returning_MultipleAIs|full_text]
+>初代游戏中总是有两个 AI 供你对抗。这让你有两个母星可以进攻，也让两个 AI 各自的行为方式有所差异。当时存在许多不同的 AI 类型。
+>        
+>续作……嗯，整体上很不一样。现在每个 AI 的每颗行星都比初代更加专业化。所以每颗行星都会有一堆惊喜等着你。
+>
+>AI 类型依然很多，但围绕专用舰船类型划分的没那么多。它们更偏向纯粹的行为差异，因为现在所有 AI 类型都会在银河系各处使用更多种类、更多用法的舰船。
+>
+>有鉴于此，你其实不必有两个 AI 也能玩得尽兴。如果你想进攻两个母星，那当然需要（而且很容易设置）。如果你想用三个、五个甚至十个 AI，同样可以设置。
+>
+>默认只有一个 AI，使用 'Full Ensemble' AI 类型，它采用默认的 AI 战术与战略，但拥有种类繁多的舰船及相应的子战术。这是你最初几次战役不错的起点。
+The first game ALWAYS had two AIs for you to face off against.  This gave you two homeworlds to assault, and also gave you some variance in how the two AIs each acted.  There were a lot of different AI types.
+        
+The sequel is... well, it's different in general.  Each individual AI now already makes each of its planets way more specialized than the first game ever did.  So expect each planet to have a bunch of surprises.
+
+There are still a lot of AI types, but not so many focused around using specialized ship types.  They're more behavior-oriented only, because ALL the AI types now use more ships in more ways throughout the galaxy.
+
+With that in mind, you don't really have to have two AIs to have a good time.  If you want two homeworld assaults, then sure you need that (and can easily add that).  If you want three or five or 10 AIs, you can also set that up, too.
+
+The default is just one AI, using the 'Full Ensemble' AI type, which uses the default AI tactics and strategy but a huge variety of ships and their attendant sub-strategies.  That's a good place to start on your first few campaigns.
+* [Tips|Returning_MinorFactions|display_name]
+>阵营不再“次要”
+Factions Are No Longer 'Minor'
+* [Tips|Returning_MinorFactions|full_text]
+>初代游戏中有各种各样的"次要派系"，你可以开启它们，为游戏增添一些有趣的额外风味和额外活跃度。但引擎本身并不是围绕这类内容设计的，所以它们能做的事情相当有限。
+>
+>        
+>本作没有这种限制，游戏中的派系都是完整成型的，某些派系夺取银河系的能力并不亚于 AI 或你。
+>
+>如果你一直想要更像"大逃杀"那样的局面——许多独立的外星势力各自为实现自己的目标而争斗，并一路制造混乱——那么开启 Nanocaust 和 Macrophage 就是个不错的起点。游戏的流程可能会与你习惯的完全不同。
+The first game had a variety of 'minor factions' that you could turn on for some interesting extra flavor and extra activity.  But the engine wasn't really built around that sort of thing, so they were kind of limited in what they could do.
+        
+This sequel has no such restriction, and the factions in this game are fully-fledged and in some cases just as capable of taking over the galaxy as the AI or you are.
+
+If you were always wanting more of a battle royale type situation, where many independent alien groups are all trying to meet their own agenda and causing chaos as they go, then turning on the Nanocaust and the Macrophage is a good place to start.  The game flow can be absolutely completely different from what you're used to.
+* [Tips|Returning_Reconquest|display_name]
+>AI 将重新夺回星球
+The AI Will Recapture Planets
+* [Tips|Returning_Reconquest|full_text]
+>只有当 AI 进度（AIP）超过某个数值时才会发生，该数值取决于你所选 AI 的难度等级，但这是初代游戏中没有的重要新行为。
+>        
+>这意味着你不能总把中立行星空在那里当作缓冲区。你可能会迎面撞上一个致命的 Usurper 及其随行舰队，它们会去夺回那颗行星。它们会以一波攻势来袭，不过这也会给你一些预警时间。
+>
+>如果 AI 真的夺回了某颗行星，不用担心你第二次从它手里夺回时会再次损失 AIP。只要你以前攻占过它一次，就不必再付第二次 AIP 惩罚。
+This only happens above a certain AI Progress (AIP) depending on the difficulty level of the AI you have selected, but it's a major new behavior that was not in the first game.
+        
+This makes it so that you can't always just leave neutral planets sitting there empty as a buffer.  You might find yourself facing down a deadly Usurper and its attendant forces that are going to take that planet back.  They come in a wave that does give you some warning, so there is that.
+
+If the AI does take a planet back, don't worry that it will cost you AIP again if you take it back from them a second time.  If you've captured it once before in the past, you don't have to pay the AIP penalty a second time.
+* [Tips|Returning_HackingEtc|display_name]
+>黑客、殖民舰和科学实验室已被移除
+Hackers, Colony Ships, and Science Labs Are Out
+* [Tips|Returning_HackingEtc|full_text]
+>你的任意进攻舰队（军官型或运输型）只要带到某个星球上，就能起到黑客舰或殖民船的作用。
+>
+>在续作中，这些专用单位我们保留过相当长一段时间，但最终发现它只是毫无必要地把流程变成了两步。现在只要带上进攻舰队的核心舰船就够了：这样能保持节奏，而且并不会真正削减策略性。
+>
+>另一方面，科技现在由指挥站来收集。如果你需要占领某个星球，它会自动收集该星球的科技，直到收集完毕。
+>
+>至于从中立星球上获取科技……你可以选择暂时占领它，直到拿到你想要的所有科技；也可以选择用黑客手段窃取。不暂时占领星球的一个例子是：如果上面坐着一个戴森球，那你可真是把它惹毛了。这种情况下，花黑客点数偷偷把科技搞到手就值得了。
+Any of your offensive fleets (officer or transport-based) can do the job of a hacker or a colony ship if you take them to a planet.
+        
+We had these other units in the sequel for quite some time, but ultimately it was just making a two-step process out of it for no good reason.  Just bring along the centerpiece of an offensive fleet and that's all you need, now: it keeps things moving and doesn't actually remove any strategy.
+
+Science, on the other hand, is gathered by command stations now.  If you need to capture a planet, then it will automatically work on gathering the science until it is exhausted.
+
+As far as capturing science from neutral planets goes... well, you can either temporarily capture it until you have all the science you wanted, or you can use a hack to get it.  One example of a reason not to temporarily capture a planet is if a Dyson Sphere is sitting on it: you'll really piss that thing off.  So that's a case where it's worth the hacking points to just get that science on the sly.
+* [Tips|Returning_Scouting|display_name]
+>侦察兵已出动，侦察半自动化
+Scouts Are Out, Scouting Is Semi-Automated
+* [Tips|Returning_Scouting|full_text]
+>第一代游戏基本上把侦察做成了一个类似小游戏的东西，但那并不怎么好玩。大多数人都会把它自动化：让大量侦察舰沿着自己设定的航线出去，然后听天由命；如果某个区域突不进去，就以后再派更高级的侦察舰或更多的侦察舰重试。
+>
+>你可以在游戏开局时磨磨蹭蹭，只专注于侦察一切，等到对银河系了如指掌之后才真正向外扩张——这在某些方面甚至是最优解。但这在很多方面其实都很糟糕（比如它并不好玩，也毁掉了你在推进过程中探索发现的乐趣）。
+>
+>在这部续作中我们尝试了多种侦察方案，最终确定的、也就是我们想要的基本流程是：每当你占领一颗行星，系统就会自动侦察你已知空间外围的若干颗行星。这样一来，你在游戏过程中会不断了解地图的更多信息，并且在游戏早期必须基于不完整的信息做出决策。你没法用一种枯燥的方式硬刷侦察来换取更优的开局。
+>
+>如果你就是绝对想看看某颗行星上有什么，和/或想永久获得那颗行星的视野（就像前作中布置侦察哨位那样），也有办法通过黑客手段向任意行星发送间谍纳米机器人。只不过现在这一切都是在侧边栏的“黑客”标签页中完成的——你在银河系地图上点击行星即可操作，而不必再以那种极度微操的方式去摆弄单位。
+The first game basically had scouting as a minigame of sorts, but it wasn't a particularly fun one.  Most people automated it with just sending lots of scouts out on paths that they defined, and they hoped for the best and tried again later with higher-level scouts or more scouts if they couldn't get through some part.
+        
+It was possible, and in some ways optimal, to dawdle around at the start of the game and just focus on scouting everything, and then start really going out into the galaxy only after you had perfect knowledge of it.  This was really suboptimal for a lot of reasons (including it not being fun, and including it kind of ruining any sense of discovery as you go).
+
+We tried a number of different methods for scouting in this sequel, but what we settled on was basically the intended flow: as you capture planets, it auto-scouts a certain number around the periphery of your known space.  This makes it so that you're constantly learning more about the map as you play, and so that you have to make decisions based on incomplete information early in the game.  You can't just grind the scouting in an un-fun way to play more optimally.
+
+There is a way to send spy nanites (via hacking) to any planet if you just absolutely want to see what is there, and/or have permanent vision of that planet (like placing a scout picket in the prior game).  But now that's all handled through the Hacking tab of the sidebar when you click around planets on the galaxy map, versus you having to fiddle with units in a really micro-manage-y sort of way.
+* [Tips|Returning_TechGroups|display_name]
+>科技不再仅适用于单一舰船类型
+Techs Are Not Just For A Single Ship Type Anymore
+* [Tips|Returning_TechGroups|full_text]
+>在第一代游戏中，你可以通过科技解锁新的舰船系列，也可以通过科技升级单个舰船类型。这在……当你可选的舰船类型多到一定程度之后就成了问题。很多东西根本就没机会被升级。
+>      
+>而现在，取而代之的是各种主题科技，每种舰船类型会归属于一个或多个主题科技。升级其中一项科技，可能会让你的多条舰船系列一次性全部获得一个等级标记。
+>
+>注意，其中许多科技只能研究 2-4 次，而不是完整的 7 次。你必须利用那些归属于多个科技的舰船（这些效果是叠加的），以及某些基于科学的、直接提升舰队等级的途径。
+>
+>现在你有了更多种类的舰船，不过每支舰队可能只包含少数几种。所以寻找协同效应绝对是个明智之举。
+In the first game, you could unlock new ship lines via techs, and you could also upgrade individual ship types via techs.  This was... problematic once you started having too many ship types to choose from.  A lot of things just never got upgraded.
+      
+Instead, now there are a variety of themed techs, and individual ship types subscribe to one or more of them.  Upgrading one of your techs potentially causes a bunch of your ship lines to gain a mark all at once.
+
+Note that many of the techs can only be researched 2-4 times, not the full 7.  You'll have to either take advantage of ships that subscribe to multiple techs (those are additive), and some science-based direct leveling up of your fleets.
+
+You have many more types of ships now, although only a few types might come with each fleet.  So looking for synergies is definitely a smart thing to do.
+* [Tips|Returning_MarkLevelsMax|display_name]
+>你的舰船通常仅为最高 Mark 等级
+Your Ships Generally Are Max Mark Level Only
+* [Tips|Returning_MarkLevelsMax|full_text]
+>在第一代游戏中，解锁一项科技除了给你已有的低等级舰船之外，还会额外给你一个数量更少的更高等级舰船的舰船上限。这有很多好处，但也带来了某些令人不快的微操。
+>
+>而在本作中，如果你将（例如）聚变轰炸机提升一个等级，那么它们全部会立即变成更高等级，同时舰船上限也会略微提升。它们不会变得更贵，所以你不必担心这会拖垮你的经济。
+>
+>你的帝国中可能同时存在多个等级的工程师（或其他舰船类型），因为它们既可能从某些科技中获得等级提升，也可能从某些基于科研的舰队专属直接升级中获得等级提升，这样一来，一支舰队的工程师就可能比另一支更强。但除此之外，你在任何时候看到的都是相同的最高等级。
+In the first game, unlocking a tech would give you a smaller ship cap of the higher-mark ships in addition to the lower-mark ships you already had.  That had many benefits, but also led to certain kinds of micromanagement that was unpleasant.
+      
+In this sequel, if you upgrade (for instance) Fusion Bombers by one mark level, then ALL of them become the higher mark immediately, and the ship cap increases a bit.  They don't become more expensive, so you don't have to worry about that tanking your economy.
+
+It is possible to have Engineers (or some other ship types) of multiple mark levels in your empire, because if they gained marks from some techs and also from some fleet-specific science-based direct upgrades, then one fleet might have stronger Engineers than another.  But beyond that, you're looking at the same max level at all times.
+* [Tips|Returning_GCAs|display_name]
+>炮塔图纸服务器（TSS）对防御至关重要
+Turret Schematic Servers (TSSs) Are Critical For Defending
+* [Tips|Returning_GCAs|full_text]
+>在第一代游戏中，每颗星球上的炮塔和其他防御设施都有数量上限。通过解锁新的舰船生产线可以获得更多上限。
+>
+>而在本作的续作中，游戏开局时你通过防御自己获得的收益相对较少。你可以使用战斗空间站和要塞，但银河系中这类设施非常稀少。
+>
+>因此，你真正应该做的是入侵炮塔图纸服务器（TSS）和其他防御图纸服务器（ODSS）。入侵 TSS 可获得额外的炮塔生产线，而入侵 ODSS 则会为你提供非炮塔的防御结构，例如地雷、牵引阵列和重力发生器。请注意，如果你不拥有这些服务器所在的星球，入侵它们所需的黑客点数会翻倍。
+>
+>这基本上与之前的每星球上限系统相同，只不过现在是通过入侵 AI 服务器来驱动，而不是消耗科研点数。你还可以选择将这些防御选项添加到战斗空间站和要塞上。这样做可获得三倍数量的炮塔或其他结构，但它是全局上限，而非每星球上限。
+>
+>除此之外，你所使用的指挥站类型也会为每星球上限提供加成：后勤型获得默认数量，军事型获得默认数量的 2 倍，经济型获得正常数量的一半。
+In the first game, you had per-planet caps of turrets and other defenses.  You got more by unlocking new ship lines.
+      
+In this sequel, you get relatively little for defending yourself at the start of the game.  You can use battlestations and citadels, but there are very few of them in the galaxy.
+
+Instead, what you want to do is hack Turret Schematic Servers (TSS) and Other Defensive Schematic Servers (ODSS).  TSS hacks grant additional turret lines, while ODSS hacks give you non-turret defensive structures such as mines, tractor arrays and gravity generators.  Keep in mind that hacking these servers requires twice as many hacking points if you don't own the planets where they are located.
+
+This is basically the same sort of per-planet cap system as before, but it's driven by hacking AI servers rather than spending science.  You also have the option of adding these defensive options to your battlestations and citadels.  Doing this grants you three times the number of turrets or other structures, but as a global cap instead of a per-planet one.
+
+Even beyond this, however, the type of command station you use gives you a bonus to per-planet caps:  Logistical get the default amount, Military get 2x the default amount, and Economic get half the normal amount.
+* [Tips|QT_PursuitMode|display_name]
+>追击模式
+Pursuit Mode
+* [Tips|QT_PursuitMode|full_text]
+>当你选中飞船时，按下 'v' 键可将这些飞船设为“追击”模式，这基本上会让它们自动守卫该行星。
+>
+>这非常适合防御，但在敌方行星上则十分危险。
+While you have ships selected, tap 'v' key to put those ships into 'pursuit' mode, which basically puts them on automated guard duty for that planet.
+        
+This is great for defense, but very dangerous on enemy planets.
+* [Tips|QT_TractorHitting|display_name]
+>牵引单位
+Tractoring Units
+* [Tips|QT_TractorHitting|full_text]
+>被牵引光束束缚的单位总是可以攻击牵引光束的来源，即使正常情况下该目标会处于射程之外。
+A unit caught in a tractor beam can always shoot the source of the tractor beam, even if it would be out of range normally.
+* [Tips|QT_HowHack|display_name]
+>如何破解
+How To Hack
+* [Tips|QT_HowHack|full_text]
+>你的任何进攻舰队指挥官（运输舰、方舟、巨像等）都能充当黑客。把他们带到敌方星球开始干活。
+Any of your offensive fleet leaders (transports, Arks, Golems, etc.) can act as a hacker.  Take them to an enemy planet and get to work.
+* [Tips|QT_HowColonize|display_name]
+>如何殖民一颗星球
+How To Colonize A Planet
+* [Tips|QT_HowColonize|full_text]
+>一旦你摧毁了某颗行星上的敌方指挥站，就可以建造自己的指挥站，将这颗行星据为己有。只需让你的任意一名进攻舰队领袖（运输舰、方舟、Golem 等）在场，然后即可从侧边栏的建造菜单中选择你想要的指挥站类型。
+Once you've destroyed the enemy command station on a planet, you can build your own and take the planet for yourself.  Any one of your offensive fleet leaders (transports, Arks, Golems, etc.) simply has to be present, and then you can choose the type of command station you want from the Build menu in the sidebar.
+* [Tips|QT_HowScience|display_name]
+>如何获得更多科研
+How To Get More Science
+* [Tips|QT_HowScience|full_text]
+>一旦你摧毁了某颗行星上的敌方指挥站，就可以建造自己的指挥站，它会自动为你收集科研值。即使你不打算永久占领这颗行星，这样做也是个好主意，因为你已经为夺取那颗行星“付出”了 AIP。你也可以用黑客手段来获取科研值，但那会消耗宝贵的黑客点数。
+Once you've destroyed the enemy command station on a planet, you can build your own and it will automatically gather the science for you.  Even if you don't plan on keeping the planet permanently, this is a good idea to do since you 'paid' AIP to capture that planet.  You can also use hacks to gain science, but that uses up valuable hacking points.
+* [Tips|QT_StackedForceF|display_name]
+>力场叠加
+Stacking Forcefields
+* [Tips|QT_StackedForceF|full_text]
+>在你的母星指挥站（或其他关键建筑）上叠加多个力场，可以抵御敌人的持续进攻，并为你争取调来增援的时间。
+Placing multiple forcefields over your home command station (or other key structure) can protect it against a sustained enemy attack and give you time to bring in reinforcements.
+* [Tips|QT_CClick|display_name]
+>C-Click 查看内容详情
+C-Click for Details On Contents
+* [Tips|QT_CClick|full_text]
+>按住 C 键并点击各种包含其他舰船的舰船/建筑，或点击科技、敌方波次之类的按钮，即可查看其中所含舰船或其他相关舰船的大量额外信息。这让规划变得轻松许多！
+If you hold C and click various ships/structures that contain other ships, OR click things like tech or enemy-wave buttons, then you can get a lot of extra information on the ships contained inside or otherwise contextually relevant.  It makes planning so much easier!
+* [Tips|QT_LoadUnload|display_name]
+>运输舰的装载与卸载
+Loading And Unloading Transports
+* [Tips|QT_LoadUnload|full_text]
+>你的任何进攻型舰队领袖（运输舰、方舟、巨像等）都能将其中的所有舰船装入体内，从而充当运输舰。
+>        
+>按 L 键将选中的舰队装载到其舰队领袖中。准备就绪后按 U 键卸载所运输的舰船。
+Any of your offensive fleet leaders (transports, Arks, Golems, etc.) can load all of their ships inside them and then act as a transport.
+        
+Press L to load the selected fleets into their fleet leaders.  Press U to unload any transported ships when you're ready.
+* [Tips|QT_Crippled|display_name]
+>舰队领袖仅会陷入残废状态
+Fleet Leaders Only Get Crippled
+* [Tips|QT_Crippled|full_text]
+>你的进攻舰队领袖（运输舰、方舟、巨像等）以及防御用的战斗空间站/堡垒不会死亡。
+>        
+>但它们的生命值降至 1 时会陷入"瘫痪"状态，必须修理至满血才能重新执行大部分功能。
+Your offensive fleet leaders (transports, Arks, Golems, etc.) and defensive battlestations/citadels can't die.
+        
+However, at 1 remaining health they become 'crippled' and need to be repaired back to full before they can again perform most of their functions.
+* [Tips|QT_BlockingWormholes|display_name]
+>使用力场封锁虫洞
+Blocking Wormholes With Forcefields
+* [Tips|QT_BlockingWormholes|full_text]
+>如果你在虫洞的敌方一侧放置力场，穿越常规空间的敌人将无法通过。不过，随波次跃迁进入的敌人仍可直接从另一侧出现。
+If you place a forcefield over the enemy side of a wormhole, then enemies flying through regular space won't be able to pass by.  However, any enemies warping in with a wave can still exit directly on the other side.
+* [Tips|QT_ValueOfTransports|display_name]
+>真正使用你的运输船！
+Actually Use Your Transports!
+* [Tips|QT_ValueOfTransports|full_text]
+>别忽视运输舰！它们能让你绕过那些危险、但你又不想占领的星球。如果你不断跳跃星球，最终会得到一个支离破碎的帝国，但 AI 进度会健康得多。
+>
+>你所有的进攻型舰队主力舰都能充当其所属舰队的运输舰，Arks 和 Golems 也不例外。L 键可将选中舰队中的所有单位装载到其舰队领袖上，之后按 U 键将其卸下。
+Don't neglect transports!  They let you bypass planets that are dangerous, but which you don't want to capture.  You'll end up with a fragmented empire if you hop planets, but a much healthier AI Progress.
+
+All of your offensive fleet centerpieces work as transports for the members of their fleet, even your Arks and Golems.  The L key loads all of the units in a selected fleet into their fleet leader, and the U key unloads them afterwards.
+* [Tips|QT_AttackRanges|display_name]
+>武器射程
+Weapons Range
+* [Tips|QT_AttackRanges|full_text]
+>注意攻击射程！按 'z' 可查看己方舰船的攻击射程，按 'shift' + 'z' 可查看所有舰船的攻击射程。当你以劣势兵力对抗多个守卫站时，应尽量让己方同时处于少数几个守卫站的攻击射程之内。
+>
+>敌方大多数守卫站内部都囤积了大量舰船，如果你过早拉它们的仇恨，就会面临一场苦战。
+Pay attention to attack ranges!  You can see them by pressing 'z' for your ships, or 'shift' + 'z' to see it for all ships.  When you have a smaller force against multiple guard posts, try to stay in the attack ranges of as few as possible at any given time.
+     
+Most guard posts of the enemy have a whole bunch of ships stockpiled inside themselves, and if you aggro them too soon you'll be facing a much harder battle.
+* [Tips|QT_Scouting|display_name]
+>侦察
+Scouting
+* [Tips|QT_Scouting|full_text]
+>侦察工作相当自动化。你每占领一个星球，就能获得更多侦察情报。但如果你确实想尽早看到某些东西，可以选中该星球，在“黑客”侧边栏菜单中有几个相关选项。
+Scouting is fairly automated.  Each planet that you capture gives you more scout intel.  But if you really want to see something sooner than later, you can select the planet and there are a couple of options in the Hacking sidebar menu.
+* [Tips|QT_IntelTab|display_name]
+>侧边栏情报页签
+Intel Tab Of the Sidebar
+* [Tips|QT_IntelTab|full_text]
+>如果你不确定接下来该做什么，请查看侧边栏的“情报”页签。它会汇总并整理你已探明的所有银河系信息，为你提供一份高层次的目标与任务清单。
+>
+>将鼠标悬停在某条情报上可获取更多详细信息，（在大多数情况下）点击该情报即可定位到对应目标。你还可以为不同目标设置优先级，这些优先级会显示在银河地图上。
+If you aren't sure what to do next in a game, check the Intel tab of the sidebar.  It aggregates and organizes all the information you've discovered about the galaxy to provide you with a high-level list of targets and goals.  
+
+You can get more info by hovering your mouse cursor over a piece of intel, and (in most cases) can view the target by clicking on it.  You can also set Priorities on different objectives which will be reflected on the Galaxy Map.
+* [Tips|QT_BS_Cit|display_name]
+>作战站与要塞
+Battlestations and Citadels
+* [Tips|QT_BS_Cit|full_text]
+>作战站和堡垒虽然很重要，但数量稀少。你可以占领它们，从而获得一支由炮塔、力场、雷区以及其他装备组成的机动部队，用于你自己的星球或敌人的星球。
+>
+>这些非常适合在敌方星球上建立滩头阵地，或帮助防守你星球上的咽喉要道。
+Battlestations and Citadels can be important, but are rare.  You can capture these to get a mobile force of turrets, forcefields, minefields, and whatever else to use on your planets or enemy planets.
+        
+These can be great for beachheads on enemy planets or to help defend chokepoints on your planets.
+* [Tips|QT_GCAs|display_name]
+>炮塔图纸服务器与其他防御建筑服务器（TSS 和 ODSS）
+Turret Schematic Servers and Other Defensive Structure Servers (TSSs and ODSSs)
+* [Tips|QT_GCAs|full_text]
+>炮塔图纸服务器和其他防御结构服务器（TSS 和 ODSS）极其重要，因为它们能为你的所有指挥站提供更多炮塔和其他防御选项。如果你想防守的行星不止寥寥几颗，就必须入侵其中一些。
+Turret Schematic Servers and Other Defensive Structure Servers (TSSs and ODSSs) are super important as they grant more turrets and other defensive options to ALL your command stations.  You absolutely need to hack some of these if you want to defend more than a few planets.
+* [Tips|QT_Selection|display_name]
+>拖拽框选默认为仅军事单位
+Drag Select Is Military Only By Default
+* [Tips|QT_Selection|full_text]
+>通常情况下，当你用选择框框选舰船时，如果框内有军用舰船，则只会选中军用舰船。这一般是最好的做法，但如果你想选中选择框内的所有舰船，无论其是否为军用，只需按住 Ctrl 键即可！
+Normally when you drag a selection box around ships, if there are any military ships under the box then only military ships will be selected.  This is generally best, but in cases where you want to select all ships under the selection box regardless of military status, just hold the Ctrl key!
+* [Tips|QT_RCFleets|display_name]
+>在侧边栏中右键点击舰队
+Right-Click Fleets In Sidebar
+* [Tips|QT_RCFleets|full_text]
+>在侧边栏的“舰队”标签页中，右键单击即可选中整支舰队。按住 Shift 并右键单击舰队可多选。你也可以双击舰队的中心图标来选中整支舰队。
+In the Fleets tab of the sidebar, you can right-click to select that entire fleet.  Hold shift and right click fleets to select multiple.  You can also double-click a fleet centerpiece to select that entire fleet.
+* [Tips|QT_PlanetSearch|display_name]
+>按名称搜索星球
+Searching For Planets By Name
+* [Tips|QT_PlanetSearch|full_text]
+>在游戏中，按下回车键打开聊天窗口，然后输入 'cmd:findp,yoursearchhere'，即可按名称搜索星球。如果你只输入星球名称的一部分，可以反复按上箭头键和回车键重复执行该命令，在存在多个匹配结果时循环切换。
+During the game, if you hit enter/return to bring up the chat window, and then type 'cmd:findp,yoursearchhere', you can search for planets by name.  If you type part of the name of a planet, then you can hit up and enter to issue the command repeatedly and cycle through multiple hits if there are any.
+* [Tips|QT_ShowStrengths|display_name]
+>显示舰船的优势与劣势
+Showing ships strengths and weaknesses
+* [Tips|QT_ShowStrengths|full_text]
+>要查看哪些单位克制某个特定单位，请按住 R 并将鼠标悬停在该单位上；悬停提示会列出这些信息。
+To see which units are strong or weak against a particular unit, hold R and hover over the unit; the hovertext will give you a list.
+* [Tips|QT_ChangeStartingPlanet|display_name]
+>在游戏大厅中更改起始星球
+Changing starting planet in Game Lobby
+* [Tips|QT_ChangeStartingPlanet|full_text]
+>在自定义游戏大厅中，你可以点击其他星球来更改起始星球。
+When in the Custom Game lobby, you can change your starting planet by clicking on another planet.
+* [Tips|QT_ExploreWithHacking|display_name]
+>用黑客技术探索
+Explore With Hacking
+* [Tips|QT_ExploreWithHacking|full_text]
+>你可以点击银河系地图上一个未探索的星球，并使用“探索星球”黑客技能来探索新的星球。
+You can explore a new planet by clicking on an unexplored planet on the galaxy map and using the Explore Planet hack.
+* [Tips|QT_EditFactions|display_name]
+>编辑阵营菜单
+Edit Factions Menu
+* [Tips|QT_EditFactions|full_text]
+>游戏中你可以按 Esc 键，然后进入“编辑阵营”菜单来更改某个阵营的颜色。
+>
+>你也可以在同一个窗口中更改尚未释放的信标阵营的强度。
+During the game you can change the colour of a faction by hitting Esc and then entering the Edit Factions menu.
+
+You can also change the Intensity of Beacon factions that you haven't unleashed yet in the same window.
+* [Tips|QT_EditPlanets|display_name]
+>编辑星球
+Edit Planets
+* [Tips|QT_EditPlanets|full_text]
+>在银河系地图中，你可以使用屏幕底部的“编辑”按钮为星球添加标注。你可以更改星球名称、给自己留下备注，或设置一个在银河系地图上可见的优先级标记。
+From the galaxy map, you can use the Edit button at the bottom of the screen to annotate planets.  You can change the planet's name, leave yourself Notes or set a priority flag that will be visible from the galaxy map.
+* [Tips|QT_WatchFleets|display_name]
+>观看舰队
+Watch Fleets
+* [Tips|QT_WatchFleets|full_text]
+>在星球侧边栏中，你可以将某些舰队设为监视状态，这样即使正在查看其他星球，也能始终看到它们的生命值和强度。这在需要同时监控多场战斗时非常有用。
+In the Planet Sidebar, you can set certain fleets to be Watched, so you will always see their health and strength even when you are looking at other planets. This is very helpful when trying to monitor multiple battles simultaneously.
+* [Tips|QT_WaitForStragglers|display_name]
+>等待掉队舰船
+Wait For Stragglers
+* [Tips|QT_WaitForStragglers|full_text]
+>在自动化设置中启用“等待掉队者”选项后，处于装载模式的旗舰会等待其舰船装载完毕后再离开星球。
+Using the Wait For Stragglers setting in the automation settings will make your flagships in load mode wait for their ships to load before leaving the planet.
+* [Tips|QT_Respec|display_name]
+>科学重置
+Science Respec
+* [Tips|QT_Respec|full_text]
+>你可以使用科技侧边栏底部的“回收已花费科技”按钮来收回已花费的科技。点击该按钮可以撤销在舰船、舰队或指挥站升级上花费的科技，从而将这些科技重新用于其他地方。
+You can reclaim spent science using the 'Retrieve Spent Science' button at the bottom of the Tech Sidebar.  Clicking on that button gives you the ability to undo spent science on Ship, Fleet or Command Station upgrades, allowing you to reuse that science elsewhere.
+* [Tips|QT_HoverNeutralFlagship|display_name]
+>显示可用的旗舰系列科技
+Show Available Flagship Line Techs
+* [Tips|QT_HoverNeutralFlagship|full_text]
+>启用“完整工具提示”后，将鼠标悬停在中立旗舰上，会列出升级其每条舰船路线的科技。这让判断潜在的协同效应变得容易得多。
+If you hover over a neutral flagship with 'Full Tooltips' enabled, it will list the techs that upgrade each of its ship lines.  This makes it much easier to gauge potential synergies.
+* [Tips|QT_GolemHack|display_name]
+>旗舰升级
+Flagship Upgrades
+* [Tips|QT_GolemHack|full_text]
+>你可以通过消耗科技来提升旗舰的等级。如有需要，之后可从科技菜单底部回收这些科技。
+>
+>你也可以消耗黑客点数来永久升级旗舰。
+You can strengthen your Flagships by spending science to increase their mark level.  This science can be reclaimed later from the bottom of the Tech Menu if desired.
+
+You can also spend hacking points to permanently upgrade your flagships.
+* [Tips|QT_Beachhead|display_name]
+>建立滩头阵地
+Beachheading
+* [Tips|QT_Beachhead|full_text]
+>你可以在 AI 星球上建造炮塔（建造速度降低）。利用这一点来协助进攻防御格外坚固的 AI 星球。
+You can build turrets on AI worlds (at reduced build speed).  Use this to help assault a particularly fortified AI world.
+* [Tips|QT_QueueUnload|display_name]
+>移动后队列卸载命令
+Queue Unload Command After Move
+* [Tips|QT_QueueUnload|full_text]
+>你可以向旗舰下达银河系地图移动指令，然后让它“抵达时卸载舰船”。要做到这一点，请使用 Shift 键来排队下达指令。
+>
+>前往银河系地图，选择一艘已装载舰船的旗舰。然后点击要前往的行星，接着按住 Shift 并按下 U。你的舰船就会在旗舰抵达时卸载！
+You area able to issue a galaxy map move command to a flagship and then instruct it to 'Unload ships upon arrival.'  To do this, use the Shift key to queue an order.
+
+Go to the galaxy map and select a loaded flagship. Then click on a planet to go to, then hold Shift and press U.  Your ships will then unload when your flagship arrives!
+* [Tips|QT_WellMadeComposition|display_name]
+>强度与舰队构成
+Strength and Fleet Composition
+* [Tips|QT_WellMadeComposition|full_text]
+>舰队强度并非一切；它只是根据某个单位的生命值和攻击力来估算强度。能够利用倍率加成的协同舰队编成，永远会胜过只由单一舰种组成的舰队。
+Fleet strength isn't everything; it only estimates the strength based on the amount of hitpoints and attack power a certain unit has.  A synergistic fleet composition that takes advantage of multipliers will always beat a fleet of only a single ship type.
+* [Tips|QT_DirectUpgrades|display_name]
+>直接升级
+Direct Upgrades
+* [Tips|QT_DirectUpgrades|full_text]
+>直接升级在你还不确定哪些武器科技最有用时，是科研投入的绝佳选择。升级你的指挥站——尤其是母星上的指挥站——将同时提升你的防御力和经济。
+Direct upgrades can be a great investment of science when you’re still unsure which weapon techs will be most useful.  Upgrading your command stations--especially on your homeworld--will boost both your defenses and your economy. 
+* [Tips|Factions_Scourge|display_name]
+>灾祸
+Scourge
+* [Tips|Factions_Scourge|full_text]
+>Scourge 是一个 AI 基因操纵项目的产物。AI 扭曲了银河系中的若干其他种族，将它们变成镇压敌人的打击力量。
+>
+>Scourge 使用生成器建造舰船，并使用军械库将舰船升级为更强大的版本。它们喜欢潜伏在你没有视野的星球上，然后打击你最关键的结构。它们擅长破解力场，因此你或许需要重新考虑如何保护诸如天顶能源生成结构和大型数据中心这类重要结构。
+>
+>Scourge 单位会随着时间推移不断进化，变得越来越强。
+>
+>Scourge 在建造生成器和军械库的位置上有限制：任何生成器或军械库都不能建在另一个生成器旁边。
+>
+>（更高的强度能让 Scourge 更快地成长与恢复。强度 4/7/10 的难度是强度 1 的 2 倍/3 倍/4 倍。提高 AI 难度会让穿越 AI 星球以遏制 Scourge 的行动困难得多，这会使 Scourge 即使在较低强度下也更具威胁性。
+The Scourge are the outcome of an AI genetic manipulation project. The AI has twisted a number of other races in the galaxy to serve as a strike force to crush their enemies.
+
+The Scourge use Spawners to build ships, and Armories to upgrade ships into more powerful versions. They like to lurk on planets you don't have vision on and then strike your most critical structures. They are skilled at breaking force fields, so you might need to rethink how you protect important structures like Zenith Power Generators and Major Data Centers.
+
+Scourge units evolve to get more powerful over time.
+
+The Scourge have limitations on where they can build Spawners and Armories; no spawner or armory can be built adjacent to another spawner.
+
+(Higher intensity allows the Scourge to grow and recover faster. Intensity 4/7/10 is 2x/3x/4x harder than intensity 1. Raising AI difficulty, making moving through AI's planets to curb the Scourge much harder, will make the Scourge much more threatening even at lower intensity.)
+
+

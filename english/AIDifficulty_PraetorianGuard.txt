@@ -1,0 +1,32 @@
+* [AIDifficulty_PraetorianGuard|Difficulty_1|display_name]
+>难度 1
+Difficulty 1
+* [AIDifficulty_PraetorianGuard|Difficulty_2|display_name]
+>难度 2
+Difficulty 2
+* [AIDifficulty_PraetorianGuard|Difficulty_3|display_name]
+>难度3
+Difficulty 3
+* [AIDifficulty_PraetorianGuard|Difficulty_4|display_name]
+>难度4
+Difficulty 4
+* [AIDifficulty_PraetorianGuard|Normal|display_name]
+>难度 5
+Difficulty 5
+* [AIDifficulty_PraetorianGuard|Difficulty_6|display_name]
+>难度 6
+Difficulty 6
+* [AIDifficulty_PraetorianGuard|Difficulty_7|display_name]
+>难度 7
+Difficulty 7
+* [AIDifficulty_PraetorianGuard|Difficulty_8|display_name]
+>难度8
+Difficulty 8
+* [AIDifficulty_PraetorianGuard|Difficulty_9|display_name]
+>难度 9
+Difficulty 9
+* [AIDifficulty_PraetorianGuard|SuperCat|display_name]
+>难度 10
+Difficulty 10
+
+

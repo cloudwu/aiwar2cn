@@ -1,0 +1,1355 @@
+* [Achievement|Fully Arrayed|description]
+>在任意难度下击败 Full Ensemble AI。
+Beat the Full Ensemble AI on any difficulty.
+* [Achievement|Yet Divided|description]
+>在难度 >=7 的情况下击败 Full Ensemble AI。
+Beat the Full Ensemble AI on difficulty >= 7.
+* [Achievement|And Conquered|description]
+>在难度 >=9 的情况下击败 Full Ensemble AI。
+Beat the Full Ensemble AI on difficulty >= 9.
+* [Achievement|Tide Turner!|description]
+>在任意难度下击败 Tsunami AI。
+Beat the Tsunami AI on any difficulty.
+* [Achievement|Withstood The Tide|description]
+>在难度 >=7 的情况下击败Tsunami AI。
+Beat the Tsunami AI on difficulty >= 7.
+* [Achievement|Calm In The Storm|description]
+>在难度等级>=9时击败Tsunami AI。
+Beat the Tsunami AI on difficulty >= 9.
+* [Achievement|I'll Be Waiting For You On The Other Side|description]
+>在任意难度下击败 Wormhole Master AI
+Beat the Wormhole Master AI on any difficulty.
+* [Achievement|A Warm Welcome|description]
+>在难度 >=7 上击败 Wormhole Master AI。
+Beat the Wormhole Master AI on difficulty >= 7.
+* [Achievement|Backdoor Closed|description]
+>在难度 >= 9 的情况下击败 Wormhole Master AI。
+Beat the Wormhole Master AI on difficulty >= 9.
+* [Achievement|The Powers Of Two Were Not Enough|description]
+>在任意难度下击败 Quadratic AI。
+Beat the Quadratic AI on any difficulty.
+* [Achievement|Your Math Is Off|description]
+>在难度 >=7 的情况下击败 Quadratic AI。
+Beat the Quadratic AI on difficulty >= 7.
+* [Achievement|Divided By Zero|description]
+>在难度 >= 9 的情况下击败 Quadratic AI。
+Beat the Quadratic AI on difficulty >= 9.
+* [Achievement|Man Down!|description]
+>在任何难度下击败 Special Forces Master AI
+Beat the Special Forces Master AI on any difficulty.
+* [Achievement|Fall Back!|description]
+>在难度 >=7 时击败 Special Forces Master AI
+Beat the Special Forces Master AI on difficulty >= 7
+* [Achievement|Critical Mission Failure!|description]
+>在难度 >=9 上击败 Special Forces Master AI
+Beat the Special Forces Master AI on difficulty >= 9
+* [Achievement|I Hate Camping!|description]
+>在任意难度下击败 Sniper AI。
+Beat the Sniper AI on any difficulty.
+* [Achievement|Hey, Get Over Here!|description]
+>击败狙击手AI，难度>=7
+Beat the Sniper AI on difficulty >= 7
+* [Achievement|Face To Face|description]
+>在难度 >=9 的情况下击败 Sniper AI
+Beat the Sniper AI on difficulty >= 9
+* [Achievement|Our Shields Were Too Strong!|description]
+>在任意难度下击败 Shield Hater AI。
+Beat the Shield Hater AI on any difficulty.
+* [Achievement|Shields Still At Full, Captain|description]
+>在难度 >=7 上击败 Shield Hater AI。
+Beat the Shield Hater AI on difficulty >= 7.
+* [Achievement|No Bridge Explosions For Once|description]
+>在难度>=9时击败 Shield Hater AI。
+Beat the Shield Hater AI on difficulty >= 9.
+* [Achievement|Shellcracker!|description]
+>在任意难度下击败 Turtle AI。
+Beat the Turtle AI on any difficulty.
+* [Achievement|Turtle Soup!|description]
+>在难度 >=7 时击败 Turtle AI。
+Beat the Turtle AI on difficulty >= 7.
+* [Achievement|Delicate Delicacy|description]
+>击败难度 >=9 的 Turtle AI
+Beat the Turtle AI on difficulty >= 9.
+* [Achievement|Counter Counter Strike!|description]
+>在任意难度下击败 Reconquista AI。
+Beat the Reconquista AI on any difficulty.
+* [Achievement|Hey, That Was Mine!|description]
+>在难度 >= 7 的情况下击败 Reconquista AI。
+Beat the Reconquista AI on difficulty >= 7.
+* [Achievement|What Was Rightfully Mine|description]
+>在难度 >= 9 的情况下击败 Reconquista AI。
+Beat the Reconquista AI on difficulty >= 9.
+* [Achievement|You're Cut Off!|description]
+>在任意难度下击败 Barfighter AI
+Beat the Barfighter AI on any difficulty.
+* [Achievement|You're Outta Here Buddy!|description]
+>在难度 >=7 的情况下击败 Barfighter AI
+Beat the Barfighter AI on difficulty >= 7.
+* [Achievement|Better Not Come Back!|description]
+>在难度 >=9 的情况下击败 Barfighter AI。
+Beat the Barfighter AI on difficulty >= 9.
+* [Achievement|Two Can Play At Disproportionate Response!|description]
+>在任意难度下击败 Overreactive AI。
+Beat the Overreactive AI on any difficulty.
+* [Achievement|A Rather Extreme Reaction|description]
+>在难度 >=7 时击败 Overreactive AI
+Beat the Overreactive AI on difficulty >= 7.
+* [Achievement|Yet Still Not Enough|description]
+>在难度 >= 9 的情况下击败 Overreactive AI。
+Beat the Overreactive AI on difficulty >= 9.
+* [Achievement|Ghostbusters!|description]
+>在任意难度下击败 Ghost AI。
+Beat the Ghost AI on any difficulty.
+* [Achievement|I Can See You, You Know|description]
+>在难度 >=7 时击败 Ghost AI
+Beat the Ghost AI on difficulty >= 7.
+* [Achievement|Dispelled Apparition|description]
+>在难度>=9时击败 Ghost AI
+Beat the Ghost AI on difficulty >= 9.
+* [Achievement|Broken Sledge|description]
+>在任意难度下击败 Sledgehammer AI。
+Beat the Sledgehammer AI on any difficulty.
+* [Achievement|Wrong Tool|description]
+>在难度 >=7 时击败 Sledgehammer AI
+Beat the Sledgehammer AI on difficulty >= 7.
+* [Achievement|Too Tough A Nail|description]
+>在难度 >= 9 上击败 Sledgehammer AI
+Beat the Sledgehammer AI on difficulty >= 9.
+* [Achievement|The Bigger They Are|description]
+>在任意难度下击败 Golemite AI。
+Beat the Golemite AI on any difficulty.
+* [Achievement|The Harder They Fall|description]
+>在难度 >=7 时击败 Golemite AI。
+Beat the Golemite AI on difficulty >= 7.
+* [Achievement|How The Mighty Have Fallen|description]
+>在难度 >=9 时击败 Golemite AI
+Beat the Golemite AI on difficulty >= 9.
+* [Achievement|Rabid Defender|description]
+>在任意难度下击败 Vicious Raider AI。
+Beat the Vicious Raider AI on any difficulty.
+* [Achievement|Raid Fail|description]
+>在难度 >= 7 上击败 Vicious Raider AI
+Beat the Vicious Raider AI on difficulty >= 7.
+* [Achievement|Hit A Brick Wall|description]
+>击败难度 >=9 的 Vicious Raider AI
+Beat the Vicious Raider AI on difficulty >= 9.
+* [Achievement|Splash Damage|description]
+>在任意难度下击败 Swarmer AI。
+Beat the Swarmer AI on any difficulty.
+* [Achievement|Picking On The Little Guys|description]
+>在难度>=7时击败 Swarmer AI
+Beat the Swarmer AI on difficulty >= 7.
+* [Achievement|Wasn't Enough Of Them|description]
+>在难度>=9时击败 Swarmer AI
+Beat the Swarmer AI on difficulty >= 9.
+* [Achievement|Fort Buster|description]
+>在任何难度下击败 Fortress Baron AI。
+Beat the Fortress Baron AI on any difficulty.
+* [Achievement|Crush the Castle!|description]
+>在难度 >=7 上击败 Fortress Baron AI
+Beat the Fortress Baron AI on difficulty >= 7.
+* [Achievement|Walls Tumbling Down|description]
+>在难度>=9时击败 Fortress Baron AI
+Beat the Fortress Baron AI on difficulty >= 9.
+* [Achievement|Diplomacy Is Overrated|description]
+>在任意难度下击败 Peace Maker AI。
+Beat the Peace Maker AI on any difficulty.
+* [Achievement|Violent Negotiations|description]
+>在难度 >=7 上击败 Peace Maker AI
+Beat the Peace Maker AI on difficulty >= 7.
+* [Achievement|Peace Through Superior Firepower|description]
+>在难度 >= 9时击败 Peace Maker AI
+Beat the Peace Maker AI on difficulty >= 9.
+* [Achievement|Viva La Revolution|description]
+>在任意难度下击败 Royal AI。
+Beat the Royal AI on any difficulty.
+* [Achievement|Uprising|description]
+>在难度 >=7 时击败 Royal AI。
+Beat the Royal AI on difficulty >= 7.
+* [Achievement|Dethroned|description]
+>在难度 >=9 时击败 Royal AI。
+Beat the Royal AI on difficulty >= 9.
+* [Achievement|Don't Open That Door|description]
+>在任意难度下击败 One Way Doormaster AI。
+Beat the One Way Doormaster AI on any difficulty.
+* [Achievement|Lockpicked|description]
+>在难度 >=7 上击败 One Way Doormaster AI
+Beat the One Way Doormaster AI on difficulty >= 7.
+* [Achievement|Open Sesame|description]
+>在难度 >=9 的情况下击败 One Way Doormaster AI
+Beat the One Way Doormaster AI on difficulty >= 9.
+* [Achievement|I Hate Spiders!|description]
+>在任意难度下击败 Ensnarer AI。
+Beat the Ensnarer AI on any difficulty.
+* [Achievement|Why Was I Ever Afraid?|description]
+>在难度>=7下击败 Ensnarer AI
+Beat the Ensnarer AI on difficulty >= 7.
+* [Achievement|Arach No|description]
+>在难度 >= 9 上击败 Ensnarer AI
+Beat the Ensnarer AI on difficulty >= 9.
+* [Achievement|Attempted Burglary|description]
+>在任意难度下击败 Thief AI。
+Beat the Thief AI on any difficulty.
+* [Achievement|Caught Red Handed|description]
+>在难度 >=7 时击败 Thief AI
+Beat the Thief AI on difficulty >= 7.
+* [Achievement|Sentenced To Defeat|description]
+>击败 Thief AI于难度>=9.
+Beat the Thief AI on difficulty >= 9.
+* [Achievement|Outbreak|description]
+>在任意难度下击败 Zombifyier AI
+Beat the Zombifyier AI on any difficulty.
+* [Achievement|Containment|description]
+>在难度 >=7 的情况下击败 Zombifyier AI。
+Beat the Zombifyier AI on difficulty >= 7.
+* [Achievement|Eradication|description]
+>在难度 >= 9 时击败 Zombifyier AI
+Beat the Zombifyier AI on difficulty >= 9.
+* [Achievement|That's No Moon|description]
+>在启用 Devourer Golem 的情况下通关。
+Beat the game with the Devourer Golem enabled.
+* [Achievement|Discounts Not Accepted|description]
+>在启用 Zenith Trader 的情况下完成游戏。
+Beat the game with the Zenith Trader enabled.
+* [Achievement|The Power Of The Sun In My Hand|description]
+>在启用戴森球的情况下击败游戏。
+Beat the game with the Dyson Sphere enabled.
+* [Achievement|Allies After All|description]
+>在启用友好掠夺者的情况下击败游戏。
+Beat the game with friendly Marauders enabled.
+* [Achievement|Take A Look At My Friends|description]
+>在启用人类抵抗军的情况下击败游戏。
+Beat the game with Human Resistance Fighters enabled.
+* [Achievement|Nanobots Are No Fun|description]
+>在启用强度>=4的情况下，使用Hostile to All Nanocaust击败游戏。
+Beat the game with Hostile to All Nanocaust with intensity >= 4 enabled.
+* [Achievement|Cataclysm Averted|description]
+>在启用“Hostile to All Nanocaust”且强度 >=7 的情况下击败游戏。
+Beat the game with Hostile to All Nanocaust with intensity >= 7 enabled.
+* [Achievement|Resistance Was Not Futile|description]
+>在启用“对所有单位敌对”的Nanocaust且强度=10的情况下击败游戏。
+Beat the game with Hostile to All Nanocaust with intensity = 10 enabled.
+* [Achievement|Weren't We On The Same Side|description]
+>在启用“对所有掠夺者敌对”强度 >= 4 的情况下击败游戏
+Beat the game with Hostile to All Marauders with intensity >= 4 enabled.
+* [Achievement|Yarr Harr!|description]
+>在启用‘Hostile to All Marauders’且强度等级>=7的情况下击败游戏。
+Beat the game with Hostile to All Marauders with intensity >= 7 enabled.
+* [Achievement|Vandals At The Gates|description]
+>在启用“Hostile to All Marauders”且强度=10的情况下通关游戏。
+Beat the game with Hostile to All Marauders with intensity = 10 enabled.
+* [Achievement|Get The Bug Spray|description]
+>通关游戏时启用 Hostile to All Macrophage Infestation 强度 >= 4
+Beat the game with Hostile to All Macrophage Infestation with intensity >= 4 enabled.
+* [Achievement|Someone Call The Exterminator|description]
+>在启用强度 >= 7 的 Hostile to All Macrophage Infestation 状态下击败游戏。
+Beat the game with Hostile to All Macrophage Infestation with intensity >= 7 enabled.
+* [Achievement|Fumigated|description]
+>在启用强度=10的“Hostile to All Macrophage Infestation”情况下击败游戏。
+Beat the game with Hostile to All Macrophage Infestation with intensity = 10 enabled.
+* [Achievement|Hey, Lighten Up!|description]
+>使用Dark Spire并启用强度>=4击败游戏。
+Beat the game with Dark Spire with intensity >= 4 enabled.
+* [Achievement|Okay, Who Woke Them Up?|description]
+>在启用强度 >=7 的暗塔情况下击败游戏
+Beat the game with Dark Spire with intensity >= 7 enabled.
+* [Achievement|Darkness Overpowering|description]
+>使用Dark Spire通关游戏，且强度=10已启用。
+Beat the game with Dark Spire with intensity = 10 enabled.
+* [Achievement|Win On 80 Planet Map|description]
+>在80星球地图上赢得游戏。
+Beat the game on an 80 planet map.
+* [Achievement|Win On 120 Planet Map|description]
+>在120星球地图上赢得游戏。
+Beat the game on a 120 planet map.
+* [Achievement|Win On 160 Planet Map|description]
+>在160星球地图上赢得游戏。
+Beat the game on a 160 planet map.
+* [Achievement|Control 25|description]
+>在单局游戏中同时控制25颗行星。
+Control 25 planets simultaneously in a single game.
+* [Achievement|Control 50|description]
+>在单局游戏中同时控制50个行星。
+Control 50 planets simultaneously in a single game.
+* [Achievement|Control 75|description]
+>在单局游戏中同时控制75颗行星。
+Control 75 planets simultaneously in a single game.
+* [Achievement|Control 100|description]
+>在一个游戏中同时控制100颗行星。
+Control 100 planets simultaneously in a single game.
+* [Achievement|Lots Of Metal|description]
+>拥有500万金属。
+Have 5 million metal.
+* [Achievement|Lots Of Energy|description]
+>拥有100万能量。
+Have 1 million energy.
+* [Achievement|Lots Of Hacking|description]
+>拥有1000破解点数。
+Have 1 thousand Hacking points.
+* [Achievement|Kills: Warrior|description]
+>在游戏中击毁30,000艘飞船。
+Kill 30,000 ships in a game.
+* [Achievement|Kills: Merciless|description]
+>在一场游戏中击毁75,000艘飞船。
+Kill 75,000 ships in a game.
+* [Achievement|Kills: Xenocidal|description]
+>在一场游戏中击毁200,000艘飞船。
+Kill 200,000 ships in a game.
+* [Achievement|Losses: In The Midst Of A Cold, Dark Winter|description]
+>在游戏中损失30,000艘飞船。
+Lose 30,000 ships in a game.
+* [Achievement|Losses: For The Greater Good|description]
+>在游戏中损失75,000艘飞船。
+Lose 75,000 ships in a game.
+* [Achievement|Losses: What Have We Done|description]
+>在游戏中损失200,000艘飞船。
+Lose 200,000 ships in a game.
+* [Achievement|The Real Bloodbath|description]
+>在游戏中损失并摧毁10万艘飞船。
+Lose and kill 100,000 ships in a game.
+* [Achievement|Getting Into This: 5 Hour Campaign|description]
+>在单局游戏中游戏时间达到5小时。
+Reach a game time of 5 hours in a single game.
+* [Achievement|Nearing The End? 10 Hour Campaign|description]
+>在单人战役中累计游戏时间达到10小时。
+Reach a game time of 10 hours in a single game.
+* [Achievement|Long One: 15 Hour Campaign|description]
+>在单场游戏中累计游戏时间达到15小时。
+Reach a game time of 15 hours in a single game.
+* [Achievement|We Didn't Start The Fire|description]
+>在内战模式中击败至少2个AI。
+Beat at least 2 AIs in Civil War mode.
+* [Achievement|The Fire Rises|description]
+>在Civil War模式中击败至少3个AI。
+Beat at least 3 AIs in Civil War mode.
+* [Achievement|The Flames Consume|description]
+>在Civil War模式下击败至少4个AI。
+Beat at least 4 AIs in Civil War mode.
+* [Achievement|A Terminal Problem (Bronze)|description]
+>入侵超级终端以减少至少30 AIP。
+Hack the superterminal to reduce at least 30 AIP.
+* [Achievement|A Terminal Problem (Silver)|description]
+>入侵超级终端以减少至少50 AIP。
+Hack the superterminal to reduce at least 50 AIP.
+* [Achievement|A Terminal Problem (Gold)|description]
+>破解超级终端以减少至少80 AIP。
+Hack the superterminal to reduce at least 80 AIP.
+* [Achievement|MUAHUAHUAHUAHUA|description]
+>占领一个 Botnet Golem 。
+Claim a Botnet Golem.
+* [Achievement|The Way Home|description]
+>夺取 Lost Spire 护卫舰。
+Claim a Lost Spire Frigate.
+* [Achievement|Research Grant|description]
+>入侵高级研究站以获得新的舰船系列。
+Hack an Advanced Research Station to grant a new ship line.
+* [Achievement|Knowledge is Power|description]
+>黑入一个高级研究站，以重新生成它可以提供的飞船生产线。
+Hack an Advanced Research Station to reroll the ship lines it can provide.
+* [Achievement|FOR SCIENCE!|description]
+>回收已花费的科技点数，以便根据变化的情况重新分配舰队配置。
+Retrieve spent science so that you can re-spec part of your fleet in response to a changing situation.
+* [Achievement|Tech Tree|description]
+>入侵科技密库以解锁新科技。
+Hack a Technology Vault to unlock a new technology.
+* [Achievement|Library of Alexandria|description]
+>入侵Spire Archive以提取科技。
+Hack a Spire Archive to extract science.
+* [Achievement|So We're the Bad Guys Now?|description]
+>通过黑客攻击挑衅戴森球。
+Antagonize a Dyson Sphere through hacking.
+* [Achievement|This Will Definitely Make Things Better And Not Worse|description]
+>通过黑客攻击蓄意挑衅Dark Spire。
+Deliberately provoke the Dark Spire through hacking.
+* [Achievement|Abandon All Cookies Ye Who Enter Here|description]
+>不断破解随机神秘的导航信标，直到真的发生非常糟糕的事情。
+Keep hacking random mysterious homing beacons until something REALLY bad happens.
+* [Achievement|Risk It for the Biscuit|description]
+>通过启用强度 >= 4 的 Risk Analyzers 击败游戏。
+Beat the game with Risk Analyzers with intensity >= 4 enabled.
+* [Achievement|Risky Business|description]
+>以启用强度>=7的Risk Analyzers的方式击败游戏。
+Beat the game with Risk Analyzers with intensity >= 7 enabled.
+* [Achievement|Intergalactic Insurance Agency|description]
+>使用启用强度=10的Risk Analyzers击败游戏。
+Beat the game with Risk Analyzers with intensity = 10 enabled.
+* [Achievement|Derailment|description]
+>在启用强度 >= 4 的 Astro Trains 情况下击败游戏。
+Beat the game with Astro Trains with intensity >= 4 enabled.
+* [Achievement|End of the Line|description]
+>使用Astro Trains且强度>=7已启用时击败游戏。
+Beat the game with Astro Trains with intensity >= 7 enabled.
+* [Achievement|Last Stop|description]
+>在启用强度=10的情况下，使用Astro Trains击败游戏。
+Beat the game with Astro Trains with intensity = 10 enabled.
+* [Achievement|Kites Get Struck By Lightning, You Know|description]
+>使用启用强度 >=4 的 'Kite Master' 猎人舰队赢得游戏。
+Beat the game with a 'Kite Master' Hunter Fleet with intensity >= 4 enabled.
+* [Achievement|Megalodon Hunter|description]
+>在启用‘Shark A’的情况下获胜。
+Win with 'Shark A' enabled.
+* [Achievement|Bullshark Slayer|description]
+>在启用‘Shark B’的情况下获胜。
+Win with 'Shark B' enabled.
+* [Achievement|Snap Out of It!|description]
+>摧毁一个 Dyson Antagonizer。
+Destroy a Dyson Antagonizer.
+* [Achievement|Fighting a Shadow|description]
+>摧毁贪婪之影。
+Destroy the Ravenous Shadow.
+* [Achievement|Off to the Dire Graveyard|description]
+>摧毁一个Dire Guardian。
+Destroy a Dire Guardian.
+* [Achievement|Miffed|description]
+>AI科技等级达到3级。
+AI Tech Level reached 3.
+* [Achievement|Angry|description]
+>AI科技等级达到5级。
+AI Tech Level reached 5.
+* [Achievement|RAAAGH!|description]
+>AI科技等级达到7级。
+AI Tech Level reached 7.
+* [Achievement|Give a Man a Fish...|description]
+>消耗科技点数以升级一个指挥中心或战斗站。
+Spend science to mark up a single Command Station or Battlestation.
+* [Achievement|Teach a Man to Fish...|description]
+>将舰船类型提升至Tier VII。
+Raise a ship type to Tier VII.
+* [Achievement|Slot Machine|description]
+>在任意难度下击败Adaptive Easier AI。
+Beat the Adaptive Easier AI on any difficulty.
+* [Achievement|Betting on Black|description]
+>在难度 >=7 时击败自适应简易AI。
+Beat the Adaptive Easier AI on difficulty >= 7.
+* [Achievement|Vegas Victory|description]
+>在难度 >= 9 时击败 Adaptive Easier AI。
+Beat the Adaptive Easier AI on difficulty >= 9.
+* [Achievement|Wheel of Misfortune|description]
+>在任意难度下击败Adaptive Moderate AI。
+Beat the Adaptive Moderate AI on any difficulty.
+* [Achievement|Wheel of Doom|description]
+>在难度 >=7 时击败 Adaptive Moderate AI
+Beat the Adaptive Moderate AI on difficulty >= 7.
+* [Achievement|Wheel of Torture|description]
+>在难度 >= 9 时击败自适应中等AI
+Beat the Adaptive Moderate AI on difficulty >= 9.
+* [Achievement|Cobra Eyes|description]
+>在任何难度下击败自适应困难AI。
+Beat the Adaptive Hard AI on any difficulty.
+* [Achievement|Viper Eyes|description]
+>在难度 >=7 的情况下击败 Adaptive Hard AI。
+Beat the Adaptive Hard AI on difficulty >= 7.
+* [Achievement|Taipan Eyes|description]
+>在难度 >=9 的情况下击败 Adaptive Hard AI
+Beat the Adaptive Hard AI on difficulty >= 9.
+* [Achievement|Brutal Mutator|description]
+>在任意难度下击败自适应残酷AI。
+Beat the Adaptive Brutal AI on any difficulty.
+* [Achievement|Brutal Metamorphoser|description]
+>在难度 >=7 的情况下击败适应性残酷AI。
+Beat the Adaptive Brutal AI on difficulty >= 7.
+* [Achievement|Brutal Transmuter|description]
+>在难度 >=9 上击败自适应残酷AI。
+Beat the Adaptive Brutal AI on difficulty >= 9.
+* [Achievement|Erratic Command|description]
+>在任意难度下击败Adaptive Full AI。
+Beat the Adaptive Full AI on any difficulty.
+* [Achievement|Volatile Personality Core|description]
+>在难度 >=7 时击败 Adaptive Full AI.
+Beat the Adaptive Full AI on difficulty >= 7.
+* [Achievement|Mercurial Mind|description]
+>在难度>=9上击败自适应全AI
+Beat the Adaptive Full AI on difficulty >= 9.
+* [Achievement|Viva La Resistance!|description]
+>摧毁 Scourge Subjugator.
+Destroy the Scourge Subjugator.
+* [Achievement|Feel My Vengence|description]
+>摧毁Scourge Nemesis。
+Destroy the Scourge Nemesis.
+* [Achievement|Should Have Joined Our Federation|description]
+>在已启用强度 >= 4 的 Hostile to All Players Scourge 模式下击败游戏。
+Beat the game with Hostile to All Players Scourge with intensity >= 4 enabled.
+* [Achievement|Divide And Conquer|description]
+>在开启“Hostile to Players Scourge”强度 >=7 的情况下通关游戏。
+Beat the game with Hostile to Players Scourge with intensity >= 7 enabled.
+* [Achievement|Race Against Time|description]
+>在启用“Hostile to All Scourge”强度=10的情况下通关游戏。
+Beat the game with Hostile to All Scourge with intensity = 10 enabled.
+* [Achievement|Scanning For Intelligent Life|description]
+>扫描以寻找Spire遗物。
+Scan for a Spire relic.
+* [Achievement|Treasure Hunter|description]
+>分析尖塔残骸。
+Analyze Spire debris.
+* [Achievement|I Prefer A Real Spire Ship|description]
+>夺取一艘Spire巡洋舰旗舰。
+Claim a Spire Cruiser Flagship.
+* [Achievement|I Said A Real Spire Ship|description]
+>夺取一艘Spire战列舰旗舰。
+Claim a Spire Battleship Flagship.
+* [Achievement|Perfection|description]
+>夺取一艘斯派尔 Dreadnought 旗舰。
+Claim a Spire Dreadnought Flagship.
+* [Achievement|Think The AI Won't Notice?|description]
+>升级一座Spire City至Mark VII型。
+Upgrade a Spire City to Mark VII.
+* [Achievement|I Would Like To Make A Collect Call|description]
+>建造 Spire Transceiver。
+Build the Spire Transceiver.
+* [Achievement|Didn't Mean To Make You Cry|description]
+>摧毁母舰。
+Destroy a Mothership.
+* [Achievement|You Did This Without Cheating?|description]
+>摧毁Flenser。
+Destroy the Flenser.
+* [Achievement|Push The Red Button|description]
+>夺取{Gray Spire Warhead}。
+Steal a Gray Spire Warhead.
+* [Achievement|And I Thought Snipers Had Long Range|description]
+>夺取一把彩色尖塔星际武器。
+Steal a Chromatic Spire Interplanetary Weapon.
+* [Achievement|Howdy Neighbor!|description]
+>在启用 Spire Sphere 的情况下击败游戏。
+Beat the game with Spire Sphere enabled.
+* [Achievement|Let Bygones Be Bygones|description]
+>在启用Splintering Spire的情况下通关游戏。
+Beat the game with the Splintering Spire enabled.
+* [Achievement|Leave My Stuff Alone!|description]
+>在启用Chromatic Horror的情况下击败游戏。
+Beat the game with the Chromatic Horror enabled.
+* [Achievement|These Feet Are Made For Roaming|description]
+>在启用Nomad Galaxy的情况下取得胜利。
+Win with Nomad Galaxy' enabled.
+* [Achievement|Uneasy Allies|description]
+>通过入侵Zenith Architrave的主门户，与他们达成暂时休战。
+Make a temporary truce with a Zenith Architrave by hacking their home portal.
+* [Achievement|Unmoored|description]
+>使用 Zenith Miner 使星球变得游牧。
+Use a Zenith Miner to make a planet nomadic.
+* [Achievement|Cruise Control|description]
+>通过入侵巡洋舰建造设施或从Zenith处偷窃来获得一艘巡洋舰。
+Claim a Cruiser through hacking a Cruiser Construction Facility or stealing from the Zenith.
+* [Achievement|It's Borrowing, Not Stealing|description]
+>通过入侵Dark Zenith图书馆来窃取Dark Zenith飞船设计。
+Steal Dark Zenith ship designs by hacking the Dark Zenith Library.
+* [Achievement|Set Phasers To Stun|description]
+>窃取Zenith Architrave的飞船设计，通过入侵Castra。
+Steal Zenith Architrave ship designs by hacking the Castra.
+* [Achievement|Why Did It Have to Be Snakes?|description]
+>摧毁Jormugandr。
+Destroy the Jormugandr.
+* [Achievement|We Mine You!|description]
+>摧毁一个Zenith Miner。
+Destroy a Zenith Miner.
+* [Achievement|Phased And Confused|description]
+>在启用强度 >= 4 的 Hostile to All Zenith Architrave 的情况下击败游戏。
+Beat the game with Hostile to All Zenith Architrave with intensity >= 4 enabled.
+* [Achievement|Stay Off My Lawn|description]
+>在启用强度 >=7 的 Hostile to All Zenith Architrave 的情况下击败游戏。
+Beat the game with Hostile to All Zenith Architrave with intensity >= 7 enabled.
+* [Achievement|Trespassers Will Be Shot|description]
+>在启用‘Hostile to All Zenith Architrave’且强度=10的情况下击败游戏。
+Beat the game with Hostile to All Zenith Architrave with intensity = 10 enabled.
+* [Achievement|They Don't Appear To Be Friendly|description]
+>在启用强度 >= 4 的 Dark Zenith 模式下通关游戏。
+Beat the game with Dark Zenith with intensity >= 4 enabled.
+* [Achievement|A New Foe Has Appeared|description]
+>使用Dark Zenith并启用强度>=7击败游戏
+Beat the game with Dark Zenith with intensity >= 7 enabled.
+* [Achievement|It's Always Darkest Before the Dawn|description]
+>以Dark Zenith模式（强度10）击败游戏。
+Beat the game with Dark Zenith with intensity = 10 enabled.
+* [Achievement|Lab Rat|description]
+>在任何难度下击败遗传学家AI。
+Beat the Geneticist AI on any difficulty.
+* [Achievement|Gene Slicer|description]
+>在难度 >=7 的情况下击败基因学家AI。
+Beat the Geneticist AI on difficulty >= 7.
+* [Achievement|Natural Selection|description]
+>在难度 >=9 的情况下击败 Geneticist AI。
+Beat the Geneticist AI on difficulty >= 9.
+* [Achievement|Hammer Time|description]
+>在任意难度下击败Spire Hammer AI。
+Beat the Spire Hammer AI on any difficulty.
+* [Achievement|Brought A Gun To A Hammer Fight|description]
+>在难度 >=7 上击败 Spire Hammer AI。
+Beat the Spire Hammer AI on difficulty >= 7.
+* [Achievement|The Spire Must Be Pushovers|description]
+>在难度 >= 9 的情况下击败 Spire Hammer AI。
+Beat the Spire Hammer AI on difficulty >= 9.
+* [Achievement|Calm Down|description]
+>在任意难度下击败复仇AI。
+Beat the Vengeful AI on any difficulty.
+* [Achievement|Don't Be So Petty|description]
+>在难度 >=7 时击败复仇AI
+Beat the Vengeful AI on difficulty >= 7.
+* [Achievement|Why So Serious?|description]
+>在难度 >= 9 时击败复仇AI。
+Beat the Vengeful AI on difficulty >= 9.
+* [Achievement|Ad Astra per Aspera|description]
+>在任何难度下击败Aedile AI。
+Beat the Aedile AI on any difficulty.
+* [Achievement|Non Ducor, Duco|description]
+>在难度>=7时击败Aedile AI
+Beat the Aedile AI on difficulty >= 7.
+* [Achievement|Vincit Qui Se Vincit|description]
+>在难度 >=9 时击败 Aedile AI
+Beat the Aedile AI on difficulty >= 9.
+* [Achievement|Sic Semper Tyrannis|description]
+>在任意难度下击败Praetor AI。
+Beat the Praetor AI on any difficulty.
+* [Achievement|Et Tu, Brute?|description]
+>在难度 >= 7 的情况下击败 Praetor AI。
+Beat the Praetor AI on difficulty >= 7.
+* [Achievement|Veni Vidi Vici|description]
+>在难度 >= 9 的情况下击败元帅AI。
+Beat the Praetor AI on difficulty >= 9.
+* [Achievement|Can't Touch This|description]
+>在任何难度下击败预备役AI。
+Beat the Reservist AI on any difficulty.
+* [Achievement|Off The Deep End|description]
+>在难度 >=7 的情况下击败Reservist AI
+Beat the Reservist AI on difficulty >= 7.
+* [Achievement|Should Have Brought the Kitchen Sink|description]
+>在难度 >=9 时击败Reservist AI。
+Beat the Reservist AI on difficulty >= 9.
+* [Achievement|Last One Standing|description]
+>在任意难度下击败Gladiator AI。
+Beat the Gladiator AI on any difficulty.
+* [Achievement|Arena Champion|description]
+>在难度 >= 7 上击败 Gladiator AI。
+Beat the Gladiator AI on difficulty >= 7.
+* [Achievement|Coup de Grace|description]
+>在难度 >= 9 时击败 Gladiator AI。
+Beat the Gladiator AI on difficulty >= 9.
+* [Achievement|Chicken Little|description]
+>在任意难度下击败Ragnarok AI。
+Beat the Ragnarok AI on any difficulty.
+* [Achievement|Apocalypse Never|description]
+>在难度 >= 7 的情况下击败Ragnarok AI。
+Beat the Ragnarok AI on difficulty >= 7.
+* [Achievement|The Chosen One|description]
+>在难度 >= 9 时击败 Ragnarok AI。
+Beat the Ragnarok AI on difficulty >= 9.
+* [Achievement|We Will Dissimilate You|description]
+>在任意难度下击败Beast AI。
+Beat the Beast AI on any difficulty.
+* [Achievement|Beauty Beats Brawn|description]
+>在难度 >=7 的情况下击败 Beast AI
+Beat the Beast AI on difficulty >= 7.
+* [Achievement|Beast Master|description]
+>在难度 >=9 下击败 Beast AI。
+Beat the Beast AI on difficulty >= 9.
+* [Achievement|The Vorpal Blade Went Snicker-Snack|description]
+>击败任意难度下的Jabberwock AI
+Beat the Jabberwock AI on any difficulty.
+* [Achievement|Thou Hast Slain the Jabberwock|description]
+>在难度 >=7 的情况下击败 Jabberwock AI。
+Beat the Jabberwock AI on difficulty >= 7.
+* [Achievement|O Frabjous Day!|description]
+>在难度>=9上击败Jabberwock AI。
+Beat the Jabberwock AI on difficulty >= 9.
+* [Achievement|Creative Destruction|description]
+>通过入侵歼灭者建造设施夺取一艘歼灭者。
+Claim a Destroyer through hacking a Destroyer Construction Facility.
+* [Achievement|Necromancer Win|description]
+>启用亡灵法师后获胜。
+Win with the Necromancer enabled.
+* [Achievement|Showdown Win|description]
+>在启用决战装置的情况下取得胜利。
+Win with the showdown device enabled.
+* [Achievement|Long Live The King|description]
+>摧毁Templar Sovereign.
+Destroy the Templar Sovereign.
+* [Achievement|Power, Unlimited Power!|description]
+>入侵一个Templar裂隙。
+Hack a Templar Rift.
+* [Achievement|All Your Base Are Belong To Us|description]
+>腐化一座圣殿骑士城堡。
+Corrupt a Templar Castle.
+* [Achievement|Cosmic Omelette|description]
+>摧毁一个Elderling蛋。
+Destroy an Elderling Egg.
+* [Achievement|The Essence Must Flow|description]
+>击杀虚弱的长老。
+Kill A Feeble Elderling.
+* [Achievement|Blood For The Blood God, Skulls For The Skull Throne|description]
+>牺牲一名Elderling。
+Sacrifice an Elderling.
+* [Achievement|The Hubris Before the Fall|description]
+>召唤一个Transcendent Elderling。
+Summon a Transcendent Elderling.
+* [Achievement|Defense Contractor|description]
+>在启用 Sappers 的情况下通关游戏。
+Beat the game with Sappers enabled.
+* [Achievement|Sibling Rivalry|description]
+>启用Neinzul Custodians时击败游戏
+Beat the game with Neinzul Custodians enabled.
+* [Achievement|Wherever We May Roam|description]
+>在启用迁徙舰队的情况下击败游戏。
+Beat the game with Migrant Fleets enabled.
+* [Achievement|Born To Be Wild|description]
+>在启用Neinzul Wild Hives的情况下击败游戏。
+Beat the game with Neinzul Wild Hives enabled.
+* [Achievement|More Like Passive Aggressive|description]
+>在任意难度下击败Aggressor AI。
+Beat the Aggressor AI on any difficulty.
+* [Achievement|Why Don't You Pick On Someone Your Own Size?|description]
+>在难度>=7时击败Aggressor AI
+Beat the Aggressor AI on difficulty >= 7.
+* [Achievement|All Bark And No Bite|description]
+>在难度>=9时击败Aggressor AI
+Beat the Aggressor AI on difficulty >= 9.
+* [Achievement|Best Two Out Of Three?|description]
+>在任意难度下击败遭遇战模式的人工智能。
+Beat the Skirmisher AI on any difficulty.
+* [Achievement|No Time For Losers|description]
+>在遭遇战模式中击败难度>=7的人工智能。
+Beat the Skirmisher AI on difficulty >= 7.
+* [Achievement|We Are The Champions|description]
+>在难度 >=9 的情况下击败遭遇战模式AI。
+Beat the Skirmisher AI on difficulty >= 9.
+* [Achievement|Running In Circles|description]
+>在任意难度下击败轨道AI。
+Beat the Orbital AI on any difficulty.
+* [Achievement|What Goes Around Comes Around|description]
+>在难度7及以上击败轨道AI。
+Beat the Orbital AI on difficulty >= 7.
+* [Achievement|Independence Day|description]
+>在难度 >= 9 的情况下击败轨道AI。
+Beat the Orbital AI on difficulty >= 9.
+* [Achievement|Should Have Diversified|description]
+>在任意难度下击败Vanguard AI。
+Beat the Vanguard AI on any difficulty.
+* [Achievement|Not Quite The Guardians Of The Galaxy|description]
+>在难度 >=7 的情况下击败先锋AI。
+Beat the Vanguard AI on difficulty >= 7.
+* [Achievement|Left The Flanks Wide Open|description]
+>在难度 >=9 时击败先锋AI
+Beat the Vanguard AI on difficulty >= 9.
+* [Achievement|Tragic Hero|description]
+>在任意难度下击败Heroic AI。
+Beat the Heroic AI on any difficulty.
+* [Achievement|Hero's Journey To A Dead End|description]
+>在难度 >=7 时击败Heroic AI
+Beat the Heroic AI on difficulty >= 7.
+* [Achievement|I Thought I Was The Protagonist|description]
+>在难度>=9时击败英雄AI。
+Beat the Heroic AI on difficulty >= 9.
+* [Achievement|Found A Blind Spot|description]
+>在任意难度下击败全景监控AI
+Beat the Panopticon AI on any difficulty.
+* [Achievement|Right Between The Eyes|description]
+>在难度>=7时击败Panopticon AI
+Beat the Panopticon AI on difficulty >= 7.
+* [Achievement|You Can't See Me|description]
+>在难度 >= 9 的情况下击败 Panopticon AI。
+Beat the Panopticon AI on difficulty >= 9.
+* [Achievement|Tortoise Beats Hare|description]
+>在任意难度下击败Speedster AI。
+Beat the Speedster AI on any difficulty.
+* [Achievement|Run Into the Ground|description]
+>在难度 >=7 时击败速度型AI
+Beat the Speedster AI on difficulty >= 7.
+* [Achievement|It's A Marathon Not A Sprint|description]
+>在难度 >=9 时击败 Speedster AI。
+Beat the Speedster AI on difficulty >= 9.
+* [Achievement|Pass the Bug Spray|description]
+>在任意难度下击败Neinzul Enthusiast AI。
+Beat the Neinzul Enthusiast AI on any difficulty.
+* [Achievement|They Call Me The Exterminator|description]
+>在难度 >=7 的情况下击败 Neinzul Enthusiast AI。
+Beat the Neinzul Enthusiast AI on difficulty >= 7.
+* [Achievement|Curb Your Enthusiasm|description]
+>在难度>=9下击败Neinzul Enthusiast AI。
+Beat the Neinzul Enthusiast AI on difficulty >= 9.
+* [Achievement|Wise Guys|description]
+>以Apkallu帝国身份获胜。
+Win playing as the Apkallu Empire.
+* [Achievement|Plenty Of Fish In The Sea|description]
+>以Apkallu帝国击败难度>=7的AI
+Win playing as the Apkallu Empire against an AI of difficulty >= 7.
+* [Achievement|Sleeping With The Fishes|description]
+>以Apkallu帝国身份击败难度>=9的AI。
+Win playing as the Apkallu Empire against an AI of difficulty >= 9.
+* [Achievement|Something Fishy|description]
+>以Apkallu-Infused帝国身份获胜。
+Win playing as the Apkallu-Infused Empire.
+* [Achievement|Hook, Line And Sinker|description]
+>以Apkallu-Infused帝国的身份击败难度>=7的AI。
+Win playing as the Apkallu-Infused Empire against an AI of difficulty >= 7.
+* [Achievement|Bigger Fish To Fry|description]
+>以Apkallu-Infused帝国身份击败难度≥9的AI。
+Win playing as the Apkallu-Infused Empire against an AI of difficulty >= 9.
+* [Achievement|Sage Advice|description]
+>以Apkallu Sidekick身份获胜。
+Win playing as the Apkallu Sidekick.
+* [Achievement|Backseat Driver|description]
+>以Apkallu Sidekick身份击败难度等级>=7的AI
+Win playing as the Apkallu Sidekick against an AI of difficulty >= 7.
+* [Achievement|The Power Behind The Throne|description]
+>以Apkallu Sidekick身份击败难度>=9的AI。
+Win playing as the Apkallu Sidekick against an AI of difficulty >= 9.
+* [Achievement|Sphere Of Influence|description]
+>以戴森帝国身份获胜。
+Win playing as the Dyson Empire.
+* [Achievement|Measure Twice, Build Once|description]
+>以戴森帝国身份击败难度≥7的AI。
+Win playing as the Dyson Empire against an AI of difficulty >= 7.
+* [Achievement|Who Needs A Sun Anyway?|description]
+>以戴森帝国身份击败难度≥9的AI。
+Win playing as the Dyson Empire against an AI of difficulty >= 9.
+* [Achievement|Lend A Hand|description]
+>以Dyson Sidekick身份获胜。
+Win playing as the Dyson Sidekick.
+* [Achievement|Moonlighting|description]
+>以 Dyson Sidekick 身份击败难度≥7的AI。
+Win playing as the Dyson Sidekick against an AI of difficulty >= 7.
+* [Achievement|Carried The Team!|description]
+>以Dyson Sidekick身份击败难度≥9的AI。
+Win playing as the Dyson Sidekick against an AI of difficulty >= 9.
+* [Achievement|Two By Two|description]
+>以人类方舟助手身份获胜。
+Win playing as the Human Ark Sidekick.
+* [Achievement|Batten Down The Hatches!|description]
+>以人类方舟副官身份击败难度≥7的AI。
+Win playing as the Human Ark Sidekick against an AI of difficulty >= 7.
+* [Achievement|Forty Days And Forty Nights|description]
+>以人类方的方舟副官身份击败难度≥9的AI
+Win playing as the Human Ark Sidekick against an AI of difficulty >= 9.
+* [Achievement|The Little Spire That Could|description]
+>以尖塔伙伴身份获胜
+Win playing as the Spire Sidekick.
+* [Achievement|Spire In Training|description]
+>以Spire Sidekick身份击败难度≥7的AI。
+Win playing as the Spire Sidekick against an AI of difficulty >= 7.
+* [Achievement|The Spire Rises Again|description]
+>以Spire Sidekick身份击败难度等级大于等于9的AI。
+Win playing as the Spire Sidekick against an AI of difficulty >= 9.
+* [Achievement|Hive Mind Your Manners|description]
+>以被瘟疫感染的帝国身份获胜。
+Win playing as the Scourge-Infused Empire.
+* [Achievement|Who's Infesting Who?|description]
+>以被瘟疫感染的帝国身份击败难度≥7的AI。
+Win playing as the Scourge-Infused Empire against an AI of difficulty >= 7.
+* [Achievement|It's A Feature, Not A Bug|description]
+>以Scourge-Infused帝国身份击败难度>=9的AI
+Win playing as the Scourge-Infused Empire against an AI of difficulty >= 9.
+* [Achievement|Fleet Week|description]
+>以Armada帝国身份获胜
+Win playing as the Armada Empire.
+* [Achievement|Anchors Aweigh!|description]
+>以Armada帝国身份击败难度≥7的AI\n成就描述：扬帆起航！
+Win playing as the Armada Empire against an AI of difficulty >= 7.
+* [Achievement|Totally Unsinkable|description]
+>以Armada帝国身份击败难度≥9的AI。
+Win playing as the Armada Empire against an AI of difficulty >= 9.
+* [Achievement|Winter Is Here|description]
+>以Dark Zenith帝国身份获胜。
+Win playing as the Dark Zenith Empire.
+* [Achievement|Cue The Valkyries!|description]
+>以Dark Zenith 帝国身份击败难度≥7的AI。
+Win playing as the Dark Zenith Empire against an AI of difficulty >= 7.
+* [Achievement|Ragnarok And Roll|description]
+>以Dark Zenith Empire身份击败难度 >=9 的AI
+Win playing as the Dark Zenith Empire against an AI of difficulty >= 9.
+* [Achievement|A Little Birdie Told Me|description]
+>以Dark Zenith副手身份获胜。
+Win playing as the Dark Zenith Sidekick.
+* [Achievement|Ravenous|description]
+>以Dark Zenith Sidekick身份击败难度>=7的AI。
+Win playing as the Dark Zenith Sidekick against an AI of difficulty >= 7.
+* [Achievement|Odin Approves|description]
+>以“Dark Zenith Sidekick”身份战胜难度等级 >=9 的 AI。
+Win playing as the Dark Zenith Sidekick against an AI of difficulty >= 9.
+* [Achievement|Blunt Instrument|description]
+>在任意难度下击败Flenserite AI。
+Beat the Flenserite AI on any difficulty.
+* [Achievement|A Cut Above|description]
+>成就：出类拔萃\n在难度≥7时击败弗伦塞里特AI。
+Beat the Flenserite AI on difficulty >= 7.
+* [Achievement|Flense This!|description]
+>在难度 >=9 的情况下击败 Flenserite AI。
+Beat the Flenserite AI on difficulty >= 9.
+* [Achievement|Mother Of All Battles|description]
+>在任意难度下击败Ametor AI。
+Beat the Ametor AI on any difficulty.
+* [Achievement|Grounded For Life|description]
+>在难度7及以上时击败Ametor AI。
+Beat the Ametor AI on difficulty >= 7.
+* [Achievement|Mom Said It's My Turn|description]
+>击败难度≥9的Ametor AI
+Beat the Ametor AI on difficulty >= 9.
+* [Achievement|Freshman Orientation|description]
+>在任意难度下击败Miskatonic AI。
+Beat the Miskatonic AI on any difficulty.
+* [Achievement|Sanity Check Passed|description]
+>在难度≥7的条件下击败Miskatonic AI
+Beat the Miskatonic AI on difficulty >= 7.
+* [Achievement|Expelled!|description]
+>在难度等级9及以上击败Miskatonic AI
+Beat the Miskatonic AI on difficulty >= 9.
+* [Achievement|Afraid Of The Dark|description]
+>在任意难度下击败Shadowen AI。
+Beat the Shadowen AI on any difficulty.
+* [Achievement|Turn On The Lights|description]
+>在难度7及以上击败Shadowen AI
+Beat the Shadowen AI on difficulty >= 7.
+* [Achievement|Shadow Puppet|description]
+>在难度≥9时击败Shadowen AI。
+Beat the Shadowen AI on difficulty >= 9.
+* [Achievement|Two More Grew Back?|description]
+>在任意难度下击败Lernaean AI
+Beat the Lernaean AI on any difficulty.
+* [Achievement|Cauterize The Stumps|description]
+>在难度 >=7 时击败 Lernaean AI。
+Beat the Lernaean AI on difficulty >= 7.
+* [Achievement|Hercules Who?|description]
+>在难度 >=9 的情况下击败 Lernaean AI。
+Beat the Lernaean AI on difficulty >= 9.
+* [Achievement|Shun The Frumious Bandersnatch|description]
+>在任意难度下击败Bandersnatch AI。
+Beat the Bandersnatch AI on any difficulty.
+* [Achievement|Through The Looking Glass|description]
+>在难度7或以上击败Bandersnatch AI。
+Beat the Bandersnatch AI on difficulty >= 7.
+* [Achievement|Off With Its Head!|description]
+>在难度≥9下击败Bandersnatch AI。
+Beat the Bandersnatch AI on difficulty >= 9.
+* [Achievement|Chivalry Isn't Dead|description]
+>在任意难度下击败骑士AI。
+Beat the Chivalric AI on any difficulty.
+* [Achievement|Nice Guys Finish Last|description]
+>在难度7及以上时击败Chivalric AI。
+Beat the Chivalric AI on difficulty >= 7.
+* [Achievement|Knocked Off His High Horse!|description]
+>在难度≥9时击败骑士AI。
+Beat the Chivalric AI on difficulty >= 9.
+* [Achievement|Strike Out|description]
+>在任意难度下击败Deepstriker AI。
+Beat the Deepstriker AI on any difficulty.
+* [Achievement|In Too Deep|description]
+>在难度 >=7 上击败 Deepstriker AI
+Beat the Deepstriker AI on difficulty >= 7.
+* [Achievement|Plumbing The Depths|description]
+>在难度等级 >=9 的情况下击败 Deepstriker AI
+Beat the Deepstriker AI on difficulty >= 9.
+* [Achievement|Beware The Jub Jub Bird|description]
+>在任意难度下击败 Jub Jub Bird AI。
+Beat the Jub Jub Bird AI on any difficulty.
+* [Achievement|Plucked And Roasted|description]
+>在难度7或以上时击败Jub Jub Bird AI
+Beat the Jub Jub Bird AI on difficulty >= 7.
+* [Achievement|Hardest AI In The Game? Pfft.|description]
+>击败难度等级≥9的Jub Jub Bird AI
+Beat the Jub Jub Bird AI on difficulty >= 9.
+* [Achievement|Ghost Story|description]
+>在任意难度下击败Wraith AI。
+Beat the Wraith AI on any difficulty.
+* [Achievement|Rest In Pieces|description]
+>在难度7或以上击败Wraith AI。
+Beat the Wraith AI on difficulty >= 7.
+* [Achievement|Boo Yourself!|description]
+>在难度等级≥9的情况下击败Wraith AI。
+Beat the Wraith AI on difficulty >= 9.
+* [Achievement|Lost And Found|description]
+>在任意难度下击败Wanderer AI。
+Beat the Wanderer AI on any difficulty.
+* [Achievement|Road Trip|description]
+>在难度 >=7 的情况下击败 Wanderer AI
+Beat the Wanderer AI on difficulty >= 7.
+* [Achievement|Are We There Yet?|description]
+>在难度>=9时击败漫游者AI。
+Beat the Wanderer AI on difficulty >= 9.
+* [Achievement|Scream And Leap|description]
+>在任意难度下击败猫科AI。
+Beat the Feline AI on any difficulty.
+* [Achievement|Cat Got Your Fleet|description]
+>在难度等级≥7时击败Feline AI。
+Beat the Feline AI on difficulty >= 7.
+* [Achievement|Nine Lives Spent|description]
+>击败Feline AI于难度>=9
+Beat the Feline AI on difficulty >= 9.
+* [Achievement|Swimming Upstream|description]
+>在任意难度下击败Tidal AI。
+Beat the Tidal AI on any difficulty.
+* [Achievement|Surf's Up!|description]
+>在难度 >=7 的情况下击败 Tidal AI。
+Beat the Tidal AI on difficulty >= 7.
+* [Achievement|Riptide|description]
+>在难度 >= 9 的情况下击败潮汐AI。
+Beat the Tidal AI on difficulty >= 9.
+* [Achievement|Too Many Turrets|description]
+>在任意难度下击败炮塔大师AI。
+Beat the Turret Master AI on any difficulty.
+* [Achievement|Tower Defense|description]
+>在难度 >=7 时击败 Turret Master AI。
+Beat the Turret Master AI on difficulty >= 7.
+* [Achievement|Isn't That What You Signed Up For?|description]
+>在难度 >=9 的情况下击败炮塔大师AI。
+Beat the Turret Master AI on difficulty >= 9.
+* [Achievement|Haters Gonna Hate|description]
+>在任意难度下击败AI。
+Beat the Hateful AI on any difficulty.
+* [Achievement|Money Back Guaranteed|description]
+>在难度 >=7 的情况下击败敌对AI。
+Beat the Hateful AI on difficulty >= 7.
+* [Achievement|Hate Is A Strong Word|description]
+>击败难度等级 >=9 的 AI
+Beat the Hateful AI on difficulty >= 9.
+* [Achievement|Hunting Season's Over|description]
+>在任意难度下击败Huntrix AI。
+Beat the Huntrix AI on any difficulty.
+* [Achievement|The Hunter Becomes The Hunted|description]
+>在难度 >=7 时击败 Huntrix AI。
+Beat the Huntrix AI on difficulty >= 7.
+* [Achievement|Apex Predator|description]
+>在难度≥9时击败Huntrix AI
+Beat the Huntrix AI on difficulty >= 9.
+* [Achievement|Antivirus Software|description]
+>在任意难度下击败Cthonic AI。
+Beat the Cthonic AI on any difficulty.
+* [Achievement|Clean Install|description]
+>在难度 >=7 的情况下击败 Cthonic AI
+Beat the Cthonic AI on difficulty >= 7.
+* [Achievement|Format The Drive|description]
+>在难度 >=9 的情况下击败Cthonic AI
+Beat the Cthonic AI on difficulty >= 9.
+* [Achievement|Chaos Theory|description]
+>在任意难度下击败Tiamat AI。
+Beat the Tiamat AI on any difficulty.
+* [Achievement|Dragon Slayer!|description]
+>击败难度等级>=7的泰玛特AI。
+Beat the Tiamat AI on difficulty >= 7.
+* [Achievement|Here Be Dragons|description]
+>在难度 >= 9 的情况下击败 Tiamat AI。
+Beat the Tiamat AI on difficulty >= 9.
+* [Achievement|Cruel To Be Kind|description]
+>在任意难度下击败Cruel AI。
+Beat the Cruel AI on any difficulty.
+* [Achievement|Not My Flagship!|description]
+>在难度7或更高的情况下击败残酷的AI
+Beat the Cruel AI on difficulty >= 7.
+* [Achievement|Cruel Intentions|description]
+>在难度 >= 9 的情况下击败残酷的AI。
+Beat the Cruel AI on difficulty >= 9.
+* [Achievement|Siege Mentality|description]
+>在任何难度下击败Castellan AI。
+Beat the Castellan AI on any difficulty.
+* [Achievement|Knock Knock!|description]
+>在难度 >=7 时击败 Castellan AI
+Beat the Castellan AI on difficulty >= 7.
+* [Achievement|I'm The King Of The Castle!|description]
+>在难度≥9的情况下击败Castellan AI。
+Beat the Castellan AI on difficulty >= 9.
+* [Achievement|Turtles All The Way Down|description]
+>在任意难度下击败自适应乌龟AI
+Beat an Adaptive Turtle AI on any difficulty.
+* [Achievement|Slow And Steady Lost The Race|description]
+>在难度 >=7 的情况下击败自适应乌龟AI。
+Beat an Adaptive Turtle AI on difficulty >= 7.
+* [Achievement|Pick A Fight|description]
+>在任意难度下击败自适应侵略者AI。
+Beat an Adaptive Aggressor AI on any difficulty.
+* [Achievement|Fight Fire With Fire|description]
+>在难度≥7时击败自适应Aggressor AI。
+Beat an Adaptive Aggressor AI on difficulty >= 7.
+* [Achievement|Close The Distance|description]
+>在任何难度下击败自适应远距离AI。
+Beat an Adaptive Long-Range AI on any difficulty.
+* [Achievement|Point Blank|description]
+>在难度 >= 7 的情况下击败自适应远程AI。
+Beat an Adaptive Long-Range AI on difficulty >= 7.
+* [Achievement|Mole Hunt|description]
+>在任意难度下击败自适应渗透者AI。
+Beat an Adaptive Infiltrator AI on any difficulty.
+* [Achievement|Counter-Intelligence|description]
+>在难度 >=7 时击败自适应渗透者AI。
+Beat an Adaptive Infiltrator AI on difficulty >= 7.
+* [Achievement|Not Just A River|description]
+>在任何难度下击败一个自适应封锁AI。
+Beat an Adaptive Denial AI on any difficulty.
+* [Achievement|Five Stages Of Grief|description]
+>在难度≥7时击败自适应Denial AI。
+Beat an Adaptive Denial AI on difficulty >= 7.
+* [Achievement|Get Out Of My Galaxy!|description]
+>在任意难度下击败自适应被占据AI。
+Beat an Adaptive Possessed AI on any difficulty.
+* [Achievement|The Power Compels You!|description]
+>在难度 >=7 的情况下击败自适应 Possessed AI。
+Beat an Adaptive Possessed AI on difficulty >= 7.
+* [Achievement|Jack Of All Trades|description]
+>在任意难度下击败自适应 Chimera AI。
+Beat an Adaptive Chimera AI on any difficulty.
+* [Achievement|Many-Headed Beast|description]
+>击败自适应奇美拉AI于难度等级7及以上。
+Beat an Adaptive Chimera AI on difficulty >= 7.
+* [Achievement|Inoculated|description]
+>在任何难度下击败自适应恶性AI。
+Beat an Adaptive Virulent AI on any difficulty.
+* [Achievement|Herd Immunity|description]
+>在难度≥7时击败自适应AI
+Beat an Adaptive Virulent AI on difficulty >= 7.
+* [Achievement|Is That All You Got?|description]
+>在任意难度下击败自适应AI（Onslaught）
+Beat an Adaptive Onslaught AI on any difficulty.
+* [Achievement|Still Standing!|description]
+>在难度等级7或以上击败自适应Onslaught AI。
+Beat an Adaptive Onslaught AI on difficulty >= 7.
+* [Achievement|The Abyss Blinked First|description]
+>在任意难度下击败自适应深渊AI。
+Beat an Adaptive Abyss AI on any difficulty.
+* [Achievement|Climbed Right Out!|description]
+>击败难度 >= 7 的自适应深渊AI。
+Beat an Adaptive Abyss AI on difficulty >= 7.
+* [Achievement|Have You Tried Turning It Off And On Again?|description]
+>在启用恶意软件并与AI结盟的情况下击败游戏。
+Beat the game with the Malware enabled and allied to the AI.
+* [Achievement|Quarantined|description]
+>以强度 >=7 的与AI结盟的Malware通关游戏。
+Beat the game with the Malware allied to the AI at intensity >= 7.
+* [Achievement|Zero Days Left|description]
+>以强度=10的与AI结盟的恶意软件击败游戏。
+Beat the game with the Malware allied to the AI at intensity = 10.
+* [Achievement|White Hat|description]
+>使用对玩家友好的恶意软件击败游戏。
+Beat the game with the Malware friendly to players.
+* [Achievement|Weed Killer|description]
+>在启用泰德里安寄生虫的情况下击败游戏。
+Beat the game with the Tyderian Infestation enabled.
+* [Achievement|Mineral Rights|description]
+>在泰德里安入侵强度达到7级或以上时通关。
+Beat the game with the Tyderian Infestation at intensity >= 7.
+* [Achievement|Purge The Veins|description]
+>在强度等级为10的情况下，使用泰德里安寄生虫击败游戏。
+Beat the game with the Tyderian Infestation at intensity = 10.
+* [Achievement|Rebel Without A Cause|description]
+>使用与AI结盟的叛逆尖塔赢得游戏。
+Beat the game with the Renegade Spire allied to the AI.
+* [Achievement|Rebel Yell|description]
+>以强度>=7的Renegade Spire与AI结盟并击败游戏
+Beat the game with the Renegade Spire allied to the AI at intensity >= 7.
+* [Achievement|Rebel Scum|description]
+>以Renegade Spire与AI结盟的方式在难度等级为10时通关。
+Beat the game with the Renegade Spire allied to the AI at intensity = 10.
+* [Achievement|The Enemy Of My Enemy|description]
+>使用玩家友好的叛逆尖塔通关游戏。
+Beat the game with the Renegade Spire friendly to players.
+* [Achievement|Don't Fear The Reaper|description]
+>在启用Reapers的情况下击败游戏。
+Beat the game with the Reapers enabled.
+* [Achievement|Grim Outlook|description]
+>使用收割者在强度 >=7 的情况下通关
+Beat the game with the Reapers at intensity >= 7.
+* [Achievement|Reap What You Sow|description]
+>以强度等级=10的"Reapers"通关游戏。
+Beat the game with the Reapers at intensity = 10.
+* [Achievement|A Deal With The Devil|description]
+>与玩家结盟的暗塔斯维卡里击败游戏。
+Beat the game with the Dark Spire Svikari allied to players.
+* [Achievement|Sold Out|description]
+>使用与AI结盟的Dark Spire Svikari通关游戏。
+Beat the game with the Dark Spire Svikari allied to the AI.
+* [Achievement|Groundbreaking|description]
+>控制一个Temen。
+Take control of a Temen.
+* [Achievement|Mind The Gap|description]
+>封闭一个Apsu裂隙。
+Seal an Apsu Fissure.
+* [Achievement|Happy Campers|description]
+>将两个Apkallu结构的星球进行交换。
+Swap the planets of two of your Apkallu structures.
+* [Achievement|Breach Of Contract|description]
+>攻破一个恶意软件核心枢纽。
+Breach a Malware Nexus.
+* [Achievement|Wardrobe Change|description]
+>将一艘Apkallu旗舰转换为通过突破解锁的形态。
+Transform an Apkallu flagship into a form unlocked by a breach.
+* [Achievement|Spring Cleaning|description]
+>开始净化被污染的齐格拉特。
+Start the purification of a Corrupted Ziggurat.
+* [Achievement|Ancient History|description]
+>摧毁一座古代腐化的金字塔。
+Destroy an Ancient Corrupted Ziggurat.
+* [Achievement|Fork Off|description]
+>摧毁一枚Fork Bomb。
+Destroy a Fork Bomb.
+* [Achievement|Don't Panic|description]
+>摧毁一个Kernel Panic。
+Destroy a Kernel Panic.
+* [Achievement|Arch Nemesis|description]
+>摧毁一个Arch Daemon。
+Destroy an Arch Daemon.
+* [Achievement|Terminate Process|description]
+>摧毁一个恶意软件代理。
+Destroy a Malware Agent.
+* [Achievement|Took The Bullet|description]
+>摧毁Apostate的保镖之一，即先知者或神盾。
+Destroy one of the Apostate's bodyguards, a Harbinger or an Aegis.
+* [Achievement|Patch Tuesday|description]
+>摧毁一个Malware Avenger。
+Destroy a Malware Avenger.
+* [Achievement|Who's There?|description]
+>通过多相通道抵达。
+Reach through a Multi-Phasic Conduit.
+* [Achievement|Blue Screen Of Death|description]
+>摧毁叛教者
+Destroy the Apostate.
+* [Achievement|Somebody Call A Doctor|description]
+>强化泰德里安静脉。
+Empower a Tyderian Vein.
+* [Achievement|Now You See Me|description]
+>派遣旗舰进入Multi-Phase。
+Send a flagship into Multi-Phase.
+* [Achievement|Don't Poke It!|description]
+>召唤出一个Tyderian Abomination。
+Call forth a Tyderian Abomination.
+* [Achievement|Abominable!|description]
+>摧毁一个泰德里亚恐怖怪物。
+Destroy a Tyderian Abomination.
+* [Achievement|You Just Had To Poke It|description]
+>召唤一个泰德里安终焉。
+Call forth a Tyderian Eschaton.
+* [Achievement|Not The End After All|description]
+>摧毁一个泰德里安末日装置。
+Destroy a Tyderian Eschaton.
+* [Achievement|Nipped In The Bud|description]
+>摧毁一个收割者蛹。
+Destroy a Reaper Chrysalis.
+* [Achievement|Gate Crasher|description]
+>摧毁一个Reaper Gateway。
+Destroy a Reaper Gateway.
+* [Achievement|Moonfall|description]
+>摧毁一个Reaper Moon。
+Destroy a Reaper Moon.
+* [Achievement|Sovereign Default|description]
+>摧毁Reaper Thanarch。
+Destroy the Reaper Thanarch.
+* [Achievement|Some Assembly Required|description]
+>将一个模块点数授予旗舰。
+Grant a module point to a flagship.
+* [Achievement|Urban Renewal|description]
+>拆除一个堡垒。
+Dismantle a stronghold.
+* [Achievement|Forge Ahead|description]
+>控制一个次要锻造厂。
+Take control of a Minor Forge.
+* [Achievement|Means Of Production|description]
+>控制一个生产者。
+Take control of a Producer.
+* [Achievement|My Moon Now!|description]
+>夺取坠毁的收割者月球。
+Take control of a crashed Reaper Moon.
+* [Achievement|Forge Of Titans|description]
+>夺取主要锻造厂的控制权。
+Take control of a Major Forge.
+* [Achievement|Sabotage!|description]
+>破坏敌方建筑。
+Sabotage an enemy structure.
+* [Achievement|Hostile Takeover|description]
+>控制一个星际基地。
+Take control of a Starbase.
+* [Achievement|You Work For Me Now|description]
+>将敌方建筑重新编程，使其成为你的。
+Reprogram an enemy structure to become yours.
+* [Achievement|Hold The Line!|description]
+>颠覆一个超级终端。
+Subvert a Superterminal.
+* [Achievement|Dragon Tamer|description]
+>控制一艘Dark Zenith旗舰。
+Take control of a Dark Zenith flagship.
+* [Achievement|Strip Mining|description]
+>消耗一个结构以获取Octiron、Thaumite、Chelonium、Alkahest、Izumite或Skrith。
+Consume a structure for Octiron, Thaumite, Chelonium, Alkahest, Izumite or Skrith.
+* [Achievement|Fortress Of Solitude|description]
+>掌控一座Dark Zenith堡垒。
+Take control of a Dark Zenith Fortress.
+* [Achievement|The Long Winter|description]
+>让Fimbulwinter降临在一颗星球上。
+Bring the Fimbulwinter down upon a planet.
+* [Achievement|Get Off My Planet!|description]
+>将Zenith Architrave从星球上击退。
+Push the Zenith Architrave back from a planet.
+* [Achievement|Change Of Heart|description]
+>将Scourge Vassal Armory改为其他种族。
+Change a Scourge Vassal Armory to another race.
+* [Achievement|Level Up!|description]
+>标记一个Scourge Vassal生成器、军械库、怪物图鉴或堡垒。
+Mark up a Scourge Vassal spawner, armory, bestiary or fortress.
+* [Achievement|Salvage Rights|description]
+>夺取被击落的Scourge旗舰的控制权。
+Take control of a downed Scourge flagship.
+* [Achievement|Picking Up The Pieces|description]
+>以Spire副官的身份分析Spire残骸。
+Analyze Spire debris as the Spire Sidekick.
+* [Achievement|I'm The Captain Now|description]
+>掌控一艘Spire旗舰。
+Take control of a Spire flagship.
+* [Achievement|Relic Hunter|description]
+>作为Spire副手捕获一件遗物。
+Capture a Relic as the Spire Sidekick.
+* [Achievement|Finders Keepers|description]
+>从一个Shard Reliquary夺取一组Renegade Spire飞船。
+Take a line of Renegade Spire ships from a Shard Reliquary.
+* [Achievement|Renegade Down|description]
+>摧毁一座叛逆尖塔堡垒。
+Destroy a Renegade Spire Fortress.
+* [Achievement|Relic Of The Past|description]
+>摧毁一个叛徒遗物。
+Destroy a Renegade Relic.
+* [Achievement|Vengeance Is Mine|description]
+>摧毁一个 Svikari 复仇发生器。
+Destroy a Svikari Vengeance Generator.
+* [Achievement|Lost Coordinates|description]
+>摧毁一个Wanderer Coordinator。
+Destroy a Wanderer Coordinator.
+* [Achievement|Bad Kitty!|description]
+>摧毁一只Feline Battlemaster。
+Destroy a Feline Battlemaster.
+* [Achievement|Front Line? What Front Line?|description]
+>摧毁一个克托尼克斯先锋。
+Destroy a Cthonic Vanguard.
+* [Achievement|Not On My Beach!|description]
+>摧毁一个Hydra滩头平台。
+Destroy a Hydra Beachhead Platform.
+* [Achievement|Who Names These Things?|description]
+>摧毁一个{Tiamat Humbaba}。
+Destroy a Tiamat Humbaba.
+* [Achievement|Filleted|description]
+>摧毁一个Flenserite或Vrykar堡垒。
+Destroy a Flenserite or Vrykar Fortress.
+* [Achievement|Declawed|description]
+>摧毁一个Feline或Renegade堡垒。
+Destroy a Feline or Renegade Fortress.
+* [Achievement|Haunted House|description]
+>摧毁一座Wraith堡垒。
+Destroy a Wraith Fortress.
+* [Achievement|A Shadow Of Its Former Self|description]
+>摧毁一个Shadow或Umbral堡垒。
+Destroy a Shadow or Umbral Fortress.
+* [Achievement|Frumious No More|description]
+>摧毁一个Bandersnatch堡垒。
+Destroy a Bandersnatch Fortress.
+* [Achievement|Settled Down|description]
+>摧毁一座Wanderer堡垒。
+Destroy a Wanderer Fortress.
+* [Achievement|Campus Closed|description]
+>摧毁一个Arkhamite或Leng堡垒。
+Destroy an Arkhamite or Leng Fortress.
+* [Achievement|Colossal Mistake|description]
+>摧毁Tiamat的一个巨像。
+Destroy one of Tiamat's Colossi.
+* [Achievement|The Thirteenth Head|description]
+>摧毁一只Dire Hydra。
+Destroy a Dire Hydra.
+* [Achievement|The Final Harvest|description]
+>摧毁守护Tidal AI母星的泰德里安恐怖存在。
+Destroy the Tyderian horror guarding a Tidal AI's homeworld.
+* [Achievement|Skulls For No One|description]
+>摧毁可恨的AI的最终恐怖。
+Destroy the Hateful AI's final horror.
+* [Achievement|Back To Sleep, Big Guy|description]
+>摧毁 Miskatonic AI的最终恐怖
+Destroy the Miskatonic AI's final horror.
+
+

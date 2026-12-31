@@ -1,0 +1,53 @@
+* [WardenFleetType|BaseOriented|display_name]
+>基地导向
+Base Oriented
+* [WardenFleetType|BaseOriented|abbreviation]
+>基地导向
+Base Oriented
+* [WardenFleetType|BaseOriented|description]
+>标准行为，也是最容易应对的一种。
+>
+><color=#f25e1c>Warden 集结：</color>Warden 舰队必须先在 Warden 舰队基地等待，才能移动去防御一颗行星。最近的基地离你的目标越远，你在 Warden 出现前可用来进攻的时间窗口就越长。
+>
+><color=#f25e1c>策略：</color>摧毁你领土附近的 Warden 舰队基地，为自己争取更多时间。摧毁基地永远不会削减 Warden 的预算；如果所有基地都被摧毁，Warden 将集结到 AI 母星。
+<![CDATA[The standard behavior, and the easiest to fight.
+
+<color=#f25e1c>Warden Rallying:</color> The Warden Fleet must wait at a Warden Fleet Base before it can move to defend a planet. The farther the nearest base is from your target, the larger your window to attack before the Warden shows up.
+
+<color=#f25e1c>Strategy:</color> Destroy Warden Fleet Bases near your territory to give yourself even more time. Destroying bases never shrinks the Warden's budget; if all bases are destroyed, the warden will rally to the AI Homeworld.]]>
+* [WardenFleetType|Normal|display_name]
+>预判型
+Anticipatory
+* [WardenFleetType|Normal|abbreviation]
+>预
+Anticipatory
+* [WardenFleetType|Normal|description]
+>更聪明的 Warden，没有固定基地。
+>
+><color=#f25e1c>Warden 集结：</color>会动态部署在它认为你很可能进攻的星球上或附近。Warden 难度越高，它就越聪明。
+>
+><color=#f25e1c>策略::</color>它没有 Warden 舰队基地，因此<color=#ffa1a1>没有任何东西可供突袭以迟滞它的反应</color>。
+<![CDATA[A smarter Warden with no fixed bases.
+
+<color=#f25e1c>Warden Rallying:</color> Positions itself dynamically on or near the planets it thinks you are likely to attack. Higher Warden difficulties are smarter.
+
+<color=#f25e1c>Strategy::</color> It has no Warden Fleet Bases, so <color=#ffa1a1>there is nothing to raid to slow its response</color>.]]>
+* [WardenFleetType|KiteMaster|display_name]
+>风筝大师
+Kite Master
+* [WardenFleetType|KiteMaster|abbreviation]
+>风筝大师
+Kite Master
+* [WardenFleetType|KiteMaster|description]
+>预见守望者，但更难抓住。
+>
+><color=#f25e1c>守望者集结：</color>站位方式与预见守望者相同，其舰船使用与你方相同的风筝战术；一边不断后撤一边开火。
+>
+><color=#f25e1c>策略：</color><color=#ffa1a1>用短程舰船追击极为困难</color>；请携带射程更远的舰船或速度更快者。它没有可供突袭的守望者舰队基地。
+<![CDATA[The Anticipatory Warden, but slipperier.
+
+<color=#f25e1c>Warden Rallying:</color> Positions itself like the Anticipatory Warden, and its ships use the same kiting behavior that yours are able to us; constantly backing away while firing.
+
+<color=#f25e1c>Strategy:</color> <color=#ffa1a1>Very tricky to chase down with short-ranged ships</color>; bring long range or superior speed. It has no Warden Fleet Bases to raid.]]>
+
+

@@ -1,0 +1,41 @@
+* [ThematicGroupType|All|display_name]
+>全部
+All
+* [ThematicGroupType|Race|display_name]
+>种族
+Race
+* [ThematicGroupType|Race|description]
+>主要种族有人类、Zenith、Spire 和 Neinzul……但外面还有其他外星人！
+The main races are Human, Zenith, Spire, and Neinzul... but there are other aliens out there!
+* [ThematicGroupType|Coalition|display_name]
+>联盟
+Coalition
+* [ThematicGroupType|Coalition|description]
+>联盟是可能存在于某个更大派系内部、跨越多个派系、或不属于任何派系的群体。其中一些只能作为 Outguard 遭遇。
+Coalitions are groups that may exist inside a larger faction, or spanning several factions, or outside of any faction.  Some of them can only be encountered as Outguard.
+* [ThematicGroupType|UnitClass|display_name]
+>单位类别
+Unit Class
+* [ThematicGroupType|UnitClass|description]
+>单位的类别（class）只是一种说法，用来表示"查看所有方舟"，或者所有 Exo-War 单位，或者某个模组中某个子分类下的所有特定单位。
+The class of a unit is simply a way to say 'let's take a look at all the Arks,' or all the Exo-War units, or all the specific units in some sub-category of some mod.
+* [ThematicGroupType|NPCUnitClass|display_name]
+>NPC 单位类别
+NPC Unit Class
+* [ThematicGroupType|NPCUnitClass|description]
+>这些单位通常只掌握在非玩家派系手中，并且往往针对其派系设计中的某种特定角色进行了专门化。
+These units are typically only in the hands of non-player factions, and often are specialized to some role in their faction's design.
+* [ThematicGroupType|AIUnitClass|display_name]
+>AI 单位类别
+AI Unit Class
+* [ThematicGroupType|AIUnitClass|description]
+>这些单位通常完全掌握在 AI 手中。
+These units are generally exclusively in the hands of the AI.
+* [ThematicGroupType|GiantUnitClass|display_name]
+>巨型单位类别
+Giant Unit Class
+* [ThematicGroupType|GiantUnitClass|description]
+>这些单位可能掌握在玩家或 NPC 手中，但它们格外庞大，或以其他方式令人印象深刻。不过，Exo-War 的巨型单位以及各种守护者属于 AI 类别
+These units may be in player hands or NPC hands, but these are particularly large or otherwise impressive.  The Exo-War giant units, and the various guardians, are in the AI category, however.
+
+

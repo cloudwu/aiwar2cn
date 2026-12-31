@@ -1,0 +1,143 @@
+* [NecromancerUpgrade|GrantNecromancerEssence|display_name]
+>从裂隙中获取生命精华。
+Obtain Life Essence From Rift.
+* [NecromancerUpgrade|UnlockSkeletonWarrior|display_name]
+>解锁骷髅战士
+Unlocks Skeleton Warriors
+* [NecromancerUpgrade|UnlockSkeletonArcher|display_name]
+>解锁骷髅弓箭手
+Unlocks Skeleton Archers 
+* [NecromancerUpgrade|UnlockSkeletonDetonator|display_name]
+>解锁骷髅游荡者
+Unlocks Skeleton Rogues
+* [NecromancerUpgrade|UnlockSkeletonMage|display_name]
+>解锁骷髅法师
+Unlocks Skeleton Mages
+* [NecromancerUpgrade|UnlockSkeletonLord|display_name]
+>解锁骷髅领主
+Unlocks Skeleton Lords
+* [NecromancerUpgrade|UnlockRavenousWight|display_name]
+>解锁饥渴尸鬼
+Unlocks Ravenous Wights
+* [NecromancerUpgrade|UnlockPossessedWight|display_name]
+>解锁附身尸鬼
+Unlocks Possessed Wights
+* [NecromancerUpgrade|UnlockInfectiousWight|display_name]
+>解锁传染尸妖
+Unlocks Infectious Wights
+* [NecromancerUpgrade|UnlockSpectralWight|display_name]
+>解锁幽灵尸鬼
+Unlocks Spectral Wights
+* [NecromancerUpgrade|UnlockVengefulWight|display_name]
+>解锁 Vengeful Wights
+Unlocks Vengeful Wights
+* [NecromancerUpgrade|UnlockRoyalMummy|display_name]
+>解锁皇家木乃伊
+Unlocks Royal Mummies
+* [NecromancerUpgrade|UnlockDecayingMummy|display_name]
+>解锁腐烂木乃伊
+Unlocks Decaying Mummies
+* [NecromancerUpgrade|UnlockWitheredMummy|display_name]
+>解锁枯萎木乃伊
+Unlocks Withered Mummies
+* [NecromancerUpgrade|UnlockSpectre|display_name]
+>解锁 Spectre
+Unlocks Spectres
+* [NecromancerUpgrade|UnlockGhast|display_name]
+>解锁 Ghast
+Unlocks Ghasts
+* [NecromancerUpgrade|UnlockMansion|display_name]
+>解锁 Draugr
+Unlocks Draugrs
+* [NecromancerUpgrade|UnlockMausoleum|display_name]
+>解锁 Revenants
+Unlocks Revenants
+* [NecromancerUpgrade|UnlockLaboratory|display_name]
+>解锁骸骨巨龙
+Unlocks Bone Dragons
+* [NecromancerUpgrade|UnlockGraveyard|display_name]
+>解锁 Banshee
+Unlocks Banshees
+* [NecromancerUpgrade|UnlockMorgue|display_name]
+>解锁 Igors
+Unlocks Igors
+* [NecromancerUpgrade|UnlockEffigy|display_name]
+>解锁 Ikiryos
+Unlocks Ikiryos
+* [NecromancerUpgrade|IncreaseBaseSkeletonCapForFleet|display_name]
+>提升该舰队的骷髅软上限
+Increase Skeleton soft cap for this fleet
+* [NecromancerUpgrade|IncreaseBaseWightCapForFleet|display_name]
+>提升此舰队的 Wight 软上限
+Increase Wight soft cap for this fleet
+* [NecromancerUpgrade|IncreaseSkeletonWarriorCap|display_name]
+>提升本舰队的骷髅战士护卫上限
+Increase Skeleton Warrior Bodyguard cap for this fleet
+* [NecromancerUpgrade|IncreaseSkeletonArcherCap|display_name]
+>提升本舰队的骷髅弓箭手护卫上限
+Increase Skeleton Archer Bodyguard cap for this fleet
+* [NecromancerUpgrade|IncreaseSkeletonDetonatorBodyguardCap|display_name]
+>提升此舰队的骷髅游荡者护卫上限
+Increase Skeleton Rogue Bodyguard cap for this fleet
+* [NecromancerUpgrade|IncreaseSkeletonMageBodyguardCap|display_name]
+>提高本舰队的骷髅法师护卫上限
+Increase Skeleton Mage Bodyguard cap for this fleet
+* [NecromancerUpgrade|IncreaseSkeletonLordBodyguardCap|display_name]
+>提升本舰队的骷髅领主护卫上限
+Increase Skeleton Lord Bodyguard cap for this fleet
+* [NecromancerUpgrade|IncreaseRavenousWightBodyguardCap|display_name]
+>提升此舰队的 Ravenous Wight 护卫上限
+Increase Ravenous Wight Bodyguard cap for this fleet
+* [NecromancerUpgrade|IncreasePossessedWightBodyguardCap|display_name]
+>提升本舰队的 Possessed Wight 护卫上限
+Increase Possessed Wight Bodyguard cap for this fleet
+* [NecromancerUpgrade|IncreaseInfectiousWightBodyguardCap|display_name]
+>提升本舰队的传染性尸妖护卫上限
+Increase Infectious Wight Bodyguard cap for this fleet
+* [NecromancerUpgrade|IncreaseSpectralWightBodyguardCap|display_name]
+>提升此舰队的 Spectral Wight 护卫上限
+Increase Spectral Wight Bodyguard cap for this fleet
+* [NecromancerUpgrade|IncreaseVengefulWightBodyguardCap|display_name]
+>增加此舰队的复仇尸妖护卫上限
+Increase Vengeful Wight Bodyguard cap for this fleet
+* [NecromancerUpgrade|ClaimBlaster|display_name]
+>夺取恐吓旗舰蓝图
+Claim Terrorizing Flagship Blueprints.
+* [NecromancerUpgrade|ClaimTank|display_name]
+>领取 Unyielding Flagship 蓝图。
+Claim Unyielding Flagship Blueprints.
+* [NecromancerUpgrade|ClaimHarrowingFlagship|display_name]
+>夺取 Harrowing Flagship 蓝图。
+Claim Harrowing Flagship Blueprints.
+* [NecromancerUpgrade|ClaimSlothfulFlagship|display_name]
+>获取 Slothful 旗舰蓝图。
+Claim Slothful Flagship Blueprints.
+* [NecromancerUpgrade|ClaimWrathfulFlagship|display_name]
+>获取愤怒旗舰蓝图。
+Claim Wrathful Flagship Blueprints.
+* [NecromancerUpgrade|ClaimCyclopeanFlagship|display_name]
+>获取 Cyclopean 旗舰蓝图
+Claim Cyclopean Flagship Blueprints.
+* [NecromancerUpgrade|ClaimDecadentFlagship|display_name]
+>夺取 Decadent 旗舰蓝图。
+Claim Decadent Flagship Blueprints.
+* [NecromancerUpgrade|ClaimAccursedFlagship|display_name]
+>夺取被诅咒的旗舰蓝图。
+Claim Accursed Flagship Blueprints.
+* [NecromancerUpgrade|ClaimEnviousFlagship|display_name]
+>夺取 Envious 旗舰蓝图。
+Claim Envious Flagship Blueprints.
+* [NecromancerUpgrade|ClaimBlasphemousFlagship|display_name]
+>夺取亵渎旗舰蓝图。
+Claim Blasphemous Flagship Blueprints.
+* [NecromancerUpgrade|ClaimPlagueswarmFlagship|display_name]
+>夺取 Plagueswarm 旗舰蓝图
+Claim Plagueswarm Flagship Blueprints.
+* [NecromancerUpgrade|ClaimDrakeFlagship|display_name]
+>夺取德雷克旗舰蓝图。
+Claim Drake Flagship Blueprints.
+* [NecromancerUpgrade|ClaimTranscendentFlagship|display_name]
+>夺取超越级旗舰蓝图
+Claim Transcendent Flagship Blueprints.
+
+

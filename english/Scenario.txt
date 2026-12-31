@@ -1,0 +1,8 @@
+* [Scenario|AftermathOfLosingTheAIWar|display_name]
+>输掉 AI 战争的后果
+Aftermath Of Losing The AI War
+* [Scenario|TestChamber|display_name]
+>测试室
+Test Chamber
+
+

@@ -1,0 +1,87 @@
+* [GameVersion|2600_MultiplayerAlphaFullAnnouncement|savegames_from_this_version_are_broken_message]
+>我们在本版本中保存游戏的逻辑存在错误。\n下一个版本是热修复补丁以解决此问题，但不幸的是，此版本的存档文件已损坏。\n我们一直努力避免此类情况发生，但这次未能及时发现。
+We made an error in the logic for saving games in this specific version.
+The very next build was a hotfix to resolve that, but unfortunately saves from this build are corrupt.  This is something we try to have never happen, but this one slipped through.
+* [GameVersion|2740_TheBigOne|savegames_from_this_version_are_broken_message]
+>版本2.740的游戏平衡性严重失衡，对玩家过于有利。由于这是一个测试版分支构建，我们决定从2.741版本彻底重新开始。对此带来的不便，我们深表歉意！
+Games from version 2.740 were highly unbalanced in favor of the player, and given that this was a beta branch build, we opted to make a clean break with 2.741.  Apologies for the inconvenience!
+* [GameVersion|3700_TheGreatRefactor|savegames_from_this_version_are_broken_message]
+>此版本存档中存在多个不可恢复的错误。感谢测试者的帮助！请开始新游戏以避免各种疯狂的问题。
+A number of unrecoverable errors were in this one.  Thank you to the testers!  Please start new games to avoid all sorts of insanity.
+* [GameVersion|3703_SmoothSim|savegames_from_this_version_are_broken_message]
+>存档错误导致损坏，抱歉。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3704_FastStrengthCalcs|savegames_from_this_version_are_broken_message]
+>存档错误导致这些文件损坏，敬请谅解。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3705_BlazingCollectionsAndTheNewSpire|savegames_from_this_version_are_broken_message]
+>保存游戏时的错误导致这些文件损坏，敬请谅解。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3706_ExpandedWormholeInvasionsAndRaidEngines|savegames_from_this_version_are_broken_message]
+>存档错误损坏了这些文件，敬请谅解。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3708_BugfixesAndDeathSpawn|savegames_from_this_version_are_broken_message]
+>存档错误导致损坏，抱歉。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3709_UpgradesAndSerializationFix|savegames_from_this_version_are_broken_message]
+>存档错误导致这些损坏，敬请谅解。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3710_Hotfixes|savegames_from_this_version_are_broken_message]
+>存档错误导致损坏，敬请谅解。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3711_MoreFixes|savegames_from_this_version_are_broken_message]
+>存档错误导致这些文件损坏，敬请谅解。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3712_Hotfix|savegames_from_this_version_are_broken_message]
+>存档错误导致这些数据损坏，抱歉。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3740_CodePanopticon|savegames_from_this_version_are_broken_message]
+>存档错误损坏了这些，抱歉。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3741_CloggingHoles|savegames_from_this_version_are_broken_message]
+>存档错误导致这些损坏，抱歉。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3742_ClassicMapForDLC1|savegames_from_this_version_are_broken_message]
+>存档错误导致这些文件损坏，敬请谅解。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3743_ReturnOfTheImperialSpire|savegames_from_this_version_are_broken_message]
+>存档错误导致这些文件损坏，抱歉。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3744_Pathfinding|savegames_from_this_version_are_broken_message]
+>存档错误导致这些文件损坏，敬请谅解。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3745_DeadlockRemoval|savegames_from_this_version_are_broken_message]
+>存档错误导致这些文件损坏，敬请谅解。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3746_PhantomShipSyndrome|savegames_from_this_version_are_broken_message]
+>存档错误导致文件损坏，敬请谅解。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3750_SmoothSimulator|savegames_from_this_version_are_broken_message]
+>存档文件错误导致损坏，敬请谅解。
+Savegame errors fouled these up, apologies.
+* [GameVersion|3751_NecromancerHistory|savegames_from_this_version_are_broken_message]
+>此版本的存档已损坏，由于后续版本的代码更改，敬请谅解。
+Saves from this version have been broken due to code changes in later versions, apologies.
+* [GameVersion|3752_PathfindingEfficiency|savegames_from_this_version_are_broken_message]
+>由于后续版本的代码变更，此版本的存档已损坏，敬请谅解。
+Saves from this version have been broken due to code changes in later versions, apologies.
+* [GameVersion|3754_PlayerTypes|savegames_from_this_version_are_broken_message]
+>此版本的存档因后续版本的代码更改而损坏，敬请谅解。
+Saves from this version have been broken due to code changes in later versions, apologies.
+* [GameVersion|3755_MetalLost|savegames_from_this_version_are_broken_message]
+>此版本的存档已损坏，由于后续版本的代码更改，敬请谅解。
+Saves from this version have been broken due to code changes in later versions, apologies.
+* [GameVersion|3756_Campaign|savegames_from_this_version_are_broken_message]
+>此版本的存档因后续版本的代码变更已损坏，敬请谅解。
+Saves from this version have been broken due to code changes in later versions, apologies.
+* [GameVersion|3757_Randoms|savegames_from_this_version_are_broken_message]
+>此版本的存档因后续版本的代码更改而损坏，敬请谅解。
+Saves from this version have been broken due to code changes in later versions, apologies.
+* [GameVersion|3758_TemplarControl|savegames_from_this_version_are_broken_message]
+>此版本的存档因后续版本的代码更改而损坏，敬请谅解。
+Saves from this version have been broken due to code changes in later versions, apologies.
+* [GameVersion|3760_TemplarControl|savegames_from_this_version_are_broken_message]
+>此版本的存档文件已损坏，由于后续版本的代码更改，敬请谅解。
+Saves from this version have been broken due to code changes in later versions, apologies.
+
+

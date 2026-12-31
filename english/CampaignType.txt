@@ -1,0 +1,80 @@
+* [CampaignType|Sandbox|display_name]
+>沙盒
+Sandbox
+* [CampaignType|Sandbox|description]
+>沙盒模式是一种不会授予任何成就的战役类型，但允许玩家进行超出常规游戏范围的活动。
+>
+>如果我们认为某些内容在“真实”游戏中难以平衡，但又觉得其作为概念颇具趣味性，那么这些内容就会被放入沙盒模式中。
+Sandbox mode is a campaign type that does not grant any achievements, but allows for things well outside of the normal ranges of a regular game.
+            
+If we think it's not something possible to balance in a 'real' game, but we do think it's interesting as an idea, then sandbox mode is where it goes.
+* [CampaignType|HumanityAscendant|display_name]
+>人类统治者
+Humanity Ascendant
+* [CampaignType|HumanityAscendant|description]
+>人类崛起（HA）是《AI战争2》的默认战役类型。HA战役动态且激进，占领领土将获得强大特性，即使这些领土难以防守。你的主要挑战是组建一支能够攻破AI母星的力量，同时防止AI的扩张超出你的防御能力。除了你的主指挥站外，几乎没有其他战略要地需要防守，使HA战役更像一场猫鼠大战。
+>
+>任何游戏特性、阵营或快速开始模式均可在所有模式中使用。
+Humanity Ascendant (HA) is the default campaign type for AI War 2. HA campaigns are dynamic, aggressive, and reward the seizure of territory with powerful features even if they are difficult to defend. Your primary challenge will be assembling a force that can crack the AI Homeworld(s) without allowing the AI to scale beyond your means to defend against. Other than your home command station, there are few strategic locations that are critical to defend, making HA campaigns more of a cat-and-mouse war.
+
+Any game features, factions, or quickstarts will work in any mode.
+* [CampaignType|SubExpert|display_name]
+>挑战者
+Challenger
+* [CampaignType|SubExpert|description]
+>挑战者模式锁定多种允许玩家使用捷径的选项，调整平衡以适应更高级的玩法，并解锁一系列不适合新手的功能，例如终极堡垒。\n\n从根本上说，这仍然是与人类崛起相同的游戏，但平衡性没有那么偏向于你，而且你无法进一步偏向自己。这可能是开发者推荐的玩法。此模式也不会通过添加如燃料等元素来增加复杂度，但你可以在任何模式中手动开启此类选项。
+Challenger mode locks a variety of options that allow for cheesing gameplay, adjusts the balance for slightly more advanced play, and unlocks a number of don't-hit-new-players-with-that features like Ultimate Fortresses.
+            
+Fundamentally this is still the same game as Humanity Ascendant, except the balance is not skewed so far in your favor, and you can't skew it even more in your favor.  This is probably the preferred way for the developers to play.  This mode also does not increase complexity by adding things like fuel, BUT you have the option to turn things like that on in any mode.
+* [CampaignType|Expert|display_name]
+>专家
+Expert
+* [CampaignType|Expert|description]
+>专家模式是《AI战争2》中一种更困难的官方战役类型。专家战役紧张且复杂，你必须非常谨慎地选择战略目标。
+>
+>如果你想报告“击败难度10的AI”的“漏洞”，使用专家模式（或更高难度）是必需的。HA模式有一些机制可以被利用来达成这一特定目标，这并非漏洞而是特性。
+>
+>详情：各种让游戏变得过于简单的银河选项将被锁定，你必须至少对抗两个AI。当你只面对一个AI时，游戏的许多复杂性会丧失，因为你无法在击败第一个AI后获得挑战难度的提升，还需要想办法应对第二个AI。
+>
+>除了挑战者模式的所有内容，此模式还会强制启用使海滩突袭更难被利用的机制。你开始时只能获得一个战斗站，而非两个。还有一些其他特性仅在专家模式中强制启用，但你也可以在较低难度模式中手动启用大部分特性。
+>
+>燃料在“物流学家”阶段之前并非必需，因为这从根本上改变了游戏流程，而并非所有人都能接受这种改变。不过，燃料可以在任何模式中作为选项启用。
+Expert mode is an alternate, more difficult, official campaign type for AI War 2. Expert campaigns are tense and complex, where you must choose your strategic targets very carefully.
+
+If you wish to report the 'bug' of having beaten the difficulty-10 AI, using Expert mode (or higher) is required.  HA mode has some mechanics that can be abused in service of that specific goal, and that's a feature not a bug.
+
+Details: various galaxy options that make the game cheesy-easy are locked off, and you must fight a minimum of two AIs.  A lot of the complexity of the game is lost when you only have one AI, because you don't get that ramp-up in challenge after defeating the first one, and have to figure out how to still deal with the second one.
+                 
+In addition to everything that Challenger mode adds, this mode forces on mechanics that make beachheading harder to cheese.  You also get only one Battlestation at the start, rather than two.  There are some other features that are only forced on for Expert, but you can enable most of those features in lower modes as well.
+
+Fuel is not required until Logistician, because that fundamentally changes the game flow in ways that not everyone is going to appreciate.  However, fuel can be enabled as an option in any mode.
+* [CampaignType|Logistician|display_name]
+>后勤官
+Logistician
+* [CampaignType|Logistician|description]
+>Logistician模式是比“正常”高级玩家主流玩法更进一步的模式，但这也是一种存在争议的设定。该模式引入了如燃料作为必要组件等概念，使游戏管理复杂度大幅提升，并迫使你同时防守多个前线。
+>
+>总体而言，Expert模式是高级玩家若想体验更具挑战性的常规游戏版本时的选择。Logistician及更高模式会以许多玩家喜爱的方式改变游戏本质，但也可能让部分玩家感到难以接受。
+>
+>详情：除了Expert模式的所有改动，该模式还强制引入燃料，迫使你以不同方式思考如何夺取和守住领土。还有一些其他特性仅在Logistician及更高模式中强制启用，但你也可以在较低模式中手动开启大部分这些特性。
+Logistician mode is a step up from the 'normal' advanced player meta, and one that divides opinion.  This adds in concepts like fuel as a required component, which makes the game substantially more complex to manage, and makes you have many fronts that you must defend.
+            
+Overall, Expert mode is meant to be where the advanced players move if they want a more challenging version of the normal game.  Logistician and higher changes the nature of the game in ways that many players enjoy, but others may find off-putting.
+
+Details: In addition to everything that Expert mode adds, this mode forces on fuel, which require you to think differently about how you take and hold territory.  There are some other features that are only forced on for Logistician and higher, but you can enable most of those features in lower modes as well.
+* [CampaignType|Deathwish|display_name]
+>死愿
+Deathwish
+* [CampaignType|Deathwish|description]
+>也称为“战略圣贤模式”、“全圣贤模式”或类似名称。请忽略来自YouTube方向的任何狂笑。
+>
+>Deathwish模式包含Expert模式的所有内容，但多了一分怨恨。永久死亡和其他极其严重的后果。
+>
+>实际上，Expert模式已经带你接近这里，但Deathwish模式会添加一些额外的惩罚，这些惩罚即使对大多数高级玩家来说也可能显得过于严厉。
+Aka 'Strategic Sage Mode,' or 'Full Sage' mode, or similar.  Please disregard any maniacal laughter from the direction of Youtube.
+            
+Deathwish mode is everything from Expert, but with an extra side of spite.  Permadeath and other really severe consequences.
+
+The reality is that Expert mode gets you almost all the way here, but Deathwish adds some extra kicks to the privates that probably seem excessive to even most advanced players.
+
+

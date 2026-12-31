@@ -1,0 +1,1466 @@
+* [BeaconFactionOption|Marauders|hack_choice|Intensity1EnemyAndFriendly|display_name]
+>强度 1，敌人和友军
+Intensity 1, Enemy And Friendly
+* [BeaconFactionOption|Marauders|hack_choice|Intensity1EnemyAndFriendly|description]
+>非常弱，且对所有人敌对。
+Very weak and hostile to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity2EnemyAndFriendly|display_name]
+>强度 2，敌方和友方
+Intensity 2, Enemy And Friendly
+* [BeaconFactionOption|Marauders|hack_choice|Intensity2EnemyAndFriendly|description]
+>弱小且对所有人敌对。
+Weak and hostile to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity3EnemyAndFriendly|display_name]
+>强度 3，敌我双方
+Intensity 3, Enemy And Friendly
+* [BeaconFactionOption|Marauders|hack_choice|Intensity3EnemyAndFriendly|description]
+>力量不强，但对所有人都敌对。
+Not much strong and hostile to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity4EnemyAndFriendly|display_name]
+>强度4：敌方和友方
+Intensity 4, Enemy And Friendly
+* [BeaconFactionOption|Marauders|hack_choice|Intensity4EnemyAndFriendly|description]
+>中等强度，但仍可能对所有人构成极大威胁。
+Moderately strong, and still likely to be very dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity5EnemyAndFriendly|display_name]
+>强度 5，敌我双方
+Intensity 5, Enemy And Friendly
+* [BeaconFactionOption|Marauders|hack_choice|Intensity5EnemyAndFriendly|description]
+>强度不算特别高，但对所有人来说都可能非常危险。
+Not super strong, but still likely to be very dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity6EnemyAndFriendly|display_name]
+>强度 6，敌对与友好
+Intensity 6, Enemy And Friendly
+* [BeaconFactionOption|Marauders|hack_choice|Intensity6EnemyAndFriendly|description]
+>危及所有单位。
+Dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity7EnemyAndFriendly|display_name]
+>强度 7，敌对与友好
+Intensity 7, Enemy And Friendly
+* [BeaconFactionOption|Marauders|hack_choice|Intensity7EnemyAndFriendly|description]
+>对每个人来说更危险。
+More dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity8EnemyAndFriendly|display_name]
+>强度 8，敌对和友好
+Intensity 8, Enemy And Friendly
+* [BeaconFactionOption|Marauders|hack_choice|Intensity8EnemyAndFriendly|description]
+>极其危险，人人皆危。
+Very dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity9EnemyAndFriendly|display_name]
+>强度 9，敌我双方
+Intensity 9, Enemy And Friendly
+* [BeaconFactionOption|Marauders|hack_choice|Intensity9EnemyAndFriendly|description]
+>对所有人极其危险。
+Extremely dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity10EnemyAndFriendly|display_name]
+>强度 10，敌人和友军
+Intensity 10, Enemy And Friendly
+* [BeaconFactionOption|Marauders|hack_choice|Intensity10EnemyAndFriendly|description]
+>对所有人极其危险。
+Extremely dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity1EnemyToAll|display_name]
+>强度1，对所有敌人
+Intensity 1, Enemy To All
+* [BeaconFactionOption|Marauders|hack_choice|Intensity1EnemyToAll|description]
+>非常弱，对所有人都充满敌意。
+Very weak and hostile to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity2EnemyToAll|display_name]
+>强度2，对所有敌人
+Intensity 2, Enemy To All
+* [BeaconFactionOption|Marauders|hack_choice|Intensity2EnemyToAll|description]
+>弱小且对所有人敌对。
+Weak and hostile to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity3EnemyToAll|display_name]
+>强度3，敌人全部
+Intensity 3, Enemy To All
+* [BeaconFactionOption|Marauders|hack_choice|Intensity3EnemyToAll|description]
+>并不特别强大，但对所有人都敌对。
+Not much strong and hostile to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity4EnemyToAll|display_name]
+>强度4，对所有敌人
+Intensity 4, Enemy To All
+* [BeaconFactionOption|Marauders|hack_choice|Intensity4EnemyToAll|description]
+>中等强度，但仍可能对所有人构成极大威胁。
+Moderately strong, and still likely to be very dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity5EnemyToAll|display_name]
+>强度5，敌人全部
+Intensity 5, Enemy To All
+* [BeaconFactionOption|Marauders|hack_choice|Intensity5EnemyToAll|description]
+>并非特别强大，但对所有人来说都可能非常危险。
+Not super strong, but still likely to be very dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity6EnemyToAll|display_name]
+>强度6，对所有敌人
+Intensity 6, Enemy To All
+* [BeaconFactionOption|Marauders|hack_choice|Intensity6EnemyToAll|description]
+>对所有敌人都有危险。
+Dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity7EnemyToAll|display_name]
+>强度7，敌人全部
+Intensity 7, Enemy To All
+* [BeaconFactionOption|Marauders|hack_choice|Intensity7EnemyToAll|description]
+>对所有人更加危险。
+More dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity8EnemyToAll|display_name]
+>强度8，敌人全部
+Intensity 8, Enemy To All
+* [BeaconFactionOption|Marauders|hack_choice|Intensity8EnemyToAll|description]
+>对所有人来说都非常危险。
+Very dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity9EnemyToAll|display_name]
+>强度9，敌人对所有
+Intensity 9, Enemy To All
+* [BeaconFactionOption|Marauders|hack_choice|Intensity9EnemyToAll|description]
+>对所有人极其危险。
+Extremely dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity10EnemyToAll|display_name]
+>强度10，敌人对所有
+Intensity 10, Enemy To All
+* [BeaconFactionOption|Marauders|hack_choice|Intensity10EnemyToAll|description]
+>对所有人极其危险。
+Extremely dangerous to everyone.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity1FriendlyToPlayers|display_name]
+>强度1，对玩家友好
+Intensity 1, Friendly To Players
+* [BeaconFactionOption|Marauders|hack_choice|Intensity1FriendlyToPlayers|description]
+>虽然实力很弱，但希望成为你的朋友并提供帮助。
+Very weak, but would like to be your friend and help out.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity2FriendlyToPlayers|display_name]
+>强度 2，对玩家友好
+Intensity 2, Friendly To Players
+* [BeaconFactionOption|Marauders|hack_choice|Intensity2FriendlyToPlayers|description]
+>弱小，但希望能成为你的朋友并提供帮助。
+Weak, but would like to be your friend and help out.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity3FriendlyToPlayers|display_name]
+>强度3，对玩家友好
+Intensity 3, Friendly To Players
+* [BeaconFactionOption|Marauders|hack_choice|Intensity3FriendlyToPlayers|description]
+>实力不强，但愿与你为友并提供帮助。
+Not much strong, but would like to be your friend and help out.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity4FriendlyToPlayers|display_name]
+>强度4，对玩家友好
+Intensity 4, Friendly To Players
+* [BeaconFactionOption|Marauders|hack_choice|Intensity4FriendlyToPlayers|description]
+>中等强度，但希望成为你的朋友并提供帮助。
+Moderately strong, but would like to be your friend and help out.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity5FriendlyToPlayers|display_name]
+>强度5，对玩家友好
+Intensity 5, Friendly To Players
+* [BeaconFactionOption|Marauders|hack_choice|Intensity5FriendlyToPlayers|description]
+>并非特别强大，但希望成为你的朋友并提供帮助。
+Not super strong, but would like to be your friend and help out.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity6FriendlyToPlayers|display_name]
+>强度 6，对玩家友好
+Intensity 6, Friendly To Players
+* [BeaconFactionOption|Marauders|hack_choice|Intensity6FriendlyToPlayers|description]
+>危险，但希望能成为你的朋友并提供帮助。
+Dangerous, but would like to be your friend and help out.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity7FriendlyToPlayers|display_name]
+>强度7，对玩家友好
+Intensity 7, Friendly To Players
+* [BeaconFactionOption|Marauders|hack_choice|Intensity7FriendlyToPlayers|description]
+>更加危险，但希望能成为你的朋友并提供帮助。
+More dangerous, but would like to be your friend and help out.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity8FriendlyToPlayers|display_name]
+>强度 8，对玩家友好
+Intensity 8, Friendly To Players
+* [BeaconFactionOption|Marauders|hack_choice|Intensity8FriendlyToPlayers|description]
+>极其危险，但希望能成为你的朋友并提供帮助。
+Very dangerous, but would like to be your friend and help out.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity9FriendlyToPlayers|display_name]
+>强度9，对玩家友好
+Intensity 9, Friendly To Players
+* [BeaconFactionOption|Marauders|hack_choice|Intensity9FriendlyToPlayers|description]
+>极其危险，但想成为你的朋友并提供帮助。
+Extremely dangerous, but would like to be your friend and help out.
+* [BeaconFactionOption|Marauders|hack_choice|Intensity10FriendlyToPlayers|display_name]
+>强度10，对玩家友好
+Intensity 10, Friendly To Players
+* [BeaconFactionOption|Marauders|hack_choice|Intensity10FriendlyToPlayers|description]
+>极其危险，但希望成为你的朋友并提供帮助。
+Extremely dangerous, but would like to be your friend and help out.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity1EnemyToAll|display_name]
+>强度1，对所有敌人
+Intensity 1, Enemy To All
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity1EnemyToAll|description]
+>微不足道且对所有人敌对。
+Insignificant and hostile to everyone.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity2EnemyToAll|display_name]
+>强度 2，对所有敌人
+Intensity 2, Enemy To All
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity2EnemyToAll|description]
+>弱小且对所有人敌对。
+Weak and hostile to everyone.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity3EnemyToAll|display_name]
+>强度3，对所有敌人
+Intensity 3, Enemy To All
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity3EnemyToAll|description]
+>不那么强大且对所有人敌对。
+Not much strong and hostile to everyone.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity4EnemyToAll|display_name]
+>强度4，对所有敌人
+Intensity 4, Enemy To All
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity4EnemyToAll|description]
+>相对较强，但仍可能对所有人造成极大威胁。
+Moderately strong, and still likely to be very dangerous to everyone.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity5EnemyToAll|display_name]
+>强度5，对所有敌人
+Intensity 5, Enemy To All
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity5EnemyToAll|description]
+>不是很强大，但对所有人来说可能都非常危险。
+Not super strong, but still likely to be very dangerous to everyone.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity6EnemyToAll|display_name]
+>强度 6，对所有敌人
+Intensity 6, Enemy To All
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity6EnemyToAll|description]
+>对所有人更加危险。
+More dangerous to everyone.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity7EnemyToAll|display_name]
+>强度7，对所有敌人
+Intensity 7, Enemy To All
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity7EnemyToAll|description]
+>对所有人极其危险。
+Very dangerous to everyone.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity8EnemyToAll|display_name]
+>强度 8，对所有敌人
+Intensity 8, Enemy To All
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity8EnemyToAll|description]
+>对所有人来说都极其危险。
+Extremely dangerous to everyone.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity9EnemyToAll|display_name]
+>强度9，对所有敌人
+Intensity 9, Enemy To All
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity9EnemyToAll|description]
+>对所有人极度危险。
+Extremely dangerous to everyone.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity10EnemyToAll|display_name]
+>强度 10，对所有敌人
+Intensity 10, Enemy To All
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity10EnemyToAll|description]
+>对所有人极其危险。
+Extremely dangerous to everyone.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity1EnemyToPlayersOnly|display_name]
+>强度 1，仅对玩家生效的敌人
+Intensity 1, Enemy To Players Only
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity1EnemyToPlayersOnly|description]
+>微不足道，且特别憎恨你。
+Insignificant, and hates you in particular.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity2EnemyToPlayersOnly|display_name]
+>强度2，敌人仅对玩家生效
+Intensity 2, Enemy To Players Only
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity2EnemyToPlayersOnly|description]
+>弱小，且特别憎恨你。
+Weak, and hates you in particular.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity3EnemyToPlayersOnly|display_name]
+>强度3，仅对玩家生效
+Intensity 3, Enemy To Players Only
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity3EnemyToPlayersOnly|description]
+>力量不强，但特别憎恨你。
+Not much strong, and hates you in particular.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity4EnemyToPlayersOnly|display_name]
+>强度 4，仅对玩家生效
+Intensity 4, Enemy To Players Only
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity4EnemyToPlayersOnly|description]
+>相当强大，且尤其憎恨你。
+Moderately strong, and hates you in particular.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity5EnemyToPlayersOnly|display_name]
+>强度5，仅限玩家的敌人
+Intensity 5, Enemy To Players Only
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity5EnemyToPlayersOnly|description]
+>不是很强大，且特别讨厌你。
+Not super strong, and hates you in particular.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity6EnemyToPlayersOnly|display_name]
+>强度6，仅对玩家生效
+Intensity 6, Enemy To Players Only
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity6EnemyToPlayersOnly|description]
+>正在变得越来越强大，并且特别讨厌你。
+Getting stronger, and hates you in particular.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity7EnemyToPlayersOnly|display_name]
+>强度7，仅对玩家生效的敌人
+Intensity 7, Enemy To Players Only
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity7EnemyToPlayersOnly|description]
+>强大，且尤其憎恨你。
+Strong, and hates you in particular.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity8EnemyToPlayersOnly|display_name]
+>强度8，仅对玩家生效的敌人
+Intensity 8, Enemy To Players Only
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity8EnemyToPlayersOnly|description]
+>非常强大，且尤其憎恨你。
+Very strong, and hates you in particular.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity9EnemyToPlayersOnly|display_name]
+>强度9，仅对玩家生效的敌人
+Intensity 9, Enemy To Players Only
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity9EnemyToPlayersOnly|description]
+>极其强大，并且特别憎恨你。
+Extremely strong, and hates you in particular.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity10EnemyToPlayersOnly|display_name]
+>强度10，仅针对玩家的敌人
+Intensity 10, Enemy To Players Only
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity10EnemyToPlayersOnly|description]
+>极其强大，且尤其憎恨你。
+Extremely strong, and hates you in particular.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity1FriendlyToPlayers|display_name]
+>强度 1，对玩家友好
+Intensity 1, Friendly To Players
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity1FriendlyToPlayers|description]
+>微不足道，但希望能成为你的朋友并提供帮助。
+Insignificant, but would like to be your friend and help out.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity2FriendlyToPlayers|display_name]
+>强度2，对玩家友好
+Intensity 2, Friendly To Players
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity2FriendlyToPlayers|description]
+>弱小，但希望能成为你的朋友并提供帮助。
+Weak, but would like to be your friend and help out.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity3FriendlyToPlayers|display_name]
+>强度3，对玩家友好
+Intensity 3, Friendly To Players
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity3FriendlyToPlayers|description]
+>实力不强，但希望能成为你的朋友并提供帮助。
+Not much strong, but would like to be your friend and help out.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity4FriendlyToPlayers|display_name]
+>强度 4，对玩家友好
+Intensity 4, Friendly To Players
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity4FriendlyToPlayers|description]
+>中等偏强，但希望成为你的朋友并提供帮助。
+Moderately strong, but would like to be your friend and help out.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity5FriendlyToPlayers|display_name]
+>强度 5，对玩家友好
+Intensity 5, Friendly To Players
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity5FriendlyToPlayers|description]
+>不是很强大，但想成为你的朋友并提供帮助。
+Not super strong, but would like to be your friend and help out.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity6FriendlyToPlayers|display_name]
+>强度6，对玩家友好
+Intensity 6, Friendly To Players
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity6FriendlyToPlayers|description]
+>正在变强，希望成为您的朋友并提供帮助。
+Getting stronger, and would like to be your friend and help out.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity7FriendlyToPlayers|display_name]
+>强度7，对玩家友好
+Intensity 7, Friendly To Players
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity7FriendlyToPlayers|description]
+>强大，且希望成为你的朋友并提供帮助。
+Strong, and would like to be your friend and help out.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity8FriendlyToPlayers|display_name]
+>强度8，对玩家友好
+Intensity 8, Friendly To Players
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity8FriendlyToPlayers|description]
+>极其强大，希望成为你的朋友并提供帮助。
+Very strong, and would like to be your friend and help out.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity9FriendlyToPlayers|display_name]
+>强度 9，对玩家友好
+Intensity 9, Friendly To Players
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity9FriendlyToPlayers|description]
+>极其强大，希望成为你的朋友并提供帮助。
+Extremely strong, and would like to be your friend and help out.
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity10FriendlyToPlayers|display_name]
+>强度 10，对玩家友好
+Intensity 10, Friendly To Players
+* [BeaconFactionOption|JustTheNanocaust|hack_choice|Intensity10FriendlyToPlayers|description]
+>极其强大，希望成为你的朋友并提供帮助。
+Extremely strong, and would like to be your friend and help out.
+* [BeaconFactionOption|JustTheDevourerGolem|hack_choice|EnemyToAll|display_name]
+>吞噬者巨像 - 对所有敌人
+Devourer Golem - Enemy To All
+* [BeaconFactionOption|JustTheDevourerGolem|hack_choice|EnemyToAll|description]
+>中等强度，对所有势力敌对。
+Moderately strong and hostile to everyone.
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity1|display_name]
+>强度 1
+Intensity 1
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity1|description]
+>极其弱小且与你结盟。
+Extremely weak and allied to you.
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity2|display_name]
+>强度2
+Intensity 2
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity2|description]
+>非常弱，且与你结盟。
+Very weak and allied to you.
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity3|display_name]
+>强度 3
+Intensity 3
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity3|description]
+>弱小且与你结盟。
+Weak and allied to you.
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity4|display_name]
+>强度 4
+Intensity 4
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity4|description]
+>稍弱，且与你结盟。
+A bit weak and allied to you.
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity5|display_name]
+>强度5
+Intensity 5
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity5|description]
+>略具实力并与你结盟。
+Slightly capable and allied to you.
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity6|display_name]
+>强度6
+Intensity 6
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity6|description]
+>能力出众且与你结盟
+Capable and allied to you.
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity7|display_name]
+>强度7
+Intensity 7
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity7|description]
+>相当有帮助并与你结盟。
+Decently helpful and allied to you.
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity8|display_name]
+>强度 8
+Intensity 8
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity8|description]
+>还算乐于助人，与你结盟。
+Decently helpful and allied to you.
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity9|display_name]
+>强度 9
+Intensity 9
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity9|description]
+>有益且与你结盟的。
+Helpful and allied to you.
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity10|display_name]
+>强度10
+Intensity 10
+* [BeaconFactionOption|JustTheHumanResistanceFighters|hack_choice|Intensity10|description]
+>更加友好并倾向于你。
+A bit more helpful and allied to you.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity1|display_name]
+>强度 1
+Intensity 1
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity1|description]
+>一个有趣且简单的挑战。
+A fun and easy challenge.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity2|display_name]
+>强度 2
+Intensity 2
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity2|description]
+>一个有趣且非常轻松的挑战。
+A fun and very soft challenge.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity3|display_name]
+>强度 3
+Intensity 3
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity3|description]
+>一个有趣且轻松的挑战。
+A fun and soft challenge.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity4|display_name]
+>强度 4
+Intensity 4
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity4|description]
+>一个有趣且合理的挑战。
+A fun and reasonable challenge.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity5|display_name]
+>强度 5
+Intensity 5
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity5|description]
+>一个有趣且适中的挑战。
+A fun and moderate challenge.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity6|display_name]
+>强度 6
+Intensity 6
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity6|description]
+>一个有趣且更大的挑战。
+A fun and larger challenge.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity7|display_name]
+>强度 7
+Intensity 7
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity7|description]
+>一个有趣且更大的挑战。
+A fun and even larger challenge.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity8|display_name]
+>强度 8
+Intensity 8
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity8|description]
+>一个有趣且非常大的挑战。
+A fun and very large challenge.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity9|display_name]
+>强度9
+Intensity 9
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity9|description]
+>一个有趣且极其庞大的挑战。
+A fun and extremely large challenge.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity10|display_name]
+>强度 10
+Intensity 10
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity10|description]
+>一个有趣且极其庞大的挑战。
+A fun and extremely large challenge.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity1ExpertMode|display_name]
+>强度1专家模式
+Intensity 1 Expert Mode 
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity1ExpertMode|description]
+>一个有趣且简单的挑战，你的spire舰速度会比正常情况下更慢。
+A fun and easy challenge, with your spire ships slower than normal.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity2ExpertMode|display_name]
+>强度2专家模式
+Intensity 2 Expert Mode 
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity2ExpertMode|description]
+>趣味性十足且难度较低的挑战，您的spire ships速度将低于正常水平。
+A fun and very soft challenge, with your spire ships slower than normal.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity3ExpertMode|display_name]
+>强度3专家模式
+Intensity 3 Expert Mode 
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity3ExpertMode|description]
+>一个有趣且轻松的挑战，你的尖塔飞船速度将低于正常水平。
+A fun and soft challenge, with your spire ships slower than normal.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity4ExpertMode|display_name]
+>强度4专家模式
+Intensity 4 Expert Mode 
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity4ExpertMode|description]
+>一个有趣且合理的挑战，你的尖塔飞船速度会比正常情况下更慢。
+A fun and reasonable challenge, with your spire ships slower than normal.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity5ExpertMode|display_name]
+>强度5专家模式
+Intensity 5 Expert Mode 
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity5ExpertMode|description]
+>一个有趣且中等难度的挑战，您的尖塔飞船速度将低于正常水平。
+A fun and moderate challenge, with your spire ships slower than normal.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity6ExpertMode|display_name]
+>强度6专家模式
+Intensity 6 Expert Mode 
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity6ExpertMode|description]
+>更有趣且更具挑战性，你的spire飞船速度会比正常情况下更慢。
+A fun and larger challenge, with your spire ships slower than normal.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity7ExpertMode|display_name]
+>强度7 专家模式
+Intensity 7 Expert Mode 
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity7ExpertMode|description]
+>乐趣十足，挑战更大，您的Spire飞船速度低于正常。
+A fun and even larger challenge, with your spire ships slower than normal.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity8ExpertMode|display_name]
+>强度8专家模式
+Intensity 8 Expert Mode 
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity8ExpertMode|description]
+>一个有趣且极具挑战性的大型挑战，你的spire飞船速度将低于正常水平。
+A fun and extremely large challenge, with your spire ships slower than normal.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity9ExpertMode|display_name]
+>强度9专家模式
+Intensity 9 Expert Mode 
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity9ExpertMode|description]
+>一个充满乐趣且极具挑战性的大型挑战，您的spire ships速度低于正常水平。
+A fun and extremely large challenge, with your spire ships slower than normal.
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity10ExpertMode|display_name]
+>强度10 专家模式
+Intensity 10 Expert Mode 
+* [BeaconFactionOption|JustTheFallenSpire|hack_choice|Intensity10ExpertMode|description]
+>一个有趣且极具挑战性的大型挑战，您的spire舰速度将低于正常水平。
+A fun and extremely large challenge, with your spire ships slower than normal.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity1Scourge|display_name]
+>强度 1 盟友和敌人 Scourge
+Intensity 1 Allied and Enemy Scourge
+* [BeaconFactionOption|Scourge|hack_choice|Intensity1Scourge|description]
+>生成2个非常弱的scourge。
+Spawn 2 very weak scourge.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity2Scourge|display_name]
+>强度 2 盟友和敌人 Scourge
+Intensity 2 Allied and Enemy Scourge
+* [BeaconFactionOption|Scourge|hack_choice|Intensity2Scourge|description]
+>获取弱小盟友。
+Obtain weak allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity3Scourge|display_name]
+>强度 3 盟友和敌人 Scourge
+Intensity 3 Allied and Enemy Scourge
+* [BeaconFactionOption|Scourge|hack_choice|Intensity3Scourge|description]
+>获得弱小的盟友。
+Obtain weak allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity4Scourge|display_name]
+>强度4：盟友和敌方Scourge
+Intensity 4 Allied and Enemy Scourge
+* [BeaconFactionOption|Scourge|hack_choice|Intensity4Scourge|description]
+>获取弱小盟友。
+Obtain weak allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity5Scourge|display_name]
+>强度5的盟友和敌人Scourge
+Intensity 5 Allied and Enemy Scourge
+* [BeaconFactionOption|Scourge|hack_choice|Intensity5Scourge|description]
+>获得中等盟友。
+Obtain moderate allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity6Scourge|display_name]
+>强度6 盟友和敌方Scourge
+Intensity 6 Allied and Enemy Scourge
+* [BeaconFactionOption|Scourge|hack_choice|Intensity6Scourge|description]
+>获得中等盟友。
+Obtain moderate allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity7Scourge|display_name]
+>强度7 盟友和敌人Scourge
+Intensity 7 Allied and Enemy Scourge
+* [BeaconFactionOption|Scourge|hack_choice|Intensity7Scourge|description]
+>获得强大盟友。
+Obtain strong allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity8Scourge|display_name]
+>强度 8 盟友和敌人 Scourge
+Intensity 8 Allied and Enemy Scourge
+* [BeaconFactionOption|Scourge|hack_choice|Intensity8Scourge|description]
+>获得强大的盟友。
+Obtain strong allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity9Scourge|display_name]
+>强度9的盟友和敌方Scourge
+Intensity 9 Allied and Enemy Scourge
+* [BeaconFactionOption|Scourge|hack_choice|Intensity9Scourge|description]
+>获得非常强大的盟友。
+Obtain very strong allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity10Scourge|display_name]
+>强度10盟友和敌人Scourge
+Intensity 10 Allied and Enemy Scourge
+* [BeaconFactionOption|Scourge|hack_choice|Intensity10Scourge|description]
+>获得极其强大的盟友。
+Obtain extremely strong allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity1Allies|display_name]
+>强度1盟友
+Intensity 1 Allies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity1Allies|description]
+>获得非常弱的盟友。
+Obtain very weak allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity2Allies|display_name]
+>强度2对盟友
+Intensity 2 Allies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity2Allies|description]
+>获得弱小的盟友。
+Obtain weak allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity3Allies|display_name]
+>强度3盟友
+Intensity 3 Allies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity3Allies|description]
+>获得弱小的盟友。
+Obtain weak allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity4Allies|display_name]
+>对盟友的强度
+Intensity 4 Allies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity4Allies|description]
+>获取弱小的盟友。
+Obtain weak allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity5Allies|display_name]
+>强度5盟友
+Intensity 5 Allies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity5Allies|description]
+>获得适度的盟友。
+Obtain moderate allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity6Allies|display_name]
+>强度6 盟友
+Intensity 6 Allies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity6Allies|description]
+>获得中等盟友。
+Obtain moderate allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity7Allies|display_name]
+>强度7盟友
+Intensity 7 Allies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity7Allies|description]
+>获得强大的盟友。
+Obtain strong allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity8Allies|display_name]
+>强度8 盟友
+Intensity 8 Allies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity8Allies|description]
+>获得强大的盟友。
+Obtain strong allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity9Allies|display_name]
+>强度9盟友
+Intensity 9 Allies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity9Allies|description]
+>获得非常强大的盟友。
+Obtain very strong allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity10Allies|display_name]
+>强度10盟友
+Intensity 10 Allies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity10Allies|description]
+>获得极其强大的盟友。
+Obtain extremely strong allies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity1Enemies|display_name]
+>强度1敌人
+Intensity 1 Enemies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity1Enemies|description]
+>获得非常弱的敌人。
+Obtain very weak enemies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity2Enemies|display_name]
+>强度 2 敌人
+Intensity 2 Enemies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity2Enemies|description]
+>获取弱小敌人。
+Obtain weak enemies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity3Enemies|display_name]
+>强度3敌人
+Intensity 3 Enemies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity3Enemies|description]
+>获取弱小敌人。
+Obtain weak enemies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity4Enemies|display_name]
+>对敌人强度 4
+Intensity 4 Enemies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity4Enemies|description]
+>获取弱小敌人。
+Obtain weak enemies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity5Enemies|display_name]
+>强度等级5敌人
+Intensity 5 Enemies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity5Enemies|description]
+>获得中等强度敌人。
+Obtain moderate enemies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity6Enemies|display_name]
+>强度6敌人
+Intensity 6 Enemies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity6Enemies|description]
+>获取中等强度敌人。
+Obtain moderate enemies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity7Enemies|display_name]
+>强度7敌人
+Intensity 7 Enemies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity7Enemies|description]
+>获得强敌。
+Obtain strong enemies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity8Enemies|display_name]
+>强度8敌人
+Intensity 8 Enemies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity8Enemies|description]
+>获得强大的敌人。
+Obtain strong enemies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity9Enemies|display_name]
+>强度9敌人
+Intensity 9 Enemies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity9Enemies|description]
+>获得非常强大的敌人。
+Obtain very strong enemies.
+* [BeaconFactionOption|Scourge|hack_choice|Intensity10Enemies|display_name]
+>强度 10 敌人
+Intensity 10 Enemies
+* [BeaconFactionOption|Scourge|hack_choice|Intensity10Enemies|description]
+>获得极其强大的敌人。
+Obtain extremely strong enemies.
+* [BeaconFactionOption|ChromaticHorror|hack_choice|ChromaticHorrorHostile|display_name]
+>Chromatic Horror
+Chromatic Horror
+* [BeaconFactionOption|ChromaticHorror|hack_choice|ChromaticHorrorHostile|description]
+>银河系中引人注目的新成员...
+An interesting addition to the galaxy...
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity1DarkZenithAndSvikari|display_name]
+>强度1，Dark Zenith 和盟友Svikari
+Intensity 1, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity1DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的银河系中，而盟友的 Dark Zenith Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity2DarkZenithAndSvikari|display_name]
+>强度2，Dark Zenith 和 盟友Svikari
+Intensity 2, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity2DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的星系中，并且一个结盟的 Dark Zenith Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity3DarkZenithAndSvikari|display_name]
+>强度3，Dark Zenith 与盟友 Svikari
+Intensity 3, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity3DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的银河系中，而盟友的 Dark Zenith Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity4DarkZenithAndSvikari|display_name]
+>强度4，Dark Zenith 和盟友Svikari
+Intensity 4, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity4DarkZenithAndSvikari|description]
+>Dark Zenith 将在银河系中对所有势力敌对，而一个与 Dark Zenith 结盟的 Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity5DarkZenithAndSvikari|display_name]
+>强度5，暗Zenith与盟友Svikari
+Intensity 5, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity5DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的银河系中，而一个结盟的 Dark Zenith Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity6DarkZenithAndSvikari|display_name]
+>强度6，Dark Zenith 和 盟友 Svikari
+Intensity 6, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity6DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的银河系中，而一个与您结盟的 Dark Zenith Svikari 将出现在您的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity7DarkZenithAndSvikari|display_name]
+>强度7，暗Zenith与盟友Svikari
+Intensity 7, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity7DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的银河系中，而盟友的 Dark Zenith Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity8DarkZenithAndSvikari|display_name]
+>强度8，Dark Zenith 与 盟友 Svikari
+Intensity 8, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity8DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的银河系中，同时一个盟友的 Dark Zenith Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity9DarkZenithAndSvikari|display_name]
+>强度9，Dark Zenith 和盟友Svikari
+Intensity 9, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity9DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的银河系中，同时一个盟友的 Dark Zenith Svikari 将出现在你的母星。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity10DarkZenithAndSvikari|display_name]
+>强度10，暗顶和盟友斯维卡里
+Intensity 10, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity10DarkZenithAndSvikari|description]
+>敌对所有势力的Dark Zenith将出现在银河系中，而盟友的Dark Zenith Svikari将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity1DarkZenith|display_name]
+>强度 1，仅限 暗顶点
+Intensity 1, Dark Zenith only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity1DarkZenith|description]
+>弱小且对所有人敌对。
+Weak and hostile to everyone.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity2DarkZenith|display_name]
+>强度2，仅限Dark Zenith
+Intensity 2, Dark Zenith only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity2DarkZenith|description]
+>较弱且对所有人敌对。
+Weaker and hostile to everyone.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity3DarkZenith|display_name]
+>强度 3，仅限 暗 Zenith
+Intensity 3, Dark Zenith only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity3DarkZenith|description]
+>具备一定能力，对所有人都抱有敌意。
+A bit capable and hostile to everyone.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity4DarkZenith|display_name]
+>强度4，仅限Dark Zenith
+Intensity 4, Dark Zenith only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity4DarkZenith|description]
+>能够造成伤害，且对所有人敌对。
+Capable of damage and hostile to everyone.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity5DarkZenith|display_name]
+>强度5，仅限Dark Zenith
+Intensity 5, Dark Zenith only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity5DarkZenith|description]
+>中等强度，对所有人都敌对。
+Moderately strong and hostile to everyone.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity6DarkZenith|display_name]
+>强度6，仅限Dark Zenith
+Intensity 6, Dark Zenith only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity6DarkZenith|description]
+>强大且对所有人敌对。
+Strong and hostile to everyone.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity7DarkZenith|display_name]
+>强度7，仅限暗 Zenith
+Intensity 7, Dark Zenith only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity7DarkZenith|description]
+>极其强大，对所有人均敌对。
+Very strong and hostile to everyone.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity8DarkZenith|display_name]
+>强度8，仅限Dark Zenith
+Intensity 8, Dark Zenith only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity8DarkZenith|description]
+>强势且对所有人敌对。
+Forceful and hostile to everyone.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity9DarkZenith|display_name]
+>强度9，仅限暗 Zenith
+Intensity 9, Dark Zenith only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity9DarkZenith|description]
+>对所有人非常强势且敌对
+Very forceful and hostile to everyone.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity10DarkZenith|display_name]
+>强度10，仅限Dark Zenith
+Intensity 10, Dark Zenith only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity10DarkZenith|description]
+>极其强势且对所有人敌对。
+Extremely forceful and hostile to everyone.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity1DarkZenithSvikari|display_name]
+>强度1，仅限Dark Zenith Svikari使用
+Intensity 1, Dark Zenith Svikari only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity1DarkZenithSvikari|description]
+>弱势且与你结盟。
+Weak and allied to you.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity2DarkZenithSvikari|display_name]
+>强度 2，仅限暗顶 Svikari
+Intensity 2, Dark Zenith Svikari only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity2DarkZenithSvikari|description]
+>较弱且与你结盟。
+Weaker and allied to you.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity3DarkZenithSvikari|display_name]
+>强度3，仅限Dark Zenith Svikari
+Intensity 3, Dark Zenith Svikari only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity3DarkZenithSvikari|description]
+>略具能力，与你结盟。
+A bit capable and allied to you.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity4DarkZenithSvikari|display_name]
+>强度4，仅限Dark Zenith Svikari使用
+Intensity 4, Dark Zenith Svikari only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity4DarkZenithSvikari|description]
+>可造成伤害，且与你结盟。
+Capable of damage and allied to you.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity5DarkZenithSvikari|display_name]
+>强度5，仅限Dark Zenith Svikari
+Intensity 5, Dark Zenith Svikari only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity5DarkZenithSvikari|description]
+>中等强度且与你结盟。
+Moderately strong and allied to you.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity6DarkZenithSvikari|display_name]
+>强度6，仅限Dark Zenith Svikari
+Intensity 6, Dark Zenith Svikari only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity6DarkZenithSvikari|description]
+>强大且与你结盟。
+Strong and allied to you.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity7DarkZenithSvikari|display_name]
+>强度7，仅限Dark Zenith Svikari使用
+Intensity 7, Dark Zenith Svikari only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity7DarkZenithSvikari|description]
+>极其强大且与你结盟。
+Very strong and allied to you.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity8DarkZenithSvikari|display_name]
+>强度8，仅限Dark Zenith Svikari使用
+Intensity 8, Dark Zenith Svikari only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity8DarkZenithSvikari|description]
+>强势且与你结盟的。
+Forceful and allied to you.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity9DarkZenithSvikari|display_name]
+>强度9，仅限Dark Zenith Svikari使用
+Intensity 9, Dark Zenith Svikari only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity9DarkZenithSvikari|description]
+>极具侵略性且与你结盟。
+Very forceful and allied to you.
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity10DarkZenithSvikari|display_name]
+>强度10，仅限暗顶Svikari
+Intensity 10, Dark Zenith Svikari only
+* [BeaconFactionOption|DarkZenith|hack_choice|Intensity10DarkZenithSvikari|description]
+>极其强势且与你结盟。
+Extremely forceful and allied to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity1EnemyElderlings|display_name]
+>强度 1，敌人 Elderlings
+Intensity 1, Enemy Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity1EnemyElderlings|description]
+>极其弱小且对你敌对。
+Extremely weak and hostile to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity2EnemyElderlings|display_name]
+>强度2，敌人 Elderlings
+Intensity 2, Enemy Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity2EnemyElderlings|description]
+>非常弱小且对你敌对。
+Very weak and hostile to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity3EnemyElderlings|display_name]
+>强度 3，敌人 Elderlings
+Intensity 3, Enemy Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity3EnemyElderlings|description]
+>弱小且敌对。
+Weak and hostile to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity4EnemyElderlings|display_name]
+>强度 4，敌人 Elderlings
+Intensity 4, Enemy Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity4EnemyElderlings|description]
+>能力稍强，对你敌对。
+Slightly capable and hostile to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity5EnemyElderlings|display_name]
+>强度5，敌人 埃尔德林人
+Intensity 5, Enemy Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity5EnemyElderlings|description]
+>能力强大且对你敌对。
+Capable and hostile to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity6EnemyElderlings|display_name]
+>强度 6，敌人 Elderlings
+Intensity 6, Enemy Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity6EnemyElderlings|description]
+>强大且敌意明显
+Capable and hostile to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity7EnemyElderlings|display_name]
+>强度 7，敌人长老族
+Intensity 7, Enemy Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity7EnemyElderlings|description]
+>能力出众且对你敌意十足。
+Very capable and hostile to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity8EnemyElderlings|display_name]
+>强度 8，敌人 Elderlings
+Intensity 8, Enemy Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity8EnemyElderlings|description]
+>能力出众且对你充满敌意。
+Very capable and hostile to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity9EnemyElderlings|display_name]
+>强度9，敌方Elderlings
+Intensity 9, Enemy Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity9EnemyElderlings|description]
+>能力极强且对你充满敌意。
+Strongly capable and hostile to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity10EnemyElderlings|display_name]
+>强度 10，敌人 Elderlings
+Intensity 10, Enemy Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity10EnemyElderlings|description]
+>极其强大，对你充满敌意。
+Extremely capable and hostile to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity1Elderlings|display_name]
+>强度 1，盟友长老族
+Intensity 1, Allied Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity1Elderlings|description]
+>极其弱小且与你结盟。
+Extremely weak and allied to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity2Elderlings|display_name]
+>强度2，盟友长老族
+Intensity 2, Allied Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity2Elderlings|description]
+>非常弱且与你结盟。
+Very weak and allied to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity3Elderlings|display_name]
+>强度3，盟友长老族
+Intensity 3, Allied Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity3Elderlings|description]
+>虚弱且与你结盟。
+Weak and allied to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity4Elderlings|display_name]
+>强度4，盟友长老族
+Intensity 4, Allied Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity4Elderlings|description]
+>略具能力，与你结盟。
+Slightly capable and allied to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity5Elderlings|display_name]
+>强度5，盟友长老族
+Intensity 5, Allied Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity5Elderlings|description]
+>能力出众且与你结盟。
+Capable and allied to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity6Elderlings|display_name]
+>强度6，结盟的Elderlings
+Intensity 6, Allied Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity6Elderlings|description]
+>相当有帮助并与你结盟。
+Decently helpful and allied to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity7Elderlings|display_name]
+>强度 7，盟友长老族
+Intensity 7, Allied Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity7Elderlings|description]
+>友好并支持你。
+Helpful and allied to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity8Elderlings|display_name]
+>强度 8，盟友长老族
+Intensity 8, Allied Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity8Elderlings|description]
+>极其友善且与你结盟。
+Very helpful and allied to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity9Elderlings|display_name]
+>强度9，盟友Elderlings
+Intensity 9, Allied Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity9Elderlings|description]
+>非常有帮助并与你结盟。
+Strongly helpful and allied to you.
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity10Elderlings|display_name]
+>强度 10，盟友 Elderlings
+Intensity 10, Allied Elderlings
+* [BeaconFactionOption|Elderlings|hack_choice|Intensity10Elderlings|description]
+>极其乐于助人并与你结盟。
+Extremely helpful and allied to you.
+* [BeaconFactionOption|Sappers|hack_choice|Intensity1Sappers|display_name]
+>强度 1，盟友爆破工兵
+Intensity 1, Allied Sappers
+* [BeaconFactionOption|Sappers|hack_choice|Intensity1Sappers|description]
+>极其弱小且与你结盟。
+Extremely weak and allied to you.
+* [BeaconFactionOption|Sappers|hack_choice|Intensity2Sappers|display_name]
+>强度2，盟友工程兵
+Intensity 2, Allied Sappers
+* [BeaconFactionOption|Sappers|hack_choice|Intensity2Sappers|description]
+>非常弱，且与你结盟。
+Very weak and allied to you.
+* [BeaconFactionOption|Sappers|hack_choice|Intensity3Sappers|display_name]
+>强度3，盟友工兵
+Intensity 3, Allied Sappers
+* [BeaconFactionOption|Sappers|hack_choice|Intensity3Sappers|description]
+>弱小且与你结盟。
+Weak and allied to you.
+* [BeaconFactionOption|Sappers|hack_choice|Intensity4Sappers|display_name]
+>强度4，盟友爆破工兵
+Intensity 4, Allied Sappers
+* [BeaconFactionOption|Sappers|hack_choice|Intensity4Sappers|description]
+>略具能力且与你结盟。
+Slightly capable and allied to you.
+* [BeaconFactionOption|Sappers|hack_choice|Intensity5Sappers|display_name]
+>强度5，盟友工兵
+Intensity 5, Allied Sappers
+* [BeaconFactionOption|Sappers|hack_choice|Intensity5Sappers|description]
+>能力出众且与你结盟。
+Capable and allied to you.
+* [BeaconFactionOption|Sappers|hack_choice|Intensity6Sappers|display_name]
+>强度6，盟友工兵
+Intensity 6, Allied Sappers
+* [BeaconFactionOption|Sappers|hack_choice|Intensity6Sappers|description]
+>相当有帮助并与你结盟。
+Decently helpful and allied to you.
+* [BeaconFactionOption|Sappers|hack_choice|Intensity7Sappers|display_name]
+>强度7，盟友爆破工兵
+Intensity 7, Allied Sappers
+* [BeaconFactionOption|Sappers|hack_choice|Intensity7Sappers|description]
+>对玩家有益并结盟的。
+Helpful and allied to you.
+* [BeaconFactionOption|Sappers|hack_choice|Intensity8Sappers|display_name]
+>强度 8，盟友工兵
+Intensity 8, Allied Sappers
+* [BeaconFactionOption|Sappers|hack_choice|Intensity8Sappers|description]
+>极其有用且与你结盟
+Very helpful and allied to you.
+* [BeaconFactionOption|Sappers|hack_choice|Intensity9Sappers|display_name]
+>强度9，盟友工兵
+Intensity 9, Allied Sappers
+* [BeaconFactionOption|Sappers|hack_choice|Intensity9Sappers|description]
+>强力支援并紧密结盟于你。
+Strongly helpful and allied to you.
+* [BeaconFactionOption|Sappers|hack_choice|Intensity10Sappers|display_name]
+>强度10，盟友工兵
+Intensity 10, Allied Sappers
+* [BeaconFactionOption|Sappers|hack_choice|Intensity10Sappers|description]
+>极其有帮助且与你结盟。
+Extremely helpful and allied to you.
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity1Hives|display_name]
+>强度1
+Intensity 1
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity1Hives|description]
+>一个简单的挑战。
+An easy challenge.
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity2Hives|display_name]
+>强度2
+Intensity 2
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity2Hives|description]
+>非常轻松的挑战。
+A very soft challenge.
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity3Hives|display_name]
+>强度3蜂群
+Intensity 3
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity3Hives|description]
+>温和的挑战。
+A soft challenge.
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity4Hives|display_name]
+>强度 4
+Intensity 4
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity4Hives|description]
+>适度的挑战。
+A reasonable challenge.
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity5Hives|display_name]
+>强度5
+Intensity 5
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity5Hives|description]
+>中等难度的挑战。
+A moderate challenge.
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity6Hives|display_name]
+>强度 6
+Intensity 6
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity6Hives|description]
+>更大的挑战。
+A larger challenge.
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity7Hives|display_name]
+>强度7蜂群
+Intensity 7
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity7Hives|description]
+>更大的挑战。
+An even larger challenge.
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity8Hives|display_name]
+>强度8蜂群
+Intensity 8
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity8Hives|description]
+>巨大的挑战。
+A very large challenge.
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity9Hives|display_name]
+>强度9蜂群
+Intensity 9
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity9Hives|description]
+>巨大的挑战。
+An extremely large challenge.
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity10Hives|display_name]
+>强度 10
+Intensity 10
+* [BeaconFactionOption|NeinzulWildHives|hack_choice|Intensity10Hives|description]
+>一个极其巨大的挑战。
+An extremely large challenge.
+* [BeaconFactionOption|MaraudersBalanced|hack_choice|MaraudersEasier|display_name]
+>Marauders: <color=#75dd75>更容易</color>
+<![CDATA[Marauders: <color=#75dd75>Easier</color>]]>
+* [BeaconFactionOption|MaraudersBalanced|hack_choice|MaraudersEasier|description]
+>弱小的掠夺者部队将加入你。作为交换，一个同样弱小的威胁将加入对抗你。
+A weak Marauders force will join you. In exchange, a comparably weak threat will join the war against you.
+* [BeaconFactionOption|MaraudersBalanced|hack_choice|MaraudersModerate|display_name]
+>掠夺者: <color=#ffd965>中等</color>
+<![CDATA[Marauders: <color=#ffd965>Moderate</color>]]>
+* [BeaconFactionOption|MaraudersBalanced|hack_choice|MaraudersModerate|description]
+>适度规模的掠夺者部队将加入你。作为交换，一个同样适度的威胁将加入对你作战的阵营。
+A moderate Marauders force will join you. In exchange, a comparably moderate threat will join the war against you.
+* [BeaconFactionOption|MaraudersBalanced|hack_choice|MaraudersHard|display_name]
+>Marauders: <color=#f25e1c>困难难度</color>
+<![CDATA[Marauders: <color=#f25e1c>Hard</color>]]>
+* [BeaconFactionOption|MaraudersBalanced|hack_choice|MaraudersHard|description]
+>一支强大的掠夺者部队将加入你。作为交换，一个同样强大的威胁将加入对抗你的战争。
+A strong Marauders force will join you. In exchange, a comparably strong threat will join the war against you.
+* [BeaconFactionOption|MaraudersBalanced|hack_choice|MaraudersBrutal|display_name]
+>Marauders: <color=#ff5454>残暴</color>
+<![CDATA[Marauders: <color=#ff5454>Brutal</color>]]>
+* [BeaconFactionOption|MaraudersBalanced|hack_choice|MaraudersBrutal|description]
+>庞大的掠夺者军队将加入你。作为交换，同样庞大的威胁将加入对抗你的战争。
+A tremendous Marauders force will join you. In exchange, a comparably tremendous threat will join the war against you.
+* [BeaconFactionOption|HRFBalanced|hack_choice|HRFEasier|display_name]
+>人类抵抗军战斗机： <color=#75dd75>更容易</color>
+<![CDATA[Human Resistance Fighters: <color=#75dd75>Easier</color>]]>
+* [BeaconFactionOption|HRFBalanced|hack_choice|HRFEasier|description]
+>一个弱小的人类抵抗军战斗机部队将加入你。作为交换，一个同样弱小的威胁将加入对抗你的战争。
+A weak Human Resistance Fighters force will join you. In exchange, a comparably weak threat will join the war against you.
+* [BeaconFactionOption|HRFBalanced|hack_choice|HRFModerate|display_name]
+>人类抵抗军战斗机： <color=#ffd965>适中</color>
+<![CDATA[Human Resistance Fighters: <color=#ffd965>Moderate</color>]]>
+* [BeaconFactionOption|HRFBalanced|hack_choice|HRFModerate|description]
+>适中的人类抵抗军战斗机部队将加入你。作为交换，一个同样适中的威胁将加入对抗你的战争。
+A moderate Human Resistance Fighters force will join you. In exchange, a comparably moderate threat will join the war against you.
+* [BeaconFactionOption|HRFBalanced|hack_choice|HRFHard|display_name]
+>人类抵抗军战斗机: <color=#f25e1c>困难难度</color>
+<![CDATA[Human Resistance Fighters: <color=#f25e1c>Hard</color>]]>
+* [BeaconFactionOption|HRFBalanced|hack_choice|HRFHard|description]
+>一个强大的人类抵抗军战斗机部队将加入你。作为交换，一个同样强大的威胁将加入对抗你的战争。
+A strong Human Resistance Fighters force will join you. In exchange, a comparably strong threat will join the war against you.
+* [BeaconFactionOption|FallenSpireBalanced|hack_choice|FallenSpireRenegadeEasier|display_name]
+>Fallen Spire and Renegade Spire: <color=#75dd75>简易</color>
+<![CDATA[Fallen Spire and Renegade Spire: <color=#75dd75>Easier</color>]]>
+* [BeaconFactionOption|FallenSpireBalanced|hack_choice|FallenSpireRenegadeEasier|description]
+>有趣且适中的挑战；你将面对一些与AI结盟的弱小Renegade Spire。
+A fun and moderate challenge; you will face some weak Renegade Spire allied to the AI.
+* [BeaconFactionOption|FallenSpireBalanced|hack_choice|FallenSpireRenegadeModerate|display_name]
+>堕落尖塔与叛逆尖塔：<color=#ffd965>中立</color>
+<![CDATA[Fallen Spire and Renegade Spire: <color=#ffd965>Moderate</color>]]>
+* [BeaconFactionOption|FallenSpireBalanced|hack_choice|FallenSpireRenegadeModerate|description]
+>有趣的中等挑战；你将面对一些与AI结盟的中等程度叛变尖塔。
+A fun and moderate challenge; you will face some moderate Renegade Spire allied to the AI.
+* [BeaconFactionOption|FallenSpireBalanced|hack_choice|FallenSpireRenegadeHard|display_name]
+>Fallen Spire and Renegade Spire: <color=#f25e1c>困难难度</color>
+<![CDATA[Fallen Spire and Renegade Spire: <color=#f25e1c>Hard</color>]]>
+* [BeaconFactionOption|FallenSpireBalanced|hack_choice|FallenSpireRenegadeHard|description]
+>有趣而适度的挑战；你将面对一些与AI结盟的强大Renegade Spire。
+A fun and moderate challenge; you will face some strong Renegade Spire allied to the AI.
+* [BeaconFactionOption|FallenSpireBalanced|hack_choice|FallenSpireRenegadeEasierExpert|display_name]
+>Fallen Spire 和 Renegade Spire，专家模式： <color=#75dd75>Easier</color>
+<![CDATA[Fallen Spire and Renegade Spire, Expert Mode: <color=#75dd75>Easier</color>]]>
+* [BeaconFactionOption|FallenSpireBalanced|hack_choice|FallenSpireRenegadeEasierExpert|description]
+>一个有趣且适中的挑战，你的尖塔飞船速度低于正常；你将面对一些弱小的叛逆者尖塔（Renegade Spire）与AI结盟。
+A fun and moderate challenge, with your spire ships slower than normal; you will face some weak Renegade Spire allied to the AI.
+* [BeaconFactionOption|FallenSpireBalanced|hack_choice|FallenSpireRenegadeModerateExpert|display_name]
+>Fallen Spire 和 Renegade Spire，专家模式： <color=#ffd965>中等</color>
+<![CDATA[Fallen Spire and Renegade Spire, Expert Mode: <color=#ffd965>Moderate</color>]]>
+* [BeaconFactionOption|FallenSpireBalanced|hack_choice|FallenSpireRenegadeModerateExpert|description]
+>一个有趣且适度的挑战，你的尖塔舰船速度低于正常；你将面对一些与AI结盟的叛逃尖塔。
+A fun and moderate challenge, with your spire ships slower than normal; you will face some moderate Renegade Spire allied to the AI.
+* [BeaconFactionOption|FallenSpireBalanced|hack_choice|FallenSpireRenegadeHardExpert|display_name]
+>Fallen Spire and Renegade Spire, Expert Mode: <color=#f25e1c>困难难度</color>
+<![CDATA[Fallen Spire and Renegade Spire, Expert Mode: <color=#f25e1c>Hard</color>]]>
+* [BeaconFactionOption|FallenSpireBalanced|hack_choice|FallenSpireRenegadeHardExpert|description]
+>一个有趣且适中的挑战，你的尖塔舰速度低于正常水平；你将面对一些与AI结盟的强大叛逆尖塔。
+A fun and moderate challenge, with your spire ships slower than normal; you will face some strong Renegade Spire allied to the AI.
+* [BeaconFactionOption|ScourgeBalanced|hack_choice|ScourgeModerate|display_name]
+>灾厄：<color=#ffd965>普通</color>
+<![CDATA[Scourge: <color=#ffd965>Moderate</color>]]>
+* [BeaconFactionOption|ScourgeBalanced|hack_choice|ScourgeModerate|description]
+>一个中等规模的Scourge势力将加入你。作为交换，一个同样中等规模的威胁将加入对你作战。
+A moderate Scourge force will join you. In exchange, a comparably moderate threat will join the war against you.
+* [BeaconFactionOption|ScourgeBalanced|hack_choice|ScourgeHard|display_name]
+>Scourge: <color=#f25e1c>困难难度</color>
+<![CDATA[Scourge: <color=#f25e1c>Hard</color>]]>
+* [BeaconFactionOption|ScourgeBalanced|hack_choice|ScourgeHard|description]
+>一个强大的Scourge部队将加入你。作为交换，一个同样强大的威胁将加入对抗你的战争。
+A strong Scourge force will join you. In exchange, a comparably strong threat will join the war against you.
+* [BeaconFactionOption|ScourgeBalanced|hack_choice|ScourgeBrutal|display_name]
+>Scourge: <color=#ff5454>残暴</color>
+<![CDATA[Scourge: <color=#ff5454>Brutal</color>]]>
+* [BeaconFactionOption|ScourgeBalanced|hack_choice|ScourgeBrutal|description]
+>庞大的Scourge部队将加入你。作为交换，一个同样庞大的威胁将加入对抗你的战争。
+A tremendous Scourge force will join you. In exchange, a comparably tremendous threat will join the war against you.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity1DarkZenithAndSvikari|display_name]
+>强度1，Dark Zenith和盟友Svikari
+Intensity 1, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity1DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的银河系中，而盟友 Dark Zenith Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity2DarkZenithAndSvikari|display_name]
+>强度等级2，Dark Zenith与盟友Svikari
+Intensity 2, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity2DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的银河系中，而结盟的 Dark Zenith Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity3DarkZenithAndSvikari|display_name]
+>强度3，Dark Zenith 与盟友 Svikari
+Intensity 3, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity3DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的银河系中，而一个盟友 Dark Zenith Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity4DarkZenithAndSvikari|display_name]
+>强度4，Dark Zenith 和盟友Svikari
+Intensity 4, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity4DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的银河系中，而一个盟友的 Dark Zenith Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity5DarkZenithAndSvikari|display_name]
+>强度 5，Dark Zenith 和盟友 Svikari
+Intensity 5, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity5DarkZenithAndSvikari|description]
+>Dark Zenith 将在银河系中以对所有势力敌对的姿态出现，一个与 Dark Zenith 结盟的 Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity6DarkZenithAndSvikari|display_name]
+>强度6，Dark Zenith 与盟友 Svikari
+Intensity 6, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity6DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的银河系中，而一个盟友的 Dark Zenith Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity7DarkZenithAndSvikari|display_name]
+>强度7，Dark Zenith 与盟友Svikari
+Intensity 7, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity7DarkZenithAndSvikari|description]
+>Dark Zenith将出现在对所有势力敌对的银河中，与玩家结盟的Dark Zenith Svikari将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity8DarkZenithAndSvikari|display_name]
+>强度8，Dark Zenith 和 盟友Svikari
+Intensity 8, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity8DarkZenithAndSvikari|description]
+>Dark Zenith将在银河系中出现，并对所有势力敌对，一个盟友的Dark Zenith Svikari将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity9DarkZenithAndSvikari|display_name]
+>强度9，Dark Zenith与盟友Svikari
+Intensity 9, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity9DarkZenithAndSvikari|description]
+>Dark Zenith 将出现在对所有势力敌对的银河系中，而一个盟友的 Dark Zenith Svikari 将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity10DarkZenithAndSvikari|display_name]
+>强度10，Dark Zenith和盟友Svikari
+Intensity 10, Dark Zenith and Allied Svikari
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity10DarkZenithAndSvikari|description]
+>Dark Zenith将出现在银河系中，对所有势力敌对，而盟友的Dark Zenith Svikari将出现在你的母星上。
+Dark Zenith will appear in the galaxy hostile to all and an allied Dark Zenith Svikari will appear on your homeworld.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity1DarkZenith|display_name]
+>强度1，仅限Dark Zenith
+Intensity 1, Dark Zenith only
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity1DarkZenith|description]
+>弱小且对所有人敌对。
+Weak and hostile to everyone.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity2DarkZenith|display_name]
+>强度2，仅限Dark Zenith
+Intensity 2, Dark Zenith only
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity2DarkZenith|description]
+>较弱且对所有人都敌对。
+Weaker and hostile to everyone.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity3DarkZenith|display_name]
+>强度等级3，仅限Dark Zenith
+Intensity 3, Dark Zenith only
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity3DarkZenith|description]
+>能力尚可，对所有势力敌对。
+A bit capable and hostile to everyone.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity4DarkZenith|display_name]
+>强度4，仅限Dark Zenith
+Intensity 4, Dark Zenith only
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity4DarkZenith|description]
+>能够造成伤害，对所有单位敌对。
+Capable of damage and hostile to everyone.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity5DarkZenith|display_name]
+>强度5，仅限Dark Zenith
+Intensity 5, Dark Zenith only
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity5DarkZenith|description]
+>中等强大，对所有人都敌对。
+Moderately strong and hostile to everyone.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity6DarkZenith|display_name]
+>强度6，仅限Dark Zenith
+Intensity 6, Dark Zenith only
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity6DarkZenith|description]
+>强大且对所有人敌对。
+Strong and hostile to everyone.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity7DarkZenith|display_name]
+>强度7，仅限Dark Zenith
+Intensity 7, Dark Zenith only
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity7DarkZenith|description]
+>极其强大，对所有势力敌对。
+Very strong and hostile to everyone.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity8DarkZenith|display_name]
+>强度8，仅限Dark Zenith
+Intensity 8, Dark Zenith only
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity8DarkZenith|description]
+>强势且对所有人都敌对。
+Forceful and hostile to everyone.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity9DarkZenith|display_name]
+>强度 9，仅限 Dark Zenith
+Intensity 9, Dark Zenith only
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity9DarkZenith|description]
+>非常强势且对所有人都敌对。
+Very forceful and hostile to everyone.
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity10DarkZenith|display_name]
+>强度10，仅限Dark Zenith
+Intensity 10, Dark Zenith only
+* [BeaconFactionOption|DarkZenithBalanced|hack_choice|Intensity10DarkZenith|description]
+>极其强势且对所有人敌对。
+Extremely forceful and hostile to everyone.
+* [BeaconFactionOption|ElderlingsBalanced|hack_choice|ElderlingsModerate|display_name]
+>艾尔德林： <color=#ffd965>适中</color>
+<![CDATA[Elderlings: <color=#ffd965>Moderate</color>]]>
+* [BeaconFactionOption|ElderlingsBalanced|hack_choice|ElderlingsModerate|description]
+>一支温和的长老族势力将加入你。作为交换，一支同样温和的威胁将加入对你作战的阵营。
+A moderate Elderlings force will join you. In exchange, a comparably moderate threat will join the war against you.
+* [BeaconFactionOption|ElderlingsBalanced|hack_choice|ElderlingsHard|display_name]
+>Elderlings: <color=#f25e1c>困难难度</color>
+<![CDATA[Elderlings: <color=#f25e1c>Hard</color>]]>
+* [BeaconFactionOption|ElderlingsBalanced|hack_choice|ElderlingsHard|description]
+>一支强大的Elderlings势力将加入你。作为交换，一个同样强大的威胁将加入对抗你的战争。
+A strong Elderlings force will join you. In exchange, a comparably strong threat will join the war against you.
+* [BeaconFactionOption|ElderlingsBalanced|hack_choice|ElderlingsBrutal|display_name]
+>长老族: <color=#ff5454>残暴</color>
+<![CDATA[Elderlings: <color=#ff5454>Brutal</color>]]>
+* [BeaconFactionOption|ElderlingsBalanced|hack_choice|ElderlingsBrutal|description]
+>一支庞大的长老族部队将加入你。作为交换，同样庞大的威胁将加入对抗你的战争。
+A tremendous Elderlings force will join you. In exchange, a comparably tremendous threat will join the war against you.
+* [BeaconFactionOption|SappersBalanced|hack_choice|SappersEasier|display_name]
+>工程兵: <color=#75dd75>简易</color>
+<![CDATA[Sappers: <color=#75dd75>Easier</color>]]>
+* [BeaconFactionOption|SappersBalanced|hack_choice|SappersEasier|description]
+>弱小的Sappers部队将加入你。作为交换，一个同样弱小的威胁将加入对抗你。
+A weak Sappers force will join you. In exchange, a comparably weak threat will join the war against you.
+* [BeaconFactionOption|SappersBalanced|hack_choice|SappersModerate|display_name]
+>爆破工兵: <color=#ffd965>中等</color>
+<![CDATA[Sappers: <color=#ffd965>Moderate</color>]]>
+* [BeaconFactionOption|SappersBalanced|hack_choice|SappersModerate|description]
+>一支规模适中的Sappers部队将加入你。作为交换，一个同样规模适中的威胁将加入对你作战的阵营。
+A moderate Sappers force will join you. In exchange, a comparably moderate threat will join the war against you.
+* [BeaconFactionOption|SappersBalanced|hack_choice|SappersHard|display_name]
+>Sappers: <color=#f25e1c>困难难度</color>
+<![CDATA[Sappers: <color=#f25e1c>Hard</color>]]>
+* [BeaconFactionOption|SappersBalanced|hack_choice|SappersHard|description]
+>一个强大的Sappers部队将加入你。作为交换，一个同样强大的威胁将加入对抗你的战争。
+A strong Sappers force will join you. In exchange, a comparably strong threat will join the war against you.
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity1Hives|display_name]
+>强度 1
+Intensity 1
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity1Hives|description]
+>一个简单的挑战。
+An easy challenge.
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity2Hives|display_name]
+>强度 2
+Intensity 2
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity2Hives|description]
+>一个非常轻松的挑战。
+A very soft challenge.
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity3Hives|display_name]
+>强度 3
+Intensity 3
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity3Hives|description]
+>一个温和的挑战。
+A soft challenge.
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity4Hives|display_name]
+>强度 4
+Intensity 4
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity4Hives|description]
+>适度的挑战。
+A reasonable challenge.
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity5Hives|display_name]
+>强度5 / 野蜂群
+Intensity 5
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity5Hives|description]
+>中等挑战。
+A moderate challenge.
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity6Hives|display_name]
+>强度 6
+Intensity 6
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity6Hives|description]
+>更大的挑战。
+A larger challenge.
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity7Hives|display_name]
+>强度 7
+Intensity 7
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity7Hives|description]
+>更大的挑战。
+An even larger challenge.
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity8Hives|display_name]
+>强度8
+Intensity 8
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity8Hives|description]
+>一个非常大的挑战。
+A very large challenge.
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity9Hives|display_name]
+>强度 9
+Intensity 9
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity9Hives|description]
+>一个极其巨大的挑战。
+An extremely large challenge.
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity10Hives|display_name]
+>强度10蜂群
+Intensity 10
+* [BeaconFactionOption|NeinzulWildHivesBalanced|hack_choice|Intensity10Hives|description]
+>极其巨大的挑战
+An extremely large challenge.
+
+

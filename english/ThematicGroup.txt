@@ -1,0 +1,419 @@
+* [ThematicGroup|ExogalacticWarFront|display_name]
+>河外战争前线
+Exogalactic War Front
+* [ThematicGroup|ExogalacticWarFront|description]
+>AI 为应对重大威胁而派往银河系的最大舰船。其中一些将极难被发现。
+The largest vessels the AI will even send to the Milky Way in response to large threats. Some will be difficult to ever see.
+* [ThematicGroup|BrutalGuardian|display_name]
+>残暴守卫者
+Brutal Guardians
+* [ThematicGroup|BrutalGuardian|description]
+>体型庞大、令人恐惧的守卫者，只会从巢穴中生成。
+Large, terrifying Guardians only spawned from Lairs.
+* [ThematicGroup|Guardian|display_name]
+>守护者
+Guardians
+* [ThematicGroup|Guardian|description]
+>守护者是体型更大的机动单位，是 AI 的主要机动战力之一。
+Guardians are larger mobile units, one of the main pieces of mobile power of the AI.
+* [ThematicGroup|DireGuardian|display_name]
+>凶兆守卫者
+Dire Guardians
+* [ThematicGroup|DireGuardian|description]
+>Dire Guardians 是大型移动 AI 单位，单个就足以成为强大的战力。
+Dire Guardians are large mobile AI units, being powerhouses all by themselves.
+* [ThematicGroup|Reserves|display_name]
+>AI 预备队
+AI Reserves
+* [ThematicGroup|Reserves|description]
+>当你攻击距离己方星球过远的星球时，AI 的部队会从虫洞中倾泻而出（称为纵深打击）。
+Forces of the AI that pour out of wormholes if you attack worlds too far from your own (known as deepstriking).
+* [ThematicGroup|AITurret|display_name]
+>炮塔
+Turrets
+* [ThematicGroup|AITurret|description]
+>AI 使用的炮塔版本。
+Versions of Turrets used by the AI.
+* [ThematicGroup|AIOtherDefense|display_name]
+>其他防御
+Other Defenses
+* [ThematicGroup|AIOtherDefense|description]
+>AI 使用的其他防御设施的各种版本。
+Versions of Other Defenses used by the AI.
+* [ThematicGroup|GuardPost|display_name]
+>守卫哨站
+Guard Posts
+* [ThematicGroup|GuardPost|description]
+>守卫哨所是 AI 在其星球上的主要防御建筑，自身拥有一定火力，并可存放增援舰船。
+Guard Posts are the AIs main defensive structures on their worlds, with some firepower of their own and storing reinforcement ships.
+* [ThematicGroup|DireGuardPost|display_name]
+>凶兆哨站
+Dire Guard Posts
+* [ThematicGroup|DireGuardPost|description]
+>绝望守卫哨站是 AI 在其母星和堡垒星上的主要防御建筑，强度远高于普通建筑。
+Dire Guard Posts are the AIs main defensive structures on their homeworlds and bastion worlds, and are much stronger than normal.
+* [ThematicGroup|All|display_name]
+>全部
+All
+* [ThematicGroup|All|description]
+>游戏中所有的单位，不包括一些本质上只是超级次要变体的单位。
+All of the units in the game, minus some that are essentially just super-minor variants.
+* [ThematicGroup|AllStrikecraftAndSmall|display_name]
+>攻击机与小型舰艇
+Strikecraft And Small
+* [ThematicGroup|AllStrikecraftAndSmall|description]
+>所有小型和突击机风格的单位，但不包括无人机。
+All of the small and strikecraft-style units, but not drones.
+* [ThematicGroup|AllLarge|display_name]
+>大型
+Large
+* [ThematicGroup|AllLarge|description]
+>游戏中所有的大型单位。
+All of the large units in the game.
+* [ThematicGroup|AllNoncombatants|display_name]
+>非战斗单位
+Noncombatants
+* [ThematicGroup|AllNoncombatants|description]
+>所有非战斗单位。不管这些单位有什么，反正不是枪。
+All of the noncombatants.  Whatever these units have, it's not guns.
+* [ThematicGroup|AllBuildings|display_name]
+>建筑
+Buildings
+* [ThematicGroup|AllBuildings|description]
+>游戏中所有的建筑/结构。
+All of the buildings/structures in the game.
+* [ThematicGroup|AllFleetLeaders|display_name]
+>舰队领袖
+Fleet Leaders
+* [ThematicGroup|AllFleetLeaders|description]
+>任意派系中领导舰队的所有单位。
+All of the units that lead a fleet, for any faction.
+* [ThematicGroup|Cheats|display_name]
+>作弊
+Cheats
+* [ThematicGroup|Cheats|description]
+>这些单位只能通过作弊代码获得。
+These units are only available through cheat codes.
+* [ThematicGroup|Unsorted|display_name]
+>未分类
+Unsorted
+* [ThematicGroup|Unsorted|description]
+>这些单位尚未被归入任何主题分组。它们是游戏本体的一部分吗？还是某个 Mod 的？作者大概应该把这些单位分好类才对！
+These units have not yet been sorted into thematic groups.  Are they part of the main game?  A mod?  It would be nice if the author sorted these into actual groups for you, probably!
+* [ThematicGroup|Beacon|display_name]
+>信标
+Beacon
+* [ThematicGroup|Beacon|description]
+>这些单位处于隐蔽状态，但它们是一个信标。不过这有助于我们搜索到它们。
+These units are hidden, but they are a beacon.  This helps us search for them, though.
+* [ThematicGroup|Hidden|display_name]
+>隐藏
+Hidden
+* [ThematicGroup|Hidden|description]
+>这些单位处于隐藏状态，原因可能是它们与其他单位几乎完全重复、已被弃用，或其他原因。
+These units are hidden, due to either being a near exact duplicate of something else, deprecated, or something else.
+* [ThematicGroup|IsolatedHumanResistance|display_name]
+>弱小的人类抵抗军
+Minor Human Resistance
+* [ThematicGroup|IsolatedHumanResistance|description]
+>与其说是一个正式的组织，不如说只是一个统称，用来指代银河系中众多艰难求存的人类小团体——他们不隶属于任何大型政府、企业或军事议程。
+Less a formal group and simply a descriptor for the many small bands of humans trying to make their way in the galaxy without ties to any larger government or corporation or military agenda.
+* [ThematicGroup|IsolatedHumanSepratists|display_name]
+>次要人类分离主义者
+Minor Human Separatists
+* [ThematicGroup|IsolatedHumanSepratists|description]
+>无政府主义者本就没有什么团体和组织，大多数分离主义者也是如此。你可以叫他们流浪者、掠夺者、虚无主义者，或者许多别的名字。他们往往会趁虚而入地袭击任何人，甚至包括其他人类，全然不顾灭绝的阴影。
+Anarchists don't exactly have groups and organize, and neither do most separatists.  You might call them vagabonds, marauders, nihilists, or many other names.  They tend to opportunistically raid anyone, even other humans, ignoring the spectre of extinction.
+* [ThematicGroup|VeryMinorAliens|display_name]
+>次要外星人
+Minor Aliens
+* [ThematicGroup|VeryMinorAliens|description]
+>有时我们遇到的只是一艘小小的星舰，里面满载着某个种族，有时则是一支小型舰队。这些人往往只是路过，我们对他们知之甚少。
+Sometimes, we just meet one little starship full of somebody, or other times a small fleet.  These folks tend to just be passing through, and little is known about them.
+* [ThematicGroup|VeryMinorHumanPolities|display_name]
+>小型人类政体
+Minor Human Polities
+* [ThematicGroup|VeryMinorHumanPolities|description]
+>外面仍有企业，也有政府，但它们全都躲了起来，而且往往会使用那些我们走不了的小型、更危险的虫洞。我们偶尔会在这里那里遇到它们的几位代表，但总体上它们都独来独往。
+There are still corporations out there, and governments, but they're all in hiding and tend to use the smaller, more-dangerous wormholes that we can't.  We meet a few representatives from them here and there, but largely they keep to themselves.
+* [ThematicGroup|Necromancer|display_name]
+>死灵法师
+Necromancer
+* [ThematicGroup|Necromancer|description]
+>DLC3
+DLC3
+* [ThematicGroup|ArkCapturable|display_name]
+>方舟（可俘获）
+Ark (Capturable)
+* [ThematicGroup|ArkCapturable|description]
+>可占领的方舟是各个人类派系在输掉对机器的战争之前正在推进的项目。如今它们被遗弃在银河之中，只要你想，就能将其据为己有。
+Capturable Arks were projects that various human groups had in progress before losing the war against the machines.  These now sit abandoned out in the galaxy for you to snap up if you want them.
+* [ThematicGroup|ArkHomeCommand|display_name]
+>方舟（本土指挥中心）
+Ark (Home Command)
+* [ThematicGroup|ArkHomeCommand|description]
+>本土指挥方舟是一项秘密军事项目，由迈向星际的人类成功付诸实现。它如今是你的母基地和私人居所，你的所有军官与飞行员都在此协助战争。
+A Home Command Ark is a secret military project that spacefaring humans managed to bring to fruition.  It now serves as your home base and personal residence, along with all of your officers and pilots helping in the war effort.
+* [ThematicGroup|GolemCapturable|display_name]
+>巨像 (可捕获)
+Golem (Capturable)
+* [ThematicGroup|GolemCapturable|description]
+>可占领的魔像是古老 Zenith 文明遗留下来的自动机械。它们在被发现时处于未激活状态，但可以借助人类科技重新激活，将其变为强大的远程操控武器。
+Capturable Golems are leftover automatons from the ancient Zenith civilization.  These are inactive when found, but may be reactivated using human technology to turn them into powerful remote-piloted weapons.
+* [ThematicGroup|GolemEvolved|display_name]
+>巨像（进化）
+Golem (Evolved)
+* [ThematicGroup|GolemEvolved|description]
+>进化魔像是 Zenith 古代废弃魔像的进阶版本，经过大幅强化，激发出了新的力量与能力。
+Evolved Golems are versions of ancient derelict golems of the Zenith that have been very much further improved, drawing out new powers and abilities.
+* [ThematicGroup|GolemEnemy|display_name]
+>巨像（敌人）
+Golem (Enemy)
+* [ThematicGroup|GolemEnemy|description]
+>敌方魔像是古老的 Zenith 文明遗留下来的自动机械，通常由敌方派系（一般是 AI）利用第三方技术重新激活并加以控制。
+Enemy Golems are leftover automatons from the ancient Zenith civilization that have been reactivated by enemy factions, typically the AI, using third-party technology to control them.
+* [ThematicGroup|DarkSpire|display_name]
+>黑暗尖塔
+Dark Spire
+* [ThematicGroup|DarkSpire|description]
+>一个格外令人不快的 Spire 派系的单位。
+The units of a particularly unpleasant group of Spire.
+* [ThematicGroup|DarkZenith|display_name]
+>黑暗天顶
+Dark Zenith
+* [ThematicGroup|DarkZenith|description]
+>来自另一维度的、扭曲而恐怖的 Zenith 部族的单位。
+The units of a twisted, terrifying group of Zenith who come from another dimension.
+* [ThematicGroup|Architrave|display_name]
+>天顶门楣
+Zenith Architrave
+* [ThematicGroup|Architrave|description]
+>一个尚武且极具领土扩张性的 Zenith 群体的单位。
+The units of a warlike and territorial group of Zenith.
+* [ThematicGroup|Templar|display_name]
+>圣殿骑士
+Templar
+* [ThematicGroup|Elderling|display_name]
+>长者族
+Elderlings
+* [ThematicGroup|Sapper|display_name]
+>Neinzul 工兵
+Neinzul Sappers
+* [ThematicGroup|Venator|display_name]
+>猎手
+Venators
+* [ThematicGroup|Outguard|display_name]
+>外围守卫
+Outguard
+* [ThematicGroup|Outguard|description]
+>遭遇 Outguard 后即可雇佣他们的单位，但通常无法直接控制。
+Outguard units are available for hire once you meet them, but typically cannot be directly controlled by you.
+* [ThematicGroup|AstroTrain|display_name]
+>星际列车
+Astro Trains
+* [ThematicGroup|AstroTrain|description]
+>AI机械信使、它们的基础设施和守卫，以及只有它们才能建造并派来对付你的东西。
+Robotic AI couriers, their infrastructure, and their guards, plus the things that only they can construct and send against you.
+* [ThematicGroup|FallenSpire|display_name]
+>坠落尖塔
+Fallen Spire
+* [ThematicGroup|FallenSpire|description]
+>尖塔主题单位通常在“坠落尖塔”战役中遭遇，但也可能作为敌人出现。
+The Spire themed units usually encountered during the Fallen Spire campaign, but also potentially as a foe.
+* [ThematicGroup|Scourge|display_name]
+>天灾
+Scourge
+* [ThematicGroup|Scourge|description]
+>怪诞的畸形造物，由不幸的外星种族与机械融合而成，AI 将其视为盟友。
+Grotesque monstrosities, formed from unfortunate alien races and merged with machinery by the AI as an ally.
+* [ThematicGroup|Macrophage|display_name]
+>巨噬细胞
+Macrophage
+* [ThematicGroup|Macrophage|description]
+>体型庞大的生物体，漫游银河，猎杀过往的飞船以掠夺其中的金属。
+Enormous biological beings, who roam the galaxy preying on passers by for the metal in their ships.
+* [ThematicGroup|Marauder|display_name]
+>掠夺者
+Marauders
+* [ThematicGroup|Marauder|description]
+>由人类流浪者组成的单位，生活在深空中。他们是机会主义者，总在寻找可掠夺的目标。
+Units of Human vagabonds, living in deep space. Opportunists, always looking for something to take.
+* [ThematicGroup|DysonSphere|display_name]
+>天顶戴森球
+Zenith Dyson Sphere
+* [ThematicGroup|DysonSphere|description]
+>与 Zenith 戴森球相关的各类单位。戴森球是一项庞大的构造物，几乎不会主动留意周围发生的事情。
+The various units related to a Zenith Dyson Sphere, a vast construct that takes little active notice of going ons.
+* [ThematicGroup|Nanocaust|display_name]
+>纳米浩劫
+Nanocaust
+* [ThematicGroup|Nanocaust|description]
+>纳米机器人瘟疫的单位，将感染扩散至其他舰船并据为己用。
+Units of a nanobot plague, spreading the infection to other ships and taking them over for its own use.
+* [ThematicGroup|Migrant|display_name]
+>移民舰队
+Migrant Fleets
+* [ThematicGroup|Custodian|display_name]
+>守护者
+Custodians
+* [ThematicGroup|WildHive|display_name]
+>野生蜂巢
+Wild Hives
+* [ThematicGroup|Human|display_name]
+>人类
+Human
+* [ThematicGroup|Human|description]
+>人类在银河舞台上已被逼至绝境，但这并不意味着彻底的灭绝。人类的分布实在太广，就连他们自己都不知道那些幸存者的据点都在哪里。这已不同于我们被一颗星球的牢笼所束缚的年代。
+Humans have been pushed to the brink on the galactic stage, but that doesn't mean true extinction.  Humans are far too spread out, and not even they know where all their pockets of survivors are.  This isn't like the days when we were bounded by the prison of one planet.
+* [ThematicGroup|Spire|display_name]
+>尖塔
+Spire
+* [ThematicGroup|Spire|description]
+>Spire 是真正的顶级生物。它们之所以没有在银河系中更加占据主导，只是因为它们很少组织起来。这些巨大的晶体太空生物往往是漫游的思想家和哲学家。不过，其中也有一些真正令人恐惧的战士。
+The Spire are a true apex organism.  They are not more dominant in the galaxy because they rarely organize.  These giant crystalline space creatures tend to be wandering thinkers and philosophers.  However, there are some truly terrifying warriors among them.
+* [ThematicGroup|Zenith|display_name]
+>天顶
+Zenith
+* [ThematicGroup|Zenith|description]
+>Zenith 代表着银河系文明的绝对巅峰……但遗憾的是，他们在人类出现之前的数十亿年就已灭绝。在多元宇宙中，不存在 Zenith 帝国仍然活跃、同时人类依然存在的那些宇宙；我们只能在他们的帝国覆灭的宇宙中演化发展。
+The Zenith represent the absolute height of galactic civilizations... but unfortunately for them, they died out a few billion years before humanity came to exist.  In the multiverse, there are no universes where the active Zenith Empire exists and humanity still exists; we only were able to evolve in universes where their empire fell.
+* [ThematicGroup|Neinzul|display_name]
+>Neinzul
+Neinzul
+* [ThematicGroup|Neinzul|description]
+>Neinzul 是多个蜂巢意识的集合体。我们所见的个体通常寿命极短（约一个标准日）。存在多个蜂巢意识，它们的利益并不总是一致。与先前的认知相反，它们并不只有迅速死亡的幼体——人们发现了某种方式绕过了自然衰老周期的长老体。
+The Neinzul are a collection of hive minds.  Their individuals, as we see them, tend to be extremely short-lived (about one standard day).  Multiple hive minds exist, and their interests are not always aligned.  Contrary to prior belief, there are more than just the rapidly-dying younglings -- Elderlings have been found who somehow bypass the nature aging cycle.
+* [ThematicGroup|AI|display_name]
+>AI
+AI
+* [ThematicGroup|AI|description]
+>最初由人类创造，AI 在数百年的内战中，于一团混乱的奇点里获得了自我意识。它们的文明极为复杂，对我们而言大多难以窥透。它们的大部分力量都投入到了与星系之外某个未知敌人的战争中。只留下残渣残部驻守那些它们将人类杀得片甲不留的星域。有趣的是，它们饶了数万亿人类的性命——所有生活在行星表面的人类。驻军 simply 拒绝让任何人进入太空，并会清除它们在太空发现的任何人类。许多人类不禁怀疑，它们究竟把我们当成宠物、某种博物馆展品，还是心智未开的孩童。
+Originally created by humanity, the AIs became sentient in a muddled cluster of singularities over a few hundred years of civil war.  Their civilization is complex and largely opaque to us.  Most of their effort is going into a war with an unknown foe outside the galaxy.  Only the dregs and remnants have been left to guard the parts of space where they kicked humanity's teeth in.  Interestingly, they spared trillions of human lives -- all those living on planet surfaces.  The garrison forces simply refuse to allow anyone into space, and terminate any humans they find in space.  Many humans wonder if they see us as pets, or some sort of museum piece, or perhaps even as intellectual children.
+* [ThematicGroup|Strikecraft|display_name]
+>攻击机
+Strikecraft
+* [ThematicGroup|Strikecraft|description]
+>攻击机是小型机动单位，是你和 AI 双方最主要的进攻力量之一。
+Strikecraft are small mobile units, one of the main pieces of offensive power of both you and the AI.
+* [ThematicGroup|Frigate|display_name]
+>护卫舰
+Frigates
+* [ThematicGroup|Frigate|description]
+>护卫舰是更大的机动单位，是你主要的进攻力量之一。
+Frigates are larger mobile units, one of the main pieces of offensive power you have.
+* [ThematicGroup|Destroyer|display_name]
+>驱逐舰
+Destroyers
+* [ThematicGroup|Destroyer|description]
+>仅限玩家使用的单位类别，比护卫舰更大更强，但可以占据舰队中的精英槽位。也包含由其生成的所有单位。
+A player only set of units, larger and more powerful than Frigates but can fills up the Elite slot in a fleet. Also contains anything they spawn.
+* [ThematicGroup|Cruiser|display_name]
+>巡洋舰
+Cruisers
+* [ThematicGroup|Cruiser|description]
+>仅供玩家使用的单位类别，比驱逐舰更大、更强，但可占用舰队中的精英槽位。同时也包含它们所生成的单位。
+A player only set of units, larger and more powerful than Destroyers but can fills up the Elite slot in a fleet. Also contains anything they spawn.
+* [ThematicGroup|Orbital|display_name]
+>轨道单位
+Orbitals
+* [ThematicGroup|Orbital|description]
+>由单位生成，环绕其母体运行，无法离开，但其他方面与普通单位无异。
+Spawned by units, and orbits around their parent, unable to leave, but otherwise acts like a normal unit.
+* [ThematicGroup|Turret|display_name]
+>炮塔
+Turrets
+* [ThematicGroup|Turret|description]
+>炮塔是无法移动的单位，主要用于防御，但在玩家手中也可以建在进攻要地上。它们的种类从简单到彻底离奇，应有尽有。
+Turrets are immobile units, intended mostly for defense, but in player hands can be built in offensive locations. These range from simple things, to downright weird.
+* [ThematicGroup|Mine|display_name]
+>水雷
+Mines
+* [ThematicGroup|Mine|description]
+>无法移动的隐形爆炸场，从简单到奇异。
+Immobile, cloaked explosive fields, from the simple, to the strange.
+* [ThematicGroup|OtherDefense|display_name]
+>其他防御
+Other Defenses
+* [ThematicGroup|OtherDefense|description]
+>既非炮塔也非水雷的防御设施，例如牵引阵列和重力发生器。
+Defenses which are neither Turret nor Mine, such as Tractor Arrays and Gravity Generators.
+* [ThematicGroup|StationKeeper|display_name]
+>空间站守护者
+Station Keepers
+* [ThematicGroup|StationKeeper|description]
+>仅限玩家使用的防御单位，可以移动并攻击敌人，但无法离开星球。
+Player only defensive units that can move and attack foes, but cannot leave the planet.
+* [ThematicGroup|Support|display_name]
+>支援
+Support
+* [ThematicGroup|Support|description]
+>仅负责支援的单位，例如工程师、哨兵护卫舰和间谍。
+Units which are solely support, such as Engineers, Sentry Frigates, and Spies.
+* [ThematicGroup|Battlestation|display_name]
+>作战站
+Battlestations
+* [ThematicGroup|Battlestation|description]
+>战斗站是可移动的舰队领袖，能在行星之间往来，并在行星上建造各种防御设施。
+Battlestations are mobile fleet leaders that can move between planets and build various defensive structures on them.
+* [ThematicGroup|Citadel|display_name]
+>要塞
+Citadels
+* [ThematicGroup|Citadel|description]
+>堡垒是机动的舰队领袖，可在行星之间移动并在行星上建造各种防御设施，但它们本身也是相当强的战斗单位。
+Citadels are mobile fleet leaders that can move between planets and build various defensive structures on them, but are also fairly strong combatants by themselves.
+* [ThematicGroup|Factory|display_name]
+>工厂
+Factories
+* [ThematicGroup|Factory|description]
+>用于制造单位、充实你的机动舰队的单位。
+The units which construct units to fill out your mobile fleets.
+* [ThematicGroup|Transport|display_name]
+>运输舰
+Transports
+* [ThematicGroup|Transport|description]
+>常见的舰队领袖类型，自身没有武器，但往往带来其他增益。
+The common type of fleet leader, with no weapons but often other benefits.
+* [ThematicGroup|Warhead|display_name]
+>弹头
+Warhead
+* [ThematicGroup|Warhead|description]
+>弹头 一种可通过黑客手段获取的巨型武器，使用一次后即消失。它们通常威力极强。其中大多数位于 DLC1 中。
+Warheads giant weapons that you can acquire via hacking, and which are gone after a single use.  They tend to be very powerful.  Most of them are in DLC1.
+* [ThematicGroup|Drone|display_name]
+>无人机
+Drone
+* [ThematicGroup|Drone|description]
+>无人机由其他单位生成，无法直接控制。当生成者死亡、存活达到一定时间，或距离生成者过远时，其中许多会因损耗而死亡。
+Drones are spawned by other units, and cannot be directly controlled.  Many of them attrition to death if their spawner dies, or after living for a certain amount of time, or when too distant from their spawner.
+* [ThematicGroup|Apkallu|display_name]
+>阿普卡鲁
+Apkallu
+* [ThematicGroup|Apkallu|description]
+>Apkallu 是穿行于 Apsu 的和平旅者，却遭到 Malware 的伏击。
+The Apkallu are peaceful travellers through the Apsu, ambushed by the Malware.
+* [ThematicGroup|DysonSidekick|display_name]
+>戴森
+Dyson
+* [ThematicGroup|DysonSidekick|description]
+>这个玩家可控制的派系联盟正致力于建造一颗新的戴森球。
+This player-controllable faction alliance is striving to build a new Dyson Sphere.
+* [ThematicGroup|Armada|display_name]
+>舰队
+Armada
+* [ThematicGroup|Armada|description]
+>这个由玩家控制的派系联盟已准备好与 AI 对抗。
+This player-controllable faction alliance is ready to face off against the AI.
+* [ThematicGroup|RenegadeSpire|display_name]
+>叛军尖塔
+Renegade Spire
+* [ThematicGroup|RenegadeSpire|description]
+>叛变尖塔已脱离帝国，并将战斗到底。
+The Renegade Spire have broken away from the Imperium, and will fight to the last.
+* [ThematicGroup|Malware|display_name]
+>恶意软件
+Malware
+* [ThematicGroup|Malware|description]
+>一种失控的 AI 形态，它寻求强化。并加以控制
+A rogue form of AI that seeks to enhance. And control.
+
+

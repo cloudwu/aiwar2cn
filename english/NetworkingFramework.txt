@@ -1,0 +1,137 @@
+* [NetworkingFramework|LiteNet|display_name]
+><color=#ffd965>S级：</color>直连 IP：LiteNetLib
+<![CDATA[<color=#ffd965>S-Tier:</color> Direct IP: LiteNetLib]]>
+* [NetworkingFramework|LiteNet|abbreviation]
+>直连 IP：LiteNet
+Direct IP: LiteNet
+* [NetworkingFramework|LiteNet|description]
+>这会在客户端与主机之间建立直接连接，可能是最快的方案。如果你处于局域网中，这无疑是速度最快的。
+>
+>根据主机路由器的配置，NAT 穿透可能可以直接生效，也可能需要主机设置端口转发（这对大多数人来说很麻烦）。可以试试这个方案，如果无需端口转发（那是只有主机端才需设置的选项）就能正常工作，那就太好了。这将是你能获得的最快的网络方式，因为它是直连的。
+>
+>如果这个方案无法立即生效，你可以学习如何为主机的路由器设置端口转发，或者大家可以一起用 VPN 联机，或者改用其他网络框架。
+>
+>如果你和朋友设置了像 Hamachi 或 Tunngle 这样的 VPN，那么你可以像局域网一样通过它联机，但相比直连会带来明显的速度下降（部分源于加密，部分源于可能使用了中继服务器）。
+>
+>所有数据都通过你所请求的那一个 UDP 端口发送（它使用多个通道来确保数据不会堵塞），所以防火墙只需开放该端口即可。
+This makes a direct connection from the clients to the host, and is likely the fastest solution.  Certainly if you are on a LAN, this is by far the fastest.  
+              
+Depending on the configuration of the host's router, NAT punch through may work, or the host might have to set up port forwarding (which is a hassle to most people).  Give this a shot and if it works without port forwarding (that's a host-only setting), then awesome.  This would be the fastest networking you can get, as it's direct.
+
+If this doesn't work immediately, then you can either learn how to set up port forwarding for the host's router, or your can hop on a VPN together, or you can use a different networking framework.
+              
+If you have set up a VPN like Hamachi or Tunngle with a friend, then you can play over that as if it was a LAN, but it introduces significant slowdown compared to a direct connection (partly because of encryption, and partly because of potentially using relay servers).
+
+All data is sent on the single UDP port you have requested (it uses multiple channels to make sure data does not clog up), so that is all you have to have open on your firewall.
+* [NetworkingFramework|LiteNet|client_connect_tooltip]
+>通过 IP 地址连接到主机。主机必须已经通过 LiteNet 框架开启了多人游戏会话。
+>
+>如果你和主机处于同一局域网，这是最佳选择，但该框架会尝试对主机进行 NAT 穿透。作为客户端，你无需进行任何特殊配置。这可能比其他联网方式更快，但设置起来也更麻烦。
+Connect to a host by IP address.  They must have already started a multiplayer session via the LiteNet framework.
+              
+This is best if you are on a LAN together, but this framework will attempt NAT punchthrough on the host.  There is nothing special you need to configure as a client.  This can be faster than other networking options, but also more of a hassle to set up.
+* [NetworkingFramework|LiteNet|client_connect_window_text]
+>如果你通过互联网联机，主机需要将他的公网 IP 地址告诉你，他可以在游戏中查看（大厅里或暂停菜单中）。
+>
+>如果你们通过局域网或 VPN 联机，他需要将他的某个本地 IP 地址告诉你，同样可以在上述位置查看。
+>
+>你和主机的软件防火墙都必须允许 AI 战争 2 通过它们进行连接。
+If you are playing across the Internet, the host will need to give you their Public IP Address, which they can find in the game (in the lobby, or in the escape menu).
+
+If you are playing across a LAN or VPN, they will need to give you one of their Local IP Addresses, which they can also find in the same places.
+
+Both you and the host need to make sure any software firewalls have given permission to AI War 2 to connect through them.
+* [NetworkingFramework|SteamMultiSocketsDirect|display_name]
+><color=#59bafe>B 级：</color>Steam 多端口（直连）
+<![CDATA[<color=#59bafe>B-Tier:</color> Steam Multi-Port (Direct)]]>
+* [NetworkingFramework|SteamMultiSocketsDirect|abbreviation]
+>Steam M-Port 直连
+Steam M-Port Direct
+* [NetworkingFramework|SteamMultiSocketsDirect|description]
+>这是目前最新、最可靠的 Steam 网络框架，它在主机与客户端之间建立直接连接，但需要主机把自己的 IP 地址分享给客户端，这 somewhat 麻烦。
+>
+>              
+>如果你发现用这种方式无法连接，可能需要改用 Valve 的中继服务器（Steam Sockets Relay）。如果那样延迟太高，那么最快的选择是使用 LiteNetLib 进行直接 IP 连接，并在必要时为主机配置端口转发。
+>
+>如果这种网络方式没有响应（连接在几秒后超时），或者出现主机或客户端每次卡顿几秒之类的性能问题，那么最好切换到 LiteNet。这可能是 Steam 中某种权限验证的问题（希望这种情况很少发生）。
+>
+>请注意！它不会只使用所选的那个端口（例如 32300），而是会使用该端口再加五个端口（即 32300 到 32305）。这是因为 Steam 不支持在单个端口上进行多通道数据传输。
+This is the most modern and reliable Steam networking framework, and it forms a direct connection between host and client, but it requires the host to share their IP address with the clients, which is a minor hassle.
+              
+If you find that you are unable to connect with this method, then you may need to use Valve's relay servers (Steam Sockets Relay).  If that is too laggy, then the fastest option is to use LiteNetLib for direct IP connection, and then configure port forwarding on the host if required.
+
+If this networking method is non-responsive (connection timing out after a few moments), or has performance problems like the host or client freezing for a few moments at a time, then it's probably best to switch to LiteNet.  It's some sort of hopefully-rare permissions validation thing in Steam.
+
+PLEASE NOTE!  Rather than just using the selected port (for example, 32300), it uses that port plus five more (so, 32300 to 32305).  This is because Steam does not support multi-channel data on a single port.
+* [NetworkingFramework|SteamMultiSocketsDirect|client_connect_tooltip]
+>通过 IP 地址连接到主机。主机必须已经通过 Steam Sockets (Direct) 框架开启了多人游戏会话。
+>
+>这通常比中继网络快得多，除非你和你的朋友恰好都住在 Valve 数据中心附近。无论作为客户端还是主机，你都不需要进行任何特殊配置，但如果 Steam 无法促成直接连接，你就需要切换到中继版本。这应该是 Steam 网络中最快、最可靠的方式。
+Connect to a host by IP address.  They must have already started a multiplayer session via the Steam Sockets (Direct) framework.
+              
+This is typically much faster than relayed networking, unless you and your friends all happen to live close to Valve datacenters.  There is nothing special you need to configure as a client or the host, but if Steam is unable to broker a direct connection, you will need to switch to the relayed version.  This should be the fastest and most reliable form of Steam networking.
+* [NetworkingFramework|SteamMultiSocketsDirect|client_connect_window_text]
+>主机需要把他们的公网 IP 地址告诉你，他们可以在游戏中找到该地址（在大厅里，或在退出菜单中）。
+>
+>如果你们是在局域网或 VPN 中进行游戏，他们需要把其中一个本地 IP 地址告诉你，同样可以在上述位置找到。
+>
+>部分客户端通过本地 IP 连接、其他客户端通过公网 IP 连接，这都没有问题。
+The host will need to give you their Public IP Address, which they can find in the game (in the lobby, or in the escape menu).
+
+If you are playing across a LAN or VPN, they will need to give you one of their Local IP Addresses, which they can also find in the same places.
+
+It's fine if some clients connect via Local IP and others connect via public IP.
+* [NetworkingFramework|SteamMultiSocketsRelay|display_name]
+><color=#ab78ba>C 级：</color>Steam 多端口（中继）
+<![CDATA[<color=#ab78ba>C-Tier:</color> Steam Multi-Port (Relayed)]]>
+* [NetworkingFramework|SteamMultiSocketsRelay|abbreviation]
+>Steam M-Port 中继
+Steam M-Port Relay
+* [NetworkingFramework|SteamMultiSocketsRelay|description]
+>这是最现代化、最可靠的 Steam 网络框架，但此特定版本会将所有数据通过 Valve 的网络进行路由。
+>
+>如果你遇到严重的延迟，或许应该切换到 Steam Sockets Direct 方式，或者更好的选择是 LiteNetLib。这种中继方式游玩时，游戏会在等待 Steam 客户端响应时出现卡顿，以及诸如此类令人不快的情况。
+>
+>其他方式需要通过 IP 地址连接，但不经过 Valve 的服务器，因此根据你与朋友相对于 Valve 数据中心以及彼此所在的位置，速度可能会快得多。
+>
+>如果此网络方式没有响应（连接在几秒后超时、卡顿等），请改用更好的框架。我们希望它能表现得更好，但事实就是如此。
+This is the most modern and reliable Steam networking framework, but this particular version of it will route all data through Valve's network.
+              
+If you are experiencing a lot of lag, then you may wish to switch to the Steam Sockets Direct method, or better yet LiteNetLib.  This relayed method of playing is known for sometimes causing freezing of the game while it waits for the steam client to respond, and other un-fun things like that.
+
+The other methods require connection by IP address, but does not go through Valve's servers and thus can be substantially faster depending on where you and your friends live relative to Valve datacenters and one another.
+
+If this networking method is non-responsive (connection timing out after a few moments, freezing, etc), then please use a better framework.  We wish this worked better, but it is what it is.
+* [NetworkingFramework|SteamMultiSocketsRelay|client_connect_tooltip]
+>从好友列表中选择一个主机进行连接。对方必须已通过 Steam 网络开启了多人游戏会话。
+Connect to a host by choosing from your friends list.  They must have already started a multiplayer session via the Steam network.
+* [NetworkingFramework|GOG|display_name]
+><color=#ffd965>S 级：</color> GOG 网络
+<![CDATA[<color=#ffd965>S-Tier:</color> GOG Networking]]>
+* [NetworkingFramework|GOG|abbreviation]
+>GOG
+GOG
+* [NetworkingFramework|GOG|description]
+>如果你通过 GOG 游玩，并且是在互联网上联机，那么这几乎肯定是首选方案。GOG 会为你处理 NAT 穿透，若穿透失败，它还会提供中继服务器。
+>    
+>缺点主要是你只能与其他 GOG 和 Steam 玩家联机，而且必须联网——如果你身处林间小屋，在无法访问互联网的私人局域网中，那么使用局域网方案当然是更合适的选择。
+If you are playing via GOG, and you're playing across the internet, then this is almost definitely the way to go.  GOG handles NAT punch through for you, and if that fails it provides relay servers.
+    
+The downside is mainly that you can only play with other GOG and Steam users, and you need to be on the internet -- if you're on a private LAN with no internet access at a woodland cabin, then using a LAN solution of course is going to be your preferred option.
+* [NetworkingFramework|GOG|client_connect_tooltip]
+>从好友列表中选择一名主机进行连接。对方必须已通过 GOG Galaxy 网络开启了多人游戏会话。
+Connect to a host by choosing from your friends list.  They must have already started a multiplayer session via the GOG Galaxy network.
+* [NetworkingFramework|NullHandler|display_name]
+>无网络
+No Networking
+* [NetworkingFramework|NullHandler|abbreviation]
+>空
+Null
+* [NetworkingFramework|NullHandler|description]
+>如果你想确保游戏不会打开任何端口（例如你正在玩单人模式，或者不希望有任何网络连接），那么就该选这个选项。
+If you want to make sure your game isn't opening any ports, because for instance you're playing single-player or otherwise don't want any connections, this is the way to go.
+* [NetworkingFramework|NullHandler|client_connect_tooltip]
+>“Null Socket”不允许你连接到其他玩家
+The 'Null Socket' will not let you connect to others.
+
+

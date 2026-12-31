@@ -1,0 +1,329 @@
+* [OutguardGroups|Spire Archivist|display_name]
+>尖塔档案员
+Spire Archivist
+* [OutguardGroups|Spire Archivist|description]
+>在数十年的沉寂之后，一位叛逃的科学家联系了我们，提供了强大的尖塔科技来保卫我们的行星。然而，驱动这些防御所需的能量极为庞大，我们只能将其维持有限的时间。
+After decades of silence, a rogue scientist has contacted us, offering potent spire technology to defend our planets. The power required to fuel these defenses is immense, however, and we can only keep them up for a limited time.
+* [OutguardGroups|Hydral Hobbyist|display_name]
+>Hydral 爱好者
+Hydral Hobbyist
+* [OutguardGroups|Hydral Hobbyist|description]
+>我们收到了一位仅以 Hydran 自称的存在提供的援助邀约。他们的舰船似乎攻击力薄弱，却塞满了瘫痪弹和冗余系统。
+We have received an offer of assistance by one who simply goes by Hydran. Their ship seems to be weak on offensive power, but is filled to the brim with paralyzing shots and redundancy systems.
+* [OutguardGroups|Democratic Demolitionists|display_name]
+>民主爆破者
+Democratic Demolitionists
+* [OutguardGroups|Democratic Demolitionists|description]
+>这个派系的首领手头只有榴弹发射器舰船和炮塔的图纸。他得出了唯一合理的结论，于是造出了数百个这样的东西。
+The leader of this group was stuck with nothing but grenade launcher ship and turret schematics. He took the only logical conclusion and built hundreds of them.
+* [OutguardGroups|Arnaud de Cervole|display_name]
+>Arnaud de Cervole
+Arnaud de Cervole
+* [OutguardGroups|Arnaud de Cervole|description]
+>Arnaud 的家人被 AI 感染的袋熊吃掉后，他变成了一位稳妥谨慎的领袖。他率领着一群 Aggressor 和 Paralyzer，巡逻附近的盟友星球。
+Arnaud became a safe and cautious leader after his family was eaten by AI-infested wombats. He leads a pack of Aggressors and Paralysers who will patrol nearby allied planets.
+* [OutguardGroups|Lobar the Wolf|display_name]
+>洛巴之狼
+Lobar the Wolf
+* [OutguardGroups|Lobar the Wolf|description]
+>Lobar 及其部下对 AI 怀有刻骨仇恨，会攻击 AI 的星球，使用 Vanguard 与重型聚变轰炸机的混合编队。
+Lobar and his group hate the AI with a passion and will attack AI planets, using a mix of Vanguards and Heavy Fusion Bombers.
+* [OutguardGroups|Xenophon|display_name]
+>色诺芬
+Xenophon
+* [OutguardGroups|Xenophon|description]
+>Xenophon 和他的人每次完成任务后都只想回家，因此他们会在第一场战斗后就跃迁撤离。他们使用 Porcupine 与 MLRS 护卫舰的混编舰队。
+Xenophon and his men just want to get home again after each job, and as such will warp out after their first battle. They use a mix of Porcupines and MLRS Corvettes.
+* [OutguardGroups|Prufrock's Partisans|display_name]
+>Prufrock 的游击队
+Prufrock's Partisans
+* [OutguardGroups|Prufrock's Partisans|description]
+>Prufrock 擅长用成群的诱饵无人机分散 AI 的注意力。
+Prufrock is an expert at distracting the AI with swarms of decoy drones.
+* [OutguardGroups|Hereward the Wake|display_name]
+>醒者赫里沃德
+Hereward the Wake
+* [OutguardGroups|Hereward the Wake|description]
+>防御专家，Hereward 将率领他的舰队，指挥一群迅猛龙巡逻附近的星球。
+A defensive specialist, Hereward will lead his group in patrolling nearby planets using a group of Velociraptors.
+* [OutguardGroups|Kosciuszko Fortifications Inc|display_name]
+>Kosciuszko 要塞公司
+Kosciuszko Fortifications Inc
+* [OutguardGroups|Kosciuszko Fortifications Inc|description]
+>Kosciuszko 是一名炮塔专家，并自带防御工事。
+Kosciuszko is a turret specialist, and brings his own defensive emplacements.
+* [OutguardGroups|War Harvesters|display_name]
+>战争采集器
+War Harvesters
+* [OutguardGroups|War Harvesters|description]
+>从另一支抵抗组织购买一组战争采集器机器人。这些机器人会从目标身上采集金属，并通过废料炮将其输送给你。它们将永久处于你的指挥之下。
+Purchase a group of War Harvester bots from a fellow resistance group. These bots harvest metal from their targets and grant it to you using their scrap cannons. These are put under your command permanently.
+* [OutguardGroups|War Siegers|display_name]
+>战争围攻者
+War Siegers
+* [OutguardGroups|War Siegers|description]
+>从另一支抵抗组织购买一组 War Sieger 机器人。这些机器人配备速射等离子炮，可在远距离造成毁灭性打击。它们将永久处于你的指挥之下。
+Purchase a group of War Sieger bots from a fellow resistance group. These bots wield a rapid fire plasma cannon for long range devastation. These are put under your command permanently.
+* [OutguardGroups|Automated Firesupport|display_name]
+>自动化火力支援
+Automated Firesupport
+* [OutguardGroups|Automated Firesupport|description]
+>一群流浪者激活了一座废弃的无人机工厂，愿意为你提供一支临时的狙击手与哨兵炮艇部队。
+A group of vagabonds have activated an abandoned drone factory, and are willing to supply you with a temporary force of Sniper and Sentinel Gunboat units.
+* [OutguardGroups|Automated Shredders|display_name]
+>自动粉碎者
+Automated Shredders
+* [OutguardGroups|Automated Shredders|description]
+>一群流浪者激活了一座废弃的无人机工厂，愿意为你提供一支由 Gangsaw 和 Vampire 单位组成的临时部队。
+A group of vagabonds have activated an abandoned drone factory, and are willing to supply you with a temporary force of Gangsaw and Vampire units.
+* [OutguardGroups|Automated Construction Swarm|display_name]
+>自动化建造蜂群
+Automated Construction Swarm
+* [OutguardGroups|Automated Construction Swarm|description]
+>一群流浪者激活了一座废弃的无人机工厂，愿意为你提供一支临时的改装工程机器人部队，这些机器人在死亡时会生成更小的复制体。
+A group of vagabonds have activated an abandoned drone factory, and are willing to supply you with a temporary force of modified construction bots, that spawn smaller copies on death.
+* [OutguardGroups|Anvil Securities|display_name]
+>铁砧证券
+Anvil Securities
+* [OutguardGroups|Anvil Securities|description]
+>在当前战争爆发之前，他们曾是一家国防承包商。如今，只要价钱合适，他们就会用自家的力场护卫舰和蜘蛛帮助防守附近的友好星球与中立星球。
+Before the current war, they used to be a defense contractor. Now, for a price they'll help defend nearby friendly and neutral planets with their Forcefield Frigates and Spiders.
+* [OutguardGroups|Sabre Company|display_name]
+>军刀连
+Sabre Company
+* [OutguardGroups|Sabre Company|description]
+>这家军事公司从战争之初就已叛离，只要价钱合适，就会派遣一队脉冲星坦克。
+This military company, gone rogue from the start of the war, will, for a price, send a group of Pulsar Tanks.
+* [OutguardGroups|ShadesofHades|display_name]
+>哈迪斯的阴影
+Shades of Hades
+* [OutguardGroups|ShadesofHades|description]
+>哈迪斯的幽影是一支精锐而行踪诡秘的突袭打击部队，由幽影舰、精锐的幻灵护卫舰以及一个强化型蜃景营组成。他们偏好打了就跑的战术，不会久留。
+The Shades of Hades are an elite and elusive raiding strikeforce, comprising a team of Shades, elite Apparition frigates, and a battalion of enhanced Mirages. They prefer hit-and-run tactics and won't stick around long.
+* [OutguardGroups|RagnarsBreachers|display_name]
+>拉格纳的爆破者
+Ragnar's Breachers
+* [OutguardGroups|RagnarsBreachers|description]
+>拉格纳本是一位才华出众的工程师，后来却落草为寇。他提出以自己的独特服务，换取对其过往盗窃行径的赦免。拉格纳言出必行，他提供了可自主部署的 Blitzkrieg 与 Makeshift 炮塔，能释放出自主无人机。这些炮塔在 AI 星球上建立滩头阵地时十分有效。
+A brilliant engineer-turned-pirate, Ragnar has offered his unique services in exchange for a pardon for his old, thieving ways. A man of his word, Ragnar has provided his self-deployable Blitzkrieg and Makeshift turrets that unleash autonomous drones. These are effective at setting up a beachhead on AI worlds.
+* [OutguardGroups|Hyperion|display_name]
+>海伯利昂
+Hyperion
+* [OutguardGroups|Hyperion|description]
+>海伯利昂要塞是 Vexian 大屠杀最后幸存者的家园。他们已立誓，在 AI 被击败之前绝不在任何新世界定居。海伯利昂配备一门强大的星爆光束炮，可同时向 10 个方向射击。
+The Hyperion Citadel is the home to the last survivors of the Vexian Massacre. They have pledged never to settle on a new world until the AI is defeated. The Hyperion boasts a powerful starburst beam cannon that shoots in 10 directions at once.
+* [OutguardGroups|HephaestusRecyclingIndustries|display_name]
+>赫菲斯托斯回收工业
+Hephaestus Recycling Industries
+* [OutguardGroups|HephaestusRecyclingIndustries|description]
+>赫菲斯托斯回收工业曾是一座利润丰厚的再加工厂，如今已转向支援战争。他们将提供一座堡垒级的破碎机炮塔，并配属一组改装的酸液炮塔与干扰炮塔，用来保卫我们的一颗行星。
+Hephaestus Recycling Industries, once a lucrative reprocessing plant, has pivoted towards the war effort. They will lend a fortress-sized crusher turret with a complement of modified acid and jammer turrets to defend one of our planets.
+* [OutguardGroups|TrojanHorse|display_name]
+>特洛伊木马
+Trojan Horse
+* [OutguardGroups|TrojanHorse|description]
+>名副其实的特洛伊木马是一艘被俘获并改装的星际列车，能在 AI 领地内公然潜伏，同时收集邻近行星的侦察情报。五分钟后，特洛伊木马就会开始引来注意。被摧毁时，它会释放出特殊的“Hoplite 无人机”，拥有出色的伏击加成，巧妙地抢占先机。
+The aptly named Trojan Horse is a captured and retrofitted astrotrain, able to hide in plain sight in AI territory while gathering scout intel of neighboring planets. After five minutes, the Trojan Horse draws attention to itself. Upon destruction it releases special 'Hoplite Drones' that have exceptional ambush bonuses, masterfully seizing the element of surprise.
+* [OutguardGroups|DemetersCornucopia|display_name]
+>得墨忒尔的丰饶之角
+Demeter's Cornucopia
+* [OutguardGroups|DemetersCornucopia|description]
+>得墨忒尔矿业公司会出借他们的“丰饶之角”——一台最先进的金属采集器。只有在我们的金属经济需要提振时，才应呼叫这个 Outguard 的援助，否则它会在运作中缓慢地将自己震得散架，白白浪费。
+Demeter's Mining Emporium lends their 'Cornucopia,' a state-of-the-art metal harvester. We should only call the aid of this outguard when our metal economy needs a boost, or it will go to waste as it slowly shakes itself apart while active.
+* [OutguardGroups|TheMonarch|display_name]
+>君主
+The Monarch
+* [OutguardGroups|TheMonarch|description]
+>只有在极度绝望的情况下，人类才会去寻求邪恶的 Monarch 的帮助——一个痴迷于鳞翅目昆虫学的冷酷恶徒。但要说盟友，我们本可以找到更糟的。Monarch 将一座废弃的蜂巢巨像改造成了自己的巢穴，并配备了威力强大的闪电炮。但他真正的力量源自那些狂热的爪牙。他的“Murderflies”会成群扑向任何敢于反抗他的人，而他的二号人物 Viceroy 则时刻确保 Monarch 不会做出过于鲁莽的举动。
+Only in extreme desperation would humanity seek the aid of the nefarious Monarch, a ruthless villain with an obsession in Lepidopterology. But as far as allies go, we could do far worse. The Monarch has repurposed a derelict Hive Golem as his lair, armed with a powerful lightning cannon. But his true power derives from his fanatical minions. His 'Murderflies' will swarm any who would oppose him, and his number 2, the Viceroy, is always there to make sure the Monarch doesn't do anything too reckless.
+* [OutguardGroups|ZenithTrader|display_name]
+>Zenith 贸易商
+Zenith Trader
+* [OutguardGroups|ZenithTrader|description]
+>我们发现了 Zenith Trader 用来应答的通讯频率，可以短暂地将其召唤到我们的某个行星上。它只会停留很短的时间，所以我们必须迅速完成交易。
+We discovered the hailing frequency the Zenith Trader responds to, and can briefly summon it to one of our planets. It will only remain for a brief time, so we must be willing to make our dealings quickly.
+* [OutguardGroups|Voidcallers|display_name]
+>虚空召唤者
+Voidcallers
+* [OutguardGroups|Voidcallers|description]
+>唤虚者是神秘主义者与科学家结合而成的奇特群体，他们发现了曲速网格的隐秘特性。他们能利用这些知识为我们效力：在我们指定的引力井上暂时制造引力裂隙。这些裂隙只能存在一分钟，却会引发极其强烈的引力畸变，除引擎最强大的舰船外，其余舰船都会被减速，并且无法通过虫洞撤离。此外，裂隙的震中密度极高，凡是被其事件视界捕获的舰船，都会被吸向中心，被巨大的内爆之力碾成碎片。
+The Voidcallers are a strange mix of mystics and scientists who have discovered esoteric properties of the warp grid. They can use this knowledge to our assistance by temporarily creating gravitational rifts on gravity wells of our choosing. These rifts will last but a minute, but they will produce profound gravitational distortions that will slow all but the ships with the strongest engines and prevent them from leaving through wormholes. Moreover, the epicenter of the rift is so dense that ships caught in its event horizon will be pulled towards its center, crushed by tremendous implosive force.
+* [OutguardGroups|CyborgPacificists|display_name]
+>赛博和平主义者
+Cyborg Pacificists
+* [OutguardGroups|CyborgPacificists|description]
+>银河和平赛博格委员会是一个边缘运动，追求生物智能与人工智能的最终融合。虽然他们的和平主义看似使他们成为糟糕的盟友选择，但他们拥有一种不可思议的能力，能够平息 AI 的攻势，并可在一个引力井内维持一段时间的停火。也许我们可以利用这短暂的休战，取得一些通过常规手段无法获得的的优势。
+The Cyborg Council for Galactic Peace is a fringe movement that seeks the ultimate integration of biological and artificial intelligence. While their pacificism would seem to make them a poor choice as allies, they have an uncanny ability to subdue the AI's aggression and they can maintain a ceasefire on a gravity well for a short duration. Perhaps we can use this temporary pause of fighting to gain some advantage we couldn't obtain through ordinary means.
+* [OutguardGroups|Spymaster|display_name]
+>间谍大师
+Spymaster
+* [OutguardGroups|Spymaster|description]
+>间谍大师是一名谍报专家，可侦察距其位置最远四个链路的行星。它拥有强大的快子束，能解除其所在引力井内敌方的隐形。间谍大师每次只能停留几分钟，但它会伴随一小队间谍，这些间谍将持续存在，并可被直接下令转移位置。
+The Spymaster is an espionage expert and can provide recon of planets as far as four links away from its location. It has a powerful tachyon beam for decloaking hostiles on the gravity well it is summoned on. The Spymaster can only stay for a few minutes at a time, but it is accompanied by a handful of spies that will persist and can be given direct orders to relocate.
+* [OutguardGroups|ApkalluLamassu|display_name]
+>拉玛苏
+The Lamassu
+* [OutguardGroups|ApkalluLamassu|description]
+>已退役。现在每座 Ziggurat 都会自行孵化自己的 Lamassu；使用“守护者召唤”或“大军召唤”将其投入战斗。
+Retired. Each Ziggurat now raises its own Lamassu; use Call of the Guardian or Call of the Host to send it into battle.
+* [OutguardGroups|ApkalluCall_Guardian|display_name]
+>守护者的召唤
+Call of the Guardian
+* [OutguardGroups|ApkalluCall_Guardian|description]
+>召唤最近的巡逻 Lamassu 来参与本星球上的战斗。
+Summons the nearest patrolling Lamassu to fight in battle on this planet.
+* [OutguardGroups|ApkalluCall_Host|display_name]
+>大军集结令
+Call of the Host
+* [OutguardGroups|ApkalluCall_Host|description]
+>召唤所有巡逻中的 Lamassu 在本星球的战斗中作战。
+Summons every patrolling Lamassu to fight in battle on this planet.
+* [OutguardGroups|ApkalluDysonSentinels|display_name]
+>戴森先锋
+Dyson Vanguard
+* [OutguardGroups|ApkalluDysonSentinels|description]
+>这些小活体飞船被用作戴森球的第一道防线，擅长对抗防御工事和体型更大的敌人。
+These small living ships are used as a first line of defense for the Dyson Sphere, adept against fortifications and bigger enemies.
+* [OutguardGroups|ApkalluDysonBastions|display_name]
+>戴森打击
+Dyson Strike
+* [OutguardGroups|ApkalluDysonBulwarks|display_name]
+>戴森驻军
+Dyson Garrison
+* [OutguardGroups|ApkalluDysonBulwarks|description]
+>这些更大型的 Dyson 舰船是 Dyson 球体的主要控场单位，武器相当致命。
+These larger Dyson ships are the main crowd-control unit for the Dyson Sphere, with a nasty weapon.
+* [OutguardGroups|ApkalluMirrorColossus|display_name]
+>镜像巨像
+Mirror Colossus
+* [OutguardGroups|ApkalluWebColossus|display_name]
+>蛛网巨像
+Web Colossus
+* [OutguardGroups|ApkalluParasiteColossus|display_name]
+>寄生巨像
+Parasite Colossus
+* [OutguardGroups|ApkalluSwarmColossus|display_name]
+>蜂群巨像
+Swarm Colossus
+* [OutguardGroups|ApkalluSiegeColossus|display_name]
+>攻城巨像
+Siege Colossus
+* [OutguardGroups|ApkalluZAThraex|display_name]
+>Thraex 突击
+Thraex Strike
+* [OutguardGroups|ApkalluZAThraex|description]
+>重火力单位，尤其擅长瓦解防御工事。
+Heavy hitter, especially good at neutralizing defensive fortifications.
+* [OutguardGroups|ApkalluZAGolemBulwark|display_name]
+>Principes 壁垒
+Principes Bulwark
+* [OutguardGroups|ApkalluZAGolemBulwark|description]
+>守卫型外围单位会协助防御你的星球；它们会停留一段时间。
+Guard Outguard help defend your planets; they will stick around for a while.
+* [OutguardGroups|ApkalluZAGolemPhalanx|display_name]
+>Triari 方阵
+Triari Phalanx
+* [OutguardGroups|ApkalluZAGolemSentinel|display_name]
+>Hastati 哨兵
+Hastati Sentinel
+* [OutguardGroups|ApkalluZAGolemLance|display_name]
+>Hastati 长矛
+Hastati Lance
+* [OutguardGroups|ApkalluZAGolemLance|description]
+>Strike Outguard 会发动短暂而惨烈的攻击。
+Strike Outguard launch brief but bitter attacks.
+* [OutguardGroups|ApkalluZAGolemBreach|display_name]
+>Triari 突破口
+Triari Breach
+* [OutguardGroups|ApkalluZAGolemSnare|display_name]
+>Principes 捕捉网
+Principes Snare
+* [OutguardGroups|ApkalluZAGolemManiple|display_name]
+>小队
+Maniple
+* [OutguardGroups|ApkalluZAGolemManiple|description]
+>由数个傀儡组成的重兵突击。
+A heavy assault, made up of several golems.
+* [OutguardGroups|ApkalluZAGolemLegion|display_name]
+>军团
+Legion
+* [OutguardGroups|ApkalluZAGolemLegion|description]
+>一场重兵突击，旨在将敌人引入 Apsu。
+A heavy assault, aimed to pull enemies into the Apsu.
+* [OutguardGroups|ApkalluZAGolemLastStand|display_name]
+>背水一战
+Last Stand
+* [OutguardGroups|ApkalluZAGolemLastStand|description]
+>一次性使用，但威力极强；仅供紧急时刻使用！
+A single use but very powerful force; for emergency use!
+* [OutguardGroups|ApkalluMacrophageBase|display_name]
+>巨噬细胞先锋
+Macrophage Vanguard
+* [OutguardGroups|ApkalluUgalluBase|display_name]
+>Ugallu 泰坦强袭
+Ugallu Titan Strike
+* [OutguardGroups|ApkalluUgalluBase|description]
+>Ugallu 是护盾大师。
+The Ugallu is a shield master.
+* [OutguardGroups|ApkalluKusarikkuBase|display_name]
+>Kusarikku 泰坦强袭
+Kusarikku Titan Strike
+* [OutguardGroups|ApkalluKusarikkuBase|description]
+>Kusarikku 是近距离肉搏型单位。
+The Kusarikku is a close range brawler.
+* [OutguardGroups|ApkalluBasmuBase|display_name]
+>Basmu 泰坦打击
+Basmu Titan Strike
+* [OutguardGroups|ApkalluBasmuBase|description]
+>Basmu 是一种远程火炮，能迅速熔毁单个目标。
+The Basmu is a ranged artillery that melts single targets.
+* [OutguardGroups|ApkalluTitanStrike|display_name]
+>泰坦打击
+Titan Strike
+* [OutguardGroups|ApkalluTitanStrike|description]
+>已退役。参见 Ugallu/Kusarikku/Basmu 泰坦打击。
+Retired. See Ugallu/Kusarikku/Basmu Titan Strike.
+* [OutguardGroups|ApkalluDZFortifiedBand|display_name]
+>设防战争集群
+Fortified War Band
+* [OutguardGroups|ApkalluDZFortifiedBand|description]
+>设防舰船在炮火下十分坚固。
+Fortified ships are strong under fire.
+* [OutguardGroups|ApkalluDZStoutBand|display_name]
+>强悍战争小队
+Stout War Band
+* [OutguardGroups|ApkalluDZStoutBand|description]
+>Stout 舰船非常耐打。
+Stout ships are very tanky.
+* [OutguardGroups|ApkalluDZSpiritedBand|display_name]
+>激昂战争小队
+Spirited War Band
+* [OutguardGroups|ApkalluDZSpiritedBand|description]
+>士气高昂的舰船拥有隐形能力。
+Spirited ships have cloaking.
+* [OutguardGroups|ApkalluDZEnragedBand|display_name]
+>暴怒战争小队
+Enraged War Band
+* [OutguardGroups|ApkalluDZEnragedBand|description]
+>狂怒的舰船损失生命值时会造成更多伤害。
+Enraged ships do more damage as they lose health.
+* [OutguardGroups|ApkalluDZSinisterBand|display_name]
+>阴森战争团伙
+Sinister War Band
+* [OutguardGroups|ApkalluDZSinisterBand|description]
+>Sinister 舰船拥有 CC。
+Sinister ships have CC.
+* [OutguardGroups|ApkalluNergalsHost|display_name]
+>纳尔加尔的军团
+Nergal's Host
+* [OutguardGroups|ApkalluNergalsHost|description]
+>Nergal 召唤三只强大的巨像来打击 AI 之王。寄生、虫群和攻城巨像将从这颗星球一路杀向最近的 AI 之王。
+Nergal summons a trio of powerful Colossi to strike at the AI King. Parasite, Swarm and Siege Colossi will battle their way from this planet toward the nearest AI King.
+* [OutguardGroups|ApkalluInannasWardens|display_name]
+>伊南娜的守卫者
+Inanna's Wardens
+* [OutguardGroups|ApkalluInannasWardens|description]
+>伊南娜召唤镜像巨像和蛛网巨像来保卫你的帝国
+Inanna summons Mirror and Web Colossi to defend your empire.
+
+

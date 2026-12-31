@@ -1,0 +1,83 @@
+* [PlanetGravWellSize|Colossal|display_name]
+>巨型 (400k)
+Colossal (400k)
+* [PlanetGravWellSize|Colossal|description]
+>引力井直径达 40 万 sU。其规模之大，甚至可能让狙击弹丸在抵达目标前就已消散。航行时间极长，战斗很可能旷日持久。
+Gravity well is 400k sU in diameter.  This is large to the point that sniper shots might dissipate before even reaching their destination.  Travel times are extreme, and battles are likely to be protracted.
+* [PlanetGravWellSize|Colossal|abbreviation]
+>400
+400
+* [PlanetGravWellSize|Vast|display_name]
+>巨大 (254k)
+Vast (254k)
+* [PlanetGravWellSize|Vast|description]
+>引力井直径为 254k sU。如此庞大，你可能需要以加速时序进行游戏。任何战斗都无法真正覆盖整个战场，狙击单位几乎等同于神明。航行时间非常非常长。
+Gravity well is 254k sU in diameter.  This is so large that you may need to play on accelerated timing.  No battle can remotely cover the entire battlefield, and snipers are all but gods.  Travel times are very, very long.
+* [PlanetGravWellSize|Vast|abbreviation]
+>巨
+254
+* [PlanetGravWellSize|Grand|display_name]
+>宏大 (148k)
+Grand (148k)
+* [PlanetGravWellSize|Grand|description]
+>重力井直径为 148k sU。这非常大，非常非常大。战斗中有充足的机动空间，狙击舰会过于强力。航行时间被拉长，也别指望炮塔能完全覆盖虫洞。
+Gravity well is 148k sU in diameter.  This is very, very large.  Battles have a ton of room for maneuvering, and snipers are going to be overly powerful.  Travel times are extended, and forget about getting full turret coverage of wormholes.
+* [PlanetGravWellSize|Grand|abbreviation]
+>148
+148
+* [PlanetGravWellSize|Extensive|display_name]
+>广阔 (104k)
+Extensive (104k)
+* [PlanetGravWellSize|Extensive|description]
+>引力井直径为 104k sU。这相当大。战斗中机动空间充足，狙击舰船会过于强力。航行时间很长，虫洞的炮塔覆盖有时会成问题。
+Gravity well is 104k sU in diameter.  This is quite large.  Battles have a lot of room for maneuvering, and snipers are going to be overly powerful.  Travel times are high, and turret coverage of wormholes will be problematic at times.
+* [PlanetGravWellSize|Extensive|abbreviation]
+>104
+104
+* [PlanetGravWellSize|Spacious|display_name]
+>宽敞 (76k)
+Spacious (76k)
+* [PlanetGravWellSize|Spacious|description]
+>引力井直径为 76k sU。这个尺寸足以让航行时间略有增加，也更难覆盖大量虫洞。战斗有了更多机动空间，但航行时间还不算太差。
+Gravity well is 76k sU in diameter.  This is large enough that travel times are increased a bit, and it's harder to cover a high number of wormholes.  Battles have more room for maneuvering, but travel times are not too bad yet.
+* [PlanetGravWellSize|Spacious|abbreviation]
+>76
+76
+* [PlanetGravWellSize|Modest|display_name]
+>适中 (64k)
+Modest (64k)
+* [PlanetGravWellSize|Modest|description]
+>重力井直径为 64k sU。这个尺寸仍然足够小，一组炮塔往往就能覆盖数个虫洞。系统内的航行时间稍长一些，但依然相当快。
+Gravity well is 64k sU in diameter.  This is still small enough that a group of turrets can often cover several wormholes.  Travel time within the system is a bit larger, but still quite quick.
+* [PlanetGravWellSize|Modest|abbreviation]
+>64
+64
+* [PlanetGravWellSize|Compact|display_name]
+>紧凑型 (52k)
+Compact (52k)
+* [PlanetGravWellSize|Compact|description]
+>引力井直径为 52k sU。这个尺寸小到一组炮塔往往就能覆盖 2-3 个虫洞。系统内的航行时间极短，无论这算好事还是坏事。
+Gravity well is 52k sU in diameter.  This is small enough that a group of turrets can often cover 2-3 wormholes.  Travel time within the system is minimal, for better or worse.
+* [PlanetGravWellSize|Compact|abbreviation]
+>52
+52
+* [PlanetGravWellSize|Cramped|display_name]
+>狭小 (36k)
+Cramped (36k)
+* [PlanetGravWellSize|Cramped|description]
+>重力井直径为 36k sU。这个范围足够小，一组炮塔大概就能覆盖整个重力井。系统内的航行时间极短，很难孤立某颗行星。
+Gravity well is 36k sU in diameter.  This is small enough that a group of turrets can probably cover the entire gravity well.  Travel time within the system is very low, and it is hard to isolate planets.
+* [PlanetGravWellSize|Cramped|abbreviation]
+>36
+36
+* [PlanetGravWellSize|Minuscule|display_name]
+>极小 (20k)
+Minuscule (20k)
+* [PlanetGravWellSize|Minuscule|description]
+>重力井直径为 20k sU。这个尺寸极小，行星上的敌方单位一抵达就几乎彼此处于射程之内。
+Gravity well is 20k sU in diameter.  This is so tiny that any enemies on the planet are pretty much in range of one another as soon as they arrive.
+* [PlanetGravWellSize|Minuscule|abbreviation]
+>极小
+20
+
+

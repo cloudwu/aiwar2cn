@@ -1,0 +1,20 @@
+* [ScourgeTypeData|Burlust|description]
+>Burlust 战士以战斗为荣，生命值越低造成的伤害越高
+Burlust warriors glory in combat, doing more damage at low health
+* [ScourgeTypeData|Evuck|description]
+>Evuck 战士处于隐形状态，极擅长摧毁建筑
+Evuck warriors are cloaked and excellent at destroying structures
+* [ScourgeTypeData|Thoraxian|description]
+>Thoraxian 战士威力强大，且擅长近战
+Thoraxian warriors are powerful and melee
+* [ScourgeTypeData|Peltian|description]
+>Peltian 战士擅长远程伤害
+Peltian warriors specialize in long range damage
+* [ScourgeTypeData|Neinzul|description]
+>Neinzul 战士拥有吸血能力，并能制造僵尸
+Neinzul warriors have vampirism and create zombies
+* [ScourgeTypeData|Spire|description]
+>尖塔战士有巨大的激光
+Spire warriors have a huge frickin' laser
+
+

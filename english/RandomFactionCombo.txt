@@ -1,0 +1,104 @@
+* [RandomFactionCombo|MyFriends|display_name]
+>我的朋友们
+My Friends
+* [RandomFactionCombo|MyFriends|description]
+>这是我的朋友们
+>几个盟友，助你度过整局游戏
+>
+><size=80%>终于，我的手臂又完整了</size>
+<![CDATA[These are my friends
+A couple allies to help you through the game
+
+<size=80%>At last, my arm is complete again</size>]]>
+* [RandomFactionCombo|OneForYouAndOneForMe|display_name]
+>你一份，我一份
+One For You, One For Me
+* [RandomFactionCombo|OneForYouAndOneForMe|description]
+>一名中等盟友加入你方，一名中等敌人加入AI阵营。
+A moderate ally joins you and a moderate enemy joins the AI.
+* [RandomFactionCombo|CoalitionAgainstYou|display_name]
+>红队崛起
+Red Team Rising
+* [RandomFactionCombo|CoalitionAgainstYou|description]
+>困难难度的帝国建造者，拥有两名辅助盟友。
+A Hard empire builder with two supportive allies.
+* [RandomFactionCombo|BattleRoyale|display_name]
+>大逃杀
+Battle Royale
+* [RandomFactionCombo|BattleRoyale|description]
+>三个不同的强大次要阵营队伍将入侵银河系。
+Three different powerful Minor Faction Teams will invade the galaxy.
+* [RandomFactionCombo|UnlikelyAlliance|display_name]
+>弱者引领强者
+The Weak Leading the Strong
+* [RandomFactionCombo|UnlikelyAlliance|description]
+>温和的帝国建设者，拥有一个强大的辅助阵营。
+A moderate empire builder with a powerful supportive faction.
+* [RandomFactionCombo|MalwareAndFriend|display_name]
+>恶意软件++
+Malware++
+* [RandomFactionCombo|MalwareAndFriend|description]
+>强大的恶意软件与弱小的帝国建设者。
+Powerful Malware and a weak empire builder.
+* [RandomFactionCombo|ArchitraveAndCompany|display_name]
+>Architrave 入侵
+Architrave Invasion
+* [RandomFactionCombo|ArchitraveAndCompany|description]
+>一个拥有强力盟友的 Zenith Architrave。
+A Zenith Architrave with some powerful allies.
+* [RandomFactionCombo|CrusadersAndCompany|display_name]
+>圣殿骑士入侵
+Templar Invasion
+* [RandomFactionCombo|CrusadersAndCompany|description]
+>强大的圣殿骑士与一些盟友入侵银河。
+Powerful Templar and some allies invade the galaxy.
+* [RandomFactionCombo|CrusadersAndMalware|display_name]
+>Templar 与恶意软件
+Templar and Malware
+* [RandomFactionCombo|CrusadersAndMalware|description]
+>圣殿武士与恶意软件，外加一个较弱的盟友。
+Templar and Malware, with a weaker friend.
+* [RandomFactionCombo|AIsInnerCircle|display_name]
+>AI 的朋友们
+The AI's Friends
+* [RandomFactionCombo|AIsInnerCircle|description]
+>AI 获得了一些盟友。
+The AI gets some allies.
+* [RandomFactionCombo|NeinzulUprising|display_name]
+>Neinzul 入侵
+Neinzul Invasion
+* [RandomFactionCombo|NeinzulUprising|description]
+>三个 Neinzul 派系，共同入侵。
+Three Neinzul factions, invading together.
+* [RandomFactionCombo|ZenithDynasty|display_name]
+>黑暗天顶王朝
+Dark Zenith Dynasty
+* [RandomFactionCombo|ZenithDynasty|description]
+>与伙伴同行的黑暗 Zenith 入侵。
+A Dark Zenith invasion with some friends.
+* [RandomFactionCombo|QuietBenefactor|display_name]
+>沉默的恩主
+Quiet Benefactor
+* [RandomFactionCombo|QuietBenefactor|description]
+>一位温和的盟友会帮助你。
+A moderate ally helps you.
+* [RandomFactionCombo|LooseEnds|display_name]
+>混沌之地
+Chaotica
+* [RandomFactionCombo|LooseEnds|description]
+>有几个混乱（Chaotic）阵营会出现。
+A couple of Chaotic factions turn up.
+* [RandomFactionCombo|RenegadeSpireAndCompany|display_name]
+>叛军尖塔入侵模式
+Renegade Spire Invasion
+* [RandomFactionCombo|RenegadeSpireAndCompany|description]
+>叛变尖塔与一些盟友入侵银河系。
+Renegade Spire and some friends invade the galaxy.
+* [RandomFactionCombo|DividedLoyalties|display_name]
+>忠诚分裂
+Divided Loyalties
+* [RandomFactionCombo|DividedLoyalties|description]
+>每个 AI 都会获得一名忠诚的盟友，与你及其他所有 AI 为敌。AI 内战的绝佳选择
+Each AI gets a loyal ally that opposes you and every other AI. Perfect for AI Civil Wars.
+
+

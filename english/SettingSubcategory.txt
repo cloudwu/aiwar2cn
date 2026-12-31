@@ -1,0 +1,350 @@
+* [SettingSubcategory|UX|display_name]
+>用户体验
+UX
+* [SettingSubcategory|UX|description]
+>易用性、用户体验等相关设置。
+Settings for ease of use, user experience, related things.
+* [SettingSubcategory|Tips|display_name]
+>提示
+Tips
+* [SettingSubcategory|Tips|description]
+>游戏会在你游玩时在侧边栏中提供各种提示。除非你对游戏已经相当熟悉，否则建议保持开启。
+The game gives you various tips in the sidebar as you play.  These really are a good idea to keep on unless you are quite good at the game.
+* [SettingSubcategory|Autosave|display_name]
+>自动保存
+Autosave
+* [SettingSubcategory|Autosave|description]
+>游戏会按不同的时间间隔自动存档，并保留一定数量的存档，等等。
+The game autosaves on various intervals, and keeps a certain number of them, etc.
+* [SettingSubcategory|Pause|display_name]
+>暂停
+Pause
+* [SettingSubcategory|Pause|description]
+>游戏会在特定时点自动暂停。你希望它如何表现？
+The game automatically pauses at certain points.  How would you like that to behave?
+* [SettingSubcategory|AccidentPrevention|display_name]
+>事故预防
+Accident Prevention
+* [SettingSubcategory|AccidentPrevention|description]
+>游戏中内置了一些功能，可防止你在可能出意外的情况下意外消耗资源。本节可让你关闭这些安全机制。
+The game has a few features in place to make sure that you don't accidentally expend resources in cases where that might be likely.  This section allows you to turn those safeties off.
+* [SettingSubcategory|Warnings|display_name]
+>警告
+Warnings
+* [SettingSubcategory|Warnings|description]
+>游戏有时会根据各种情况向你发出警告。这让你可以调整这些设置
+The game sometimes gives you warnings about situations.  This lets you adjust those
+* [SettingSubcategory|Intel|display_name]
+>情报
+Intel
+* [SettingSubcategory|Intel|description]
+>哪些信息应该向你公开？
+What information should be revealed to you?
+* [SettingSubcategory|Experiments|display_name]
+>实验
+Experiments
+* [SettingSubcategory|Experiments|description]
+>这些是实验性的游戏机制，我们通常希望就此获得反馈。
+These are experimental gameplay behaviors that we'd usually like feedback on.
+* [SettingSubcategory|FullscreenMode|display_name]
+>全屏模式
+Fullscreen Mode
+* [SettingSubcategory|FullscreenMode|description]
+>这些设置仅在游戏以全屏（而非窗口化！）模式运行时生效。
+These settings only apply when the game is running in fullscreen (not windowed!) mode.
+* [SettingSubcategory|WindowedMode|display_name]
+>窗口化模式
+Windowed Mode
+* [SettingSubcategory|WindowedMode|description]
+>这些设置仅在游戏以窗口化（非全屏！）模式运行时生效。
+These settings only apply when the game is running in windowed (not fullscreen!) mode.
+* [SettingSubcategory|ColorGrading|display_name]
+>色彩分级
+Color Grading
+* [SettingSubcategory|ColorGrading|description]
+>调整游戏的整体观感，或对比度大小。
+Adjustments to the overall feel of the game, or the amount of contrast.
+* [SettingSubcategory|FullscreenEffects|display_name]
+>全屏效果（后处理）
+Fullscreen Effects (Post-Processing)
+* [SettingSubcategory|FullscreenEffects|description]
+>调整游戏中与全屏后处理效果相关的设置。无论这些设置是出于个人偏好、硬件兼容性还是其他原因。
+Adjust things related to screen-wide post-processing effects in the game.  Whether these are related to personal preference, hardware compatibility, or otherwise.
+* [SettingSubcategory|AntiAliasing|display_name]
+>抗锯齿
+Anti-Aliasing
+* [SettingSubcategory|AntiAliasing|description]
+>调整抗锯齿相关设置，这是另一种全屏效果。
+Adjust things related to anti-aliasing, which is another fullscreen effect.
+* [SettingSubcategory|Tooltips|display_name]
+>工具提示
+Tooltips
+* [SettingSubcategory|Tooltips|description]
+>调整提示框中显示的内容
+Adjustments to what is shown in tooltips
+* [SettingSubcategory|HUD|display_name]
+>HUD
+HUD
+* [SettingSubcategory|HUD|description]
+>与游戏的平视显示器（HUD，即大部分界面）相关的配置。
+Configuration relating to the heads up display (most of the interface) for the game.
+* [SettingSubcategory|HUDMouse|display_name]
+>HUD 鼠标控制
+HUD Mouse Controls
+* [SettingSubcategory|HUDMouse|description]
+>调整鼠标在 HUD 中的行为方式。
+Adjust how your mouse behaves in the HUD.
+* [SettingSubcategory|Sidebar|display_name]
+>侧边栏
+Sidebar
+* [SettingSubcategory|Sidebar|description]
+>与游戏中侧边栏相关的配置。
+Configuration relating to the sidebar in the game.
+* [SettingSubcategory|SelectedShips|display_name]
+>已选舰船/舰队窗口
+Selected Ships/Fleets Window
+* [SettingSubcategory|SelectedShips|description]
+>与显示屏幕右下角选中舰船的窗口相关的配置。
+Configuration relating to the window that shows the selected ships display in the bottom-right corner of the screen.
+* [SettingSubcategory|HUDScale|display_name]
+>HUD 缩放
+HUD Scale
+* [SettingSubcategory|HUDScale|description]
+>调整游戏中 HUD 各部分、图标等在屏幕上的显示大小。
+Adjust how large various parts of the game's HUD and icons and such appear on screen.
+* [SettingSubcategory|MasterControls|display_name]
+>主控设置
+Master Controls
+* [SettingSubcategory|MasterControls|description]
+>音频的总体控制。
+The overall controls for audio.
+* [SettingSubcategory|SelectiveMuting|display_name]
+>选择性静音
+Selective Muting
+* [SettingSubcategory|SelectiveMuting|description]
+>如有需要，可关闭部分音频。
+Turn off certain parts of the audio if you wish.
+* [SettingSubcategory|SoundMixing|display_name]
+>声音混音
+Sound Mixing
+* [SettingSubcategory|SoundMixing|description]
+>调整游戏中许多不同部分的相对音量。
+Adjust the relative volume of a lot of different parts of the game.
+* [SettingSubcategory|AutoBuildAtPlanets|display_name]
+>星球自动建造
+Auto-Build At Planets
+* [SettingSubcategory|AutoBuildAtPlanets|description]
+>这些选项会让每个你建造了指挥站的行星自动建造一些基础的建筑或单位。
+These items have every new planet that you build a command station on auto-build some basic set of structures or units.
+* [SettingSubcategory|Combat|display_name]
+>战斗
+Combat
+* [SettingSubcategory|Combat|description]
+>这些选项会调整你的单位在战斗中的行为。
+These items adjust the behavior of your units during combat.
+* [SettingSubcategory|Fleets|display_name]
+>舰队
+Fleets
+* [SettingSubcategory|Fleets|description]
+>这些选项用于调整你的舰队。
+These items adjust your fleets.
+* [SettingSubcategory|VisualAndRAMLoad|display_name]
+>视觉与内存负载降低
+Visual And RAM Load Reduction
+* [SettingSubcategory|VisualAndRAMLoad|description]
+>这些选项通常能降低游戏所需的画面负载（由 CPU 和 GPU 共同承担，但以 GPU 为主），同时也能降低所需的内存占用。
+These items generally reduce the amount of visual load (mix of CPU and GPU, but mostly GPU) that the game requires, AND also reduce the amount of RAM required.
+* [SettingSubcategory|VisualLoad|display_name]
+>视觉负载降低
+Visual Load Reduction
+* [SettingSubcategory|VisualLoad|description]
+>这些选项通常可降低游戏所需的视觉负载（CPU 与 GPU 的混合负载，但以 GPU 为主）。
+These items generally reduce the amount of visual load (mix of CPU and GPU, but mostly GPU) that the game requires.
+* [SettingSubcategory|CPULoad|display_name]
+>降低 CPU 负载
+CPU Load Reduction
+* [SettingSubcategory|CPULoad|description]
+>这些选项通常可以减少游戏所需的 CPU 负载。
+These items generally reduce the amount of CPU load that the game requires.
+* [SettingSubcategory|Logging|display_name]
+>日志记录
+Logging
+* [SettingSubcategory|Logging|description]
+>这些选项通常会向你提供各项的运行状况信息，但也会因此略微拖慢速度。
+These items generally give you information about how things are performing, but slow them down a bit while doing so.
+* [SettingSubcategory|EdgePanning|display_name]
+>边缘平移
+Edge Panning
+* [SettingSubcategory|EdgePanning|description]
+>边缘平移可能非常烦人，但很多人已经习惯了它。
+Edge panning can be extremely annoying, but a lot of people are used to having it.
+* [SettingSubcategory|MainCamera|display_name]
+>主星球视角摄像机
+Main Planet View Camera
+* [SettingSubcategory|MainCamera|description]
+>查看特定行星时的摄像机视角设置。
+Settings for the camera view of looking at a specific planet.
+* [SettingSubcategory|MainCameraSpeeds|display_name]
+>主摄像机控制速度
+Main Camera Control Speeds
+* [SettingSubcategory|MainCameraSpeeds|description]
+>设置观察特定星球时的控制速度。
+Settings for the speed of controls while looking at a specific planet.
+* [SettingSubcategory|GalaxyCamera|display_name]
+>银河地图摄像机
+Galaxy Map Camera
+* [SettingSubcategory|GalaxyCamera|description]
+>查看银河地图时的摄像机视角设置。
+Settings for the camera view of looking at the galaxy map.
+* [SettingSubcategory|GalaxyCameraSpeeds|display_name]
+>银河地图控制速度
+Galaxy Map Control Speeds
+* [SettingSubcategory|GalaxyCameraSpeeds|description]
+>设置观察银河地图时控制的速度。
+Settings for the speed of controls while looking at the galaxy map.
+* [SettingSubcategory|NetPrivacy|display_name]
+>隐私
+Privacy
+* [SettingSubcategory|NetPrivacy|description]
+>如果你正在直播多人游戏，你可能出于隐私考虑希望隐藏某些信息。不过，在保证游戏功能正常的前提下，我们能隐藏的内容是有限的。这就是我们要隐藏的程度。
+If you are streaming multiplayer, you may wish to hide certain info for privacy.  There's a limit to just how much we can hide while still having it be functional, though.  So that's the amount we hide.
+* [SettingSubcategory|YourIPs|display_name]
+>您的 IP 地址信息
+Your IP Address Information
+* [SettingSubcategory|YourIPs|description]
+>您的 IP 地址信息，方便您在需要时查看。
+Information about your IP Addresses for your convenience if you need it.
+* [SettingSubcategory|General|display_name]
+>通用
+General
+* [SettingSubcategory|General|description]
+>常规调试设置。
+Settings for general debugging.
+* [SettingSubcategory|Experimental|display_name]
+>实验性
+Experimental
+* [SettingSubcategory|Experimental|description]
+>这些设置日后可能会被正式启用，但目前仍在评估中。
+Settings which could be promoted later but are currently just being evaluated.
+* [SettingSubcategory|TooltipAdditions|display_name]
+>工具提示附加项
+Tooltip Additions
+* [SettingSubcategory|TooltipAdditions|description]
+>这些选项都会向各类提示框中添加额外的调试信息。
+These all add extra debugging information to tooltips of various sorts.
+* [SettingSubcategory|GameplayLogging|display_name]
+>游戏玩法日志
+Gameplay Logging
+* [SettingSubcategory|GameplayLogging|description]
+>这些选项会将各种游戏功能的日志写入磁盘，用于调整平衡性或检查正确性。
+These write logs to disk about various gameplay functions for purposes of balancing them or checking correctness.
+* [SettingSubcategory|AILogging|display_name]
+>AI 日志记录
+AI Logging
+* [SettingSubcategory|AILogging|description]
+>这些设置会将各种 AI 功能的日志写入磁盘，用于平衡性调整或正确性检查。
+These write logs to disk about various AI functions for purposes of balancing them or checking correctness.
+* [SettingSubcategory|EscapeMenuAdditions|display_name]
+>退出菜单附加项
+Escape Menu Additions
+* [SettingSubcategory|EscapeMenuAdditions|description]
+>这些选项会在 Esc 菜单中添加额外信息。
+These add extra information to the escape menu.
+* [SettingSubcategory|DataIntegrity|display_name]
+>数据完整性
+Data Integrity
+* [SettingSubcategory|DataIntegrity|description]
+>这些选项会将各类数据的日志写入磁盘，以便我们随时间验证预期的变更，或在变更后验证正确性。
+These write logs to disk about various pieces of data so that we can verify intended changes over time, or verify correctness after changes.
+* [SettingSubcategory|Serialization|display_name]
+>序列化
+Serialization
+* [SettingSubcategory|Serialization|description]
+>这些选项会在数据被序列化或反序列化时（用于写入存档）将日志写入磁盘。
+These write logs to disk when data is serialized or deserialized for purposes of writing save games.
+* [SettingSubcategory|GameFramework|display_name]
+>游戏框架
+Game Framework
+* [SettingSubcategory|GameFramework|description]
+>这些选项可让我们调试底层游戏框架的各个部分。
+These let us debug various parts of the underlying game framework.
+* [SettingSubcategory|VisualLayer|display_name]
+>视觉层
+Visual Layer
+* [SettingSubcategory|VisualLayer|description]
+>这些选项可让我们调试可视化层的各个部分，该层负责将模拟结果转换为你在屏幕上看到的内容。
+These let us debug various parts of the visualization layer that translates the simulation into what you see on the screen.
+* [SettingSubcategory|DetailedLogs|display_name]
+>详细日志
+Detailed Logs
+* [SettingSubcategory|DetailedLogs|description]
+>这些让我们能够记录各种关于极为详尽或深奥主题的日志。
+These let us write various logs about very detailed or esoteric topics.
+* [SettingSubcategory|NetworkLogging|display_name]
+>网络日志记录
+Network Logging
+* [SettingSubcategory|NetworkLogging|description]
+>当出现问题时，可将各类网络信息记录到磁盘的功能。
+The ability to log all sorts of things about the network to your disk if there are problems happening.
+* [SettingSubcategory|Testing|display_name]
+>测试
+Testing
+* [SettingSubcategory|Testing|description]
+>更改游戏性功能，以便协助搭建测试场景。
+Change gameplay features to assist in setting up test situations.
+* [SettingSubcategory|Debug_Combat|display_name]
+>战斗
+Combat
+* [SettingSubcategory|Debug_Combat|description]
+>与战斗相关的调试设置。
+Debug settings related to combat.
+* [SettingSubcategory|FrameworkMods|display_name]
+>框架模组
+Framework Mods
+* [SettingSubcategory|FrameworkMods|description]
+>这些模组本身不会直接产生任何效果。它们为其他模组提供功能支持。如果其他模组需要，就会将其启用。
+These mods don't do anything directly.  They provide functionality for other mods to use.  Other mods will turn them on if they are needed.
+* [SettingSubcategory|MultipleHumanEmpires|display_name]
+>多个人类帝国
+Multiple Human Empires
+* [SettingSubcategory|MultipleHumanEmpires|description]
+>本局游戏中存在多个人类帝国。这些选项用于设定该帝国与其他人类帝国的关系。
+There are multiple human empires in this game.  These options allow you to configure how this empire relates to other human empires.
+* [SettingSubcategory|PlayersControlling|display_name]
+>玩家控制
+Players Controlling
+* [SettingSubcategory|PlayersControlling|description]
+>多人游戏中，多名玩家可以共同控制同一个派系。事实上，你可以先开始一场单人游戏，之后再在多人模式中载入该存档，让朋友加入你、与你一同统治自己的帝国。
+In multiplayer, multiple players can share control of a single faction.  In fact, you can start a single-player game and later load that savegame in multiplayer and have friends join you in controlling your empire.
+* [SettingSubcategory|PlayersOtherSettings|display_name]
+>其他设置（游戏过程中不可编辑）
+Other Settings (Not Editable During Game)
+* [SettingSubcategory|PlayersOtherSettings|description]
+>这些设置只能在大厅中、开始新游戏之前进行编辑。
+These settings can only be edited during the lobby, prior to starting a new game.
+* [SettingSubcategory|Tooltips_General|display_name]
+>常规
+General
+* [SettingSubcategory|Tooltips_General|description]
+>适用于一般工具提示，或多个类别工具提示的设置。
+Settings that apply to tooltips in general, or more than one category of tooltips.
+* [SettingSubcategory|Tooltips_Entity|display_name]
+>实体
+Entities
+* [SettingSubcategory|Tooltips_Entity|description]
+>适用于舰船和建筑工具提示的设置。
+Settings that apply to tooltips for ships and structures.
+* [SettingSubcategory|Tooltips_TechSidebar|display_name]
+>科技侧边栏
+Tech Sidebar
+* [SettingSubcategory|Tooltips_TechSidebar|description]
+>适用于科技侧边栏内工具提示的设置。
+Settings that apply to tooltips within the Tech Sidebar.
+* [SettingSubcategory|BattleVisuals|display_name]
+>战斗视觉效果
+Battle Visuals
+* [SettingSubcategory|BattleVisuals|description]
+>增强战场画面效果；飞船可拥有不同的高度、更佳的阵亡爆炸特效等等。你可以借此调整各元素的开启或关闭
+Improved Battlefield Visuals; ships can have varied heights, better death explosions and so on. This lets you tune what elements you want on or off.
+
+

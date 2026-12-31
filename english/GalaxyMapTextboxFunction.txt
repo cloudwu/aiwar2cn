@@ -1,0 +1,11 @@
+* [GalaxyMapTextboxFunction|FindAnything|display_name]
+>查找 / 任意
+Find
+* [GalaxyMapTextboxFunction|FindAnything|tooltip]
+>在银河系中查找任何内容。可输入星球名称、飞船名称、结构名称，甚至通过黑客手段获得的飞船。
+Find anything in the galaxy. You may type planet names, ship names, structure names, and even ships granted through hacks.
+* [GalaxyMapTextboxFunction|FindAnything|placeholder_text]
+>搜索...
+Search for...
+
+

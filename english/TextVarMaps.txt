@@ -1,0 +1,110 @@
+* [TextVarMaps|InputAction|line||text]
+>{wrap:}[{:wrap}{value}{wrap:}]{:wrap}
+{wrap:}[{:wrap}{value}{wrap:}]{:wrap}
+* [TextVarMaps|Base_Wrap|line||text]
+>{wrap:}{open}{:wrap}{value}{wrap:}{close}{:wrap}
+{wrap:}{open}{:wrap}{value}{wrap:}{close}{:wrap}
+* [TextVarMaps|Build_Req_Status|line||text]
+>{this:}{wrap:}[{:wrap}{value}{wrap:}]{:wrap}
+{this:}{wrap:}[{:wrap}{value}{wrap:}]{:wrap}
+* [TextVarMaps|InParenthesis|var_map||value]
+>（
+(
+* [TextVarMaps|InParenthesis|var_map||value#2]
+>)
+)
+* [TextVarMaps|InBrackets|var_map||value]
+>[
+[
+* [TextVarMaps|InBrackets|var_map||value#2]
+>#
+]
+* [TextVarMaps|Tooltip_Hotkeys_Footer_Line|line||text]
+>{this:}{Detail}  {ToSeeContents}{ToIncreaseDetail}{ToHide}{DlcMod}{:this}
+{this:}{Detail}  {ToSeeContents}{ToIncreaseDetail}{ToHide}{DlcMod}{:this}
+* [TextVarMaps|Parenthetical|line||text]
+>{Nudge:}({:Nudge}{value}{Nudge:}){:Nudge}
+{Nudge:}({:Nudge}{value}{Nudge:}){:Nudge}
+* [TextVarMaps|Stat_Conjunction|line||text]
+>{this:}和{:this}
+{this:}and {:this}
+* [TextVarMaps|Build_Stat_Row|line||text]
+>{style:}{Newline:}{count}{tab1:}{str}{tab2:}{ehp}{tab3:}{dps}{tab4:}{energy}{:style}
+{style:}{Newline:}{count}{tab1:}{str}{tab2:}{ehp}{tab3:}{dps}{tab4:}{energy}{:style}
+* [TextVarMaps|Inline_Ship_Format|line||text]
+>{nobr:}{icon}{displayname}{marklevel}{techs}{count}{countpercent}{aip}{:nobr}
+{nobr:}{icon}{displayname}{marklevel}{techs}{count}{countpercent}{aip}{:nobr}
+* [TextVarMaps|Inline_Ship_Format_Building|line||text]
+>{this:}{icon}{displayname}{countunbuilt}{buildprogress}{:this}
+{this:}{icon}{displayname}{countunbuilt}{buildprogress}{:this}
+* [TextVarMaps|Inline_Ship_Format_Target|line||text]
+>{this:}{icon}{displayname}{marklevel}{count}{:this}
+{this:}{icon}{displayname}{marklevel}{count}{:this}
+* [TextVarMaps|System_Targeting_Format|line||text]
+>{this:}{prefix}{entity}{id}{oor}{:this}
+{this:}{prefix}{entity}{id}{oor}{:this}  
+* [TextVarMaps|Tooltip_Header_Ship_Format|line||text]
+>{this:}{icon}{big:}{title:}{count}{displayname}{marklevel}{owner}{:title}{:big}{endline:}
+{this:}{icon}{big:}{title:}{count}{displayname}{marklevel}{owner}{:title}{:big}{endline:}
+* [TextVarMaps|Tooltip_Header_Ship_Format|line||text#2]
+>{tab1:}{strength}{tab2:}{shields}{tab3:}{energy}{tab4:}{mass}{tab5:}{armor}{endline:}
+{tab1:}{strength}{tab2:}{shields}{tab3:}{energy}{tab4:}{mass}{tab5:}{armor}{endline:}
+* [TextVarMaps|Tooltip_Header_Ship_Format|line||text#3]
+>{tab1:}{speed}{tab2:}{hull}{tab3:}{metal}{tab4:}{engine}{tab5:}{albedo}{:this}
+{tab1:}{speed}{tab2:}{hull}{tab3:}{metal}{tab4:}{engine}{tab5:}{albedo}{:this}
+* [TextVarMaps|Progenitor_Format|line||text]
+>{progenitor}：随时间产生 [{types}] 的后代 {count}{strength}{progress}
+{progenitor}: Produces descendants over time of [{types}] {count}{strength}{progress}
+* [TextVarMaps|Progenitor_Format|line||text#2]
+>{endline:}{builds} 每 {rate} 各生产一个，≤ {cap} 时
+{endline:}{builds} one each {rate} while ≤ {cap}
+* [TextVarMaps|Progenitor_Format|line||text#3]
+>{endline:}{children}
+{endline:}{children}
+* [TextVarMaps|Progenitor_Format|var_map||value]
+>造物主
+Progenitor
+* [TextVarMaps|Progenitor_Format|var_map||value#2]
+>建造
+Builds
+* [TextVarMaps|Tooltip_Weapon_Line_Format|line||text]
+>{this:}{module}{name}: {output}{range}{:this}
+{this:}{module}{name}: {output}{range}{:this}
+* [TextVarMaps|Salvo_Format|line||text]
+>{Shots}{Reload}
+{Shots}{Reload}
+* [TextVarMaps|Weapon_Activity_Format|line||text]
+>{tab1:}{status}{tab2:}{lastdamage}
+{tab1:}{status}{tab2:}{lastdamage}
+* [TextVarMaps|Tooltip_DroneGun_Weapon_Line_Format|line||text]
+>{this:}{Name}：{Salvo}{AltSalvo} {Range}{:this}
+{this:}{Name}: {Salvo}{AltSalvo} {Range}{:this}
+* [TextVarMaps|Tooltip_DroneGun_Weapon_Line_Format|var_map||value]
+>{Salvo_Format}
+{Salvo_Format}
+* [TextVarMaps|Tooltip_DroneGun_Weapon_Line_Format|var_map||value#2]
+>{Salvo_Format}
+{Salvo_Format}
+* [TextVarMaps|Tooltip_Weapon_Line2_Format|line||text]
+>{this:}{name}: {outputs}{rate}  {range}{:this}
+{this:}{name}: {outputs}{rate}  {range}{:this}
+* [TextVarMaps|StatusMessage_ChooseCustomTarget|line||text]
+>{line1:}正在锁定 {Name}。{:line1}
+{line1:}Targeting {Name}.{:line1}
+* [TextVarMaps|StatusMessage_ChooseCustomTarget|line||text#2]
+>{line2:}点击一个{Target}。{:line2}
+{line2:}Click a {Target}.{:line2}
+* [TextVarMaps|Quickstart_Tooltip_Footer|line||text]
+>{this:}\n[{RightMouse}] 标记为已完成{:this}
+{this:}\n[{RightMouse}] to mark as Completed{:this}
+* [TextVarMaps|Quickstart_Tooltip_Footer|var_map||value]
+>右键点击
+Right Click
+* [TextVarMaps|Quickstart_Tooltip_Footer_Completed|line||text]
+>{this:}\n[{RightMouse}] 取消标记{:this}
+{this:}\n[{RightMouse}] to unmark{:this}
+* [TextVarMaps|Quickstart_Tooltip_Footer_Completed|var_map||value]
+>右键点击
+Right Click
+
+

@@ -1,0 +1,1721 @@
+* [AIWar2GalaxySetting|ExoWarUnitsInExos|display_name]
+>允许Exos生成ExoWar单位
+Allow Exos to spawn ExoWar Units
+* [AIWar2GalaxySetting|ExoWarUnitsInExos|description]
+>当此选项启用时，AI波次（Exogalatic Waves）在某些情况下会生成Exo-War单位，如果AI对你的存在足够警觉。\n在Expert++难度下，此选项会被强制启用
+When this is enabled, AI waves Exogalatic Waves can sometimes spawn Exo-War units if the AI is sufficiently alerted to your presence. This is forced on for Expert++
+* [AIWar2GalaxySetting|AllyAI|display_name]
+>实验性：与AI结盟
+Experimental: Ally with AI
+* [AIWar2GalaxySetting|AllyAI|description]
+>启用此选项会使AI与玩家成为友方，适用于沙盒模式玩家。通常在内战或存在大量小派系时启用，这将使进行'正常'游戏变得不可能。
+>
+>请注意，玩家结盟的派系彼此之间均为友方，因此玩家结盟的掠夺者与玩家结盟的AI也会成为朋友。
+Enabling this makes the AI and players friendly, used for Sandbox-style players. Generally this is enabled with the Civil War or lots of minor factions. This makes playing a 'normal' game impossible.
+
+Note that player-allied factions are all friendly to each other, so player-allied Marauders and a player-allied AI are friends too.
+* [AIWar2GalaxySetting|ConcentratedFRD|display_name]
+>集中单位火力
+Concentrate Unit Firepower
+* [AIWar2GalaxySetting|ConcentratedFRD|description]
+>追击模式默认使你的单位集中火力攻击少数目标，并且更倾向于集群。关闭此设置会使追击模式下的单位分散并攻击更多目标，但可能导致位于两个目标之间的单位无法选择目标而停滞不前。
+Pursuit mode defaults to having your units concentrate firepower on a few targets at a time, and being grouped up more. Disabling this setting causes units in pursuit mode to spread out and engage more targets, but can lead to units between two targets unable to choose and just sitting there.
+* [AIWar2GalaxySetting|MethodicalFRD|display_name]
+>舰船有条不紊地攻击
+Ships Attack Methodically
+* [AIWar2GalaxySetting|MethodicalFRD|description]
+>这是默认的追击模式。关闭此选项会使你的单位更加分散；因此，如果你在攻击的星球上数量占绝对优势，关闭此选项将使你更快赢得战斗。
+This is the default pursuit mode style. Disabling this makes your units spread out more; so if you significantly outnumber a planet you are attacking, you will win the battle faster by disabling this.
+* [AIWar2GalaxySetting|FRD_Considers_Overkill|display_name]
+>FRD 考虑过量
+FRD Considers Overkill
+* [AIWar2GalaxySetting|FRD_Considers_Overkill|description]
+>该设置的作用尚不明确，但与追击模式下飞船的目标选择有关。
+Its not entirely clear what this does. But it has to do with picking targets for ships in pursuit mode.
+* [AIWar2GalaxySetting|DefensiveZombies|display_name]
+>防御型僵尸（仅）
+Defensive Zombies Only
+* [AIWar2GalaxySetting|DefensiveZombies|description]
+>默认情况下，反AI僵尸会飞离并攻击AI。启用此选项后，反AI僵尸将仅移动至友好或中立星球，但僵尸的损耗速度会大幅加快。
+Anti-AI Zombies by default can fly off and attack the AI. With this enabled Anti-AI Zombies will only move to friendly or neutral planets, but the zombies will attrition much more quickly.
+* [AIWar2GalaxySetting|IntelligentPursuit|display_name]
+>智能追击
+Experimental: Intelligent Pursuit
+* [AIWar2GalaxySetting|IntelligentPursuit|description]
+>当飞船追击逃跑的敌人时，它们会尝试选择更高效的路线前往目标。
+When chasing their fleeing enemies, ships will try to take more efficient route to their targets.
+* [AIWar2GalaxySetting|RepairOtherPlayers|display_name]
+>修复其他玩家单位
+Repair Other Player Units
+* [AIWar2GalaxySetting|RepairOtherPlayers|description]
+>启用此选项后，你的工程师将修理其他玩家的单位。默认为开启。
+With this enabled, your engineers will repair the units of other players.  Defaults to on.
+* [AIWar2GalaxySetting|RepairNPCAllies|display_name]
+>修复NPC盟友单位
+Repair NPC Allied Units
+* [AIWar2GalaxySetting|RepairNPCAllies|description]
+>启用此选项后，你的工程师将修理盟友NPC阵营的单位。默认为关闭。
+With this enabled, your engineers will repair the units of allied NPC factions.  Defaults to off.
+* [AIWar2GalaxySetting|AssistAlliedConstruction|display_name]
+>协助盟友建造
+Assist Allied Construction
+* [AIWar2GalaxySetting|AssistAlliedConstruction|description]
+>启用此选项后，你的工程师将协助建造盟友阵营的建筑。
+With this enabled, your engineers will assist the construction of allied faction structures.
+* [AIWar2GalaxySetting|AssistAlliedFactories|display_name]
+>协助盟友工厂
+Assist Allied Factories
+* [AIWar2GalaxySetting|AssistAlliedFactories|description]
+>开启后，您的工程师将协助盟友的工厂。
+With this enabled, your engineers will assist the factories of allied factions.
+* [AIWar2GalaxySetting|FactoriesBuildForAllies|display_name]
+>工厂为盟友建造
+Factories Build For Allies
+* [AIWar2GalaxySetting|FactoriesBuildForAllies|description]
+>开启此选项后，您的工厂将为盟友阵营的舰队建造飞船。\n请注意，专用工厂（如Spire工厂）将始终为同类盟友舰队建造飞船，无论此设置如何。
+With this enabled, your factories will build ships for the fleets of allied factions.  Note that specialized factories (like Spire ones) will always build for allied fleets of their sort, regardless of this setting.
+* [AIWar2GalaxySetting|ShareAlliedNPCVision|display_name]
+>共享盟友NPC视野
+Share Allied NPC Vision
+* [AIWar2GalaxySetting|ShareAlliedNPCVision|description]
+>当此选项启用时，盟友NPC阵营将与人类共享视野。
+With this enabled, allied NPC factions will share vision with the humans.
+* [AIWar2GalaxySetting|AlliedFactionsGenerateAIP|display_name]
+>盟友阵营生成AIP
+Allied Factions Generate AIP
+* [AIWar2GalaxySetting|AlliedFactionsGenerateAIP|description]
+>默认情况下，盟友阵营（如Marauders和Nanocaust）在摧毁增加AIP的建筑时会生成AIP。禁用此选项会使游戏更容易。此选项可与“盟友阵营摧毁指挥站”配合使用，效果良好。
+By default, Allied factions like Marauders and Nanocaust will generate AIP when they destroy AIP-increasing structures. Disabling this will make the game easier. This option can be combined with 'Allied factions destroy command station' to good effect.
+* [AIWar2GalaxySetting|MaraudersKillCommandStations|display_name]
+>盟友阵营摧毁指挥站
+Allied factions destroy command stations
+* [AIWar2GalaxySetting|MaraudersKillCommandStations|description]
+>盟友阵营通常不会攻击虫洞或指挥站。对于更具挑战性的玩法，这些阵营也会攻击指挥站。这可能导致非常高的AIP游戏（除非你禁用盟友阵营生成AIP）。
+Allied factions generally don't kill warp gates or command stations. For more of a challenge, those factions will also kill the Command Stations. This can result in a very high AIP game (unless you disable Allied Factions Generate AIP).
+* [AIWar2GalaxySetting|ZombifyEverything|display_name]
+>允许全部感染
+Allow Everything To Zombify
+* [AIWar2GalaxySetting|ZombifyEverything|description]
+>默认情况下，只有攻击舰、守卫和护卫舰可以被僵尸化。像戴森飞船或Dire Guardians这类单位对僵尸化免疫。启用此设置后，Dire Guardians和其他强大单位也可以被僵尸化。如果你拥有大量僵尸化能力，这将使游戏变得简单得多。
+By default, only strikecraft, guardians and frigates can be zombified. Things like Dyson ships or Dire Guardians are immune to zombification. Enabling this setting allows Dire Guardians and other powerful units to be zombified. This makes the game much easier if you have lots of zombification.
+* [AIWar2GalaxySetting|EnableInstigators|display_name]
+>煽动者基地生成
+Instigator Bases Spawn
+* [AIWar2GalaxySetting|EnableInstigators|description]
+>AI将定期生成煽动者基地，以协助AI击败你。如果禁止AI生成煽动者基地，游戏将变得简单得多。
+The AI will periodically spawn Instigator Bases that will help the AI defeat you. If the AI isn't allowed to spawn Instigator Bases then the game becomes much easier.
+* [AIWar2GalaxySetting|ExtragalacticWarIgnoreMinorFactions|display_name]
+>星系外战争：忽略次要阵营
+Extragalactic War: Ignore Minor Factions
+* [AIWar2GalaxySetting|ExtragalacticWarIgnoreMinorFactions|description]
+>基本上是一个作弊代码。如果玩家或次要派系变得过于强大，AI将派出其外星战争舰队对你发动攻击。启用此设置后，AI在决定发动舰队时将忽略所有次要派系。
+Basically a cheat code.  If the player or minor factions get too powerful, the AI will unleash its Extragalactic War ships on you. This setting will mean that the AI will ignore all minor factions when deciding to unleash its ships.
+* [AIWar2GalaxySetting|ExtragalacticWarIgnorePlayerAlliedMinorFactions|display_name]
+>银河外战争：忽略玩家盟友的小型阵营
+Extragalactic War: Ignore Player-Allied Minor Factions
+* [AIWar2GalaxySetting|ExtragalacticWarIgnorePlayerAlliedMinorFactions|description]
+>此选项本质上是一个作弊代码。如果玩家或小型派系过于强大，AI将发动其Extragalactic War ships对您进行攻击。启用此设置后，AI在决定发动攻击时将忽略与玩家结盟的小型派系。
+Basically a cheat code.  If the player or minor factions get too powerful, the AI will unleash its Extragalactic War ships on you. This setting will mean that the AI will ignore minor factions allied to the player when deciding to unleash its ships.
+* [AIWar2GalaxySetting|ExtragalacticWarIgnorePlayers|display_name]
+>星系外战争：忽略玩家
+Extragalactic War: Ignore Players
+* [AIWar2GalaxySetting|ExtragalacticWarIgnorePlayers|description]
+>基本上是一个作弊代码。如果玩家或次要派系变得过于强大，AI将派出其Extragalactic War ships对你发动攻击。此设置意味着AI在决定派出战舰时将忽略玩家实力。
+Basically a cheat code.  If the player or minor factions get too powerful, the AI will unleash its Extragalactic War ships on you. This setting will mean that the AI will ignore player strength when deciding to unleash its ships.
+* [AIWar2GalaxySetting|PowerLevelMultiplier|display_name]
+>银河外战争：玩家乘数
+Extragalactic War: Player Multiplier
+* [AIWar2GalaxySetting|PowerLevelMultiplier|description]
+>此参数仅影响人类玩家（人类帝国、方舟帝国、Spire-Infused帝国），作为AI为其分配的最终权力等级评分的乘数。该值会影响AI解锁其外骨骼战舰预算及后续层级的速度。默认值和最低值为1（专家+模式下为2），但可调高。
+This affects only Human players (Human Empire, Ark Empire, Spire-Infused Empire) as a multiplier to the final Power Level rating the AI assigns to them. This value affects how quickly the AI unlocks their exo-war ship budget and the subsequent tiers of them. The default and lowest value is 1 (2 on expert+) but can be raised.
+* [AIWar2GalaxySetting|AICivilWar|display_name]
+>混乱：AI内战
+Chaos: AI Civil War
+* [AIWar2GalaxySetting|AICivilWar|description]
+>如果存在多个AI阵营，它们会互相憎恨并互相战斗。它们仍然憎恨你，但这种混乱和内斗对你是有利的。不过，你可能会发现自己陷入那些因互相攻击而迅速变强的AI的交火中……因此没人能预料你能存活多久。这比普通游戏困难得多，更适合那些想观看AI之间以及强大次要阵营激烈对抗的玩家。
+>
+>内战难度也会根据战役模式类型进行调整。
+If there are multiple AI factions, they all hate each other and will fight each other.  They still hate YOU, too, but all this chaos and infighting is assumedly to your benefit.  Then again, you might just find yourself in the crossfire of AIs who are getting more powerful more rapidly due to aggroing each other... so it's anyone's guess as to how long you'll last. This is much harder than a normal game, and is intended more for people who want to watch the AI fight it out with each other and powerful minor factions.
+
+Civil War difficulty also scales with Campaign Type.
+* [AIWar2GalaxySetting|DireCPA|display_name]
+>Dire CPA
+Dire CPA
+* [AIWar2GalaxySetting|DireCPA|description]
+>启用此选项将使AI生成周期性CPA掩体；这些掩体将为每个CPA生成额外舰船。摧毁它们应作为优先目标。
+Enabling this makes the AI spawn periodic CPA Bunkers; these bunkers will release extra ships for each CPA. Destroying them should be a priority.
+* [AIWar2GalaxySetting|DireCPAMultiplier|display_name]
+>Dire CPA 掩体强度
+Dire CPA Bunker Strength
+* [AIWar2GalaxySetting|DireCPAMultiplier|description]
+>此设置控制每个CPA堡垒释放的强度。
+This setting controls the strength that each CPA Bunker will release.
+* [AIWar2GalaxySetting|FireteamTargetsToScan|display_name]
+>一次扫描中小队可探测的最大目标数量
+Max targets Fireteams can scan in one iteration
+* [AIWar2GalaxySetting|FireteamTargetsToScan|description]
+>小队每次迭代只能扫描一定数量的潜在目标。如果发现远程规划线程运行缓慢，降低此值可能会有帮助。
+Fireteams can only scan so many potential targets per thread per iteration. If you see slow Long Range Planning threads, decreasing this value may help.
+* [AIWar2GalaxySetting|TsunamiCostModifier|display_name]
+>海啸 CPA 强度除数
+Tsunami CPA Strength Divisor
+* [AIWar2GalaxySetting|TsunamiCostModifier|description]
+>此为实验性设置，允许玩家调整CPA的强度；较低的数值将使CPA能够使用更多舰船，从而显著增强其威力。默认值为40，若数值大幅低于20，可能会导致立即死亡。
+This is an experimental setting to allow players to change the strength of CPAs; Lower numbers allow the CPA to use more ships, making them much more powerful.  The default is 40, and going substantially below 20 will probably result in instant death.
+* [AIWar2GalaxySetting|HiddenGalaxyForPlay|display_name]
+>在游戏大厅外隐藏未探索的星球
+Hide Unexplored Planets Outside of Game Lobby
+* [AIWar2GalaxySetting|HiddenGalaxyForPlay|description]
+>启用此选项后，未靠近任何已探索星球的星球将被隐藏。您将在探索过程中逐步发现地图布局。\n\n启用此选项后，银河地图将在游戏大厅中可见，但游戏开始后将不可见。这是为了让玩家在游戏大厅中选择起始星球，同时在游戏开始后仍能享受探索感。\n\n此设置会被常规的 Hidden Galaxy 设置覆盖。
+When you enable this, planets that aren't near any explored planets are hidden. You will discover the layout of the map as you explore.
+
+With this enabled, the galaxy map will be visible in in the Game Lobby, but not once the game has started. This is to let players choose their starting planet in the game lobby, but still enjoy a sense of exploration once you start playing.
+
+This is overridden by the regular Hidden Galaxy setting.
+* [AIWar2GalaxySetting|ShowAdvancedGalaxyAndFactionOptions|display_name]
+>显示高级银河和阵营选项
+Show Advanced Galaxy And Faction Options
+* [AIWar2GalaxySetting|ShowAdvancedGalaxyAndFactionOptions|description]
+>这里有大量可供调整的选项，其中许多将呈现出类似模组的自定义特性。如果您喜欢将事物精确调整到符合个人需求，那么这些选项正是为您准备的。如果您希望避免感到困惑，可能最好保持关闭状态。
+>
+>请注意，此选项不仅会影响选项标签页，还会影响阵营标签页。
+There's a wild world of tweaks that you can make, many of which are going to feel mod-like in nature.  If you like tuning things to your exact specifications, then these are for you.  If you don't want to feel overwhelmed, this is probably safely left off.
+      
+Please note that this option not only affects the options tab, but also the factions tab.
+* [AIWar2GalaxySetting|MaxPlanetsToScoutAtOnce|display_name]
+>同时侦察的星球数量上限
+Max Planets To Scout At Once
+* [AIWar2GalaxySetting|MaxPlanetsToScoutAtOnce|description]
+>根据地图的地形，占领一个行星可能会突然显示大量其他行星。为了避免在占领一个行星后一次性显示整个地图，这个设置可以让显示过程更加渐进。默认值为8。
+Depending on the topography of your map, capturing a planet may cause a TON of planets to suddenly be revealed.   Rather than this getting TOO crazy and showing you the whole map after you capture one planet, this lets it be more gradual.  The default is 8.
+* [AIWar2GalaxySetting|AlwaysShowFactions|display_name]
+>开局显示阵营
+Reveal Factions From The Start
+* [AIWar2GalaxySetting|AlwaysShowFactions|description]
+>通常情况下，你必须通过探索来发现派系，直到它们在逃逸菜单中被揭示。启用此选项后，你将从游戏开始时就能看到所有派系。
+Ordinarily you must explore to find factions before they are revealed in the Escape menu. With this enabled you will see all the factions in the game from the beginning.
+* [AIWar2GalaxySetting|FactionDetailsAreSecret|display_name]
+>阵营详情保密
+Faction Details are Secret
+* [AIWar2GalaxySetting|FactionDetailsAreSecret|description]
+>启用此选项后，游戏中所有其他派系的详细信息都将对您保密，包括已遭遇的派系。
+With this enabled all details about other factions in the game are kept secret from you, even for factions you have encountered.
+* [AIWar2GalaxySetting|HiddenGalaxy|display_name]
+>隐藏未探索星球
+Hide Unexplored Planets
+* [AIWar2GalaxySetting|HiddenGalaxy|description]
+>启用此选项后，未靠近任何已探索星球的星球将被隐藏。随着探索的进行，你将逐步发现地图的布局。\n\n启用此选项后，在游戏大厅中，银河地图将显示为空。
+When you enable this, planets that aren't near any explored planets are hidden. You will discover the layout of the map as you explore.
+
+With this enabled, the galaxy map will appear empty in the Game Lobby.
+* [AIWar2GalaxySetting|IronmanMode|display_name]
+>铁人模式
+Ironman
+* [AIWar2GalaxySetting|IronmanMode|description]
+>铁人模式：你将不再能够手动保存游戏，尽管退出游戏时会自动保存。游戏将频繁为你进行自动保存，并在保存时删除所有之前的自动存档。你将始终只能使用最新的存档进行游戏。铁人模式会禁用所有作弊功能。
+Ironman mode: you no longer have the ability to save the game manually, though quitting the game does save automatically. The game will autosave for you very frequently and delete all previous autosaves when it does so. You only ever have the most recent save to work with. Ironman mode disables all cheats.
+* [AIWar2GalaxySetting|RevealingMapDetailsIsConsideredCheating|display_name]
+>揭示地图细节被视为作弊
+Revealing Map Details Is Considered Cheating
+* [AIWar2GalaxySetting|RevealingMapDetailsIsConsideredCheating|description]
+>信息管理是本游戏的重要组成部分，如果你一开始就揭示整个地图，将会被信息过载所淹没。\n此外，这会让某些策略变得过于简单。\n如果你更进一步，将所有行星设为{Watched}，那么你将随时看到所有敌方行动，这完全消除了对间谍和其他核心机制（如后勤指挥站可以监控周围大范围区域）的需求。\n因此，对大多数人来说，使用这些工具显然是作弊，绕过了游戏中非trivial的部分。\n另一方面，有一部分玩家更倾向于专注于游戏中的其他方面，并将此视为一种生活方式选择：他们可以在不开启此功能的情况下进行复杂度极高的游戏。\n在专家难度以下的战役类型中，我们允许你自行决定是否认为此功能属于作弊（这主要影响成就获取能力）。\n在专家难度及以上，你必须完全管理自己的情报。
+Information management is a big part of this game, and if you reveal the entire map from the start, you get flooded with information overload.  Also it makes certain things a bit too easy to plan.
+
+If you go a step further, and set all the planets to Watched, then you can see all enemy movements all the time, which completely negates any need for Spies and other core mechanics like how Logistical command stations can watch a large area around them.
+
+For most people, therefore, using those sorts of tools is clearly a cheat that circumvents a nontrivial part of the game.  On the other hand, there is a subset of players who simply prefers to focus on other things in the game, and who view this as a lifestyle choice: they get up to plenty-complicated games without this on.
+
+Below the Expert campaign type, we thus leave it to you to decide if you feel like this is a cheat or not for your purposes (that mainly impacts ability to get achievements).  On Expert and above, you'll have to manage your intel fully.
+* [AIWar2GalaxySetting|GalaxyMinimalFogOfWar|display_name]
+>最小战争迷雾
+Minimal Fog of War
+* [AIWar2GalaxySetting|GalaxyMinimalFogOfWar|description]
+>如果启用此设置，您将在星系地图上即使是对已探索的星球也能看到敌方部队的完整信息。\n这将使游戏更容易。
+If this is set, you get complete information of enemy forces on the galaxy map even for Explored planets. This will make the game easier.
+* [AIWar2GalaxySetting|WaveWarning|display_name]
+>波次预警
+Wave Advance Warning
+* [AIWar2GalaxySetting|WaveWarning|description]
+>您将获得多少关于即将到来的波次的提前通知？
+How much advance warning are you given for incoming Waves?
+* [AIWar2GalaxySetting|CrossPlanetWave|display_name]
+>允许跨星球波次
+Allow Cross Planet Waves
+* [AIWar2GalaxySetting|CrossPlanetWave|description]
+>启用此选项后，部分波次将在附近的Warp Gates生成，并通过正常空间前往目标。
+Enabling this allows some Waves to spawn at nearby Warp Gates and travel to their target through normal space.
+* [AIWar2GalaxySetting|DirectWave|display_name]
+>允许直接波次
+Allow Direct Waves
+* [AIWar2GalaxySetting|DirectWave|description]
+>启用此选项允许某些波次直接在目标上生成。
+Enabling this allows some Waves to spawn directly on the target.
+* [AIWar2GalaxySetting|ReconquestWave|display_name]
+>AI可重新夺回星球
+AI Can Retake Planets
+* [AIWar2GalaxySetting|ReconquestWave|description]
+>AI是否允许发动收复波并夺回之前失去的领土？注意：如果您再次从AI手中夺回该领土，不会消耗更多的AIP。这使AI在游戏中的表现更加动态且有趣。AI只有在您达到基于AI难度等级的特定AIP阈值后才能执行此操作。
+Is the AI allowed to launch reconquest waves and take territory back that they previously lost?  Note: if you then capture it back from them again, it won't cost you more AIP.  This simply makes the AI a lot more dynamic in an interesting way.  The AI can't do this until you hit a certain AIP threshold based on the AI difficulty.
+* [AIWar2GalaxySetting|TsunamiCPA|display_name]
+>海啸 CPA
+Tsunami CPA
+* [AIWar2GalaxySetting|TsunamiCPA|description]
+>启用此选项将改变跨星球攻击逻辑。由CPA释放的舰船现在会以混乱而激动人心的浪潮从四面八方涌入你的帝国，而不是加入猎人舰队等待机会。\n\n这种鲁莽攻击可能为其他敌人创造令人惊讶的机会，也可能导致你不得不清理大量随机抵达的舰船。无论如何，这都将是一场重大事件。\n\n此外，由于CPA采用这种分阶段的方式，你可以逐个击破，因此它将发送两倍于平常的舰船数量。这对你来说可能非常有利，能大幅削弱AI星球的防御，但同时也伴随着固有风险。\n\n禁用此选项会使CPA的舰船加入AI威胁，并采取更谨慎的攻击方式。
+Enabling this changes the Cross Planet Attack logic. Ships released by a CPA now flood into your empires from all over the place in a jumbled and exciting rush, rather than joining the Hunter fleet and waiting for an opening.
+      
+This reckless attack can create surprising openings for the rest of your enemies to exploit, or it can lead to you mopping up a lot of ships that arrive haphazardly.  One way or the other, it's going to be an event.
+
+Additionally, because the CPA is using such a staggered approach that you can defend against piecemeal, it's going to send twice as many ships as usual.  This can be really good for you, in terms of greatly weakening the defenses of AI planets, but it comes with inherent dangers.
+
+Disabling this causes the CPA's ships to join the AI threat, and they will be more calculated in their attacks.
+* [AIWar2GalaxySetting|WormholeInvasionMode|display_name]
+>Wormhole 入侵模式
+Wormhole Invasion Mode
+* [AIWar2GalaxySetting|WormholeInvasionMode|description]
+>AI会定期发动虫洞入侵攻击你。存在几种不同类型的虫洞入侵。
+>
+>星球链接：创建一个虫洞投影仪，将两个星球连接，随后生成攻击部队。摧毁投影仪将移除虫洞。
+>星外虫洞：AI会在你的星球上创建一个临时虫洞，并通过它发动攻击。
+>作为波次发送：AI将改用此预算作为来自不屈波次的若干同时攻击。
+The AI gets periodic Wormhole Invasions to attack you. There are several different types of Wormhole Invasions. 
+
+Planet Linking: creates a Wormhole Projector that links two planets, then spawns an attack force. Destroying the projector removes the wormhole.
+Exogalactic Wormhole: The AI creates a temporary wormhole on one of your planets, and launches attacks through it.
+Send As Waves: The AI will instead use this budget as a number of simultaneous attacks from Relentless Waves.
+* [AIWar2GalaxySetting|EnableBorderAggression|display_name]
+>启用边境侵略
+Enable Border Aggression
+* [AIWar2GalaxySetting|EnableBorderAggression|description]
+>启用AI的边境侵略机制，使其会定期对你的星球发动未提前通知的突袭。若禁用此选项，AI将把所有边境侵略资源转移至波次中。
+This enables the AI's Border Aggression mechanic, where they will send periodic unannounced strikes against your planets. If this is disabled then the AI will shift all of its Border Aggression resources into Waves.
+* [AIWar2GalaxySetting|GuardAggroDistance|display_name]
+>守卫仇恨距离
+Guard Aggro Distance
+* [AIWar2GalaxySetting|GuardAggroDistance|description]
+>守卫哨站在什么距离会释放内部飞船，或者附近飞船会离开哨站攻击敌人？默认值为5000。\n\n请注意，如果守卫哨站或其飞船被攻击，无论距离如何都会立即仇恨。这是关于它们注意到被动目标的情况。
+At what distance from an enemy will a guard post release its internal ships, or will a ship standing near a guard post leave its post to attack the enemy?  Default is 5000.
+      
+Note that if the guard post or one of its ships get shot, then they immediately aggro no matter what the distance.  This is about them noticing someone who is being passive.
+* [AIWar2GalaxySetting|AIReservesGracePeriod|display_name]
+>AI储备宽限期
+AI Reserves Grace Period
+* [AIWar2GalaxySetting|AIReservesGracePeriod|description]
+>如果在AI领地深处失去一颗星球，你有多少秒的时间去夺回这颗星球，才能避免AI储备对你发动反深空突袭攻击？
+>
+>默认值为60秒（1分钟），给你一点时间整理一下思路，但如果AI从前哨星球基地对你发动狙击，深空突袭攻击仍可能在一定程度上发动。
+>
+>如果最高级AI的难度为8，你将获得一半的宽限期。如果最高级AI的难度为9或更高，这个宽限期将完全不适用。
+If you lose a planet deep in AI territory, how many seconds will you have to recapture the planet before the AI Reserves start anti-deepstriking attacks against you?
+      
+The default is 60 seconds (1 minute), to give you a moment to collect yourself, but still probably have the deepstriking attacks kick in at least a bit if the AI snipes you off a forward planet base.
+
+If the highest-level AI is difficulty 8, it will give you half this time.   If the highest-level AI is difficulty 9 or above, this grace period does not apply at all.
+* [AIWar2GalaxySetting|PercentageChanceToDelayAIWavesAndCPAs|display_name]
+>延迟AI波次和CPAs的百分比几率
+Percentage Chance To Delay AI Waves And CPAs
+* [AIWar2GalaxySetting|PercentageChanceToDelayAIWavesAndCPAs|description]
+>AI随机决定延迟下一波的概率有多大？\n注意延迟后的波次和CPA将更强大。
+What chance is there for an AI to randomly decide to delay the next wave?
+	  
+Note the wave and CPA will be stronger if it is delayed.
+* [AIWar2GalaxySetting|PercentageAmountToDelayAIWavesAndCPAs|display_name]
+>延迟AI波次和CPAs的百分比
+Percentage Amount To Delay AI Waves And CPAs
+* [AIWar2GalaxySetting|PercentageAmountToDelayAIWavesAndCPAs|description]
+>如果AI决定延迟，下一个波次将被延迟的百分比是多少？\n注意，如果延迟，波次和CPA将变得更强。
+By what percentage of an AIs wave interval will it delay the next wave by if it decides to do so?
+	  
+Note the wave and CPA will be stronger if it is delayed.
+* [AIWar2GalaxySetting|SharkA|display_name]
+>鲨鱼A（AIP on 人类指挥官死亡）
+Shark A (AIP on Human Cmd Death)
+* [AIWar2GalaxySetting|SharkA|description]
+>启用此选项会在每次人类Command Station被摧毁时为AI提供更多的AIP。'Blood in the water'
+Enabling this gives the AI more AIP with each human Command Station death. 'Blood in the water'
+* [AIWar2GalaxySetting|SharkB|display_name]
+>鲨鱼B（攻击人类指挥官死亡）
+Shark B (Attacks on Human Cmd Death)
+* [AIWar2GalaxySetting|SharkB|description]
+>启用此功能后，猎人舰队将获得一个名为“Go for the throat”的新能力，每次有人类指挥官站点被摧毁时触发。“Blood in the water”\n\n如果战役中AI的最高难度至少为5，则该效果已部分存在。启用此功能后，该效果会在此基础上进一步增强，使战斗更加激烈。\n\n通常情况下，未启用此设定时，直到难度9才会出现如此激烈的战斗，而启用此设定后，难度9的挑战强度将翻倍。
+Enabling this gives the Hunter Fleet a new 'Go for the throat' force with each human Command Station death. 'Blood in the water'
+      
+If the highest difficulty of an AI in a campaign is at least 5, then there is some level of this already present.  This is added on top of what is already there, making it far more intense.
+
+Normally without this plot on, it doesn't get this intense until difficulty 9, and then this plot would double the challenge of that on difficulty 9.
+* [AIWar2GalaxySetting|SharkB_Entirely_Off|display_name]
+>Shark B 完全关闭
+Shark B Entirely Off
+* [AIWar2GalaxySetting|SharkB_Entirely_Off|description]
+>完全禁用Shark B响应。失去指挥站将不会触发外星生物波。
+See description above of Shark B. Normaly some amount of Shark B response is unavoidable at all but the lowest AI intensity levels. This setting however entirely disables the Shark B response. Losing a command station will never trigger an exo wave.
+* [AIWar2GalaxySetting|PostHackingExoStrengthMultiplier|display_name]
+>黑客攻击后外骨骼强度乘数
+Increase Hacking Exo Response
+* [AIWar2GalaxySetting|PostHackingExoStrengthMultiplier|description]
+>在某些黑客行动结束后，AI会派出额外的Exogalactic Strikeforce。此设置将显著增强该打击部队的力量。
+At the end of certain hacks, the AI sends an additional Exogalactic Strikeforce. This setting will dramatically increase the strength of that strike.
+* [AIWar2GalaxySetting|UltimateFortress|display_name]
+>终极堡垒
+Ultimate Fortress
+* [AIWar2GalaxySetting|UltimateFortress|description]
+>默认关闭，但如果最高AI难度至少为8或处于专家模式时，将强制启用。启用后，银河系某处将出现一个复合型“终极堡垒”，并伴有轨道上的小型堡垒组件。
+>
+>
+>这非常有趣，能让你看到通常仅在DLC3中出现的轨道机制，但为了避免新玩家遇到后被轻易击败，我们不希望新玩家一开始就遭遇它。
+Off by default, but forced on if the highest AI difficulty is at least 8 or if you are in Expert mode. Enabling this makes it so that, somewhere out in the galaxy, there will be a compound 'Ultimate Fortress' with orbiting smaller fortress pieces.
+      
+This is quite fun, and allows you to see the orbiting mechanics that are normally only in DLC3, but we don't want new players to run into it and get smashed.
+* [AIWar2GalaxySetting|AIsSyncWaves|display_name]
+>AI同步波次
+AIs Sync Waves
+* [AIWar2GalaxySetting|AIsSyncWaves|description]
+>启用此选项会使所有AI同时发动各自的波次，而非分散且逐一发动。如果某个AI的波次随机延迟，其他AI将等待它，因此在整个游戏中它们会保持同步。如果各AI的波次时间不同，最慢的那个将决定所有AI的节奏——更快的AI在此期间会持续积累波次预算，因此联合波次出现频率降低但威力大幅提升。
+>
+>这可以针对不同目标，也可以叠加在同一个目标上。每次将波次间隔翻倍的AI类型会按照自己的时间表运行，且从不与其他AI协调。
+Enabling this makes the AIs launch their individual waves at once, rather than being spread out and one at a time. If one AI's wave gets randomly delayed, the other AIs will wait for it, so they stay together for the whole game. If the AIs have different wave timers, the slowest one sets the pace for all of them -- the faster AIs keep saving up their wave budgets in the meantime, so the joint waves arrive less often but hit much harder.
+
+This can be at different targets, or it can stack on the same target. AI types that double their wave interval each time run on their own schedule and never coordinate with the others.
+* [AIWar2GalaxySetting|AIsSyncCPAs|display_name]
+>AI同步CPAs
+AIs Sync CPAs
+* [AIWar2GalaxySetting|AIsSyncCPAs|description]
+>启用此选项会使所有AI同时发动各自的CPA，而非分散逐一进行。若某个AI的CPA被随机延迟，其他AI将等待它，从而在整个游戏中保持同步。若各AI的CPA计时器不同，最慢的AI将决定所有AI的节奏——在此期间，速度较快的AI会持续积累CPA预算，导致联合CPA出现频率降低但威力显著提升。
+>
+>将使CPA的威胁性大幅提升，尤其是启用“Dire CPA”选项时。
+Enabling this makes the AIs launch their individual CPAs at once, rather than being spread out and one at a time. If one AI's CPA gets randomly delayed, the other AIs will wait for it, so they stay together for the whole game. If the AIs have different CPA timers, the slowest one sets the pace for all of them -- the faster AIs keep saving up their CPA budgets in the meantime, so the joint CPAs arrive less often but hit much harder.
+
+Will make CPAs much more threatening, particularly so with the 'Dire CPA' option enabled.
+* [AIWar2GalaxySetting|MapPopulatorType|display_name]
+>地图生成器
+Map Populator
+* [AIWar2GalaxySetting|MapPopulatorType|description]
+>一旦地图的结构生成后，就需要实际填充内容。通常有一个中央算法负责处理此事。不过，模组可以添加替代算法，您可以在本处选择这些算法。
+Once the structure of a map is generated, it then needs to actually be filled with something.  Normally there is a single central algorithm that handles this.  However, it is possible for alternative algorithms to be added by mods, and you can then select those here.
+* [AIWar2GalaxySetting|FleetNameType|display_name]
+>舰队命名风格 /
+Fleet Naming Style
+* [AIWar2GalaxySetting|FleetNameType|description]
+>选择舰队命名风格：
+Choose your style of fleet naming:
+* [AIWar2GalaxySetting|PlayerHomePlanetGravWellSize|display_name]
+>人类母星引力井大小
+Human Homeworld Planet Grav Well Size
+* [AIWar2GalaxySetting|PlayerHomePlanetGravWellSize|description]
+>选择母星的大小（和/或可变性）。过大可能使游戏过于简单，过小可能使游戏过于困难。在Challenger模式及更高难度下默认为Modest，但在Humanity Ascendant模式下默认为Compact。
+Choose how large (and/or variable) home homeworlds are.  Too large can make the game overly easy, and too small can make the game overly hard.  Defaults to Modest on Challenger mode and up, but defaults to Compact on Humanity Ascendant.
+* [AIWar2GalaxySetting|GeneralPlanetGravWellSize|display_name]
+>星球引力井大小
+General Planet Grav Well Size
+* [AIWar2GalaxySetting|GeneralPlanetGravWellSize|description]
+>选择银河系中星球的主体部分的大小（和/或可变性）。在Challenger模式及更高难度下默认为Reasonable Random，但在Humanity Ascendant模式下默认为Compact。
+Choose how large (and/or variable) the bulk of planets out in the galaxy are.  Defaults to Reasonable Random on Challenger mode and up, but defaults to Compact on Humanity Ascendant.
+* [AIWar2GalaxySetting|AIBastionPlanetGravWellSize|display_name]
+>AI堡垒星球引力井大小
+AI Bastion Planet Grav Well Size
+* [AIWar2GalaxySetting|AIBastionPlanetGravWellSize|description]
+>选择AI堡垒世界的大小（和/或变化性）。过大可能使游戏过于简单，过小则可能使游戏接近不可能。在挑战者模式及更高难度下默认为Modest，但在人类崛起模式下默认为Compact。
+Choose how large (and/or variable) AI Bastion worlds are.  Too large can make the game overly easy, and very small can make the game close to impossible.  Defaults to Modest on Challenger mode and up, but defaults to Compact on Humanity Ascendant.
+* [AIWar2GalaxySetting|AIHomeworldPlanetGravWellSize|display_name]
+>AI母星引力井大小
+AI Homeworld Planet Grav Well Size
+* [AIWar2GalaxySetting|AIHomeworldPlanetGravWellSize|description]
+>选择AI母星的大小（和/或可变性）。过大会使游戏过于简单，过小则可能使游戏接近不可能。默认在挑战者模式及更高难度下为“适中”，但在“人类崛起”模式下默认为“紧凑”。
+Choose how large (and/or variable) AI Homeworlds are.  Too large can make the game overly easy, and very small can make the game close to impossible.  Defaults to Modest on Challenger mode and up, but defaults to Compact on Humanity Ascendant.
+* [AIWar2GalaxySetting|NumberOfPlanetsToRandomizeMarks2Through6|display_name]
+>随机化星球：标记2-6
+Planets To Randomize: Marks 2-6
+* [AIWar2GalaxySetting|NumberOfPlanetsToRandomizeMarks2Through6|description]
+>通常情况下，行星和标记等级的分布会保持合理的平衡，但这种设定可能导致许多银河系出现重复感。\n\n如果您希望增加趣味性，并愿意接受一些可能极具挑战性的地图设计，该功能将随机交换标记等级为2至6的行星的标记等级。\n\n它将根据您指定的次数进行交换（最多300次），在交换过程中会毫不犹豫地进行重叠操作。它不会交换任何母星，也不会改变这些行星上的舰船。\n\n为了保持趣味性，默认值为6。
+Normally there's a pretty sensible distribution of planets and mark levels, but this can cause a feeling of sameness in a lot of galaxies.  
+             
+If you're ready to spice things up, and willing to have some potentially very challenging map designs, then this feature will go in and randomly swap the mark levels of planets that are marks 2 through 6.
+
+It will make however many swaps you ask for, up to 300, and will overlap itself as it does the swaps without any hesitation.  It will not swap any homeworlds, or what ships are on these planets.
+
+To keep things interesting, the default is 6.
+* [AIWar2GalaxySetting|NumberOfPlanetsToRandomizeMarks1Through4|display_name]
+>要随机化的星球数量：标记1-4
+Planets To Randomize: Marks 1-4
+* [AIWar2GalaxySetting|NumberOfPlanetsToRandomizeMarks1Through4|description]
+>通常情况下，星球和标记等级的分布会保持较为合理的比例，但这可能导致许多银河系出现重复感。\n\n如果您希望增加游戏的趣味性，并愿意接受一些可能极具挑战性的地图设计，那么该功能将随机交换标记等级为1至4的星球的等级。\n\n它将根据您指定的次数进行交换（最多300次），在交换过程中不会犹豫，且可能重复覆盖同一星球。它不会交换任何母星或这些星球上的舰船。这可能导致4级星球出现在玩家母星附近，这实际上可能带来有趣的机遇。\n\n为了保持趣味性，默认值为2。
+Normally there's a pretty sensible distribution of planets and mark levels, but this can cause a feeling of sameness in a lot of galaxies.
+             
+If you're ready to spice things up, and willing to have some potentially very challenging map designs, then this feature will go in and randomly swap the mark levels of planets that are marks 1 through 4.
+
+It will make however many swaps you ask for, up to 300, and will overlap itself as it does the swaps without any hesitation.  It will not swap any homeworlds, or what ships are on these planets.  This can lead to mark 4 planets next to a player homeworld, which can actually be an interesting opportunity.
+
+To keep things interesting, the default is 2.
+* [AIWar2GalaxySetting|ExtraDistanceForAdajentSeededItems|display_name]
+>相邻生成物的额外允许距离
+Extra Allowed Distance For Adjacent-Seeded Items
+* [AIWar2GalaxySetting|ExtraDistanceForAdajentSeededItems|description]
+>某些可捕获的物品会在玩家星球的相邻星球上生成，以提供早期可捕获的目标。如果您希望放宽这一限制，使其生成范围扩展至距离玩家星球2个、3个……甚至99个星球内，可以在此进行调整。
+>
+>扩大此范围会使游戏难度增加，因为物品的分布将完全随机。不过，这些物品仍需至少距离任何AI母星2个单位。
+>
+>此设置也适用于原本计划在两步距离外生成的物品，因此如果在此处增加+1，这些物品将被生成在三步距离内。
+Certain things that you can capture are seeded on adjacent planets to players if at all possible, to give them something early to capture.  If you would like to expand that limitation so that it needs to be within 2 planets, or 3 planets, or... 99 planets... you can do so.
+             
+The more you expand this, the harder the game MAY be, as things will be absolutely random in distribution.  These items will tend to still be required to be at least 2 away from any AI homeworld, though.
+
+This will also be applied to things that are intended to be seeded two hops out, so if you give +1 here, it will seed those within 3 hops.
+* [AIWar2GalaxySetting|ExtraDistanceForMiddleDistanceItems|display_name]
+>中距离物品的额外允许距离
+Extra Allowed Distance For Middle-Distance Items
+* [AIWar2GalaxySetting|ExtraDistanceForMiddleDistanceItems|description]
+>某些可捕获的物品会被种在邻近星球上，这些星球通常位于银河系较近的一半区域；一般在距离玩家母星6到8次跳跃的范围内，但至少3次跳跃之外。\n通过增加此数值，可以让这些物品被种在更远的位置（但它们仍可能出现在近处，这是随机性的本质）。
+Certain things that you can capture are seeded on adjacent planets that are usually on the nearer half of the galaxy; generally within 6-8 hops of player homeworlds, but at least 3 hops out.
+             
+By increasing this count, you allow them to be seeded farther away (but they may still seed close, it's the nature of random).
+* [AIWar2GalaxySetting|ReducedDistanceRestrictionForAnyItems|display_name]
+>减少任何物品的距离限制
+Reduced Distance Restriction For Any Items
+* [AIWar2GalaxySetting|ReducedDistanceRestrictionForAnyItems|description]
+>通常，你可以捕获或获得其他好处的物品，至少会生成在距离人类星球约3跳甚至5跳的地方（当地图允许时）。\n\n这允许你放松这些限制，从而带来意想不到的早期优势。家门口就有Zenith Power Generator，旁边还有SuperTerminal？Golem就在附近？谁知道呢！\n\n需要指出的是，这只会增加限制，但并不能确定所有物品都会更靠近。大多数情况下，如果将此设置提高到6，那些原本应为后期出现的物品将意味着“银河系任何地方”。\n\n这可以让游戏的某些部分更容易，但最终结果仍然非常随机。
+Various things that you can capture or that give some other benefit are normally seeded a minimum of something like 3 or even 5 hops from human planets (when the map allows for that).
+             
+This allows for you to relax those restrictions, which can make for surprise early-game boons.  A Zenith Power Generator on your doorstep, and a SuperTerminal right next to it?  A Golem really close by?  Who knows!
+
+It's worth noting that this only increases the restriction, but doesn't shift them all closer for sure.  Most of the time if this is increased all the way to 6, that will just mean 'anywhere in the galaxy' for things that are meant to be late-game otherwise.
+
+This can make parts of the game easier, but it's ultimately going to be very random.
+* [AIWar2GalaxySetting|ExtraFactionRandomness|display_name]
+>额外随机阵营
+Bonus Random Factions
+* [AIWar2GalaxySetting|ExtraFactionRandomness|description]
+>游戏开始时，在已选择的阵营基础上添加一些随机阵营。你无法从游戏大厅得知它们的身份；当与“不显示未遭遇的随机阵营”设置结合时，这意味着你将完全不知道外面有什么。\n
+>
+>此选项的目的是不可预测性；即使你选择“简单”难度，也可能遇到非常困难的阵营，只是可能性较低。\n
+>
+>这可能是一个非常紧张的模式。游戏无法保证生成的场景一定可赢。
+When the game is starting, add some random factions on top of the already-chosen factions. You won't know what they are from the game lobby; when combined with the 'Don't Show Unencountered Random Factions setting, this means you will have no idea what's out there.
+
+The goal of this option is unpredictability; you might wind up with some very hard factions even if you select Easy, it's just much less likely.
+
+This can be a very intense mode. The game does not guarantee that the resulting scenario will be winnable.
+* [AIWar2GalaxySetting|ExtraFactionAllegiances|display_name]
+>额外随机阵营归属
+Bonus Random Faction Allegiances
+* [AIWar2GalaxySetting|ExtraFactionAllegiances|description]
+>选择额外随机派系时，此选项可对这些派系的忠诚度分配有一定控制。
+>
+>Balanced 尝试提供不同忠诚度的均衡混合
+When choosing the bonus random factions, this gives some control over the allegiances of these factions.
+
+Balanced tries to give an even mixture of different allegiances
+* [AIWar2GalaxySetting|AlwaysRandomColours|display_name]
+>阵营使用随机颜色
+Factions Get Random Colors
+* [AIWar2GalaxySetting|AlwaysRandomColours|description]
+>当阵营被添加到游戏中时，它们总是会获得随机颜色，而不是使用默认颜色。
+Factions always get random colours when added to the game, instead of having default colours
+* [AIWar2GalaxySetting|BeaconsEnabled|display_name]
+>信标
+Beacons
+* [AIWar2GalaxySetting|BeaconsEnabled|description]
+>信标允许在游戏进行中启用一些次要派系。
+>
+>此功能旨在作为游戏大厅的扩展，允许进行游戏中的自定义设置或引入新的挑战。
+>
+>开放信标没有缺点，您可以自由选择任何强度。此功能在Challenger+模式中被禁用。
+>
+>如果您想玩‘Pure 10’游戏，请禁用信标（并切换到专家模式，该模式会为您禁用信标）。
+Beacons allow for some minor factions to be enabled mid-game.
+
+The goal of this is to be an extension of the game lobby, to allow for mid-game customization, or new challenges.
+
+Open Beacons have no downsides, and you can freely select any intensity you want. This is disabled for Challenger+.
+
+If you'd like to play a 'Pure 10' game, please disable beacons (and play on expert mode, which disables beacons for you).
+* [AIWar2GalaxySetting|SeedAICivilWarTriggers|display_name]
+>Seed AI 战争 内战 触发器
+Seed AI Civil War Triggers
+* [AIWar2GalaxySetting|SeedAICivilWarTriggers|description]
+>默认情况下会播种这些触发器。如果有多个AI派系，并且你找到并摧毁其中一个触发器，那么所有AI都会发生变化。突然间，它们彼此之间产生仇恨并开始互相战斗。它们仍然憎恨你，但这种混乱和内斗显然对你有利。但你也可能发现自己陷入那些因互相吸引仇恨而迅速变强的AI的交火中……因此，你究竟能活多久，谁也无法预料。这比普通游戏困难得多，更适合那些想观看AI互相厮杀以及强大次要派系之间战斗的玩家。
+Defaults to seeding them.  If there are multiple AI factions, and you find and destroy one of these triggers, then all of the AIs will change.  Suddenly they all hate each other and will fight each other.  They still hate YOU, too, but all this chaos and infighting is assumedly to your benefit.  Then again, you might just find yourself in the crossfire of AIs who are getting more powerful more rapidly due to aggroing each other... so it's anyone's guess as to how long you'll last. This is much harder than a normal game, and is intended more for people who want to watch the AI fight it out with each other and powerful minor factions.
+* [AIWar2GalaxySetting|RegularFleetsToSeed|display_name]
+>常规舰队用于部署
+Regular Fleets To Seed
+* [AIWar2GalaxySetting|RegularFleetsToSeed|description]
+>根据您银河系中的行星数量和人类帝国阵营数量，系统将为您生成一定数量的常规进攻舰队（以运输舰为中心）供您发现。\n\n除非您选择了0x，否则系统将在每个母星附近始终生成2支舰队，并在银河系中广泛分布一定数量的额外舰队（此处可控制数量）。
+Depending on the number of planets in your galaxy and the number of human empire factions, it will seed a certain number of regular offensive fleets (with transports at the center) for you to find.
+      
+Unless you have chosen 0x, it will always seed 2 pretty close to each homeworld and some additional amount (controllable here) seeded out in the galaxy at large.
+* [AIWar2GalaxySetting|OfficerFleetsToSeed|display_name]
+>军官舰队用于生成
+Officer Fleets To Seed
+* [AIWar2GalaxySetting|OfficerFleetsToSeed|description]
+>根据您银河中的行星数量和人类帝国阵营数量，系统将为您生成一定数量的军官基地进攻舰队（以运输舰为核心）。这些舰队与普通舰队类似，但其核心是一艘非常强大的旗舰（同时充当运输舰），而非非战斗运输舰载体。
+>
+>除非您选择了0x，否则系统将在每个母星附近始终生成1支舰队，并在银河中其他区域生成额外数量的舰队（此处可控制数量）。
+Depending on the number of planets in your galaxy and the number of human empire factions,it will seed a certain number of officer-based offensive fleets (with transports at the center) for you to find.  These are like regular fleets, but they happen to have a very powerful flagship at their core (that also acts as a transport) rather than a non-combat transport carrier.
+      
+Unless you have chosen 0x, it will always seed 1 pretty close to each homeworld and some additional amount (controllable here) seeded out in the galaxy at large.
+* [AIWar2GalaxySetting|TurretSchematicServersToSeed|display_name]
+>炮塔设计图服务器部署
+Turret Schematic Servers To Seed
+* [AIWar2GalaxySetting|TurretSchematicServersToSeed|description]
+>根据你星系中的行星数量和人类帝国阵营数量，系统将为你生成一定数量的炮塔设计图服务器（TSSes）供你寻找。这些服务器是你获取更多炮塔的关键，若想拥有强大的防御体系，入侵它们至关重要！每成功（反复）入侵一个服务器，你将在所有指挥中心、战斗站和要塞中获得新的炮塔、采矿设备、牵引光束等实用设施。\n\n除非你选择了0x，否则系统总会为每个母星附近生成1个TSS，并在星系其他区域生成额外数量（此处可控制）的TSS。
+Depending on the number of planets in your galaxy and the number of human empire factions, it will seed a certain number of Turret Schematic Servers (TSSes) for you to find. These are how you get more turrets, so are pretty critical to hack if you want to have much in the way of defenses!  Each one that you (repeatedly) hack gives you new turrets, mines, tractor beams, and/or other goodies to use at ALL your command stations, battlestations, and citadels.
+      
+Unless you have chosen 0x, it will always seed 1 pretty close to each homeworld and some additional amount (controllable here) seeded out in the galaxy at large.
+* [AIWar2GalaxySetting|OtherDefensiveSchematicServersToSeed|display_name]
+>其他防御设计图生成点
+Other Defensive Schematic Servers To Seed
+* [AIWar2GalaxySetting|OtherDefensiveSchematicServersToSeed|description]
+>根据银河系中行星数量和人类帝国阵营数量，系统将为你生成一定数量的其他防御方案服务器（ODSSes）供你寻找。这些服务器是你获取更多地雷、哨兵和其他防御选项的方式，因此对黑客来说有一定用处，若你的战术风格侧重这些元素则非常有用。每次（重复）破解一个服务器，你将在所有指挥站、战斗站和要塞中获得新的炮塔、地雷、牵引光束等实用内容。\n\n除非你选择了0x，否则系统会始终在每个母星附近生成1个，并在银河中其他区域生成额外数量（此处可控制）。
+Depending on the number of planets in your galaxy and the number of human empire factions, it will seed a certain number of Other Defensive Schematic Servers (ODSSes) for you to find. These are how you get more minefields, sentries, and other defensive options, so are moderately useful to hack, or very useful if your playstyle favors those elements.  Each one that you (repeatedly) hack gives you new turrets, mines, tractor beams, and/or other goodies to use at ALL your command stations, battlestations, and citadels.
+      
+Unless you have chosen 0x it will always seed 1 pretty close to each homeworld and some additional amount (controllable here) seeded out in the galaxy at large.
+* [AIWar2GalaxySetting|AdvancedResearchStationsToSeed|display_name]
+>用于播种的高级研究站
+Advanced Research Stations To Seed
+* [AIWar2GalaxySetting|AdvancedResearchStationsToSeed|description]
+>根据你银河系中的行星数量和人类帝国阵营数量，系统将生成一定数量的基础高级研究站（ARSs）供你发现。这些研究站可以被（重复）入侵，为你的舰队提供额外的舰船生产线，显著提升其战斗力。
+>
+>除非你选择了0x，否则系统会始终在每个母星附近生成1个，并在银河系各处生成额外数量（此处可控制）。
+Depending on the number of planets in your galaxy and the number of human empire factions, it will seed a certain number of basic Advanced Research Stations (ARSs) for you to find. These can be (repeatedly) hacked to give one of your Fleets additional ship lines, making them much more powerful.
+      
+Unless you have chosen 0x it will always seed 1 pretty close to each homeworld and some additional amount (controllable here) seeded out in the galaxy at large.
+* [AIWar2GalaxySetting|BaseTechVaultsToSeed|display_name]
+>基地科技库播种
+Base Tech Vaults To Seed
+* [AIWar2GalaxySetting|BaseTechVaultsToSeed|description]
+>科技金库散落在银河各处，允许你入侵以获取新科技，代价是入侵点数。
+Tech Vaults are scattered around the galaxy and let you hack to gain new technologies in exchange for hacking points.
+* [AIWar2GalaxySetting|SeedExtraTechVaultsInMultiplayer|display_name]
+>在多人模式中生成额外科技宝库
+Seed Extra Tech Vaults In Multiplayer
+* [AIWar2GalaxySetting|SeedExtraTechVaultsInMultiplayer|description]
+>科技金库散落在银河各处，允许你通过破解获取新技术以换取破解点数。\n若启用，每增加一名玩家将额外生成一个科技金库。
+Tech Vaults are scattered around the galaxy and let you hack to gain new technologies in exchange for hacking points.
+
+If enabled one extra will be seeded for each extra player.
+* [AIWar2GalaxySetting|FleetResearchStationsToSeed|display_name]
+>舰队研究站用于部署
+Fleet Research Stations To Seed
+* [AIWar2GalaxySetting|FleetResearchStationsToSeed|description]
+>根据您银河系中的行星数量和人类帝国阵营数量，系统将生成一定数量的舰队研究站（FRS）供您发现。这些设施可被入侵，为您的舰队提供附带全舰队加成的特殊船队。
+Depending on the number of planets in your galaxy and the number of human empire factions, it will seed a certain number of Fleet Research Stations (FRSs) for you to find. These can be hacked to give one of your Fleets a special ship line that comes with a fleet-wide bonus.
+* [AIWar2GalaxySetting|BattlestationCitadelsToSeed|display_name]
+>要塞至种子
+Citadels To Seed
+* [AIWar2GalaxySetting|BattlestationCitadelsToSeed|description]
+>根据你银河系中的行星数量和人类帝国阵营数量，系统将为你生成一定数量的要塞供你发现。这些是大型、坚固、类似堡垒的结构，本身即为强大的防御单位。它们也是获取更多炮塔和其他防御选项的另一种方式，因此特别适合在关键要道或你控制的重要行星上占领使用。\n\n由于要塞能够（通常）从DSS获取双倍炮塔，其威力极高。其威力通常与军事指挥站相当，但不受限于单一行星。
+Depending on the number of planets in your galaxy and the number of human empire factions, it will seed a certain number of citadel for you to find.  These are large, strong, fortress-like structures that are powerful defensive units on their own.  These are also another way to get more turrets and other defensive options, so are particularly great to capture for use at chokepoints or on key planets you control.
+      
+The power of a citadel, since it is able to get (typically) a double-dose of the turrets from the DSS, is extremely high.  This is often on par with the power of a military command station, except not locked to a single planet.
+* [AIWar2GalaxySetting|MobileSupportFleetsToSeed|display_name]
+>支援舰队用于播种
+Support Fleets To Seed
+* [AIWar2GalaxySetting|MobileSupportFleetsToSeed|description]
+>根据您星系中的行星数量和人类帝国阵营数量，将为您生成一定数量的支援舰队供您发现。这些舰队通常为非战斗性质，可执行诸如提供移动工厂或大量工程师等任务。\n\n除非您选择了0x，否则每个母星附近都会生成1个，同时还会在星系中生成额外数量（此处可控制）的支援舰队。
+Depending on the number of planets in your galaxy and the number of human empire factions, it will seed a certain number of support fleets for you to find.  These are typically non-combat in nature and do neat things like provide mobile factories or a bunch of engineer, etc.
+      
+Unless you have chosen 0x it will always seed 1 pretty close to each homeworld and some additional amount (controllable here) seeded out in the galaxy at large.
+* [AIWar2GalaxySetting|NormalDataCentersToSeed|display_name]
+>普通难度数据中心最大数量 / 播种
+Max Normal Data Centers
+* [AIWar2GalaxySetting|NormalDataCentersToSeed|description]
+>数据中心（DCs）是唯一无需成本的AIP Reduction来源，通过摧毁它们获得。当您接近标记AI时，这些设施价值极高，但无论何时发现都应立即摧毁。
+>
+>默认情况下，80行星的银河系将拥有6个DCs。这个数量会随着银河系规模的增大而略有增加。在理论上的160行星银河系中，数量会增加50%（即9个）。
+>
+>更改此数值会影响银河系内整体AIP Reduction的总量，从而影响整体游戏难度。不建议随意调整此数值。
+
+Data Centers (DCs) are the only no-cost source of AIP Reduction, gained by destroying them.  These are extra valuable when you are very close to marking-up the AI, but should be destroyed on sight regardless.
+
+By default there will be 6 DCs in the galaxy, for an 80 planet galaxy.  This number increases slightly for bigger galaxies.  In a theoretical 160 planet galaxy it would be +50% (9).
+
+Changing this amount affects the overall amount of AIP Reduction available in a galaxy, and as such, the overall game difficulty.  It is not particularly recommended to play around with this number.
+* [AIWar2GalaxySetting|MajorDataCentersToSeed|display_name]
+>最大主要数据中心数 /
+Max Major Data Centers
+* [AIWar2GalaxySetting|MajorDataCentersToSeed|description]
+>主要数据中心（MDCs）是银河系中AIP减少的主要来源（默认为2个），通过占领它们所在的星球来夺取它们。但要小心保护它们。AI会主动攻击这些目标，若被摧毁，将生成可能结束游戏的大量AIP。
+>
+>默认每个星系有2个。更改此数量会对可用AIP减少量产生巨大影响，不建议进行修改。
+
+Major Data Centers (MDCs) are a major source of AIP Reduction in the galaxy (2 by default), if you capture them by taking the planet they are on.  But be careful to protect them very well.  The AI will actively target these, and if destroyed, charge a potentially game ending amount of AIP.
+
+By default there are 2 per galaxy. Changing this amount will have a very large impact on the amount of AIP Reduction available and is not really recommended.
+* [AIWar2GalaxySetting|DistributionNodesToSeed|display_name]
+>最大分布节点数
+Max Distribution Nodes
+* [AIWar2GalaxySetting|DistributionNodesToSeed|description]
+>分布节点是银河系中获取破解点（HAP）的主要来源，也是在不占领星球的情况下获得科技/HAP的少数方式之一。  
+>
+>默认每个银河系有6个。修改此数量可能会降低HAP和科技的价值，请谨慎调整。
+
+Distribution Nodes are a major source of Hacking Points (HAP) in the galaxy and one of the only ways to gain Science/HAP without capturing planets.  
+
+By default there are 6 per galaxy.  Changing this amount has the potential to devalue HAP and Science, so handle with care.
+* [AIWar2GalaxySetting|StackingCutoffNPCs|display_name]
+>开始堆叠的NPC单位数量\n
+Num NPC Units To Start Stacking
+* [AIWar2GalaxySetting|StackingCutoffNPCs|description]
+>当某个星球上的某类非玩家单位数量达到此数值时，游戏将开始尝试将它们堆叠在一起。将此数值设置得过高可能导致大规模战斗中出现性能问题。\n\n您可以在游戏过程中根据需要随时调整此参数。
+If there are this many non-player units of a given type on a planet, the game will start trying to stack them together. Making this value too high can result in performance problems in larger battles.
+           
+This is something you can go back in and change during gameplay as much as you need to.
+* [AIWar2GalaxySetting|StackingCutoffPlayers|display_name]
+>开始堆叠的玩家单位数量
+Num Player Units To Start Stacking
+* [AIWar2GalaxySetting|StackingCutoffPlayers|description]
+>当某颗星球上同类型的移动玩家单位在同一舰队中达到此数量时，游戏将开始尝试将它们堆叠在一起。将此值设得过高可能导致仅停放的舰船就出现性能问题，更不用说战斗时的情况了。\n\n在游戏过程中可以根据需要随时返回修改此设置。
+If there are this many mobile player units of a given type on a planet IN THE SAME FLEET, the game will start trying to stack them together. Making this value too high can result in performance problems just with ships even sitting around, let alone battles.
+           
+This is something you can go back in and change during gameplay as much as you need to.
+* [AIWar2GalaxySetting|ExperimentalStackingAlgorithm_Enabled|display_name]
+>使用实验性堆叠算法
+Use the Experimental Stacking Algorithm
+* [AIWar2GalaxySetting|ExperimentalStackingAlgorithm_Enabled|description]
+>正常堆叠算法旨在为每个派系在每个星球上每种类型的小队设定固定数量。启用实验堆叠后，我们将改为统计每个派系在每个星球上任何类型的舰船数量。
+The normal stacking algorithm has a fixed number of squads per type per faction per planet that it aims for. With experimental stacking enabled, we instead count the number of ships of any type per faction per planet.
+* [AIWar2GalaxySetting|ExperimentalStackingAlgorithm_Aggressiveness|display_name]
+>实验性堆叠算法侵略性
+Experimental Stacking Algorithm Aggressiveness
+* [AIWar2GalaxySetting|ExperimentalStackingAlgorithm_Aggressiveness|description]
+>如果启用了实验性堆叠，这将控制侵略性。这是一个0-100的百分比。
+If Experimental Stacking is enabled, this controls how aggressively. This is a percentage from 0-100.
+* [AIWar2GalaxySetting|ExperimentalStackingAlgorithm_StackAllPossible|display_name]
+>实验性堆叠算法：尽可能堆叠
+Experimental Stacking Algorithm : Stack All Possible
+* [AIWar2GalaxySetting|ExperimentalStackingAlgorithm_StackAllPossible|description]
+>如果启用了实验性堆叠，这会进一步将每颗行星期望的队伍数量从基于{Aggressiveness}计算的数值减少到最大值100时的1。这是一个0-100的百分比。
+If Experimental Stacking is enabled, this throttles the number of squads desired per planet down even further from the number calculated based on Aggressiveness, towards just 1 at the maximum value of 100. This is a percentage from 0-100.
+* [AIWar2GalaxySetting|CoarseProcessBackgroundPlanets|display_name]
+>高级：粗处理背景星球
+Advanced: Coarse-Process BG Planets
+* [AIWar2GalaxySetting|CoarseProcessBackgroundPlanets|description]
+>除非因某种原因模拟出现问题，否则应保持此选项开启。这将使背景星球占用的处理资源远少于原本情况，尤其是在大量第三方派系交战且你甚至无法看到时。
+Unless you are having a problem with the simulation for some reason, this should be left on.  This makes background planets take up far less processing than they otherwise would, particularly when a bunch of third party factions are battling and you can't even see.
+* [AIWar2GalaxySetting|MaxShipSystemsToCalculatePerTargetingPass|display_name]
+>每次目标锁定计算的最大舰船系统数
+Max Ship Systems To Calculate Per Targeting Pass
+* [AIWar2GalaxySetting|MaxShipSystemsToCalculatePerTargetingPass|description]
+>此值越低，飞船对新目标的反应速度越慢，但整体而言这在非常庞大的游戏中才更明显。此值越高，飞船反应越快，但如果真的有大量飞船同时接收新指令，游戏过程出现卡顿的可能性也会增加。
+>
+>计算此参数的CPU负载仅在多人游戏的主机端产生，但将数据整合到主游戏中的CPU负载会同时在主机和所有客户端产生。
+>
+>该参数的默认值已长期设置为500，但如果你在非常庞大的游戏中，可能需要考虑降低此值。
+The lower this is, the slower ships are to react to firing at new targets that are in their range, but overall this is something that matters more in very huge games.  The higher this is, the faster the ships will react, but the more likely you are to have hitching in your gameplay if there are truly tons of ships all getting new orders all once.
+           
+The CPU load from calculating this is only on the host in multiplayer, but the CPU load of actually integrating the data into the main game exists on the host and all clients.
+
+The default has been 500 for a super long time, but if you're in a very large game you might consider lowering this.
+* [AIWar2GalaxySetting|MaxTargetsPerShipSystemPerTargetingPass|display_name]
+>每舰船系统每次锁定循环最大目标数
+Max Targets Per Ship System Per Targeting Pass
+* [AIWar2GalaxySetting|MaxTargetsPerShipSystemPerTargetingPass|description]
+>此值越低，每艘舰船拥有的目标列表越短；这会加快战斗节奏，但如果所有目标都被耗尽，舰船将不得不等待下一次目标扫描。此值越高，当大量目标在下一次目标扫描前死亡时，系统冗余性越强，但同时会增加CPU负载。
+>
+>计算此参数的CPU负载在任何设备上均可忽略不计，但将数据整合进主游戏的CPU负载会存在于主机和所有客户端。
+>
+>此参数的默认值曾长期为25，但现在已调整为15作为默认值。
+The lower this is, the shorter a working list of targets each ship has; this keeps things moving more quickly, but if all their targets are exhausted, then they have to wait for a new targeting pass.  The higher this is, the more redundancy there is for if a lot of their targets die before the next targeting pass, but also the more CPU load there is.
+           
+The CPU load from calculating this negligible on any machine, but the CPU load of integrating the data into the main game exists on the host and all clients.
+
+The default has been 25 for a super long time, but we have now lowered this to 15 as the default.
+* [AIWar2GalaxySetting|ShotsAllInstaHit|display_name]
+>极端：所有射击瞬时命中
+Extreme: Shots All Insta Hit
+* [AIWar2GalaxySetting|ShotsAllInstaHit|description]
+>这会极大改变游戏玩法，因此你只有在遇到严重的性能问题或需要测试某些内容时才应开启此选项。\n\n开启此选项后，射击不会被发射；相反，它们会立即直接命中目标。\n\n这会使战斗在视觉上显得非常平淡，同时也会以多种微妙的方式改变游戏平衡性。\n\n此选项主要用于在真烤面包机上运行游戏，或在射击功能出现异常时进行测试。
+This vastly alters gameplay, so you should only turn it on if you're having dire performance issues or need to test something.  With this setting on, shots are never fired; instead, they instantly just hit their targets.
+           
+This makes battles look very unspectacular, visually, and it also changes balance in a variety of subtle ways.  This is mostly for playing on true toasters or testing something when shots are working improperly.
+* [AIWar2GalaxySetting|CoarseShortTermPlanning|display_name]
+>实验性：短期规划情境粗略处理
+Experimental: Coarse-Processing for Short Term Planning contexts
+* [AIWar2GalaxySetting|CoarseShortTermPlanning|description]
+>在游戏后期阶段开启此选项可能会显著提升性能。但这是一个非常新的功能，您可能会遇到不良影响，应向我们报告。
+In late game situations turning this on will likely improve performance significantly. However, it is a very new feature, and you may experience adverse effects which you should report to us.
+* [AIWar2GalaxySetting|StrikecraftHullAndShields|display_name]
+>突击舰船体与盾牌
+Strikecraft Hull And Shields
+* [AIWar2GalaxySetting|StrikecraftHullAndShields|description]
+>Strikecraft是玩家和AI使用的所有小型舰船。调整其装甲和护盾的数值高低，会使其在游戏中的核心存在程度发生变化。目前它们的默认装甲和护盾数值为2x。如果你想让小型舰船的战斗更快速、更易被摧毁，可以将该数值调低。
+Strikecraft are all the small ships used by you and the AIs.  Adjusting their hull and shields up or down makes them more or less of a core presence in the game.  At the moment, their default hull and shields is set to 2x.  If you want faster battles with small ships that evaporate fast, then you can tone that down.
+* [AIWar2GalaxySetting|StrikecraftAttackPower|display_name]
+>突击舰攻击权力
+Strikecraft Attack Power
+* [AIWar2GalaxySetting|StrikecraftAttackPower|description]
+>突击舰艇是玩家和AI使用的所有小型舰船。调整它们的攻击力高低会使其在游戏中成为更核心或次要的存在。目前，它们的默认攻击力设定为1.5倍。如果你想让小型舰艇贡献度较低、节奏更慢的战斗，可以降低这一数值。
+Strikecraft are all the small ships used by you and the AIs.  Adjusting their attack power up or down makes them more or less of a core presence in the game.  At the moment, their default attack power is set to 1.5x.  If you want slower battles with small ships that don't contribute as much, then you can tone that down.
+* [AIWar2GalaxySetting|TurretGuardPostsHullAndShields|display_name]
+>炮塔/守卫哨站 船体与护盾
+Turret/Guard Post Hull And Shields
+* [AIWar2GalaxySetting|TurretGuardPostsHullAndShields|description]
+>炮塔和警卫哨所是玩家和AI使用的各种小型和中型固定位置单位。调整它们的装甲和护盾数值高低，会使其在游戏中的核心地位更加突出或减弱。目前，它们的默认装甲和护盾值设定为1x。
+Turrets and guard posts are all the small and midsize fixed-position units used by you and the AIs.  Adjusting their hull and shields up or down makes them more or less of a core presence in the game.  At the moment, their default hull and shields is set to 1x.
+* [AIWar2GalaxySetting|TurretsGuardPostsAttackPower|display_name]
+>炮塔/岗哨攻击权力
+Turret/Guard Post Attack Power
+* [AIWar2GalaxySetting|TurretsGuardPostsAttackPower|description]
+>炮塔和警卫岗哨是您和AI使用的所有小型和中型固定位置单位。调整它们的攻击力高低会使其在游戏中成为更或更少的核心力量。目前，它们的默认攻击力已设置为1x。
+Turrets and guard posts are all the small and midsize fixed-position units used by you and the AIs.  Adjusting their attack power up or down makes them more or less of a core presence in the game.  At the moment, their default attack power is set to 1x.
+* [AIWar2GalaxySetting|FrigatesGuardiansHullAndShields|display_name]
+>护卫舰/守护者 船体和护盾
+Frigate/Guardian Hull And Shields
+* [AIWar2GalaxySetting|FrigatesGuardiansHullAndShields|description]
+>护卫舰和守护者是玩家与AI均使用的中型移动舰船。调整它们的护甲和护盾数值会改变它们在游戏中的核心地位。目前它们的默认护甲和护盾值设定为1x。
+Frigates and Guardians are all the midsize mobile ships used by you and the AIs.  Adjusting their hull and shields up or down makes them more or less of a core presence in the game.  At the moment, their default hull and shields is set to 1x.
+* [AIWar2GalaxySetting|FrigatesGuardiansAttackPower|display_name]
+>护卫舰/守护者攻击权力
+Frigate/Guardian Attack Power
+* [AIWar2GalaxySetting|FrigatesGuardiansAttackPower|description]
+>护卫舰和守护者是玩家与AI使用的中型移动舰艇。调整它们的攻击力高低会使其在游戏中成为更核心或次要的存在。目前它们的默认攻击力设定为1x。
+Frigates and Guardians are all the midsize mobile ships used by you and the AIs.  Adjusting their attack power up or down makes them more or less of a core presence in the game.  At the moment, their default attack power is set to 1x.
+* [AIWar2GalaxySetting|PlayersAreInDistributedResourceGenerationMode|display_name]
+>人类：使用分布式资源生成模式
+Humans: Use Distributed Resource Generation Mode
+* [AIWar2GalaxySetting|PlayersAreInDistributedResourceGenerationMode|description]
+>这是一个对游戏整体流程有巨大影响的功能。它在挑战者模式及以上是必需的，但你可以在任何等级使用它。
+>
+>在此模式下，你的金属采集器将变为小行星采矿发电厂。你的大部分金属和能量将通过这些采矿设施生成，而非你的中央指挥中心。然而，你选择的指挥中心类型会为小行星采矿设施带来加成或惩罚。
+>
+>这会导致许多相对直接的变化，但会使游戏更加复杂（且有趣）。小行星资源丰富度高的星球对你的经济价值远高于资源贫乏的星球。经济型指挥中心突然不再能随意放置以达到最大效果。
+>
+>或许最值得注意的是，现在AI在每个星球上都有多个可以攻击你经济的地方。金属采集器对AI的优先级非常低，因为它们重建速度快，且它们被摧毁时你损失很小。而小行星采矿发电厂重建速度更慢且成本更高，在它们被摧毁期间可能会对你的金属或能量生成造成压力。这给了AI更多机会展现其狡猾之处。
+This is a feature with HUGE impact on the overall flow of the game.  It's required for Challenger mode and up, but you can use it at any level.
+           
+In this mode, your Metal Harvesters become Asteroid Mining Powerplants.  The bulk of your metal and energy will be generated via this mines, rather than your central command stations.  However, what kind of command station you choose will either give bonuses or penalties to asteroid mines.
+
+A lot of fairly straightforward things happen as a result of this, but it makes the game more complex (and interesting).  High-asteroid planets are worth far more to your economy than low-asteroid ones.  Economic command stations suddenly aren't easy to just stick anywhere for maximum effect.
+
+And perhaps most notably, the AI has a number of places at which to attack your economy now, on every planet.  The Metal Harvesters have a very low priority for the AI, because they are rebuilt quickly and you lose little from them being down.  Asteroid Mining Powerplants are slower and more expensive to rebuild, and can put a strain on your metal or energy generation while they are gone.  This gives the AI way more chances to be clever.
+* [AIWar2GalaxySetting|EnableFuel|display_name]
+>人类舰船使用燃料
+Human Ships Use Fuel
+* [AIWar2GalaxySetting|EnableFuel|description]
+>这是一个对游戏整体流程有巨大影响的功能。它需要Logistician模式及更高版本才能使用，但你可以在任何等级使用它。  
+>这可能是Logistician模式中最核心的功能，它本质上会给你带来各种具有永久性后果的弱点，AI可以攻击这些弱点，同时在决定如何扩张你的帝国时，也需要考虑更多因素。  
+>启用燃料后，你不仅要考虑为你的舰船准备金属和能量，还需要考虑燃料。  
+>谁会使用燃料？大多数小型和中型军用舰艇消耗的是Argon，这种燃料相对常见。Officers（Arks和Golems）和Elites（destroyers和cruisers）使用Xenon，这种燃料更难获得。炮塔、力场和其他类似设施使用Radon，这种燃料的常见程度与Argon相当。  
+>你从哪里获取燃料？你开始时会有一定量的Argon和Radon。你需要通过占领星球并控制这些结构来获取更多燃料。这些结构也是Xenon的来源。
+This is a feature with HUGE impact on the overall flow of the game.  It's required for Logistician mode and up, but you can use it at any level.
+           
+This is probably the most-core feature of Logistician mode, and it essentially gives you a variety of permament-consequence weakspots that the AI can attack, as well as a bit more to think about when deciding how to expand your empire.
+           
+With fuel enabled, you not only have to think about Metal and Energy for your ships, but you also have to think about fuel.
+
+Who uses fuel?  Most small and midsize military craft consume Argon, which is relatively common.  Officers (Arks and Golems) and Elites (destroyers and cruisers) use Xenon, which is harder to come by.  Turrets and forcefields and similar use Radon, which is about as common as Argon.
+
+Where do you get fuel?  You start with a baseline of Argon and Radon.  You'll need to capture more by taking planets and holding these structures from them.  These structures are also where Xenon comes from.
+* [AIWar2GalaxySetting|EnableFuelOveruse|display_name]
+>允许使用超过可用燃料
+Can use more than available fuel
+* [AIWar2GalaxySetting|EnableFuelOveruse|description]
+>默认关闭。
+>           
+>通常情况下，当你某种燃料耗尽时，将无法再建造依赖该燃料的飞船。启用此设置后，你可以过度使用燃料。
+>
+>无论此选项是否开启，你都可能面临燃料短缺（通常是因为燃料设施的损失）。在这些情况下，使用该燃料的飞船将拥有更弱的船体和护盾，以及更弱的攻击力，影响程度取决于你的燃料危机严重程度。
+>
+>燃料危机无论怎样都是一个问题，但此选项允许你故意让自己陷入燃料危机，或在燃料危机期间继续建造受影响类型的飞船。
+Defaults to off.
+           
+Normally when you are out of fuel of a certain sort, you cannot build any more ships that rely on that fuel.  With this setting on, you can over-use fuel.
+
+Whether this option is on or off, you may find yourself short on fuel (usually because of loss of a fuel structure).  In those situations, the ships using that fuel get weaker hulls and shields, and weaker attack power, which gets worse depending on how large your fuel crisis is.
+
+A fuel crisis is a problem for you no matter what, but this option lets you intentionally put yourself into a fuel crisis, or still build ships of the affected sort while in a fuel crisis.
+* [AIWar2GalaxySetting|DisableFleetWideBonuses|display_name]
+>禁用舰队范围加成
+Disable Fleet Wide Bonuses
+* [AIWar2GalaxySetting|DisableFleetWideBonuses|description]
+>来自舰队研究站（FRS）的舰船是强大的舰船，同时也会为整个舰队提供加成。在专家模式及更高难度中，这被认为过于强大。因此，它们本身仍然是强大的舰船系列，但不再为整个舰队提供加成。
+Ships from the Fleet Research Station (FRS) are powerful ships that also give a bonus to the rest of their fleet.  In Expert mode and above, this is judged to be too powerful.  Therefore, they still are a powerful ship line in and of themselves, but they no longer give a bonus to the rest of their fleet.
+* [AIWar2GalaxySetting|UseHarshTurretRangesOnNonHumanPlanets|display_name]
+>启用非人类星球上的严苛炮塔射程
+Use Harsh Turret Ranges On Non-Human Planets
+* [AIWar2GalaxySetting|UseHarshTurretRangesOnNonHumanPlanets|description]
+>仅影响玩家的炮塔，且仅在非人类拥有的星球上生效（包括指挥站刚死亡的星球）。\n\n对于符合这些条件的炮塔（即滩头炮塔）：\n- 射程超过15k的现在限制为15k。\n- 射程低于15k但至少11k的现在为70%射程。\n- 射程低于11k但至少6k的现在为85%射程。
+Only affects player turrets, and only affects them on worlds that are not on a human-owned world (this includes affecting them on worlds where the command station just died).
+          
+For turrets meeting these criteria (aka beachheading turrets):
+- Any with range over 15k now have 15k range.
+- Any with range below that but at least 11k now have 70% range.
+- Any with range below that but at least 6k now have 85% range.
+* [AIWar2GalaxySetting|ScrapRefundsOnFriendlyPlanets|display_name]
+>在友好星球上的废弃退款
+Scrap Refunds On Friendly Planets
+* [AIWar2GalaxySetting|ScrapRefundsOnFriendlyPlanets|description]
+>在友方星球上废弃单位时，您将返还该单位成本的百分比（0-50%，默认15%）。此设定仅适用于己方或盟友星球上的单位，受损或未完成的单位返还比例更低。\n{}
+What percentage (0-50%, default 15%) of the cost of a scrapped unit do you get back?  This only applies to units on your own or allied planets, and damaged or incomplete units return less.
+* [AIWar2GalaxySetting|MobileShipsBailOutToNearestFriendlyPlanetOnCrippling|display_name]
+>当 Crippled: 撤离至最近的友好星球
+When Crippled: Bail Out To Nearest Friendly Planet
+* [AIWar2GalaxySetting|MobileShipsBailOutToNearestFriendlyPlanetOnCrippling|description]
+>当玩家的移动飞船被重创时，它会立即'撤离'到最近的友方星球。如果没有这样的星球，则会前往最近的中立星球。如果仍然没有，它将留在原地。默认关闭。
+When a mobile ship belonging to a player is crippled, it immediately 'bails out' to the nearest allied planet.  If there are no such planets, then it is sent to the nearest neutral planet.  If there's still nothing, it stays where it is.  Defaults off.
+* [AIWar2GalaxySetting|MobileShipsBailOutToNearestHomePlanetOnCrippling|display_name]
+>受重创时：撤退至最近的母星
+When Crippled: Bail Out To Nearest Home Planet
+* [AIWar2GalaxySetting|MobileShipsBailOutToNearestHomePlanetOnCrippling|description]
+>当玩家拥有的移动飞船被重创时，会立即撤退到最近的友方母星。如果没有可用的母星，或已经在母星上，则会移动到最近的友方星球。如果没有这样的星球，则会被送往最近的中立星球。如果仍然没有，将留在原地。默认关闭。
+When a mobile ship belonging to a player is crippled, it immediately 'bails out' to the nearest allied home planet.  If there are none available, or it is already on the home planet, it will move to the nearest allied planet in general.  If there are no such planets, then it is sent to the nearest neutral planet.  If there's still nothing, it stays where it is.  Defaults to off.
+* [AIWar2GalaxySetting|CostMultiplierOfRepairingCrippledShips|display_name]
+>修复受损运输船的成本\n{}
+Cost Of Repairing Crippled Transports
+* [AIWar2GalaxySetting|CostMultiplierOfRepairingCrippledShips|description]
+>当飞船被摧毁后，直到其修复至满血状态，修复成本将比正常情况下高出此倍数。所有飞船的默认值为2倍（即取消通常的修复折扣）。
+After they are crippled, and until they are repaired to full health, their repairs will cost this much more than normal.  Default 2x for all ships (simply undoes the normal repair discount).
+* [AIWar2GalaxySetting|CostInHackingPointsWhenCrippled|display_name]
+>单位被摧毁时失去的黑客点数
+Lost Hacking Points When Unit Crippled
+* [AIWar2GalaxySetting|CostInHackingPointsWhenCrippled|description]
+>每次首次被削弱时，会失去多少（如果有）黑客积分？单位的默认值为0。
+Each time they are initially crippled, how many (if any) hacking points do you lose?  The default for units is 0.
+* [AIWar2GalaxySetting|HumanMetalDiscountsForLowerMarkUnits|display_name]
+>人类：对低等级单位的金属折扣
+Humans: Metal Discounts For Lower-Mark Units
+* [AIWar2GalaxySetting|HumanMetalDiscountsForLowerMarkUnits|description]
+>在舰队中若存在标记等级差异极大的情况，标记等级较低的舰船建造和修复成本将大幅降低。此机制不适用于无人机。
+>
+>比最大标记等级低1级的舰船成本为最大值的90%，低2级为75%，低3级为55%，低4级为35%，低5级为25%，低6级为10%。
+>
+>该设置在「人类崛起」和「挑战者」模式中默认开启，但会使经济系统变得更为简单。不过，它也使得充分利用所有舰船能带来更高的价值，这在某种程度上是件好事。
+In a fleet with wildly divergent mark levels, the ships with a lower mark level will become much cheaper to construct and repair.  Does not apply to drones.
+           
+A ship that is 1 mark lower than max is 90% of the cost.  A ship 2 marks down is 75%.  Three down is 55%, four is 35%, five is 25%, and six is 10%.
+
+This defaults to on in both Humanity Ascendant and Challenger modes, but makes the economy much more trivial in some ways.  Then again, it also provides more value from using all your ships, so that's kind of nice.
+* [AIWar2GalaxySetting|HumanEnergyDiscountsForLowerMarkUnits|display_name]
+>人类：对低等级单位的能量折扣
+Humans: Energy Discounts For Lower-Mark Units
+* [AIWar2GalaxySetting|HumanEnergyDiscountsForLowerMarkUnits|description]
+>在舰队中若存在等级差异极大的单位，低等级单位的运营成本将大幅降低。不适用于无人机。
+>
+>比最大等级低1级的舰船需要90%的能量。低2级为75%，低3级为60%，低4级为45%，低5级为30%，低6级为20%。
+>
+>该设置在「Humanity Ascendant」和「Challenger」模式中默认开启，但会使经济系统在某些方面变得过于简单。不过，它也使得充分利用所有舰船能带来更高的价值，这在某种程度上是件好事。
+In a fleet with wildly divergent mark levels, the ships with a lower mark level will become much cheaper to operate.  Does not apply to drones.
+           
+A ship that is 1 mark lower than max is 90% of the energy requirement.  A ship 2 marks down is 75%.  Three down is 60%, four is 45%, five is 30%, and six is 20%.
+
+This defaults to on in both Humanity Ascendant and Challenger modes, but makes the economy much more trivial in some ways.  Then again, it also provides more value from using all your ships, so that's kind of nice.
+* [AIWar2GalaxySetting|CivilAuthorityRepaymentMultiplier|display_name]
+>民事当局还款倍数
+Civil Authority Repayment Multiplier
+* [AIWar2GalaxySetting|CivilAuthorityRepaymentMultiplier|description]
+>民政当局将获得你在金属上限时收集的任何金属。如果之后出现金属短缺，他们愿意偿还部分金属，但只会以有限的速率进行。该倍率决定这一限制程度。默认值为0.25x，已经相当吝啬，但在专家及以上难度时为0.1x。
+The Civil Authorities are given any metal that you gather while at metal cap.  They are willing to pay back some of that metal if you are later having metal troubles, but will only do so at a limited rate.  This multiplier determines just how limited the rate is.  By default it is 0.25x, which is already quite stingy, but on Expert and above it is 0.1x.
+* [AIWar2GalaxySetting|BattlestationDirectUpgradesCostMore|display_name]
+>直接升级花费更多
+Battlestation Direct Upgrades Cost More
+* [AIWar2GalaxySetting|BattlestationDirectUpgradesCostMore|description]
+>高级玩家会大量使用战斗站和要塞，以至于它们的直接升级成本显得过于低廉。然而，对于大多数新玩家来说，战斗站似乎用处不大，而较低的直接科技成本是发现它们真正潜力的好方式。
+>
+>此设置在简单战役类型中默认关闭，但随后会变为强制启用。
+Advanced players get a lot of mileage out of battlestations and citadels, to the point where they are overly inexpensive to directly upgrade given their power output.  However, for most new players, battlestations seem to have comparably little use, and the lower cost of their direct techs is a nice way to discover their true potential.
+
+This setting defaults to off in the simpler campaign types, but then becomes mandatory.
+* [AIWar2GalaxySetting|CommandStationDirectUpgradeCostsMore|display_name]
+>指挥站直接升级费用更高
+Command Station Direct Upgrade Costs More
+* [AIWar2GalaxySetting|CommandStationDirectUpgradeCostsMore|description]
+>通常情况下，指挥站升级费用为500、1000、1500、2500、2500，然后是3000。因此升级到7级的总费用高达10100，但早期等级的费用异常低廉。\n\n启用此选项后，指挥站的前两次直接升级费用为1500，之后的升级费用为2500。因此升级到7级的费用更高——需要13000科学点——但前几个等级的费用跳跃幅度没有后续那么剧烈。\n\n此设置在较简单的战役类型中默认关闭，但随后会变为强制启用。
+Normally, command station upgrades cost 500, 1000, 1500, 2500, 2500, and then 3000.  So the total cost of upgrading to mark 7 is a whopping 10,100, but the early marks are extraordinarily cheap.
+           
+With this option on, the first two direct upgrades to command stations cost 1500, and then the rest cost 2500.  So to get to mark 7 costs more -- 13,000 science -- but the first couple of marks is not quite as severe a jump as the rest.
+
+This setting defaults to off in the simpler campaign types, but then becomes mandatory.
+* [AIWar2GalaxySetting|EngineeringUpgradesCostMore|display_name]
+>工程升级花费更多
+Engineering Upgrades Cost More
+* [AIWar2GalaxySetting|EngineeringUpgradesCostMore|description]
+>工程升级费用更高\n\n通常情况下，工程升级费用为1000、1500、2000。因此升级到4级总费用为4,500，但早期等级的升级费用相对较低。\n\n开启此选项后，工程师升级费用变为1500、2500、4000。因此升级到4级总费用更高——需要8,000科技点，但前几个等级的费用增幅没有最终等级那么剧烈。\n\n该设置在更简单的战役类型中默认关闭，但在其他类型中变为强制开启。
+Normally, engineering upgrades cost 1000, 1500, 2000.  So the total cost of upgrading to mark 4 is 4,500, but the early marks are fairly cheap.
+
+With this option on, the upgrades to engineers cost 1500, 2500, 4000.  So to get to mark 4 costs more -- 8,000 science -- but the first couple of marks is not quite as severe a jump as the final one.
+
+This setting defaults to off in the simpler campaign types, but then becomes mandatory.
+* [AIWar2GalaxySetting|FewerARSOptions|display_name]
+>更少的ARS和TSS选项
+Fewer ARS and TSS options
+* [AIWar2GalaxySetting|FewerARSOptions|description]
+>通常每个ARS或TSS有4个选项。启用此选项后，可选数量将减少。
+Normally you get 4 options per ARS or TSS. With this option enabled you will have fewer choices.
+* [AIWar2GalaxySetting|HumansCanTractorEnemiesThroughWormholes|display_name]
+>人类可通过虫洞牵引敌人
+Humans Can Tractor Enemies Through Wormholes
+* [AIWar2GalaxySetting|HumansCanTractorEnemiesThroughWormholes|description]
+>默认开启。通常情况下，如果你将敌人困在拖拽光束中，可以将它们拖拽通过虫洞。敌人也可以对你做同样的事。如果关闭此设置，当飞船通过虫洞时会丢弃捕获的目标。\n\n这主要与高级玩法相关，一些聪明的玩家曾利用此机制以略显投机的方式设置'Reverse Beachheading'。
+Defaults to on.  Normally if you have an enemy in your tractor beams, you can drag them through wormholes.  And the enemy can do the same to you.  If this setting is disabled, then your ships will drop their prey when they transit wormholes.
+           
+This is mainly something specific to quite advanced play, where some clever players were able to set up 'Reverse Beachheading' in a bit of an exploitative fashion.
+* [AIWar2GalaxySetting|NonPlayerNastyPicksTakeLessDamage|display_name]
+>非玩家Nasty Picks受到的伤害更少
+Non-Player Nasty Picks Take Less Damage
+* [AIWar2GalaxySetting|NonPlayerNastyPicksTakeLessDamage|description]
+>默认关闭。在logistician模式下强制开启。如果启用此设置，则任何用于行星的武器化'nasty picks'（眼睛、离子炮等）在被射击时只会受到正常伤害的1/5。
+Defaults to off.  Forced on for logistician mode.  If this setting is enabled, then any weaponized 'nasty picks' for planets (eyes, ion cannons, etc) take 1/5th normal damage as they are shot.
+* [AIWar2GalaxySetting|NonPlayerGuardPostsTakeLessDamage|display_name]
+>非玩家哨站受到的伤害更少
+Non-Player Guard Posts Take Less Damage
+* [AIWar2GalaxySetting|NonPlayerGuardPostsTakeLessDamage|description]
+>默认关闭。在死亡愿望模式下强制开启。若启用此设置，则仍由AI控制的任何武装警卫哨站被射击时仅受到正常伤害的1/8。
+Defaults to off.  Forced on for deathwish mode.  If this setting is enabled, then any weaponized guard posts in still in the hands of the AI take 1/8th normal damage as they are shot.
+* [AIWar2GalaxySetting|BeachheadingExpensive|display_name]
+>海滩突袭成本更高
+Beachheading is more Expensive
+* [AIWar2GalaxySetting|BeachheadingExpensive|description]
+>默认关闭。通常在敌对星球上建造炮塔不会产生额外成本。如果启用此设置，则在敌对星球上建造炮塔的成本会增加，具体取决于与友好星球的距离以及星球的mark level。
+Defaults to off.  Normally it doesn't cost any more to build turrets on hostile worlds.  If this setting is enabled, then turrets will cost more to build on hostile worlds, depending on the distance to friendly worlds and mark level of the planet.
+* [AIWar2GalaxySetting|BattlestationsGetHacksForAll|display_name]
+>所有战斗站通过黑客获取炮塔
+Battlestations receive turrets from hacks for all
+* [AIWar2GalaxySetting|BattlestationsGetHacksForAll|description]
+>默认开启。通常情况下，战斗站会从所有黑客攻击中获得炮塔和其他防御结构。如果禁用此设置，战斗站将不会获得炮塔或其他防御结构，除非是针对该特定战斗站的黑客攻击。\n（要塞和指挥站仍然会获得所有黑客攻击）
+Defaults to on.  Normally, battlestations receive turrets and other defensive structures from hacks for all.  If this setting is disabled, then battlestations don't receive turrets or other defensive structures except for hacks for that particular battlestation. (Citadels and Command Stations still receive hacks for all)
+* [AIWar2GalaxySetting|CanSelectivelyClaimPlanets|display_name]
+>可选择性占领星球
+Can Selectively Claim Planets
+* [AIWar2GalaxySetting|CanSelectivelyClaimPlanets|description]
+>默认开启。通常可以暂停对可夺取目标的夺取，以避免产生夺取它们的成本和/或被摧毁的风险。如果禁用此设置，则无法避免这些成本/风险。
+>
+>对于旗舰和其他被摧毁而非死亡的舰船或建筑，夺取它们的相关成本会立即产生。对于其他可夺取目标，无法暂停夺取它们。
+Defaults to on.  Normally, it is possible to pause claiming of capturables to avoid incurring the cost of claiming them and/or risk having them destroyed.  If this setting is disabled, then it is not possible to avoid those costs/risks.
+
+For flagships and other ships or structures that are crippled instead of dying, any costs associated for claiming them are incurred immediately. For other claimables, it is not possible to pause claiming them.
+* [AIWar2GalaxySetting|HumanCombatShipSpeedLimit|display_name]
+>战斗舰船速度限制
+Combat Ship Speed Limit
+* [AIWar2GalaxySetting|HumanCombatShipSpeedLimit|description]
+>堆叠速度加成可能导致即使初始速度较慢的舰船也拥有极高的速度。尤其是远程舰船通常容易被围攻并消灭，但通过风筝战术可以变得极其强大。此参数为装备武器的舰船设定绝对最高速度限制。仅影响玩家。
+Stacking speed bonuses can lead to an incredibly velocity on even initially slow ships. Especially kiting with longer-ranged ships that ordinarily are easy to swarm and kill can become extremely powerful. This sets an absolute maximum speed that ships with weapons can get. This only affects players.
+* [AIWar2GalaxySetting|HumanNonCombatShipSpeedLimit|display_name]
+>非战斗舰船速度限制 /
+Non-Combat Ship Speed Limit
+* [AIWar2GalaxySetting|HumanNonCombatShipSpeedLimit|description]
+>叠加速度加成可能导致原本速度缓慢的飞船达到极高的速度。此设置为没有武器的飞船设定了一个绝对最大速度。此设置仅影响玩家。
+Stacking speed bonuses can lead to an incredibly velocity on even initially slow ships. This sets an absolute maximum speed that ships without weapons can get. This only affects players.
+* [AIWar2GalaxySetting|DireGuardPostsPreventTurrets|display_name]
+>Dire Guard Posts 阻止炮塔
+Dire Guard Posts Prevent Turrets
+* [AIWar2GalaxySetting|DireGuardPostsPreventTurrets|description]
+>默认关闭。通常可以在设有Dire Guard Posts的行星上建造炮塔。如果此设置启用，则无法在设有Dire Guard Posts的行星上建造炮塔。
+Defaults to off.  Normally, it is possible to build turrets on planets with dire guard posts. If this setting is true, then turrets cannot be built on planets with dire guard posts.
+* [AIWar2GalaxySetting|ExpertOfficers|display_name]
+>种子平衡哥利姆
+Seed Balanced Golems
+* [AIWar2GalaxySetting|ExpertOfficers|description]
+>默认关闭。通常情况下，银河系中植入的golem在完全升级后，其威力远超其成本。如果此设置为真，则会植入其他版本的golem，其成本更平衡。
+Defaults to off.  Normally, the golem that are seeded in the galaxy are overpowered for their cost when fully upgraded. If this setting is true, then alternate versions of the golems are seeded that are more balanced for their cost.
+* [AIWar2GalaxySetting|OutguardAlsoCostXenon|display_name]
+>建造Outguard还需消耗Xenon
+Outguard Also Cost Xenon
+* [AIWar2GalaxySetting|OutguardAlsoCostXenon|description]
+>默认关闭。在专家模式及以上会被强制开启，当未启用燃料时无效。当启用时，夺取外围守卫的黑客行动会永久从你的库存中移除5000 Xenon，每消耗1 AIP（通常为50k Xenon）。\n\n此外，启用此选项后，如果你拥有任何外围守卫且Xenon余额为零或更低，它们的效果会降低。
+Defaults to off.  Forced on in Expert mode and above, and has no effect when there is no Fuel enabled.  When enabled, the hack to claim outguard permanently removes 5000 Xenon from your inventory for every 1 AIP the hack costs (so typically that's 50k Xenon).
+           
+Additionally, with this option on, if you have any Outguard and you have a balance of zero or less Xenon, they will be less effective.
+* [AIWar2GalaxySetting|LinearSpeedBonusScaling|display_name]
+>线性星球速度加成缩放
+Linear Planetary Speed Bonus Scaling
+* [AIWar2GalaxySetting|LinearSpeedBonusScaling|description]
+>通常情况下，当飞船在行星上为所有者及盟友提供速度加成时，这些加成呈指数增长。三艘拥有1.5x行星速度加成的飞船会使速度提升至1.5×1.5×1.5=3.375倍。\n若启用此设置，速度加成将改为线性叠加（此时每艘飞船提供的不再是1.5x加成，而是+0.5x行星速度加成），上述情况将仅提升至1+(0.5+0.5+0.5)=2.5倍正常速度。\n此设置可避免在面对大量提升速度的单位时出现荒谬的高速度。
+Normally, when ships grant their owners and all their allies bonus speed on a planet the bonuses scale exponentially. Three ships with 1.5x planetary speed modifier will put the speed all the way up to 1.5 x 1.5 x 1.5 = 3.375 times.
+If this setting is enabled, instead of exponential scaling the speed modifiers are added up, in the upper case (since every ship grants no longer 1.5x but a +0.5x planetary speed bonus) being only 1 + ( 0.5 + 0.5 + 0.5 ) = 2.5 times normal speed.
+This avoids ridiculous speeds when fighting planets with a great number of units buffing speed.
+* [AIWar2GalaxySetting|AllShipAttackRanges|display_name]
+>所有舰船攻击范围
+All Ship Attack Ranges
+* [AIWar2GalaxySetting|AllShipAttackRanges|description]
+>允许调整银河系中所有飞船（包括你的和敌方）的有效射程。自然不会影响“无限”狙击射程，但会影响牵引光束。默认值为0.8x，以避免“small world”问题（即所有敌人都在同一星球上同时与你交战的情况）。\n\n这确实意味着你需要更策略性地布置自己的炮塔。当然，你的炮塔自然比AI的炮塔拥有更远的射程。
+Lets you adjust the effective range of all of the ships in the galaxy -- yours and enemies.  Does not affect 'infinite' sniper ranges, naturally.  Also does impact tractor beams.  The default is 0.8x in order to avoid the 'small world' problem where all the enemies are fighting you at once on a planet.
+           
+This does make it so that you need to be slightly more strategic with placements of your own turrets, of course.  Your turrets naturally have more range than their AI counterparts, though.
+* [AIWar2GalaxySetting|UsingNukesIsConsideredCheating|display_name]
+>使用核弹被视为作弊
+Using Nukes Is Considered Cheating
+* [AIWar2GalaxySetting|UsingNukesIsConsideredCheating|description]
+>核弹很有趣，但威力巨大。如果启用此设置，那么引爆核弹将被视为作弊，影响成就、击败难度10的胜利等。专家模式下强制启用。
+Nukes are fun, but incredibly powerful.  If this setting is on, then detonating one of those will be considered cheating for purposes of achievements, winning-against-difficulty-10, etc.  Forced on for expert mode.
+* [AIWar2GalaxySetting|UsingEMPsIsConsideredCheating|display_name]
+>使用EMPs被视为作弊
+Using EMPs Is Considered Cheating
+* [AIWar2GalaxySetting|UsingEMPsIsConsideredCheating|description]
+>EMPs 可以在危急时刻拯救你，但它们是否过于强大？如果启用此设置，那么引爆它们将被视为作弊，影响成就、战胜难度10等。专家模式下将强制启用。
+EMPs can save you from a desperate situation, but are they too powerful.  If this setting is on, then detonating one of those will be considered cheating for purposes of achievements, winning-against-difficulty-10, etc.  Forced on for expert mode.
+* [AIWar2GalaxySetting|MetalHarvesterPermadeath|display_name]
+>金属采集器永久死亡
+Permadeath for Metal Harvesters
+* [AIWar2GalaxySetting|MetalHarvesterPermadeath|description]
+>金属采集器是您最重要的金属来源之一，通常可以在失去它们后重建。开启它们的永久死亡（非默认设置！）会使游戏难度大幅提升。
+Metal Harvesters are one of your most major sources of metal, and normally can be rebuilt if you lose them.  Turning on permadeath for them (not the default!) makes the game vastly harder.
+* [AIWar2GalaxySetting|ZenithGeneratorsPermadeath|display_name]
+>Zenith 发生器永久死亡
+Permadeath for Zenith Generators
+* [AIWar2GalaxySetting|ZenithGeneratorsPermadeath|description]
+>Zenith能源生成结构和物质转换器是稀有但规模巨大的能源或金属来源。通常在被摧毁后会永远消失，但如果您希望它们在被摧毁后留下残骸以减轻保护它们的压力，可以将此选项关闭。
+Zenith Power Generators and Matter Converters are rare-but-huge sources of power or metal, respectively.  Normally they disappear forever once killed, but if you'd prefer them to die to remains to make for less pressure on protecting them, you can turn this option to off.
+* [AIWar2GalaxySetting|OfficerPermadeath|display_name]
+>军官永久死亡
+Permadeath for Officers
+* [AIWar2GalaxySetting|OfficerPermadeath|description]
+>通常情况下，军官在被摧毁后可以修复。如果启用此选项，他们将永久丢失，而舰队会获得一艘基础运输舰作为旗舰。
+Normally officers can be repaired after they have been crippled. If this option is on, they are instead lost forever and the fleet gets a basic transport as a flagship for the fleet instead.
+* [AIWar2GalaxySetting|BoringSpireNames|display_name]
+>以星球命名的尖塔城市 /
+Spire Cities Named After Planets
+* [AIWar2GalaxySetting|BoringSpireNames|description]
+>启用此选项后，新的尖塔城市及其旗舰将根据所在星球命名，而非使用主题相关名称。
+When this is enabled, new Spire Cities and their flagships will be named after their planets, instead of having thematic names
+* [AIWar2GalaxySetting|Fuel_MajorArgonPlanetDivisor|display_name]
+>主要氩气行星燃料除数
+Argon Fuel Station divisor
+* [AIWar2GalaxySetting|Fuel_MajorArgonPlanetDivisor|description]
+>用于确定在生成阿贡燃料站数量时，对星球数量进行除法运算的数值。（若设为0，仅生成额外的燃料站）
+Number to divide planet count when determining how many Argon Fuel Stations to seed. (If set to 0, only the extra fuel stations are seeded)
+* [AIWar2GalaxySetting|Fuel_MajorArgonPlanetMultiplier|display_name]
+>主要氩气行星燃料站倍率
+Argon Fuel Station multiplier
+* [AIWar2GalaxySetting|Fuel_MajorArgonPlanetMultiplier|description]
+>用于乘以行星数量以确定要生成的Argon燃料站数量的数值。（如果设为0，仅生成额外的燃料站）
+Number to multiply planet count when determining how many Argon Fuel Stations to seed. (If set to 0, only the extra fuel stations are seeded)
+* [AIWar2GalaxySetting|Fuel_MajorArgonExtra|display_name]
+>额外的氩燃料站点
+Extra Argon Fuel Stations
+* [AIWar2GalaxySetting|Fuel_MajorArgonExtra|description]
+>额外的Argon燃料站部署数量，除每个星球已有的燃料站和每个人类母星的一个外。
+Additional Argon fuel stations to seed, in addition to the per-planet ones and one per human homeworld.
+* [AIWar2GalaxySetting|Fuel_MajorArgonRandomMinHop|display_name]
+>随机阿贡燃料的最小距离
+Minimum Distance For Random Argon Fuel
+* [AIWar2GalaxySetting|Fuel_MajorArgonRandomMinHop|description]
+>从人类母星出发的最小跳跃次数，用于在银河系中随机生成氩燃料站点。\n这些是除了每个人类母星附近已生成的站点外额外生成的。
+Minimum number of hops from human homeworlds for seeding random Argon Fuel Stations.
+
+This is for those seeded in addition to the ones near each human homeworld.
+* [AIWar2GalaxySetting|Fuel_MajorRadonPlanetDivisor|display_name]
+>主要的氡气行星燃料站除数
+Radon Fuel Station divisor
+* [AIWar2GalaxySetting|Fuel_MajorRadonPlanetDivisor|description]
+>用于确定播种多少Radon燃料站时将行星数量除以的数值。（如果设为0，仅部署额外的燃料站）
+Number to divide planet count when determining how many Radon Fuel Stations to seed. (If set to 0, only the extra fuel stations are seeded)
+* [AIWar2GalaxySetting|Fuel_MajorRadonPlanetMultiplier|display_name]
+>主要氡行星燃料站倍数
+Radon Fuel Station multiplier
+* [AIWar2GalaxySetting|Fuel_MajorRadonPlanetMultiplier|description]
+>用于计算确定要生成的Radon燃料站数量时所乘的行星数量。（如果设为0，仅生成额外的燃料站）
+Number to multiply planet count when determining how many Radon Fuel Stations to seed. (If set to 0, only the extra fuel stations are seeded)
+* [AIWar2GalaxySetting|Fuel_MajorRadonExtra|display_name]
+>额外的氡燃料站
+Extra Radon Fuel Stations
+* [AIWar2GalaxySetting|Fuel_MajorRadonExtra|description]
+>额外部署的Radon燃料站点数量，除每个星球的站点和每个人类母星的两个站点外
+Additional Radon fuel stations to seed, in addition to the per-planet ones and two per human homeworld.
+* [AIWar2GalaxySetting|Fuel_MajorRadonRandomMinHop|display_name]
+>随机 Radon 燃料的最小距离
+Minimum Distance For Random Radon Fuel
+* [AIWar2GalaxySetting|Fuel_MajorRadonRandomMinHop|description]
+>从人类母星出发生成随机 Radon 燃料站的最小跳跃次数。\n这是针对除每个人类母星附近外额外生成的燃料站。
+Minimum number of hops from human homeworlds for seeding random Radon Fuel Stations.
+
+This is for those seeded in addition to the ones near each human homeworld.
+* [AIWar2GalaxySetting|Fuel_MajorXenonPlanetDivisor|display_name]
+>氙燃料站除数
+Xenon Fuel Station divisor
+* [AIWar2GalaxySetting|Fuel_MajorXenonPlanetDivisor|description]
+>用于计算生成Xenon燃料站数量时除以的行星数量数值。（若设为0，仅生成额外的燃料站）
+Number to divide planet count when determining how many Xenon Fuel Stations to seed. (If set to 0, only the extra fuel stations are seeded)
+* [AIWar2GalaxySetting|Fuel_MajorXenonPlanetMultiplier|display_name]
+>氙气燃料站倍率
+Xenon Fuel Station multiplier
+* [AIWar2GalaxySetting|Fuel_MajorXenonPlanetMultiplier|description]
+>用于计算要生成的氙燃料站数量时，乘以的行星数量。\n(若设为0，仅生成额外的燃料站)
+Number to multiply planet count when determining how many Xenon Fuel Stations to seed. (If set to 0, only the extra fuel stations are seeded)
+* [AIWar2GalaxySetting|Fuel_MajorXenonExtra|display_name]
+>额外氙燃料站
+Extra Xenon Fuel Stations
+* [AIWar2GalaxySetting|Fuel_MajorXenonExtra|description]
+>额外部署的氙燃料站，除每个星球的燃料站和每个人类母星的一个燃料站外。
+Additional Xenon fuel stations to seed, in addition to the per-planet ones and one per human homeworld.
+* [AIWar2GalaxySetting|Fuel_MajorXenonRandomMinHop|display_name]
+>用于随机氙燃料的最小距离
+Minimum Distance For Random Xenon Fuel
+* [AIWar2GalaxySetting|Fuel_MajorXenonRandomMinHop|description]
+>从人类母星到随机生成的Xenon燃料站的最小跳跃次数。\n这些是除了每个人类母星附近已生成的站点外额外生成的。
+Minimum number of hops from human homeworlds for seeding random Xenon Fuel Stations.
+
+This is for those seeded in addition to the ones near each human homeworld.
+* [AIWar2GalaxySetting|Fuel_MajorBalancedPlanetDivisor|display_name]
+>平衡燃料站除数
+Balanced Fuel Station divisor
+* [AIWar2GalaxySetting|Fuel_MajorBalancedPlanetDivisor|description]
+>用于在确定生成平衡燃料站数量时，将行星数量除以的数值。（若设为0，仅生成额外燃料站）
+Number to divide planet count when determining how many Balanced Fuel Stations to seed. (If set to 0, only the extra fuel stations are seeded)
+* [AIWar2GalaxySetting|Fuel_MajorBalancedPlanetMultiplier|display_name]
+>平衡燃料站倍数 /
+Balanced Fuel Station multiplier
+* [AIWar2GalaxySetting|Fuel_MajorBalancedPlanetMultiplier|description]
+>用于计算生成平衡燃料站数量时乘以的行星数量倍数。（若设为0，仅生成额外的燃料站）
+Number to multiply planet count when determining how many Balanced Fuel Stations to seed. (If set to 0, only the extra fuel stations are seeded)
+* [AIWar2GalaxySetting|Fuel_MajorBalancedExtra|display_name]
+>额外平衡燃料站
+Extra Balanced Fuel Stations
+* [AIWar2GalaxySetting|Fuel_MajorBalancedExtra|description]
+>额外的平衡燃料站点生成数量，除每个星球已有的之外。
+Additional Balanced fuel stations to seed, in addition to the per-planet ones.
+* [AIWar2GalaxySetting|Fuel_MajorBalancedRandomMinHop|display_name]
+>随机平衡燃料的最小距离
+Minimum Distance For Random Balanced Fuel
+* [AIWar2GalaxySetting|Fuel_MajorBalancedRandomMinHop|description]
+>此设置用于生成随机平衡燃料站点时，从人类母星到该站点的最小跳跃次数。\n\n此参数控制除每个人类母星附近生成的站点外，其他随机生成站点的最小距离。
+Minimum number of hops from human homeworlds for seeding random Balanced Fuel Stations.
+
+This is for those seeded in addition to the ones near each human homeworld.
+* [AIWar2GalaxySetting|Fuel_PercentageTwoFuelStations|display_name]
+>星球上出现两个燃料站点的概率 (%)
+Chance of two fuels stations on a planet (%)
+* [AIWar2GalaxySetting|Fuel_PercentageTwoFuelStations|description]
+>行星上出现两个补给站的几率。
+The chance that two fuel stations on a planet.
+* [AIWar2GalaxySetting|DefeatAllAIs|display_name]
+>击败所有敌对AI
+Defeat All Hostile AIs
+* [AIWar2GalaxySetting|DefeatAllAIs|description]
+>只有通过消灭所有霸主来击败所有敌对AI，才能赢得游戏。
+The game can only be won if all hostile AIs are defeated by killing all Overlords.
+* [AIWar2GalaxySetting|DefeatAllMinorFactions|display_name]
+>击败所有次要阵营
+Defeat Or Suppress All Hostile Minor Factions
+* [AIWar2GalaxySetting|DefeatAllMinorFactions|description]
+>游戏只有在击败所有敌对小型派系后才能获胜。各派系被判定为“击败”或“压制”必须满足的条件，即游荡者必须完全不拥有任何飞船和建筑。\n注意某些派系如吞噬者傀儡本质上不会被计入统计，因为它们无法被任何人真正击败。
+The game can only be won when all hostile minor factions have been defeated. The individual conditions that must be met so a faction is classified as 'defeated' or 'suppressed', i.e. Marauders must own no more ships and structures at all.
+Note that some factions such as the Devourer Golem are by their very nature not considered at all because they cannot truly be defeated by anyone and thus do not ever count.
+* [AIWar2GalaxySetting|HomeworldsAreSafe|display_name]
+>母星安全
+Homeworlds Are Safe
+* [AIWar2GalaxySetting|HomeworldsAreSafe|description]
+>游戏只有在所有玩家的母星没有敌人时才能获胜。
+The game can only be won when the homeworlds of all players are free of enemies.
+* [AIWar2GalaxySetting|AIPMultiplier|display_name]
+>AI 倍率（%）
+AIP Multiplier (%)
+* [AIWar2GalaxySetting|AIPMultiplier|description]
+>当AIP被获得时应用到所有AIP的乘数。这是一个极端选项，但可用于整体AI难度调整。
+A multiplier applied to all AIP as it is gained. This is an extreme option but could be used as an overall ai-difficulty adjustment.
+* [AIWar2GalaxySetting|AIP_Starting|display_name]
+>初始 AI 点数
+Starting AIP
+* [AIWar2GalaxySetting|AIP_Starting|description]
+>游戏开始时，每个人类帝国拥有多少AIP或AIP减少量（沙盒模式）？
+How much AIP or AIP reduction (Sandbox) per Human Empire does the game start with?
+* [AIWar2GalaxySetting|AIP_Periodic|display_name]
+>周期性AIP
+Periodic AIP
+* [AIWar2GalaxySetting|AIP_Periodic|description]
+>每个周期生成多少AIP或AIP减少量（Sandbox）？如果设为0，则不会发生周期性AIP。
+How much AIP or AIP reduction (Sandbox) is generated per interval? If set to 0 then no periodic AIP will occur.
+* [AIWar2GalaxySetting|AIP_PeriodicInterval|display_name]
+>周期性AIP间隔
+Periodic AIP Interval
+* [AIWar2GalaxySetting|AIP_PeriodicInterval|description]
+>上述AIP或AIP减少（Sandbox）生成的时间间隔为多少分钟？
+How long in minutes are the intervals at which the above AIP or AIP reduction (Sandbox) is generated?
+* [AIWar2GalaxySetting|AIPFloorRebalance|display_name]
+>AIP地板再平衡
+AIP Floor Rebalance
+* [AIWar2GalaxySetting|AIPFloorRebalance|description]
+>通常情况下，当你达到“aip never reduces below”的AIP数值时，实际的AIP地板仍低于该值，你可以在此精确数值上停留较长时间。如果此选项设为true，则地板将从该值开始，因此任何AIP增加都将不可避免地导致有效提升。
+Normally when you reach the 'aip never reduces below' amount of aip, the actual aip floor is still below you and you can stay at this exact aip value for quite a while. Instead if this is set true the floor starts at that same value, so any aip increase will unavoidably cause some effective increase.
+* [AIWar2GalaxySetting|SabotageHacksCauseAIP|display_name]
+>破坏性入侵导致AI点数
+Sabotage hacks cause AIP
+* [AIWar2GalaxySetting|SabotageHacksCauseAIP|description]
+>通常通过破坏AI结构来规避其摧毁时产生的AIP。此选项可改变这一设定，从而显著影响HaP的总体价值。
+Normally when you destroy an ai structure via sabotoge this circumvents any AIP normally caused by its destruction. This option lets you change that, which affects the overal value of HaP quite a bit.
+* [AIWar2GalaxySetting|HackingPoints_Amount|display_name]
+>星球黑客点数
+Planetary Hacking Points
+* [AIWar2GalaxySetting|HackingPoints_Amount|description]
+>在星球上可收集多少个Hacking Points？最大值为100。
+How many Hacking Points can be gathered on a planet? The max is 100.
+* [AIWar2GalaxySetting|HackingPoints_Adjacence|display_name]
+>星球黑客点邻近性
+Planetary Hacking Point Adjacence
+* [AIWar2GalaxySetting|HackingPoints_Adjacence|description]
+>当玩家拥有多个相邻的星球时，每个星球均可额外采集破解点数。此设定定义了可采集数量（若有）。最大值为50。
+When players own multiple planets next to each other each planet can harvest additional Hacking Points. This defines how many, if any. The max is 50.
+* [AIWar2GalaxySetting|HackingPoints_Variance|display_name]
+>星球黑客点数差异 (%)
+Planetary Hacking Point Variance (%)
+* [AIWar2GalaxySetting|HackingPoints_Variance|description]
+>
+By how many percent may the amount of Hacking Points that can be gathered on a planet vary? I.e. if on average 30 Hacking Points are on a planet, and the variance is set to 50%, each planet will randomly have between 15 and 45 Hacking Points.
+If the variance is set to 0 then every planet will have the exact amount set above.
+Note that the adjacency bonus is not affected by this setting.
+* [AIWar2GalaxySetting|HackingPointsScaling|display_name]
+>星球黑客点数缩放（多人模式）
+Planetary Hacking Point Scaling (Multiplayer)
+* [AIWar2GalaxySetting|HackingPointsScaling|description]
+>多人游戏时，从星球获取的破解点数可能根据玩家数量减少。全额由上方设置决定。缩放选项如下：
+>
+>软性下降 --> 1名玩家：全额 | 2名玩家：每位玩家2/3 | 3+名玩家：每位玩家1/2
+>所有玩家均可从所有星球获取破解点数（无论星球归属），但不会获得全额。合计获取量会超过单人玩家的额度。
+>
+>线性下降 --> 1名玩家：全额 | 2名玩家：每位玩家1/2 | 3名玩家：每位玩家1/3 | 4名玩家：每位玩家1/4
+>所有玩家均可从所有星球获取破解点数（无论星球归属），但不会获得全额。单人玩家额度会平均分配给所有玩家。
+>
+>无下降 --> 1+名玩家：全额
+>所有玩家均可从所有星球获取破解点数（无论星球归属），且每位玩家均可获得全额。
+>
+>个体采集 --> 1+名玩家：全额
+>玩家可获得全额破解点数，但仅能从自己拥有的星球进行采集。若次要派系或其他非玩家来源产生AIP，且AIP生成破解点数时，将作为后备方案使用“无下降”逻辑。
+With multiple players the amount of Hacking Points gathered from planets may decline based on how many players there are. The Full Amount is set by the settings above. The scaling options are:
+
+Soft Decline  -->  1 Player: Full Amount | 2 Players: 2/3 Per Player | 3+ Players: 1/2 Per Player.
+Players receive Hacking Points from all planets, no matter which player owns them, but not the full amount. Combined they receive more than a single player would.
+
+Linear Decline  -->  1 Player: Full Amount, 2 Players: 1/2 Per Player, 3 Players: 1/3 Per Player, 4 Players: 1/4 Per Player.
+Players receive Hacking Points from all planets, no matter which player owns them, but not the full amount. The amount a single player would is split evenly between all players.
+
+No Decline  -->  1+ Players: Full Amount
+Players receive Hacking Points from all planets, no matter which player owns them, and every player gets the full amount.
+
+Individual Harvest  -->  1+ Players: Full Amount
+Players receive the full amount of Hacking Points but only harvest on planets they own. If a minor faction or another non-player source incurs AIP, and AIP generates Hacking Points, as a fallback the 'No Decline' logic is used.
+* [AIWar2GalaxySetting|HackingPoints_PerAIP|display_name]
+>来自AIP的黑客积分（%）
+Hacking Points from AIP (%)
+* [AIWar2GalaxySetting|HackingPoints_PerAIP|description]
+>当为玩家生成AIP时，同时会生成多少个Hacking Points？
+>即，若设置为50，则每生成1 AIP，玩家将获得0.5个Hacking Points。这遵循与'Planetary Hacking Point Scaling (Multiplayer)'设置中定义的相同规则。
+When AIP is generated for the player(s), how many Hacking Points are generated too?
+I.e. if set to 50 then for every 1 AIP the player(s) will receive 0.5 Hacking Points. This follows the same rules as defined in the 'Planetary Hacking Point Scaling (Multiplayer)' setting.
+* [AIWar2GalaxySetting|SciencePoints_Amount|display_name]
+>星球科学点数
+Planetary Science Points
+* [AIWar2GalaxySetting|SciencePoints_Amount|description]
+>一个星球上可以收集多少科技点数？最多为10000点。
+How many Science Points can be gathered on a planet? Max is 10 thousand.
+* [AIWar2GalaxySetting|SciencePoints_Adjacence|display_name]
+>星球科技点相邻性
+Planetary Science Point Adjacence
+* [AIWar2GalaxySetting|SciencePoints_Adjacence|description]
+>当玩家拥有多个相邻的星球时，每个星球都可以额外收获科技点数。此参数定义了额外可获得的数量（若有）。最大值为5000。
+When players own multiple planets next to each other each planet can harvest additional Science Points. This defines how many, if any. The max is 5 thousand.
+* [AIWar2GalaxySetting|SciencePoints_Variance|display_name]
+>星球科技点数波动 (%)
+Planetary Science Point Variance (%)
+* [AIWar2GalaxySetting|SciencePoints_Variance|description]
+>行星上可收集的科学点数可能变化的百分比是多少？即，如果平均每个行星有2000科学点数，且变异率设为50%，则每个行星将随机在1000到3000科学点数之间生成。\n如果变异率设为0，则所有行星都将具有上方设定的精确数值。\n请注意，邻近加成不受此设置影响。
+By how many percent may the amount of Science Points that can be gathered on a planet vary? I.e. if on average 2000 Science Points are on a planet, and the variance is set to 50%, each planet will randomly have between 1000 and 3000 Science Points.
+If the variance is set to 0 then every planet will have the exact amount set above.
+Note that the adjacency bonus is not affected by this setting.
+* [AIWar2GalaxySetting|SciencePointsScaling|display_name]
+>星球科学点数缩放（多人模式）
+Planetary Science Point Scaling (Multiplayer)
+* [AIWar2GalaxySetting|SciencePointsScaling|description]
+>当有多个玩家时，从行星上获得的科学点数可能会根据玩家数量减少。全额由上方的设置决定。缩放选项为：\n\nSoft Decline  -->  1 玩家：全额 | 2 玩家：每位玩家 2/3 | 3+ 玩家：每位玩家 1/2。\n玩家可以从所有行星获得科学点数，无论该行星由哪个玩家拥有，但不会获得全额。所有玩家合计获得的科学点数会超过单个玩家单独获得的金额。\n\nLinear Decline  -->  1 玩家：全额，2 玩家：每位玩家 1/2，3 玩家：每位玩家 1/3，4 玩家：每位玩家 1/4。\n玩家可以从所有行星获得科学点数，无论该行星由哪个玩家拥有，但不会获得全额。单个玩家原本可以获得的科学点数会平均分配给所有玩家。\n\nNo Decline  -->  1+ 玩家：全额\n玩家可以从所有行星获得科学点数，无论该行星由哪个玩家拥有，每位玩家都能获得全额。\n\nIndividual Harvest  -->  1+ 玩家：全额\n玩家可以获得全额的科学点数，但只能在自己拥有的行星上进行采集。如果一个次要派系或其他非玩家来源产生了AIP，并且AIP生成了科学点数，则作为后备方案，将使用'No Decline'的逻辑。
+With multiple players the amount of Science Points gathered from planets may decline based on how many players there are. The Full Amount is set by the settings above. The scaling options are:
+
+Soft Decline  -->  1 Player: Full Amount | 2 Players: 2/3 Per Player | 3+ Players: 1/2 Per Player.
+Players receive Science Points from all planets, no matter which player owns them, but not the full amount. Combined they receive more than a single player would.
+
+Linear Decline  -->  1 Player: Full Amount, 2 Players: 1/2 Per Player, 3 Players: 1/3 Per Player, 4 Players: 1/4 Per Player.
+Players receive Science Points from all planets, no matter which player owns them, but not the full amount. The amount a single player would is split evenly between all players.
+
+No Decline  -->  1+ Players: Full Amount
+Players receive Science Points from all planets, no matter which player owns them, and every player gets the full amount.
+
+Individual Harvest  -->  1+ Players: Full Amount
+Players receive the full amount of Science Points but only harvest on planets they own. If a minor faction or another non-player source incurs AIP, and AIP generates Science Points, as a fallback the 'No Decline' logic is used.
+* [AIWar2GalaxySetting|SciencePoints_PerAIP|display_name]
+>来自AIP的科技点数 (%)
+Science Points from AIP (%)
+* [AIWar2GalaxySetting|SciencePoints_PerAIP|description]
+>当为玩家生成AIP时，同时会生成多少科技点数？
+>即，若设为5000，则每生成1点AIP，玩家将获得50点科技点数。这遵循与'星球科技点数缩放（多人模式）'设置中定义的相同规则。
+When AIP is generated for the player(s), how many Science Points are generated too?
+I.e. if set to 5000 then for every 1 AIP the player(s) will receive 50 Science Points. This follows the same rules as defined in the 'Planetary Science Point Scaling (Multiplayer)' setting.
+* [AIWar2GalaxySetting|EnergyProductionScalar|display_name]
+>能量产量缩放 (%)
+Energy Production Scalar (%)
+* [AIWar2GalaxySetting|EnergyProductionScalar|description]
+>调整所有能量生产来源产生的能量量。该值为标准值的百分比，其中100为默认值，10为最低值，200为最高值。
+Adjust the amount of energy produced, by all energy production sources. This value is a percentage of standard, where 100 is the default, 10 is the minimum, and 200 is the maximum.
+* [AIWar2GalaxySetting|MetalProductionScalar|display_name]
+>金属生产比例 (%)
+Metal Production Scalar (%)
+* [AIWar2GalaxySetting|MetalProductionScalar|description]
+>调整所有金属生产来源的金属产量。该值为标准值的百分比，其中100为默认值，10为最小值，200为最大值。
+Adjust the amount of metal produced, by all metal production sources. This value is a percentage of standard, where 100 is the default, 10 is the minimum, and 200 is the maximum.
+* [AIWar2GalaxySetting|AIWavesAreRelentless|display_name]
+>AI波次势不可挡
+AI Waves Are Relentless
+* [AIWar2GalaxySetting|AIWavesAreRelentless|description]
+>默认情况下，AI波次中的单位为'Relentless'——它们不会撤退，会战斗至死。\n禁用此选项后，若它们处于劣势，将允许撤退。\n此设置不适用于一般用途，已被隐藏，仅供可能使用它的modders查看。
+By default, units in AI waves are 'Relentless' - they will not retreat, and will fight to the death.
+	  
+Disabling this lets them retreat if they are outmatched.
+
+This setting is not intended for general use, and is hidden away, meant to be seen only by modders who may use it.
+* [AIWar2GalaxySetting|SpawnBeaconOnHomeworld|display_name]
+>在母星生成信标
+Spawn Beacon on Homeworld
+* [AIWar2GalaxySetting|SpawnBeaconOnHomeworld|description]
+>通常，Outguard Beacons 会出现在你的起始星球的几个跳跃之外。如果启用此设置，你将在母星上获得一个 Outguard Beacon。
+Normally Outguard Beacons are found several hops from your starting planet. If this setting is on, instead you will get an Outguard Beacon on your homeworld.
+* [AIWar2GalaxySetting|SpecificBeaconOnHomeworld|display_name]
+>母星上的特定信标{}
+Specific Beacon on Homeworld
+* [AIWar2GalaxySetting|SpecificBeaconOnHomeworld|description]
+>通常，Outguard信标会出现在你起始星球的数跳之外。如果启用此设置，你将获得一个特定的Outguard信标，该信标的选择位于下方的下拉菜单中。
+Normally Outguard Beacons are found several hops from your starting planet. If this settings is on, instead you will get a specific Outguard Beacon with the Outguard chosen in the dropdown below.
+* [AIWar2GalaxySetting|OutguardToSeed|display_name]
+>Outguard信标至种子点
+Outguard Beacons to Seed
+* [AIWar2GalaxySetting|OutguardToSeed|description]
+>在整个银河系中将部署多少个Outguard Beacons？默认值为5。
+How many Outguard Beacons will be seeded throughout the galaxy? By default this is 5.
+* [AIWar2GalaxySetting|OutguardPerBeacon|display_name]
+>每信标Outguard数量
+Outguard Per Beacon
+* [AIWar2GalaxySetting|OutguardPerBeacon|description]
+>每个信标有多少个Outguard？默认情况下为2。
+How many Outguard are at each Beacon? By default this is 2.
+* [AIWar2GalaxySetting|OutguardCostScaling|display_name]
+>Outguard成本缩放
+Outguard Cost Scaling
+* [AIWar2GalaxySetting|OutguardCostScaling|description]
+>降低Outguard破解的AiP和HaP成本。
+Reduce the AiP and HaP cost of Outguard hacks.
+* [AIWar2GalaxySetting|DoomsdayMode|display_name]
+>末日模式
+Doomsday Mode
+* [AIWar2GalaxySetting|DoomsdayMode|description]
+>末日模式：每隔一段时间，银河系中的一个星球将被摧毁。随着时间推移，银河系会变得越来越小，最终进入一个压抑的最终阶段。
+>
+>被摧毁的星球不能是玩家的母星、玩家拥有的星球、AI的母星或堡垒星球，也不能是拥有玩家旗舰的星球。
+>你不会提前获得任何关于哪个星球将被摧毁的预警，且随着时间推移，星球被摧毁的速度会逐渐变慢。
+>
+>被摧毁的星球将不会从任何来源生成AIP。
+Doomsday mode: Every so often, a planet in the galaxy is destroyed. Over time the galaxy will get smaller and smaller, leading to a claustrophobic finale.
+
+The planet destroyed can't be a player homeworld, a player owned world, an AI homeworld or bastion world, or a planet with a player flagship on it.
+You will not get any prior warning as to which planet will be destroyed, and over time the planets will be destroyed more slowly.
+
+The destroyed planet will not generate any AIP from any source.
+* [AIWar2GalaxySetting|DoomsdayBaseInterval|display_name]
+>末日基地间隔
+Doomsday Interval
+* [AIWar2GalaxySetting|DoomsdayBaseInterval|description]
+>这是末日模式摧毁行星的基础间隔时间（以分钟为单位）；每次摧毁行星后，该间隔时间会增加；该间隔时间的增加由Interval Increase设置控制。\n摧毁时间总会包含一定随机性。
+This is the approximate base interval (in minutes) at which doomsday mode will destroy planets; the interval will increase each time a planet is destroyed; that interval increase is controlled by the Interval Increase setting.  Some variance will always be included with the destruction time.
+* [AIWar2GalaxySetting|DoomsdayIncreaseRate|display_name]
+>末日间隔增加
+Doomsday Interval Increase
+* [AIWar2GalaxySetting|DoomsdayIncreaseRate|description]
+>每次末日模式摧毁一颗行星后，下一次摧毁将慢此数值。
+Every time doomsday mode destroys a planet the next destruction will be this much slower. 
+* [AIWar2GalaxySetting|HorrorMovesPlayerStructures|display_name]
+>Chromatic Horror 移动玩家结构
+Chromatic Horror Moves Player Structures
+* [AIWar2GalaxySetting|HorrorMovesPlayerStructures|description]
+>当启用虹彩恐怖阵营时，它可移动其视野内围绕行星引力井的任何建筑。这将导致大量混乱，并让希望精确控制炮塔位置的玩家感到非常沮丧。\n\n禁用此功能将移除虹彩恐怖阵营的主要缺点，从而使游戏难度大幅降低。
+When the Chromatic Horror faction is enabled, it can move any structures it sees around the gravity well of a planet. This can cause a lot of chaos, and be very frustrating to players who want a lot of control over their turret positioning.
+
+Disabling this will remove the major downside of the Chromatic Horror, so it will make the game much easier.
+* [AIWar2GalaxySetting|AllPlanetsNomadic|display_name]
+>游牧银河
+Nomadic Galaxy
+* [AIWar2GalaxySetting|AllPlanetsNomadic|description]
+>启用此选项后，银河系中的所有星球都将作为游牧星球移动。它们不会像真正的游牧星球那样可被入侵，只是在银河系中四处移动。
+>
+>这是一套非常疯狂且不平衡的游戏方式。让混沌之主统治吧！
+With this enabled, all planets in the galaxy will move around as Nomad planets. They won't be hackable the way actual Nomad Planets are, they just move around the galaxy.
+
+This is a pretty crazy and imbalanced way to play the game. Let the Lord of Chaos Rule!
+* [AIWar2GalaxySetting|DarkZenithPlanetGravWellSize|display_name]
+>暗顶星球引力井大小
+Dark Zenith Planet Grav Well Size
+* [AIWar2GalaxySetting|DarkZenithPlanetGravWellSize|description]
+>选择Dark Zenith星球的大小（和/或变化性），如果在游戏中使用Dark Zenith的话。这些星球旨在令人敬畏且恐怖。默认值为Cramped。
+Choose how large (and/or variable) Dark Zenith world are, if the Dark Zenith are to be used in this game.  These are meant to be imposing and scary.  Defaults to Cramped.
+* [AIWar2GalaxySetting|EnhancedOverlord|display_name]
+>增强型霸主
+Enhanced Overlord
+* [AIWar2GalaxySetting|EnhancedOverlord|description]
+>启用此选项后，AI霸主的最终战斗将更加困难，新增额外的Exogalactic Strikeforces和Wormhole Invasions。
+When this is enabled, the AI overlord final battle will be much more challenging, with additional Exogalactic Strikeforces and Wormhole Invasions.
+* [AIWar2GalaxySetting|EnableShutdownDevices|display_name]
+>启用决战设备
+Enable Showdown Devices
+* [AIWar2GalaxySetting|EnableShutdownDevices|description]
+>在各个星球上部署四个神秘装置。捕捉足够数量的装置将使你能够摧毁虫洞网格，阻止AI向我们的银河系运输增援。你能在随后的对抗中幸存下来吗？
+>
+>触发Showdown Device Ending将导致AI剩余部队与玩家之间的全面战争。
+Seeds four mysterious devices on various planets. Capturing enough of them will allow you to shatter the warp grid, preventing the AI from transporting reinforcements to our galaxy. Can you survive the ensuing confrontation?
+
+Triggering the Showdown Device Ending will cause an all-out war between the AI's remaining forces and the player.
+* [AIWar2GalaxySetting|BrutalGuardianLairs|display_name]
+>残酷守卫据点
+Brutal Guardian Lairs
+* [AIWar2GalaxySetting|BrutalGuardianLairs|description]
+>默认关闭，但如果最高AI难度至少为8或处于专家模式时将强制开启。启用此选项后，AI会在银河系中距离玩家母星至少5跳的位置生成3个残暴守护者巢穴。目前在某些地图（如X）上，若玩家位于中心位置可能甚至无法生成。
+>
+>5分钟后，拥有该巢穴的AI将为其猎人舰队生成一个残暴守护者。此后每30分钟会再次生成一个，直到所有玩家被摧毁或巢穴被摧毁为止。
+>
+>一旦生成开始，将持续进行直到巢穴被摧毁。击杀它将造成AIP伤害，但也会授予少量科学点和黑客点。如果巢穴所在星球的AI指挥站被摧毁，巢穴也将自毁。
+>
+>如果巢穴为皇家AI生成，它将被转化为皇家残暴守护者巢穴。
+Off by default, but forced on if the highest AI difficulty is at least 8 or if you are in Expert mode. Enabling this makes it so that the AI will spawn 3 Brutal Guardian Lairs somewhere in the galaxy, at least 5 hops from the player homeworld(s). Currently they may not even spawn on maps such as X if the player is in the center.
+ 
+Once the 5-minute time has run out a Brutal Guardian will spawn for the Hunter Fleet of the AI owning the Lair.  Once this has happened every 30 minutes another one will spawn until either all players have been destroyed - or the Lair.
+
+Once the spawning has started, it will not stop until the Lair is destroyed.  Killing it will inflict AIP, but also grant a small amount of  science and hacking points.  The Lair will also self-destruct if the AI command station of its planet dies.
+
+If the Lair spawns for a Royal AI it will be transformed into a Royal Brutal Guardian Lair.
+* [AIWar2GalaxySetting|Venators|display_name]
+>猎杀者
+Venators
+* [AIWar2GalaxySetting|Venators|description]
+>Venators是AI的强力守护者。当你在飞船设计上做出选择时，AI将开始生成针对你部队的强力舰船。\n\n这使AI能够调整其获得的舰船，以提高对抗效率。
+Venators are powerful guardians for the AI. As you make choices in your ship lines, the AI will begin to spawn ships that are strong against your forces.
+
+This allows the AI to adapt the ships it gets in order to be more effective.
+* [AIWar2GalaxySetting|NecromancerFlagshipCrippleCost|display_name]
+>削弱旗舰成本 HaP
+Crippling Flagship Costs HaP
+* [AIWar2GalaxySetting|NecromancerFlagshipCrippleCost|description]
+>启用此选项时，每当亡灵法师旗舰被削弱时，玩家将失去5个黑客点数。
+With this enabled, whenever a Necromancer flagship becomes crippled, the player loses 5 Hacking Points.
+* [AIWar2GalaxySetting|BoringNecroNames|display_name]
+>以星球命名的死城
+Necropolises Named After Planets
+* [AIWar2GalaxySetting|BoringNecroNames|description]
+>启用此选项后，新的死灵之城及其旗舰将根据其所在星球命名，而非使用主题性名称\n{}
+When this is enabled, new necropolises and their flagships will be named after their planets, instead of having thematic names
+* [AIWar2GalaxySetting|CrippledFlagshipCanPracticeNecromancy|display_name]
+>受损旗舰仍可进行亡灵术
+Crippled Flagships Still Get Ships
+* [AIWar2GalaxySetting|CrippledFlagshipCanPracticeNecromancy|description]
+>启用此选项后，受损的旗舰仍会通过{necromancy}生成飞船。
+With this enabled, a crippled flagship will still generate ships from necromancy.
+* [AIWar2GalaxySetting|ForgivingNecromancy|display_name]
+>远程旗舰可以施展亡灵魔法
+Remote Flagships Can Practice Necromancy
+* [AIWar2GalaxySetting|ForgivingNecromancy|description]
+>启用此选项后，若在通过招魂术生成飞船时，距离星球1跳范围内没有合适的旗舰，系统将为你的新飞船在其他位置寻找另一艘旗舰。
+With this enabled, if you have no suitable flagship within 1 hop of a planet when you would raise a ship via necromancy, the code will find another flagship elsewhere for your new ships.
+* [AIWar2GalaxySetting|SkeletonDecayInterval|display_name]
+>骨架衰变间隔
+Skeleton Decay Interval
+* [AIWar2GalaxySetting|SkeletonDecayInterval|description]
+>Necromancer骷髅在战斗中会随时间逐渐腐烂；骷髅变种会腐烂为基础骷髅，或基础骷髅腐烂为弱骷髅。腐烂过程所需时间为{}分钟。
+Necromancer skeletons decay over time when in combat; a skeleton variant will decay into a base skeleton, or a base skeleton decays into a weak skeleton. The decay process will take this many minutes.
+* [AIWar2GalaxySetting|WightDecayInterval|display_name]
+>亡灵衰变间隔
+Wight Decay Interval
+* [AIWar2GalaxySetting|WightDecayInterval|description]
+>亡灵法师的wight在战斗中会随时间衰变；变种wight会衰变成基础wight，或基础wight会衰变成弱化wight。衰变过程所需时间为{}分钟。
+Necromancer wights decay over time when in combat; a wight variant will decay into a base wight, or a base wight decays into a weak wight. The decay process will take this many minutes.
+* [AIWar2GalaxySetting|BonusNecromancerResources|display_name]
+>沙盒：加成资源
+Sandbox: Bonus Resources
+* [AIWar2GalaxySetting|BonusNecromancerResources|description]
+>当亡灵法师获取资源时，其基础值将乘以该设置的数值。例如，若设为3，您将获得原本3倍的黑客、科学和精华。\n此设置仅在沙盒模式下生效，会使游戏难度大幅降低。
+When the Necromancer would get resources, they instead get the base value multiplied by this setting. So if set to 3, you will get 3x the hacking, science and essence you would normally.
+
+This is only for sandbox play, and will make the game much easier.
+* [AIWar2GalaxySetting|BonusNecromancerSockets|display_name]
+>沙盒：额外插槽
+Sandbox: Additional Hexes
+* [AIWar2GalaxySetting|BonusNecromancerSockets|description]
+>亡灵法师获得这么多额外的格子，用于所有亡灵要塞。
+>
+>此设定仅适用于沙盒模式，会使游戏难度大幅降低。
+The Necromancer gets this many additional hexes to all of its Necropoleis.
+
+This is only for sandbox play, and will make the game much easier.
+* [AIWar2GalaxySetting|BonusNecromancerRiftOptions|display_name]
+>沙盒：额外裂隙选项
+Sandbox: Additional Rift Options
+* [AIWar2GalaxySetting|BonusNecromancerRiftOptions|description]
+>亡灵法师将获得此数量的额外裂隙破解选项。\n此选项仅用于沙盒模式，会使游戏难度大幅降低。
+The Necromancer gets this many bonus rift hacking choices.
+
+This is only for sandbox play, and will make the game much easier.
+* [AIWar2GalaxySetting|NecromancerSharkB|display_name]
+>鲨鱼B /
+Shark B
+* [AIWar2GalaxySetting|NecromancerSharkB|description]
+>启用此功能后，每当亡灵法师的 necropolis 受损，做好准备，敌人将发动强大的反击。
+With this enabled, whenever a Necromancer necropolis becomes crippled, prepare for your foes to launch a powerful counterstrike.
+* [AIWar2GalaxySetting|NecromancerScarceResources|display_name]
+>稀缺资源
+Scarce Resources
+* [AIWar2GalaxySetting|NecromancerScarceResources|description]
+>资源（尤其是精华）更为稀缺。
+Resources (in particular essence) are much rarer.
+* [AIWar2GalaxySetting|NecromancerAutoLoad|display_name]
+>自动加载/卸载旗舰
+Auto Load/Unload Flagships
+* [AIWar2GalaxySetting|NecromancerAutoLoad|description]
+>亡灵船舰会在旗舰星球没有敌人时自动装载到旗舰上，并在出现敌人时自动卸载。\n\n这是自动防御模式的一个子集，因此当启用自动防御模式时，此功能会自动禁用。
+Necromancer ships will automatically load into their flagships when there are no enemies on the flagship's planet, and automatically unload when there are enemies.
+
+This is a subset of auto-defend mode, so it's automatically disabled when auto-defend mode is enabled.
+* [AIWar2GalaxySetting|NecromancerAutoDefend|display_name]
+>实验性：自动防御模式
+Experimental: Auto-Defend Mode
+* [AIWar2GalaxySetting|NecromancerAutoDefend|description]
+>你可以选择让你的Dyson舰队自动战斗。Necromancer舰队将协助你（或其他盟友），但不会自行攻击敌方星球或目标。
+>
+>如果玩家正在控制该阵营，此功能将自动禁用。
+>
+>这使得Necromancer Sidekick可以作为其他玩家阵营的“附庸”，在战斗中自动协助并防御你的星球。其他玩家随后可以定期使用F4切换到Sidekick以进行经济决策。
+You can opt into having your dyson fleets fight automatically. Necromancer Fleets will assist you (or other allied factions), but it will not attack enemy planets or targets on its own.
+
+This feature is automatically disabled if they player is controlling this faction.
+
+This allows for the Necromancer Sidekick to act as a 'Vassal' to some other player faction, helping automatically in combat/acting to defend your planets. Another player can then swap using F4 to the sidekick periodically to make economic choices.
+* [AIWar2GalaxySetting|ChallengerElderlings|display_name]
+>挑战者长老族
+Challenger Elderlings
+* [AIWar2GalaxySetting|ChallengerElderlings|description]
+>游戏将增强Elderlings，如同你处于挑战者或以上等级。这可以与生成额外的Elderlings叠加。
+The game will buff the Elderlings as if you were in Challenger or above. This can stack with Spawn Additional Elderlings.
+* [AIWar2GalaxySetting|BeaconsEnabled|description@DLC4]
+>信标允许在游戏过程中启用一些次要派系。\n\n此功能的目标是作为游戏大厅的扩展，允许中途自定义或新挑战。\n\n开放信标没有任何负面影响，你可以自由选择任何强度。此功能在挑战者+模式中被禁用。\n\n平衡信标：从信标获得盟友时，也会生成一个与该盟友实力相当的新敌人。此为Forge of Titans启用时的默认设置。\n\n如果你想玩'Pure 10'模式，请关闭信标（并切换至专家模式，该模式会自动关闭信标）。
+Beacons allow for some minor factions to be enabled mid-game.
+
+The goal of this is to be an extension of the game lobby, to allow for mid-game customization, or new challenges.
+
+Open Beacons have no downsides, and you can freely select any intensity you want. This is disabled for Challenger+.
+
+Balanced Beacons: Getting an Ally from a beacon will also spawn a new enemy of comparable power to your ally. This is the default with Forge of Titans enabled.
+
+If you'd like to play a 'Pure 10' game, please disable beacons (and play on expert mode, which disables beacons for you).
+* [AIWar2GalaxySetting|EnhancedOverlordEvasive|display_name]
+>增强型霸主：规避机动
+Enhanced Overlord: Evasive Maneuvers
+* [AIWar2GalaxySetting|EnhancedOverlordEvasive|description]
+>霸主将躲避你的部队，只会在机会出现时攻击你的国王。做好准备去追捕它！
+The Overlord will hide from your forces and only come after your King when an opening arises. Be prepared to hunt it down!
+* [AIWar2GalaxySetting|DisableForges|display_name]
+>禁用锻造厂
+Disable Forges
+* [AIWar2GalaxySetting|DisableForges|description]
+>禁用熔炉（Forge）设置将禁用小型和大型熔炉（插槽增加器），这些熔炉会为使用它们的派系（Dyson Sidekick/帝国、Spire Sidekick、Spire-Infused 帝国、Necromancer Sidekick/帝国、Armada 帝国）提供额外插槽。\n此设置将禁用熔炉。
+Minor and Major Forges (socket increasers) grant additional sockets to factions that use them (Dyson Sidekick/Empire, Spire Sidekick, Spire-Infused Empire, Necromancer Sidekick/Empire, Armada Empire).
+
+This setting will disable Forges.
+* [AIWar2GalaxySetting|DysonAutoDefend|display_name]
+>自动防御模式
+Auto-Defend Mode
+* [AIWar2GalaxySetting|DysonAutoDefend|description]
+>你可以选择让戴森舰队自动战斗。戴森舰队将协助你（或其他盟友派系），但不会自行攻击敌方星球或目标。
+>
+>当玩家控制该派系时，自动防御模式会自动禁用；这使作为副手时控制更高效。
+>
+>仅防御模式意味着戴森舰队不会前往敌方星球。全面协助模式允许它们加入你方进入敌方领地。
+>
+>自动防御模式下的旗舰在无战斗需要时，将在你的船坞之间巡逻。
+>
+>注意：如果你将旗舰设置为自动防御模式，你可能需要确保它们处于追击模式。
+>
+>这使得戴森副手可以作为其他玩家派系的“附庸”，自动参与战斗/防御你的星球。其他玩家随后可以定期按F4切换到副手进行经济决策。
+You can opt into having your dyson fleets fight automatically. The Dyson Fleets will assist you (or other allied factions), but they will not attack enemy planets or targets on its own.
+
+Auto-Defend mode is automatically disabled if a player is controlling the faction; this makes it more efficient to control as a sidekick.
+
+Defense Only will mean that the Dyson's fleets will not go to enemy planets. Full Assistance allows them to join you in enemy territory.
+
+Flagships in Auto-Defend mode will patrol between your Shipyards when there are no battles to help in.
+
+Note: If you are setting your flagships to Auto-Defend Mode, you will probably want to make sure they are in pursuit mode.
+
+This allows for the Dyson Sidekick to act as a 'Vassal' to some other player faction, helping automatically in combat/acting to defend your planets. Another player can then swap using F4 to the sidekick periodically to make economic choices.
+* [AIWar2GalaxySetting|BoringDysonNames|display_name]
+>以星球命名的要塞 /
+Strongholds Named After Planets
+* [AIWar2GalaxySetting|BoringDysonNames|description]
+>启用此选项后，新建的要塞及其旗舰将根据所在行星命名，而非使用主题性名称
+When this is enabled, new strongholds and their flagships will be named after their planets, instead of having thematic names
+* [AIWar2GalaxySetting|ReaperRapidSpawn|display_name]
+>调试：更频繁地生成一些收割者攻击
+Debug: Spawn some Reaper attacks much more often
+* [AIWar2GalaxySetting|ReaperRapidSpawn|description]
+>收割者将更频繁地发动攻击。您将迅速死亡，此设置仅用于调试/测试。
+The Reapers will attack much more often. You will die quickly, this is for debugging/testing.
+* [AIWar2GalaxySetting|BonusElderlings|display_name]
+>生成额外的Elderlings
+Spawn Additional Elderlings
+* [AIWar2GalaxySetting|BonusElderlings|description]
+>将有更多长老，且升级速度更快。目标是让玩家更容易获得本源。这是Challenger Elderlings的较弱版本，可与之叠加，使长老更加可怕。
+There will be more elderlings, and they will level up faster. The goal is to allow the player more access to Essence. This is a lesser version of Challenger Elderlings, and can stack with it to make the Elderlings extra fearsome
+* [AIWar2GalaxySetting|ShieldTemplar|display_name]
+>盾牌圣殿骑士
+Shield Templar
+* [AIWar2GalaxySetting|ShieldTemplar|description]
+>圣殿骑士将更侧重于防御能力，但在攻击方面则相对较弱。
+The templar will focus more heavily on defensive power, but be less powerful on the attack.
+* [AIWar2GalaxySetting|ZombiesGoToNecromancer|display_name]
+>沙盒模式：僵尸前往亡灵法师
+Sandbox: Zombies Go To Necromancer
+* [AIWar2GalaxySetting|ZombiesGoToNecromancer|description]
+>启用此选项后，当本应生成反AI僵尸时，游戏会将这些单位分配给Necromancer阵营。仅在Necromancer已开启时有意义。使Necromancer变得极其强大。
+With this enabled, when Anti-AI zombies would be created, the game instead gives these units to the Necromancer Faction. Only meaningful if the Necromancer is enabled. Makes the Necromancer much, much more powerful.
+* [AIWar2GalaxySetting|PlayerControllingDZ|display_name]
+>玩家控制下
+Under Player Control
+* [AIWar2GalaxySetting|PlayerControllingDZ|description]
+>启用时，Dark Zenith 军事力量由玩家控制。禁用时，Dark Zenith 军事力量将按照其典型智能进行操作。
+With this enabled, the Dark Zenith military is controlled by the player. When disabled, the Dark Zenith military will play with its typical intelligence.
+* [AIWar2GalaxySetting|ShipsRallyToNearestFlagshipDZ|display_name]
+>创建舰船集结至旗舰
+Created Ships Rally To Flagship
+* [AIWar2GalaxySetting|ShipsRallyToNearestFlagshipDZ|description]
+>当新建一艘DZ飞船时，它会向其旗舰集结。这要求DZ必须处于玩家控制下；如果DZ不在玩家控制下，此设置将被忽略。\n您可能希望开启此选项，除非您正在执行敌后行动。
+When a new DZ ship is created, it rallies to its flagship. This requires the DZ to be under player control; if the DZ is not under player control this setting is ignored.
+
+You probably want this on, unless you are striking behind enemy lines.
+* [AIWar2GalaxySetting|AutoDestroyCommandStationsDZ|display_name]
+>自动摧毁指挥站
+Auto-Destroy Command Stations
+* [AIWar2GalaxySetting|AutoDestroyCommandStationsDZ|description]
+>Dark Zenith将自动摧毁指挥站
+Dark Zenith will automatically destroy command stations
+* [AIWar2GalaxySetting|BoringArmadaNames|display_name]
+>以星球命名的星际基地 /
+Starbases Named After Planets
+* [AIWar2GalaxySetting|BoringArmadaNames|description]
+>当此选项启用时，新的星际基地及其旗舰将根据其所在行星命名，而非使用主题名称。
+When this is enabled, new Starbases and their flagships will be named after their planets, instead of having thematic names
+* [AIWar2GalaxySetting|ArmadaAutoDefend|display_name]
+>自动防御模式
+Auto-Defend Mode
+* [AIWar2GalaxySetting|ArmadaAutoDefend|description]
+>你可以选择启用舰队自动战斗功能。舰队将协助你（或其他盟友），但不会自行攻击敌方星球或目标。
+>
+>仅防御模式意味着舰队不会前往敌方星球。全面协助模式允许它们加入你方在敌方领土的战斗。
+>
+>自动防御模式下的旗舰在无战斗时会在你的船坞之间巡逻。
+>
+>注意：如果你将旗舰设置为自动防御模式，可能需要确保它们处于追击模式。
+>
+>这使得帝国能够作为其他玩家阵营的“附庸”，自动参与战斗/协助防御你的星球。其他玩家可以定期按F4切换到副手进行经济决策。
+You can opt into having your Armada fleets fight automatically. The Armada Fleets will assist you (or other allied factions), but they will not attack enemy planets or targets on its own.
+
+Defense Only will mean that the Armada's fleets will not go to enemy planets. Full Assistance allows them to join you in enemy territory.
+
+Flagships in Auto-Defend mode will patrol between your Shipyards when there are no battles to help in.
+
+Note: If you are setting your flagships to Auto-Defend Mode, you will probably want to make sure they are in pursuit mode.
+
+This allows for the Armada Empire to act as a 'Vassal' to some other player faction, helping automatically in combat/acting to defend your planets. Another player can then swap using F4 to the sidekick periodically to make economic choices.
+* [AIWar2GalaxySetting|MoreARSOptions|display_name]
+>更多ARS和TSS选项
+More ARS and TSS options
+* [AIWar2GalaxySetting|MoreARSOptions|description]
+>通常每个ARS或TSS有4个选项。启用此选项后，您将有更多选择。
+Normally you get 4 options per ARS or TSS. With this option enabled you will have more choices.
+
+

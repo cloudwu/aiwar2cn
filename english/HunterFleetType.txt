@@ -1,0 +1,47 @@
+* [HunterFleetType|Normal|display_name]
+>智能猎手
+Intelligent Predator
+* [HunterFleetType|Normal|abbreviation]
+>智能猎杀者
+Intelligent Predator
+* [HunterFleetType|Normal|description]
+>标准行为，猎人舰队会根据其难度等级利用情报判断最佳攻击时机，从而对你发起压倒性攻击。猎人难度越高，其策略越智能。整个猎人舰队作为一个整体运作。
+The standard behavior, where the Hunter Fleet uses intelligence (based on its difficulty level) to decide when the optimal time is to attack you and truly overwhelm you. Higher hunter difficulties are smarter. The whole Hunter Fleet operates as a unit.
+* [HunterFleetType|Defense|display_name]
+>仅防御
+Defensive Only
+* [HunterFleetType|Defense|abbreviation]
+>防御
+Defense
+* [HunterFleetType|Defense|description]
+>与积极攻击你并可能导致你遭受毁灭性损失不同，猎人舰队几乎像第二支守卫舰队——当你攻击AI时，情况对你来说会变得非常棘手。
+Rather than attacking you aggressively and causing potential devastating losses on your end, the Hunter Fleet acts almost like a second Warden Fleet -- things get very hairy for you when you are attacking the AI, then.
+* [HunterFleetType|Reckless|display_name]
+>鲁莽
+Reckless
+* [HunterFleetType|Reckless|abbreviation]
+>鲁莽
+Reckless
+* [HunterFleetType|Reckless|description]
+>使其在决定攻击时更加激进。通常会等待直到其力量与您的比例达到一定数值，但鲁莽的要求远低。
+Makes it far more aggressive in deciding to attack. Normally it'll wait until a certain ratio of power compared to yours, but Reckless has a much lower requirement.
+* [HunterFleetType|KiteMaster|display_name]
+>风筝大师
+Kite Master
+* [HunterFleetType|KiteMaster|abbreviation]
+>风筝大师
+Kite Master
+* [HunterFleetType|KiteMaster|description]
+>与智能捕食者猎人舰队在大多数方面相似，但其舰船开始使用你的舰队同样能够使用的风筝行为。这让它们在追击时更加棘手！
+Same as the Intelligent Predator hunter fleet in most ways, but its ships start using the kiting behavior that yours are also able to use. Makes them much more tricky to chase down!
+* [HunterFleetType|Wary|display_name]
+>警惕的捕食者
+Wary Predator
+* [HunterFleetType|Wary|abbreviation]
+>警惕猎手
+Wary Predator
+* [HunterFleetType|Wary|description]
+>与“Intelligent Predator”猎人舰队在大多数方面相似，但对您的机动舰队更加尊重。在攻击您的星球之前，会更加重视您能从邻近星球快速调来的舰船。它会犹豫是否攻击您的舰队能迅速增援的星球，并寻找那些无法被增援的星球。
+Same as the Intelligent Predator hunter fleet in most ways, but much more respectful of your mobile fleets. Before attacking one of your planets, it weighs the ships you could quickly bring in from nearby planets far more heavily. It will hesitate to strike planets your fleets can rapidly reinforce, and look for the ones they cannot.
+
+

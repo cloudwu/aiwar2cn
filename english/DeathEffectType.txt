@@ -1,0 +1,146 @@
+* [DeathEffectType|Zombification|description_prefix]
+>尸变：{}
+ZOMBIFICATION
+* [DeathEffectType|Zombification|description_damage_name]
+>僵尸化
+zombification
+* [DeathEffectType|Zombification|description_conditions]
+>如果目标是机动单位（减去部分免疫单位）
+if the target is a mobile combatant (minus some immune)
+* [DeathEffectType|Zombification|description_of_effects]
+>该飞船的派系获得一个该目标的盟友复制体。
+this ship's faction gains an allied copy of that target
+* [DeathEffectType|Zombification|description_added_note_for_player]
+>僵尸将自行移动和攻击。
+The zombie will move and attack on its own.
+* [DeathEffectType|Zombification|tooltip_targets]
+>仅影响移动单位（排除部分immune）
+Only affects mobile combatants (minus some immune).
+* [DeathEffectType|Zombification|tooltip_effect]
+>当目标死亡时，若已造成足够多的{zombification}伤害，该舰船的阵营将获得其友方复制体。
+If enough zombification damage has been done to the target when it dies, this ship's faction gains an allied copy of it.
+* [DeathEffectType|Zombification|tooltip_damage_name]
+>尸变伤害
+Zombification damage
+* [DeathEffectType|Zombification_HostileToAll|description_prefix]
+>对所有敌对单位的尸变效果
+HOSTILE-TO-ALL-ZOMBIFICATION
+* [DeathEffectType|Zombification_HostileToAll|description_damage_name]
+>尸变对所有敌对单位造成{damage}伤害\n该效果会感染目标并使其变为僵尸单位
+zombification
+* [DeathEffectType|Zombification_HostileToAll|description_conditions]
+>如果目标是移动战斗单位（排除部分免疫的）
+if the target is a mobile combatant (minus some immune)
+* [DeathEffectType|Zombification_HostileToAll|description_of_effects]
+>生成一个对该目标所有人均敌对的复制体\n{}
+a hostile to everyone copy of that target is created
+* [DeathEffectType|Zombification_HostileToAll|description_added_note_for_player]
+>该僵尸将自主行动并攻击。
+The zombie will move and attack on its own.
+* [DeathEffectType|Zombification_HostileToAll|tooltip_targets]
+>仅影响机动单位（减去部分免疫的）。
+Only affects mobile combatants (minus some immune).
+* [DeathEffectType|Zombification_HostileToAll|tooltip_effect]
+>当目标死亡时，如果已经受到了足够的尸变伤害，将生成一个对该单位所有人敌对的复制体。
+If enough zombification damage has been done to the target when it dies, a copy of it that is hostile to everyone is created.
+* [DeathEffectType|Zombification_HostileToAll|tooltip_damage_name]
+>尸变伤害\n{}
+Zombification damage
+* [DeathEffectType|Zombification_Weakened|description_prefix]
+>丧尸化 /
+ZOMBIFICATION
+* [DeathEffectType|Zombification_Weakened|description_damage_name]
+>丧尸化 / 虚弱
+zombification
+* [DeathEffectType|Zombification_Weakened|description_conditions]
+>若目标为机动单位（排除部分免疫者）
+if the target is a mobile combatant (minus some immune)
+* [DeathEffectType|Zombification_Weakened|description_of_effects]
+>当这艘飞船被消灭时，其所属派系将获得一个目标的盟友复制体。
+this ship's faction gains an allied copy of that target
+* [DeathEffectType|Zombification_Weakened|description_added_note_for_player]
+>丧尸将自行移动并攻击。
+The zombie will move and attack on its own.
+* [DeathEffectType|Zombification_Weakened|tooltip_targets]
+>仅影响移动单位（不包括部分免疫的单位）
+Only affects mobile combatants (minus some immune).
+* [DeathEffectType|Zombification_Weakened|tooltip_effect]
+>当目标死亡时，若已造成足够腐化伤害，该飞船所属阵营将获得一个友方复制体。
+If enough zombification damage has been done to the target when it dies, this ship's faction gains an allied copy of it.
+* [DeathEffectType|Zombification_Weakened|tooltip_damage_name]
+>尸变伤害
+Zombification damage
+* [DeathEffectType|Metabolization|description_prefix]
+>代谢效果：当单位死亡时，会触发{Metabolization}，\n将死亡单位转化为能量并释放\n{}
+METABOLIZATION
+* [DeathEffectType|Metabolization|description_damage_name]
+>代谢作用
+metabolic
+* [DeathEffectType|Metabolization|description_of_effects]
+>该飞船所属阵营立即获得目标金属成本的20%，最多5000金属。
+this ship's faction immediately gains 20% of that target's metal cost, up to 5000 metal.
+* [DeathEffectType|Metabolization|tooltip_effect]
+>当目标死亡时，若其受到的代谢伤害足够，该飞船所属派系将立即获得其部分金属成本。
+If enough metabolic damage has been done to the target when it dies, this ship's faction immediately gains part of its metal cost.
+* [DeathEffectType|Metabolization|tooltip_damage_name]
+>代谢伤害
+Metabolic damage
+* [DeathEffectType|Metabolization|tooltip_numbers]
+>获得金属：20%。最大值：5,000。
+Metal gained: 20%. Max: 5,000.
+* [DeathEffectType|GreaterMetabolization|description_prefix]
+>更强的代谢作用
+GREATER METABOLIZATION
+* [DeathEffectType|GreaterMetabolization|description_damage_name]
+>代谢增强
+metabolic
+* [DeathEffectType|GreaterMetabolization|description_of_effects]
+>该舰船所属阵营立即获得目标金属成本的50%，上限为50000金属。
+this ship's faction immediately gains 50% of that target's metal cost, up to 50000 metal.
+* [DeathEffectType|GreaterMetabolization|tooltip_effect]
+>当目标死亡时，若其受到的代谢伤害足够，该飞船所属派系将立即获得其部分金属成本。
+If enough metabolic damage has been done to the target when it dies, this ship's faction immediately gains part of its metal cost.
+* [DeathEffectType|GreaterMetabolization|tooltip_damage_name]
+>代谢伤害
+Metabolic damage
+* [DeathEffectType|GreaterMetabolization|tooltip_numbers]
+>金属获得：50%。最大：50,000。
+Metal gained: 50%. Max: 50,000.
+* [DeathEffectType|Necromancy|description_prefix]
+>亡灵魔法 /think
+NECROMANCY
+* [DeathEffectType|Necromancy|description_damage_name]
+>亡灵伤害
+necromatic
+* [DeathEffectType|Necromancy|description_of_effects]
+>该飞船所属派系会立即将该飞船转化为一个仆从
+this ship's faction immediately transforms this ship into a minion
+* [DeathEffectType|Necromancy|tooltip_effect]
+>若目标在死亡时已承受足够多的 necromatic 伤害，该飞船所属阵营将立即将其转化为一个仆从。
+If enough necromatic damage has been done to the target when it dies, this ship's faction immediately transforms it into a minion.
+* [DeathEffectType|Necromancy|tooltip_damage_name]
+>亡灵伤害
+Necromatic damage
+* [DeathEffectType|Nanocaustation|description_prefix]
+>纳米末日 /
+NANOCAUSTATION
+* [DeathEffectType|Nanocaustation|description_damage_name]
+>对目标造成{}点持续伤害，持续{}秒
+nanocaustation
+* [DeathEffectType|Nanocaustation|description_conditions]
+>如果目标是机动战斗单位
+if the target is a mobile combatant
+* [DeathEffectType|Nanocaustation|description_of_effects]
+>Nanocaust 派系获得该目标的被污染复制体
+the nanocaust faction gains a corrupted copy of that target
+* [DeathEffectType|Nanocaustation|tooltip_targets]
+>仅影响机动战斗单位。
+Only affects mobile combatants.
+* [DeathEffectType|Nanocaustation|tooltip_effect]
+>若目标死亡时已造成足够纳米瘟疫伤害，纳米瘟疫阵营将获得其腐化的副本。
+If enough nanocaustation damage has been done to the target when it dies, the nanocaust faction gains a corrupted copy of it.
+* [DeathEffectType|Nanocaustation|tooltip_damage_name]
+>Nanocaustation 伤害
+Nanocaustation damage
+
+

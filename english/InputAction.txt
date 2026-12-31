@@ -1,0 +1,876 @@
+* [InputAction|CycleFleetBehavior|display_name]
+>切换舰队行为 (Warden/Hunter)
+Cycle Fleet Behavior (Warden/Hunter)
+* [InputAction|CycleFleetBehavior|description]
+>所选舰队将在守卫模式、猎人模式和玩家控制之间循环切换。守卫模式会防御玩家星球，猎人模式可以发动攻击。
+The selected fleet(s) will cycle between Warden Mode, Hunter Mode and Player Control. Warden Mode defends player planets, Hunter Mode will be able to attack.
+* [InputAction|OpenFleetMetrics|display_name]
+>切换舰队指标
+Toggle Fleet Metrics
+* [InputAction|OpenFleetMetrics|description]
+>按此键可开启或关闭所选舰队的舰队指标
+Press this key to toggle fleet metrics on and off for the selected fleet
+* [InputAction|HoldToHideMalwareNotifierTooltips|display_name]
+>按住以隐藏恶意软件核心枢纽/裂缝通知提示信息
+Hold To Hide Malware Nexus/Fissure Notification Tooltips
+* [InputAction|HoldToHideMalwareNotifierTooltips|description]
+>按住此键以隐藏此通知的悬停提示
+Hold this key to hide this notification's hovertext
+* [InputAction|CameraSpeedUp|display_name]
+>摄像机加速
+Camera Speed Up
+* [InputAction|CameraSpeedUp|description]
+>加速所有相机移动。
+Make all camera movements faster.
+* [InputAction|CameraSlowDown|display_name]
+>相机减速
+Camera Slow Down
+* [InputAction|CameraSlowDown|description]
+>减缓所有相机移动速度。
+Make all camera movements slower.
+* [InputAction|CameraLeft|display_name]
+>左移
+Camera Left
+* [InputAction|CameraLeft|description]
+>向左移动相机。
+Pan the camera left.
+* [InputAction|CameraLeftAlt|display_name]
+>相机左（Alt）
+Camera Left (Alt)
+* [InputAction|CameraRight|display_name]
+>右
+Camera Right
+* [InputAction|CameraRight|description]
+>向右移动相机。
+Pan the camera right.
+* [InputAction|CameraRightAlt|display_name]
+>相机右（Alt）
+Camera Right (Alt)
+* [InputAction|CameraForward|display_name]
+>摄像机前进
+Camera Forward
+* [InputAction|CameraForward|description]
+>将相机向前移动。
+Pan the camera forward.
+* [InputAction|CameraForwardAlt|display_name]
+>摄像机前进（替代）
+Camera Forward (Alt)
+* [InputAction|CameraBackward|display_name]
+>相机后退
+Camera Backward
+* [InputAction|CameraBackward|description]
+>将相机向后平移。
+Pan the camera backward.
+* [InputAction|CameraBackwardAlt|display_name]
+>相机后移 (Alt)
+Camera Backward (Alt)
+* [InputAction|CameraGrabPanMode|display_name]
+>相机 'Grab Pan' 模式
+Camera 'Grab Pan' Mode
+* [InputAction|CameraGrabPanMode|description]
+>按住此按钮时，鼠标移动将平移相机，仿佛抓取了战场。
+While holding this button down, mouse movements pan the camera as if you have grabbed the battlefield.
+* [InputAction|CameraGrabPanModeAlt|display_name]
+>相机 'Grab Pan' 模式（备用）
+Camera 'Grab Pan' Mode (Alt)
+* [InputAction|CameraRotateTiltMode|display_name]
+>相机旋转倾斜模式
+Camera 'Rotate Tilt' Mode
+* [InputAction|CameraRotateTiltMode|description]
+>按住此按钮时，鼠标移动将旋转和倾斜相机视角（不在银河地图上使用）。
+While holding this button down, mouse movements rotate and tilt the camera view (not on the galaxy map).
+* [InputAction|CameraRotateTiltModeAlt|display_name]
+>相机 '旋转倾斜' 模式 (Alt)
+Camera 'Rotate Tilt' Mode (Alt)
+* [InputAction|ResetCameraRotationAndTilt|display_name]
+>重置相机旋转和倾斜
+Reset Camera Rotation And Tilt
+* [InputAction|ResetCameraRotationAndTilt|description]
+>按下此按钮组合将摄像机的旋转和倾斜角度重置为默认值。
+Press this button combo to reset the camera's rotation and tilt to the default values.
+* [InputAction|CameraZoomInKeyboard|display_name]
+>相机拉近（键盘）
+Camera Zoom In (Keyboard)
+* [InputAction|CameraZoomInKeyboard|description]
+>放大相机视角\n（使用键盘操作）
+Zoom the camera in.
+* [InputAction|CameraZoomOutKeyboard|display_name]
+>相机拉远（键盘）
+Camera Zoom Out (Keyboard)
+* [InputAction|CameraZoomOutKeyboard|description]
+>将相机拉远。
+Zoom the camera out.
+* [InputAction|CameraZoomInOutMouse|display_name]
+>相机缩进/缩出（鼠标）
+Camera Zoom In/Out (Mouse)
+* [InputAction|CameraZoomInOutMouse|description]
+>使用鼠标滚轮缩放相机。
+Zoom the camera in and out with the mouse wheel.
+* [InputAction|CameraRotateLeft|display_name]
+>相机向左旋转
+Camera Rotate Left
+* [InputAction|CameraRotateLeft|description]
+>按住时，以稳定速度围绕屏幕中心（非银河地图）向左旋转相机。
+While held, rotate the camera left at a steady speed around the centre of the screen (not on the galaxy map).
+* [InputAction|CameraRotateRight|display_name]
+>相机向右旋转
+Camera Rotate Right
+* [InputAction|CameraRotateRight|description]
+>按住时，以稳定速度围绕屏幕中心向右旋转相机（不在galaxy map上）
+While held, rotate the camera right at a steady speed around the centre of the screen (not on the galaxy map).
+* [InputAction|CinematicCameraStartStop|display_name]
+>电影摄像机启动/停止
+Cinematic Camera Start/Stop
+* [InputAction|CinematicCameraStartStop|description]
+>使用 cmd:cam 命令（orbit、push、pan、tilt 或移动到书签）启动摄像机运动设置，或平滑停止。\n用于录制预告片画面。
+Starts the camera motion set up with the cmd:cam chat command (orbit, push, pan, tilt, or a move to a bookmark), or eases it to a stop. For recording trailer footage.
+* [InputAction|CameraTiltDown|display_name]
+>摄像机向下倾斜
+Camera Tilt Down
+* [InputAction|CameraTiltDown|description]
+>向下倾斜相机（不在银河地图模式下）。
+Tilt the camera down (not in galaxy map mode).
+* [InputAction|CameraTiltUp|display_name]
+>相机上倾
+Camera Tilt Up
+* [InputAction|CameraTiltUp|description]
+>将摄像机向上倾斜（不在银河地图模式下）。
+Tilt the camera up (not in galaxy map mode).
+* [InputAction|SelectUnit|display_name]
+>选择单位
+Select Unit
+* [InputAction|SelectUnit|description]
+>将鼠标悬停在此按钮上并点击以选择，或按住此按钮并拖动鼠标以创建选择区域。
+Press this button with the mouse hovered over it to select it, or hold this button and drag the mouse to create a selection area.
+* [InputAction|GiveOrdersToUnit|display_name]
+>给单位下达命令
+Give Orders To Unit
+* [InputAction|GiveOrdersToUnit|description]
+>选择一个或多个单位后，按下此按钮以下达指令。点击空白区域为移动指令；点击其他单位为攻击、修理等。
+With one or more units selected, press this button to give them an order.  Clicking empty space is a move order; clicking another unit is attack, repair, etc.
+* [InputAction|ToggleGalaxyMap|display_name]
+>切换银河地图
+Toggle Galaxy Map
+* [InputAction|ToggleGalaxyMap|description]
+>切换银河地图可在两种主要视图间切换。
+>
+>银河地图显示所有星球的概览。在不同缩放级别下，可查看各类情报。配合侧边栏的objectives标签页，所有战略决策尽在指尖。
+>
+>星球视图（或称'主视图'）显示单个星球周围的战场。这是你进行建造、战斗等操作的地方。你将频繁地在不同星球间切换视野。
+There are two main views in the game, and this toggles between them.
+
+The galaxy map shows an overview of all the planets.  At different zoom levels, you can see various intel.  Paired with the objectives tab of your sidebar, all strategic decisions are at your fingertips.
+
+The planet view, or 'main view,' shows the battlefield around a single planet.  This is where you do all your constructing, fighting, and so on.  You'll move your view between planets fairly often.
+* [InputAction|SendThroughWormhole|display_name]
+>通过虫洞传送
+Send Through Wormhole
+* [InputAction|SendThroughWormhole|description]
+>通常点击虫洞或其附近不会有任何效果，因为这样会经常误把部队或视角送进虫洞。但按住此按键即可与虫洞交互，将部队送入（默认为右键）或将视角送入（默认为左键）。按住时还会显示虫洞另一侧行星的名称。
+Normally clicking on or near a wormhole does nothing, because you'd accidentally send your units or camera through all the time.  However, holding down this button lets you interact with the wormhole to send units through (by default right-click) or your camera through (by default left-click).  Holding this also makes the name of the planet on the other side appear.
+* [InputAction|SuppressTooltips|display_name]
+>隐藏工具提示
+Suppress Tooltips
+* [InputAction|SuppressTooltips|description]
+>有时你只是想四处看看，完全不想弹出提示。按住此键即可。
+Sometimes you just want to look around without tooltips coming up at all.  Hold this key to do so.
+* [InputAction|IncreaseShipAndPlanetTooltipDetailBy1_Key1|display_name]
+>增加舰船与星球工具提示详细程度 (Key 1)
+Increase Ship And Planet Tooltip Detail (Key 1)
+* [InputAction|IncreaseShipAndPlanetTooltipDetailBy1_Key1|description]
+>默认情况下，飞船和行星的信息会被大幅精简。若要查看更多细节，请按住此处指定的 (Key 1) 或下方指定的 (Key 2)。若要查看完整细节，请同时按住两者。
+>      
+>      在设置菜单的提示框部分，你也可以将默认细节级别从"精简"调高至"中等"或"高"。在这些情况下，就无法查看精简版本了，而且其中一个或多个按键可能会变得多余。
+By default the amount of information about ships and planets is heavily abbreviated.  To see more details, hold down either (Key 1) specified here or (Key 2) specified below.  To see full details hold both.
+      
+      In the tooltips section of the settings menu, you can also adjust the default detail level up from Abbreviated to Medium or High.  In those cases, there's no way to see the abbreviated versions, and one or more of these keys may be redundant.
+* [InputAction|IncreaseShipAndPlanetTooltipDetailBy1_Key2|display_name]
+>增加舰船与星球提示框详细信息（按键 2）
+Increase Ship And Planet Tooltip Detail (Key 2)
+* [InputAction|IncreaseShipAndPlanetTooltipDetailBy1_Key2|description]
+>默认情况下，飞船和行星的信息会被大幅精简显示。若要查看更多细节，请按住此处指定的 (Key 2) 或上方指定的 (Key 1)。若要查看完整细节，请同时按住两者。
+>      
+>在设置菜单的提示框部分，你也可以将默认细节级别从“精简”调高至“中等”或“高”。在这些情况下，将无法查看精简版本，而且其中一个或多个按键可能会变得多余。
+By default the amount of information about ships and planets is heavily abbreviated.  To see more details, hold down either (Key 2) specified here or (Key 1) specified above.  To see full details hold both.
+      
+In the tooltips section of the settings menu, you can also adjust the default detail level up from Abbreviated to Medium or High.  In those cases, there's no way to see the abbreviated versions, and one or more of these keys may be redundant.
+* [InputAction|TakeSafestPath|display_name]
+>沿最安全路径穿越银河系
+Take Safest Path Through Galaxy
+* [InputAction|TakeSafestPath|description]
+>向行星间下达舰队移动命令时，按住此按钮可确保你的舰队选择穿越银河系的最安全路径。
+When sending orders to move ships between planets, hold this button to make sure your ships take the safest path through the galaxy.
+* [InputAction|TakeShortestPath|display_name]
+>沿银河系最短路径行进
+Take Shortest Path Through Galaxy
+* [InputAction|TakeShortestPath|description]
+>在向舰队下达跨行星移动指令时，按住此按钮可确保你的舰队沿最短路径航行。
+When sending orders to move ships between planets, hold this button to make sure your ships take the shortest path.
+* [InputAction|SuppressTechUpgradePrompt|display_name]
+>按住此项可屏蔽科技升级的“你确定吗？”提示框
+Holding this suppresses the tech upgrade 'Are you sure?' prompt
+* [InputAction|SuppressTechUpgradePrompt|description]
+>按住此按钮可屏蔽科技升级的“你确定吗？”提示，而无需将其彻底禁用。
+Hold this button to suppress the tech upgrade 'Are you sure?' prompt, without needing to disable it altogether.
+* [InputAction|HoldToSeeShipStrengthsAndWeaknesses|display_name]
+>按住以查看舰船的优势与弱点
+Hold To See Ship Strengths And Weaknesses
+* [InputAction|HoldToSeeShipStrengthsAndWeaknesses|description]
+>查看舰船提示时按住此键，普通提示将被替换为显示该舰船克制谁、被谁克制。
+Hold this key down when you're viewing a ship tooltip, and the regular tooltip will be replaced with what this ship is strong against or weak against.
+* [InputAction|HoldAndClickToViewDamageMultipliers|display_name]
+>查看完整伤害倍率
+View Full Damage Multipliers
+* [InputAction|HoldAndClickToViewDamageMultipliers|description]
+>按住此键并点击一艘舰船，即可打开其对所有已知敌方舰船的伤害倍率完整列表。  该操作在舰船侧边栏、舰队面板和建造侧边栏中均可使用，因此对你没有的舰船同样有效。  对敌方舰船不可用。  优势提示框只显示该列表的顶部内容。  按住此键时，点击一艘拥有伤害倍率的舰船将打开该列表，而非执行其常规操作。
+Hold this key and click a ship to open the full list of damage multipliers it has against known enemy ships.  Works in the ships sidebar, the fleet panel and the build sidebar, so it also works for ships you have none of.  Not available for enemy ships.  The strengths tooltip only shows the top of that list.  While this key is held, clicking a ship that has damage multipliers opens the list instead of its normal action.
+* [InputAction|AddToSelection|display_name]
+>添加到选择
+Add To Selection
+* [InputAction|AddToSelection|description]
+>通常选择单位时，新选择会替换掉之前的选择。按住此按钮，则可将新选择的单位添加到原有选择中。
+Normally when you select units, you replace what was previously selected.  Hold this button down to add the new selection to the old one, instead.
+* [InputAction|RemoveFromSelection|display_name]
+>从选择中移除
+Remove From Selection
+* [InputAction|RemoveFromSelection|description]
+>通常选中单位时，会替换掉原先的选择。按住此按钮可保留现有选择，但会移除本次选中中已包含的单位。
+Normally when you select units, you replace what was previously selected.  Hold this button down to keep the existing selection, but remove any units you're selecting now that were in the selection.
+* [InputAction|Build5xUnits|display_name]
+>建造 5 个单位
+Build 5x Units
+* [InputAction|Build5xUnits|description]
+>通常当你点击放置炮塔或类似单位时，只会在那里建造一个单位。\n      \n按住此键，则会改为建造一组 5 个单位（前提是你的单位上限还有余量）。\n      \n同时按住此键和“建造 10x”按钮，可一次建造 50 个。
+Normally when you click to place a turret or similar, it just builds the one unit there.  Hold down this key, and it will instead build a cluster of 5 (assuming you have the cap free for that).
+      
+Hold this AND the 'Build 10x' button to build 50 at a time.
+* [InputAction|Build10xUnits|display_name]
+>建造 10 倍单位
+Build 10x Units
+* [InputAction|Build10xUnits|description]
+>通常点击放置炮塔或类似单位时，只会建造 1 个。
+>按住此键，则会改为建造一簇 10 个（前提是你的单位上限还有空间）。
+>
+>按住此键并同时按住“建造 5 倍”按钮，可一次建造 50 个。
+Normally when you click to place a turret or similar, it just builds the one unit there.  Hold down this key, and it will instead build a cluster of 10 (assuming you have the cap free for that).
+      
+Hold this AND the 'Build 5x' button to build 50 at a time.
+* [InputAction|BuildHalfUnits|display_name]
+>建造 1/2 可用单位
+Build 1/2 of Available Units
+* [InputAction|BuildHalfUnits|description]
+>通常点击放置炮塔或类似单位时，只会在那里建造一个单位。按住此键，则会改为建造一批数量为可用总数一半的单位（前提是你的单位上限还有足够空间）。
+Normally when you click to place a turret or similar, it just builds the one unit there.  Hold down this key, and it will instead build a cluster of one-half the total available (assuming you have the cap free for that).
+* [InputAction|BuildThirdUnits|display_name]
+>建造可用单位的 1/3
+Build 1/3 of Available Units
+* [InputAction|BuildThirdUnits|description]
+>通常点击放置炮塔或类似单位时，只会在那里建造一个单位。按住此键，则会改为建造一批，数量为可用总数的三分之一（前提是你的单位上限还有空余）。
+Normally when you click to place a turret or similar, it just builds the one unit there.  Hold down this key, and it will instead build a cluster of one-third the total available (assuming you have the cap free for that).
+* [InputAction|MasterMenuBack|display_name]
+>主菜单返回按钮
+Master Menu Back Button
+* [InputAction|MasterMenuBack|description]
+>~*~
+~*~
+* [InputAction|SelectFleetGroup_1|display_name]
+>选择舰队编组 1
+Select Fleet Group 1
+* [InputAction|SelectFleetGroup_1|description]
+>一个或多个舰队可分配到此快捷键，按下该快捷键即可选中它们全部。  在舰队详情窗口中，你可以指定哪些舰队分配给此快捷键。
+One or more fleets may be assigned to this hotkey, and pressing this hotkey selects them all.  In the fleet details window, you can assign which fleets are assigned to this hotkey.
+* [InputAction|SelectFleetGroup_2|display_name]
+>选择舰队编组 2
+Select Fleet Group 2
+* [InputAction|SelectFleetGroup_3|display_name]
+>选择舰队编组 3
+Select Fleet Group 3
+* [InputAction|SelectFleetGroup_4|display_name]
+>选择舰队编组 4
+Select Fleet Group 4
+* [InputAction|SelectFleetGroup_5|display_name]
+>选择舰队编组 5
+Select Fleet Group 5
+* [InputAction|SelectFleetGroup_6|display_name]
+>选择舰队编组 6
+Select Fleet Group 6
+* [InputAction|SelectFleetGroup_7|display_name]
+>选择舰队编组 7
+Select Fleet Group 7
+* [InputAction|SelectFleetGroup_8|display_name]
+>选择舰队编组 8
+Select Fleet Group 8
+* [InputAction|SelectFleetGroup_9|display_name]
+>选择舰队编组 9
+Select Fleet Group 9
+* [InputAction|SelectFleetGroup_10|display_name]
+>选择舰队编组 10
+Select Fleet Group 10
+* [InputAction|AssignFleetGroup|display_name]
+>分配舰队编组
+Assign Fleet Group
+* [InputAction|AssignFleetGroup|description]
+>按住此修饰键，然后按下上方的某个舰队选择键。你所选中的所有舰队将立即被分配到该舰队编号（整个舰队；无法将舰队的一部分分配到某个编号）。
+>
+>任何未被选中但拥有相同舰队编号的现有舰队将被取消舰队编号。
+Hold this modifier key down and then press one of the fleet selection keys above.  Any fleets that have you have selected will be immediately assigned to that fleet number (the entire fleet; you cannot assign part of a fleet to a number).
+      
+Any existing fleets that are not selected and which have the same fleet number will be assigned to no fleet number.
+* [InputAction|RemoveFleetGroup|display_name]
+>移除舰队编组
+Remove Fleet Group
+* [InputAction|RemoveFleetGroup|description]
+>从任意舰队编组中移除选择。
+Removes selection from any fleet group.
+* [InputAction|AddFleetGroup|display_name]
+>添加到舰队编组
+Add to Fleet Group
+* [InputAction|AddFleetGroup|description]
+>按住此修饰键，然后按下上方的某个舰队选择键，即可将当前选择加入该舰队组。
+Hold this modifier key down and then press one of the fleet selection keys above to add the selection into it.
+* [InputAction|Debug_StartTestChamber|display_name]
+>启动测试室
+Start Test Chamber
+* [InputAction|Debug_StartTestChamber|description]
+>如果你想测试舰船平衡性，可以使用"测试舱"（test chamber）。在 [install_location]/GameData/Configuration/TestChamber/ 中填写 xml 文件，然后在主菜单按下此键即可进入。
+If you're wanting to test ship balance, you can use the 'test chamber' to do so.  Fill in the xml file in [install_location]/GameData/Configuration/TestChamber/, and then hit this key while on the main menu to go enter it.
+* [InputAction|Debug_InstantStopSim|display_name]
+>立即停止模拟
+Instant Stop Sim
+* [InputAction|Debug_InstantStopSimAndVisualUpdates|display_name]
+>立即停止模拟和视觉更新
+Instant Stop Sim And Visual Updates
+* [InputAction|Debug_ResumeFromInstantStop|display_name]
+>从即时停止恢复
+Resume From Instant Stop
+* [InputAction|Debug_RunExactlyNMoreSimSteps|display_name]
+>再运行恰好 N 个模拟步
+Run Exactly N More Sim Steps
+* [InputAction|Debug_RunNMoreVisualUpdateSeconds|display_name]
+>再运行 N 秒视觉更新
+Run N More Visual Update Seconds
+* [InputAction|Debug_DumpSquadData|display_name]
+>转储小队数据
+Dump Squad Data
+* [InputAction|Debug_DumpSquadData|description]
+>输出当前选中的所有小队的大量数据，写入新日志文件 [InstallLocation]/GameData/SquadDataExports/DateTime.txt。
+Output a bunch of data about all squads that you currently have selected into a fresh log in [InstallLocation]/GameData/SquadDataExports/DateTime.txt.
+* [InputAction|Debug_DoCoreDump|display_name]
+>执行核心转储
+Do Core Dump
+* [InputAction|Debug_DoCoreDump|description]
+>如果你怀疑存在内存泄漏，请使用此项并将结果发送给我们。按下后，它会将大量关于游戏当前状态的数据输出到 [InstallLocation]/GameData/CoreDumps/[Date][Time][Status].txt。
+If you suspect you're having a memory leak, then use this and send the result to us.  When pressed, it will output a bunch of data about the current state of the game into [InstallLocation]/GameData/CoreDumps/[Date][Time][Status].txt.
+* [InputAction|Debug_ReloadSelectXmlData|display_name]
+>重新加载 Select XML 数据
+Reload Select Xml Data
+* [InputAction|Debug_ReloadSelectXmlData|description]
+>主要面向开发者使用。从我们可能需要频繁修改的特定字段中读取一些 xml 数据。
+Useful mainly for developers.  Reads a few xml bits out of specific fields we might want to change frequently.
+* [InputAction|Debug_RebootAIW2|display_name]
+>重启 AIW2
+Reboot AIW2
+* [InputAction|Debug_RebootAIW2|description]
+>主要供开发者使用。返回启动界面并重新加载所有内容，无需关闭并重新启动应用。
+Useful mainly for developers.  Returns you to the startup screen and reloads everything but without having to close and relaunch the app.
+* [InputAction|Debug_ToggleHideGUI|display_name]
+>切换隐藏 UI
+Toggle Hide GUI
+* [InputAction|Debug_ToggleHideGUI|description]
+>隐藏 UI，截图时很有用。再按一次即可取消隐藏。
+Hides the UI, useful for screenshots. Press again to uh-hide the GUI.
+* [InputAction|Debug_ToggleHideGimbals|display_name]
+>切换隐藏 Gimbals
+Toggle Hide Gimbals
+* [InputAction|Debug_ToggleHideGimbals|description]
+>隐藏舰船的万向支架（Gimbals），适合截图使用。再次按下可取消隐藏。
+Hides the Ship Gimbals, useful for screenshots. Press again to un-hide the Gimbals.
+* [InputAction|Debug_DumpInfoFromUI|display_name]
+>从 UI 转储信息
+Dump Info From UI
+* [InputAction|Debug_DumpInfoFromUI|description]
+>导出当前显示的所有 UI 窗口的全部信息，以及文本框可能被遮挡的相关情况，同时输出到日志和弹出窗口。
+Dump all of the info about currently-displayed UI windows, and anything to do with why text boxes might be blocked as well, both to the log and to a popup window.
+* [InputAction|LogAllThreads|display_name]
+>记录所有线程
+Log All Threads
+* [InputAction|LogAllThreads|description]
+>游戏莫名其妙地卡住了？此操作会输出当前正在运行的所有线程列表，以及它们各自已运行的时长。如果某个线程的运行时间远超其应有的长度，这就是排查方法。结果会写入你的 ArcenDebugLog.txt 文件。先按一次按钮，稍等片刻再按一次，可能会有帮助。
+Is the game mysteriously stuck?  This will dump a list of all the threads currently running, and how long they have been running.  If one is running overly long that should not be, this is a way to tell.  The results will go in your ArcenDebugLog.txt file.  Hitting the button once, then waiting a few moments and hitting it again might be helpful.
+* [InputAction|AbortAllThreads|display_name]
+>中止所有线程
+Abort All Threads
+* [InputAction|AbortAllThreads|description]
+>游戏神秘卡住了？此操作会终止游戏已启动的所有线程，这可能会损坏游戏或导致其崩溃。不过，它会为我们提供堆栈跟踪（代码中的位置），准确显示游戏卡在了哪里。所以这对我们非常有用，你可以在 ArcenDebuggingLog.txt 中找到结果。游戏可能会崩溃，也可能在此之后继续正常运行，但无论哪种情况，我们都很想看到这些日志。如果游戏恢复了正常运行，那么保存游戏、退出并从操作系统重新启动游戏可能是个好主意。
+Is the game mysteriously stuck?  This will kill all of the threads the game has started, which may corrupt the game or make it crash.  However, it will give us stack traces (locations in code) of exactly where the game is stuck  So that's highly useful to us, and you can find the results in ArcenDebuggingLog.txt.  The game may crash, or may continue running perfectly after this, but either way we'd love the logs.  If it resumes running properly, then saving your game, exiting, and restarting the game from the OS is probably a good idea.
+* [InputAction|IncreaseAIDifficulty|display_name]
+>提高 AI 难度
+Increase AI Difficulty
+* [InputAction|DecreaseAIDifficulty|display_name]
+>降低 AI 难度
+Decrease AI Difficulty
+* [InputAction|IncreaseSpeed10x|display_name]
+>[TurboMode] 速度提升 10 倍
+[TurboMode] Increase Speed 10x
+* [InputAction|IncreaseSpeed10x|description]
+>速度提升 10 倍。建议先将其从 'Controls > Utility > More Intense Game Speed Style' 中解绑，再使用 'Ctrl+Plus'。注意：若想超过 5 倍速度，还需启用 'Debug > Testing > Turbo Mode' 设置。
+Increase speed by 10x. 'Ctrl+Plus' is reccomended if you free it from 'Controls > Utility > More Intense Game Speed Style'. Note that in order to exceed 5x speed you also need to enable this setting 'Debug > Testing > Turbo Mode'.
+* [InputAction|DecreaseSpeed10x|display_name]
+>[涡轮模式] 减速 10 倍
+[TurboMode] Decrease Speed 10x
+* [InputAction|DecreaseSpeed10x|description]
+>将速度提高 10 倍。如果你已从'控制 > 辅助 > 更优雅的游戏速度样式'中解除了该按键绑定，推荐使用 'Ctrl+减号'。请注意，要想超过 5 倍速度，还需要启用设置'调试 > 测试 > 涡轮模式'。
+Increase speed by 10x. 'Ctrl+Minus' is reccomended if you free it from 'Controls > Utility > More Stately Game Speed Style'. Note that in order to exceed 5x speed you also need to enable this setting 'Debug > Testing > Turbo Mode'.
+* [InputAction|Turbo50xSpeedWhileHeld|display_name]
+>[Turbo模式] 按住时50倍速度
+[TurboMode] 50x Speed if Held
+* [InputAction|Turbo50xSpeedWhileHeld|description]
+>按住此按钮时，速度将提升至 50 倍，松开后恢复为之前的速度。推荐使用 'KeypadMultiply'。注意：若要超过 5 倍速度，还需启用设置 'Debug > Testing > Turbo Mode'。
+While this button is held, speed will be increased to 50x, then returned to the previous when release. 'KeypadMultiply' is reccomended. Note that in order to exceed 5x speed you also need to enable this setting 'Debug > Testing > Turbo Mode'.
+* [InputAction|Turbo100xSpeedWhileHeld|display_name]
+>[TurboMode] 按住时100倍速度
+[TurboMode] 100x Speed if Held
+* [InputAction|Turbo100xSpeedWhileHeld|description]
+>按住此按钮时，速度将提升至 100 倍，松开后恢复为之前的速度。推荐使用 'KeypadDivide'。注意，若要超过 5 倍速度，还需启用设置 'Debug > Testing > Turbo Mode'。
+While this button is held, speed will be increased to 100x, then returned to the previous when release. 'KeypadDivide' is reccomended. Note that in order to exceed 5x speed you also need to enable this setting 'Debug > Testing > Turbo Mode'.
+* [InputAction|DebugAction1|display_name]
+>[通用] 调试操作 1
+[Generic] Debug Action 1
+* [InputAction|DebugAction1|description]
+>此操作没有任何效果，只是静静等待那位需要临时修改内容的开发者通过可自定义的按键触发。
+This does nothing but lies in wait for the dev who needs to hack something in to happen on a configurable keypress.
+* [InputAction|DebugAction2|display_name]
+>[通用] 调试操作 2
+[Generic] Debug Action 2
+* [InputAction|DebugAction3|display_name]
+>[通用] 调试操作 3
+[Generic] Debug Action 3
+* [InputAction|DebugAction4|display_name]
+>[通用] 调试操作 4
+[Generic] Debug Action 4
+* [InputAction|ToggleExperimentalTooltips|display_name]
+>切换实验性工具提示
+Toggle Experimental Tooltips
+* [InputAction|ToggleExperimentalTooltips|description]
+>在常规与实验性工具提示之间切换。
+Toggle between normal and experimental tooltips.
+* [InputAction|DumpNextTooltip|display_name]
+>记录下一条工具提示
+Log Next Tooltip
+* [InputAction|DumpNextTooltip|description]
+>将下一个实体工具提示的原始文本转储到日志中。
+Dump to log the raw text of the next entity tooltip.
+* [InputAction|ToggleDebugTooltips|display_name]
+>切换调试工具提示
+Toggle Debug Tooltips
+* [InputAction|ToggleDebugTooltips|description]
+>用于调试提示框的格式/布局。
+This is for debugging the formatting/layout of tooltips.
+* [InputAction|IncreaseTooltipScale|display_name]
+>增大提示框缩放
+Increase Tooltip Scale
+* [InputAction|DecreaseTooltipScale|display_name]
+>减小提示框缩放
+Decrease Tooltip Scale
+* [InputAction|ScrapUnits|display_name]
+>拆解单位
+Scrap Units
+* [InputAction|ScrapUnits|description]
+>有时你需要销毁一些单位，以便为其他地方腾出舰船容量上限，或者——更常见的情况是——腾出能量。
+Sometimes you need to get rid of something in order to free up ship cap somewhere else, or -- more likely -- free up Energy.
+* [InputAction|TogglePause|display_name]
+>暂停
+Pause
+* [InputAction|TogglePause|description]
+>在游戏运行与暂停状态之间切换。暂停时你仍然可以下达命令和查看战场。
+Toggle the game between running and paused states.  You can still give orders and look around while paused.
+* [InputAction|TogglePauseAlt|display_name]
+>暂停 (Alt)
+Pause (Alt)
+* [InputAction|OpenSystemMenu|display_name]
+>打开系统菜单
+Open System Menu
+* [InputAction|OpenSystemMenu|description]
+>此按钮可打开用于保存、退出等操作的菜单。在许多界面中，它也充当取消按钮。
+This button opens the menu from which you can save, quit, etc.  It also acts as a cancel button on a lot of screens.
+* [InputAction|OpenChat|display_name]
+>打开聊天窗口
+Open Chat Window
+* [InputAction|OpenChat|description]
+>打开聊天与消息日志窗口，多人游戏中可用，单人游戏中则用于查看特定类型的消息日志。如果你真的想的话，也可以在这里给自己留便条。
+Opens the Chat and Message log window, which can be used in multiplayer or which is for seeing a log of certain kinds of messages in single-player.  You can leave notes to yourself here if you really want to, as well.
+* [InputAction|HoldAndClickToViewDetailsOfContents|display_name]
+>查看内容详情
+View Details Of Contents
+* [InputAction|HoldAndClickToViewDetailsOfContents|description]
+>按住此键并点击按钮或舰船，即可查看所点击项目内含的所有舰船的详细信息（进攻波次中的舰船、运输船内的舰船、舰队中的舰船、被科技强化的舰船）。
+>      
+>这对于查明那些只显示为一串名称的舰船的实际属性极其重要。
+Hold this key down when clicking a button or a ship in order to view the details of any ships contained within that clicked item (ships in a wave, ships in a transport, ships in a fleet, ships improved by a tech).
+      
+This is SUPER important for finding out what the actual stats are of ships that otherwise would just be a list of names.
+* [InputAction|OpenBuildTab|display_name]
+>打开建造标签页
+Open Build Tabs
+* [InputAction|OpenBuildTab|description]
+>切换到侧边栏的建造标签页。
+Switch to the build tab of the sidebar.
+* [InputAction|OpenTechTab|display_name]
+>打开科技页签
+Open Tech Tab
+* [InputAction|OpenTechTab|description]
+>切换到侧边栏的科技标签页。
+Switch to the tech tab of the sidebar.
+* [InputAction|OpenOpsTab|display_name]
+>打开 Outguard 页签
+Open Outguard Tab
+* [InputAction|OpenOpsTab|description]
+>切换到侧边栏的 Outguard 标签页（希望帮助你的其他人类定居点的残余势力）。
+Switch to the outguard tab of the sidebar (remnants of other human settlements who wish to help you).
+* [InputAction|OpenShipsTab|display_name]
+>打开星球标签页
+Open Planet Tab
+* [InputAction|OpenShipsTab|description]
+>切换到侧边栏的“本地行星”标签页。
+Switch to the 'at local planet' tab of the sidebar.
+* [InputAction|OpenFleetsTab|display_name]
+>打开舰队标签页
+Open Fleets Tab
+* [InputAction|OpenFleetsTab|description]
+>切换到侧边栏的舰队标签页。
+Switch to the fleets tab of the sidebar.
+* [InputAction|OpenHackingTab|display_name]
+>打开破解标签页
+Open Hacking Tab
+* [InputAction|OpenHackingTab|description]
+>切换到侧边栏的破解标签页。
+Switch to the hacking tab of the sidebar.
+* [InputAction|OpenObjectivesTab|display_name]
+>打开情报页签
+Open Intel Tab
+* [InputAction|OpenObjectivesTab|description]
+>切换到侧边栏的情报页签。
+Switch to the intel tab of the sidebar.
+* [InputAction|OpenJournalTab|display_name]
+>打开日志标签页
+Open Journal Tab
+* [InputAction|OpenJournalTab|description]
+>切换到侧边栏的日志标签页。
+Switch to the journal tab of the sidebar.
+* [InputAction|OpenTipsTab|display_name]
+>打开提示标签页
+Open Tips Tab
+* [InputAction|OpenTipsTab|description]
+>切换到侧边栏的游戏提示标签页。
+Switch to the gameplay tips tab of the sidebar.
+* [InputAction|OpenEncyclopedia_AndSearch|display_name]
+>在百科中查找
+Find in Encyclopedia
+* [InputAction|OpenEncyclopedia_AndSearch|description]
+>若恰好选中一种舰船类型，则直接跳转到其百科条目。否则打开百科窗口并聚焦搜索框。
+If exactly one ship type is selected, jumps straight to its Encyclopedia entry. Otherwise opens the Encyclopedia window and focuses the search textbox.
+* [InputAction|OpenGalaxy_AndSearch|display_name]
+>在银河中查找
+Find in Galaxy
+* [InputAction|OpenGalaxy_AndSearch|description]
+>打开银河地图并聚焦搜索框。
+Open the Galaxy map and focuses the search textbox.
+* [InputAction|FocusSearchBox|display_name]
+>聚焦搜索框
+Focus Search Box
+* [InputAction|FocusSearchBox|description]
+>将焦点置于屏幕上的搜索框以开始输入（银河地图和百科中的“搜索…”字段）。
+Puts focus on the on-screen search box to begin typing (the 'search for...' field in the Galaxy Map and the Encyclopedia).
+* [InputAction|ToggleFleetStatusWindowForPlanet|display_name]
+>切换当前星球的舰队状态窗口
+Toggle Fleet Status Window For Current Planet
+* [InputAction|ToggleFleetStatusWindowForPlanet|description]
+>按下此按键组合可打开或关闭你当前所在星球上各舰队的舰队状态窗口。你也可以从银河地图左下角的栏中打开该窗口。
+Pressing this button combo will open or close the fleet status window for fleets at the planet you are currently at.  You can also open that window from the bottom left bar on the galaxy map.
+* [InputAction|OpenFactionWindowWithoutPausing|display_name]
+>打开阵营窗口（不暂停）
+Open Faction Window Without Pausing
+* [InputAction|OpenFactionWindowWithoutPausing|description]
+>按下此按钮将打开“查看/编辑阵营”窗口，且不会暂停游戏。这在多人游戏中极为有用，你可以使用其中的控件来设定你与其他玩家的互动规则、向他们赠送金属，甚至切换你所控制的阵营。
+Pressing this button will pop open the 'View /Edit Factions' window without pausing the game.  This is extremely useful for in multiplayer, where you may wish to use the controls in there to set up rules for how you interact with other players, gift them metal, or to even switch which faction you are controlling.
+* [InputAction|HoldToGiveOrdersToStationaryFlagships|display_name]
+>按住以向静止的旗舰下达命令
+Hold To Give Orders To Stationary Flagships
+* [InputAction|HoldToGiveOrdersToStationaryFlagships|description]
+>通常，未装备武器的旗舰不会听从你下达的任何命令。这是因为你往往会选中它们的整支舰队，而命令的含义是“除你之外的所有人”。
+>
+>不过，有时你确实想让它们前往某处，比如为你运输一些舰船，此时在下达这些命令时按住此键，它们就会听从你的指挥。
+>
+>另一种办法是将它们移出静止模式，但那样要麻烦得多。
+Normally flagships that are unarmed will not listen to any orders that you give them.  This is because usually you select their entire fleet, and you mean 'everybody but you.'
+      
+However, there are times when you definitely DO want to give them orders to move somewhere, perhaps transport some ships for you, and holding down this key while giving those orders will make them listen to you.
+
+The alternative is to take them out of stationary mode, but this is far simpler.
+* [InputAction|TogglePursuitMode|display_name]
+>切换追击模式
+Toggle Pursuit Mode
+* [InputAction|TogglePursuitMode|description]
+>将选中的飞船切换至或退出追击模式（该模式曾被称为 'FRD'）。处于追击模式时，军用飞船会自行决定攻击目标，然后飞过去与之交战。在追击模式下，工程船和重建船会前往星球上任何它们认为自己有必要出现的地方。
+Switch the selected ships into or out of pursuit mode (was once called 'FRD').  While in pursuit mode, military ships will make their own choices about who to go attack, then will go fly off to fight them.  In pursuit mode, engineers and rebuilders will go anywhere on the planet they feel they are needed.
+* [InputAction|ToggleAttackMove|display_name]
+>切换攻击移动模式
+Toggle Attack-Move Mode
+* [InputAction|ToggleAttackMove|description]
+>将选中的舰船切换为攻击移动模式，或从该模式切换回来。处于攻击移动模式时，军用舰船会自行判断要攻击射程内看到的哪些目标，随后对其进行风筝，并可能展开追击。不过与追击模式不同，它们不会开始追击射程之外的目标。
+Switch the selected ships into or out of attack-move mode.  While in attack-move mode, military ships will make their own choices about who to go attack that they see in range of themselves, and then will kite them and potentially chase them.  Unlike in pursuit mode, they will not start chasing something that is out of their range, however.
+* [InputAction|ToggleShipsEnabled|display_name]
+>行为：撤退
+Behavior: Stand Down
+* [InputAction|ToggleShipsEnabled|description]
+>将选中的舰船设为待机（Stand Down）模式，或取消该模式。待机期间，舰船不会发动攻击。对于希望保持隐蔽的隐形舰船来说，这非常有用。
+>
+>禁用时还能节省金属：工程师不会消耗金属进行作业，工厂也不会运转，建造中的舰船和建筑将停止建造，等等。
+Puts your selection in Stand Down mode, or takes them out of it. While standing down, ships will not attack.  This is very useful for ships that are cloaked that you want to keep stealthy. 
+      
+When disabled, you can also save metal: engineers will not spend metal doing work, and factories will not run, under-construction ships and structures won't build, etc.
+* [InputAction|ToggleGroupMove|display_name]
+>行为：编队移动
+Behavior: Group Move
+* [InputAction|ToggleGroupMove|description]
+>将选中的舰船切换为编队移动，开启后它们会相互同步速度，并始终以其中最慢的一艘的速度移动。
+Switch the selected ships into or out of all keeping track of each other's speeds and move only as fast as the slowest among them.
+* [InputAction|ToggleStopToShoot|display_name]
+>行为：停驻射击
+Behavior: Stop-To-Shoot
+* [InputAction|ToggleStopToShoot|description]
+>你的飞船在前往目的地时会持续射击沿途遇到的敌人。启用此模式后，它们会真正停下来消灭途中遭遇的目标，然后再继续前进。
+Your ships will always shoot at enemies they pass as they head where they are going.  Enable this mode to make them actually stop to fight anything they run across before continuing on.
+* [InputAction|Order_Stop|display_name]
+>命令：停止
+Order: Stop
+* [InputAction|Order_Stop|description]
+>命令选中的舰船停止当前行动，清除首选目标，并关闭所有行为模式。
+Order selected ships to stop their current action, clear preferred targets, and turn off all behavior modes.
+* [InputAction|Order_CustomSystem_1|display_name]
+>命令：自定义系统 1
+Order: Custom System 1
+* [InputAction|Order_CustomSystem_1|description]
+>舰船可以拥有特殊的“自定义”系统，由玩家直接指定目标或切换开关。若所选舰船拥有自定义系统 #1，则此为使用它的按键。
+Ships can have special 'custom' systems that are targeted or toggled directly by the player. This is the key for using custom system #1 if your selected ship has one.
+* [InputAction|Order_CustomSystem_2|display_name]
+>命令：自定义系统 2
+Order: Custom System 2
+* [InputAction|Order_CustomSystem_2|description]
+>舰船可以拥有特殊的“自定义”系统，由玩家直接指定目标或切换开关。若所选舰船拥有自定义系统 #2，则使用此按键。
+Ships can have special 'custom' systems that are targeted or toggled directly by the player. This is the key for using custom system #2 if your selected ship has one.
+* [InputAction|Order_CustomSystem_3|display_name]
+>命令：自定义系统 3
+Order: Custom System 3
+* [InputAction|Order_CustomSystem_3|description]
+>舰船可以拥有特殊的“自定义”系统，由玩家直接指定目标或切换开关。若选中的舰船拥有自定义系统 #3，则使用此按键。
+Ships can have special 'custom' systems that are targeted or toggled directly by the player. This is the key for using custom system #3 if your selected ship has one.
+* [InputAction|UnloadTransports|display_name]
+>命令：卸载
+Order: Unload
+* [InputAction|UnloadTransports|description]
+>你所选中的任何机动舰队旗舰都会立即卸下当前正在运输的所有舰船。
+Any mobile fleet flagships that you have selected will immediately unload any ships they are presently transporting.
+* [InputAction|LoadTransports|display_name]
+>命令：装载
+Order: Load
+* [InputAction|LoadTransports|description]
+>你所选中的任何可移动舰队旗舰都会立即进入“装载模式”，使新加入其舰队的舰船直接出现在旗舰内部而非旁边；同时，若旗舰与舰船位于同一星球，其现有舰船将以正常速度的3倍移动，前往旗舰内部装载运输。
+Any mobile fleet flagships that you have selected will immediately go into 'load mode', causing any new ships that are added to their fleet to appear inside them instead of next to them, and for all their existing ships will cause them to move at 3x their normal speed to get inside their flagship for transport if their flagship is on the same planet.
+* [InputAction|LoadAndGoTransports|display_name]
+>命令：装载出发
+Order: Load and Go
+* [InputAction|LoadAndGoTransports|description]
+>你所选中的任何可移动舰队旗舰都会进入装载模式，就像“命令：装载”一样，但它们还会等待当前星球上的所有舰船完成登船后再出发（无视你的“等待掉队者”设置），并且在抵达有敌方势力存在的地点时会自动卸载。
+Any mobile fleet flagships that you have selected will go into load mode just like Order: Load, but will also wait for every ship they have on their current planet to finish boarding before departing (regardless of your Wait For Stragglers settings), and will automatically unload if they arrive somewhere with hostile forces present.
+* [InputAction|Return|display_name]
+>回车键
+Enter Key
+* [InputAction|Return|description]
+>决定在菜单中由哪个按键充当回车键。
+Determines which key functions as the Enter/Return key in the menus.
+* [InputAction|SelectAllMobileMilitary|display_name]
+>全选移动军事单位
+Select All Mobile Military
+* [InputAction|SelectAllMobileMilitary|description]
+>它不仅能开火，还能移动吗？如果该单位属于你且位于这颗星球上，按下此按钮即可选中它。
+Can it not only shoot, but also move?  Pressing this button will select it if it belongs to you and is on this planet.
+* [InputAction|SelectCloakingUnits|display_name]
+>选择隐形单位
+Select Cloaking Units
+* [InputAction|SelectCloakingUnits|description]
+>它能隐形吗？如果该单位属于你且位于这颗行星上，按下此按键组合即可将其选中。
+Is it able to cloak?  Pressing this button combo will select it if it belongs to you and is on this planet.
+* [InputAction|SelectMobileFlagships|display_name]
+>选择移动旗舰
+Select Mobile Flagships
+* [InputAction|SelectMobileFlagships|description]
+>它是移动旗舰吗（军官旗舰或其他类型）？按下此按键组合即可选中它——前提是该旗舰属于你且位于这颗星球上。
+Is it a mobile flagship (officer or otherwise)?  Pressing this button combo will select it if it belongs to you and is on this planet.
+* [InputAction|SelectAllNonFlagshipMilitary|display_name]
+>选中所有非旗舰军事单位
+Select All Non-Flagship Military
+* [InputAction|SelectAllNonFlagshipMilitary|description]
+>这将选中所有非旗舰军事单位。
+This selects all non-flagship military forces.
+* [InputAction|SelectEngineers|display_name]
+>选择工程师
+Select Engineers
+* [InputAction|SelectEngineers|description]
+>选中当前星球上的所有工程师
+This selects all engineers on the current planet
+* [InputAction|SelectBattlestationsAndCitadels|display_name]
+>选择战斗站和城堡
+Select Battlestations And Citadels
+* [InputAction|SelectBattlestationsAndCitadels|description]
+>它是战斗站还是要塞？如果它属于你且位于这颗星球上，按下此按键组合即可选中它。
+Is it a battlestation or citadel?  Pressing this button combo will select it if it belongs to you and is on this planet.
+* [InputAction|SelectSnipers|display_name]
+>选择狙击手
+Select Snipers
+* [InputAction|SelectSnipers|description]
+>是狙击射程单位吗？按下此按键组合即可选中属于你且位于该星球上的该单位。
+Is it a sniper-ranged unit?  Pressing this button combo will select it if it belongs to you and is on this planet.
+* [InputAction|SelectMelee|display_name]
+>选择近战
+Select Melee
+* [InputAction|SelectMelee|description]
+>它是近战单位吗？如果该单位属于你且位于这颗星球上，按下此按键组合即可选中它。
+Is it a melee-ranged unit?  Pressing this button combo will select it if it belongs to you and is on this planet.
+* [InputAction|SelectFactories|display_name]
+>选择工厂
+Select Factories
+* [InputAction|SelectFactories|description]
+>是工厂吗？如果它属于你且位于这颗星球上，按下此按键组合即可将其选中。
+Is it a factory?  Pressing this button combo will select it if it belongs to you and is on this planet.
+* [InputAction|SelectCommandStation|display_name]
+>选择指挥站
+Select Command Station
+* [InputAction|SelectCommandStation|description]
+>这是你在这颗星球上的指挥站吗？如果该指挥站属于你且位于这颗星球上，按下此按键组合即可选中它。
+Is it your command station on this planet?  Pressing this button combo will select it if it belongs to you and is on this planet.
+* [InputAction|SelectTractors|display_name]
+>选择牵引光束
+Select Tractors
+* [InputAction|SelectTractors|description]
+>是装备牵引装置的单位吗？如果该单位属于你且位于这颗星球上，按下此按键组合即可将其选中。
+Is it a tractor-equipped unit?  Pressing this button combo will select it if it belongs to you and is on this planet.
+* [InputAction|OnlySelectTurrets|display_name]
+>编组仅选择炮塔
+Group Select Only Turrets
+* [InputAction|OnlySelectTurrets|description]
+>在编组选择时按下此按键组合将仅选中炮塔
+Pressing this button combo during a group selection will only select turrets
+* [InputAction|SplitSelection|display_name]
+>拆分选择
+Split Selection
+* [InputAction|SplitSelection|description]
+>将当前选中的单位一分为二。（例如，若你选中了 4 架 V-Wings，现在将选中 2 架。）
+Splits your current selection in half.  (Aka, if you have 4 V-Wings selected, now you'll have 2 selected.)
+* [InputAction|TogglePingMode|display_name]
+>切换 Ping 模式
+Toggle Ping Mode
+* [InputAction|TogglePingMode|description]
+>按下此按钮可进入或退出“ping 模式”，在该模式下你可以在一个或多个星球上留下彩色标记。这些标记会在 6 秒内逐渐淡出，主要用于多人游戏中的沟通。
+Pressing this button will enter or exit 'ping mode', in which you can leave colored markers strewn across one or more planets.  These markers fade over 6 seconds, and are mainly for communicating in multiplayer.
+* [InputAction|HoldForOrangePings|display_name]
+>按住显示橙色标记
+Hold For Orange Pings
+* [InputAction|HoldForOrangePings|description]
+>按住此键进行标记时，标记颜色将从默认的绿色变为橙色。
+Holding this key while making pings will change the color from the default green to orange instead.
+* [InputAction|HoldForBluePings|display_name]
+>按住显示友军标记
+Hold For Blue Pings
+* [InputAction|HoldForBluePings|description]
+>按住此键进行标记时，颜色将从默认的绿色变为蓝色。
+Holding this key while making pings will change the color from the default green to blue instead.
+* [InputAction|HoldForPinkPings|display_name]
+>按住显示粉色标记
+Hold For Pink Pings
+* [InputAction|HoldForPinkPings|description]
+>按住此键进行标记时，标记颜色将从默认的绿色变为粉色。
+Holding this key while making pings will change the color from the default green to pink instead.
+* [InputAction|HoldForYellowPings|display_name]
+>按住查看黄色提示标记
+Hold For Yellow Pings
+* [InputAction|HoldForYellowPings|description]
+>按住此键进行标记时，标记颜色将从默认的绿色变为黄色。
+Holding this key while making pings will change the color from the default green to yellow instead.
+* [InputAction|SwitchToControllingNextHumanFaction|display_name]
+>切换到控制下一个人类阵营
+Switch To Controlling Next Human Faction
+* [InputAction|SwitchToControllingNextHumanFaction|description]
+>按下此按钮可将你的控制权从当前的人类帝国（或 Solo Ark、Necromancer 等）切换到下一个派系。这在多人游戏中想要快速援助盟友时很有用，或者当你想自己同时操作多个派系时（例如一个普通人类帝国外加一个 Necromancer）也很有用。
+Pressing this button will switch your control from the current human empire (or Solo Ark or Necromancer or whatever) to the next one.  This is useful to quickly help out allies in multiplayer, or if you want to play multiple factions by yourself (for instance, a regular human empire plus a Necromancer).
+* [InputAction|HoldToAdjustFrameFrequencyInUI|display_name]
+>按住以调整游戏速度样式
+Hold To Adjust Game Speed Style
+* [InputAction|IncreaseFrameSize|display_name]
+>加快模拟速度
+Simulation Speed Up
+* [InputAction|IncreaseFrameSize|description]
+>快进整个模拟。时钟走得更快，事件发生得更迅速，一切都会加速——从字面意义上讲，这就是一个彻头彻尾的快进功能。而且不会带来额外的 CPU 负担！
+Fast forward the entire simulation.  Makes the clock run faster, events happen faster, and everything -- it's literally a fast forward function in every sense of the word.  Won't cause extra CPU load, either!
+* [InputAction|DecreaseFrameSize|display_name]
+>降低模拟速度
+Simulation Speed Down
+* [InputAction|DecreaseFrameSize|description]
+>减缓整个模拟的速度。它会让时钟走得更慢、事件发生得更慢，一切都会变慢——这实际上就是让游戏以慢动作运行，因此不会像改变游戏速度模式那样影响平衡。
+Slow the entire simulation down.  Makes the clock run slower, events happen slower, and everything -- it's literally running the game in slow-motion, so it won't cause a shift to balance like changing the game speed styles.
+* [InputAction|IncreaseFrameFrequency|display_name]
+>更激烈的游戏速度风格
+More Intense Game Speed Style
+* [InputAction|IncreaseFrameFrequency|description]
+>每按一次，舰船的移动速度和攻击力都会进一步提升。这会让战斗节奏更快，也要求你点得更快。它本身必然会影响游戏平衡。
+Ship movement speeds and attack powers get progressively higher the more times you press this.  Leads to faster battles and the need to be a faster clicker.  Does inherently have an impact on balance.
+* [InputAction|DecreaseFrameFrequency|display_name]
+>更庄重的游戏速度风格
+More Stately Game Speed Style
+* [InputAction|DecreaseFrameFrequency|description]
+>舰船的移动速度和攻击威力会随按下次数增加而逐渐变慢。这会让战斗更从容、少几分急迫。它本身必然会对平衡性产生影响。
+Ship movement speeds and attack powers get progressively slower the more times you press this.  Leads to more contemplative battles and less rush.  Does inherently have an impact on balance.
+* [InputAction|ShowShipRanges_All|display_name]
+>显示舰船射程（所有舰船）
+Show Ship Ranges (All Ships)
+* [InputAction|ShowShipRanges_All|description]
+>显示这颗行星上所有飞船的全部武器的攻击范围。
+Show the attack ranges of all weapons of all ships on this planet.
+* [InputAction|ShowShipRanges_Selected|display_name]
+>显示舰船射程（仅选中舰船）
+Show Ship Ranges (Selected Ships Only)
+* [InputAction|ShowShipRanges_Selected|description]
+>显示你在此行星上选中的所有舰船的全部武器的攻击范围。
+Show the attack ranges of all weapons of all ships you have selected on this planet.
+* [InputAction|ShowShipRanges_Hovered|display_name]
+>显示舰船范围（仅悬停的舰船）
+Show Ship Ranges (Ship Hovered Over Only)
+* [InputAction|ShowShipRanges_Hovered|description]
+>显示你悬停的飞船上所有武器的攻击范围。
+Show the attack ranges of all weapons of whatever ship you're hovering over.
+* [InputAction|ShowShipOrders|display_name]
+>显示舰船命令（仅玩家）
+Show Ship Orders (Players Only)
+* [InputAction|ShowShipOrders|description]
+>显示连线，标示出已选舰船的移动指令。
+Show lines that indicate what the movement orders are for any ships you have selected.
+* [InputAction|MakePlanetClickSelectAndSwitchView|display_name]
+>就这么办 点击星球可选中并切换视角
+Make It So Clicking A Planet Selects And Switches Your View
+* [InputAction|MakePlanetClickSelectAndSwitchView|description]
+>通常情况下，在银河地图上左键点击一颗行星时，游戏只会选中该行星，而不会立即切换到行星视图。按住此按键绑定后，游戏不仅会选中该行星，还会一步为你"切换到行星视图"。
+Normally when you left-click a planet on the galaxy map the game selects that planet, but does not immediately switch to planet view. Holding this keybind will make it not only select the planet, but also 'switch to planet view' in one step for you.
+* [InputAction|ShowPlanetNamesOnSinglePlanet|display_name]
+>显示星球名称（单星球视图）
+Show Planet Names (Single Planet View)
+* [InputAction|ShowPlanetNamesOnSinglePlanet|description]
+>在单星球视图中显示行星名称。
+Show the names of planets on the single-planet view.
+* [InputAction|ShowPlanetNamesOnGalaxyMap|display_name]
+>显示星球名称（银河地图）
+Show Planet Names (Galaxy Map)
+* [InputAction|ShowPlanetNamesOnGalaxyMap|description]
+>在银河系地图中显示所有行星的名称
+Show all the names of planets on the galaxy map view.
+
+

@@ -1,0 +1,11 @@
+* [MapPopulatorType|Standard|description]
+>这是游戏自带的常规算法。
+This is the normal algorithm that ships with the game.
+* [MapPopulatorType|Tutorial|description]
+>此项永远不会在 UI 中显示，仅用于辅助教程。
+This should never be seen in the UI, and is just used for helping with tutorials.
+* [MapPopulatorType|TestChamber|description]
+>此项永远不会在 UI 中显示，仅用于填充测试室
+This should never be seen in the UI, and is just used for populating the test chamber.
+
+

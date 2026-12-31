@@ -1,0 +1,128 @@
+* [TeamColorDefinition|Red|display_name]
+>美国玫瑰
+American rose
+* [TeamColorDefinition|Cyan|display_name]
+>这不是青色，这是绿色
+This Is Not Cyan, It's a Green
+* [TeamColorDefinition|Turquoise|display_name]
+>青绿色
+Turquoise
+* [TeamColorDefinition|ElectricBlue|display_name]
+>电光蓝
+Electric Blue
+* [TeamColorDefinition|Purple|display_name]
+>紫色
+Purple
+* [TeamColorDefinition|BrownLight|display_name]
+>浅棕色
+Light Brown
+* [TeamColorDefinition|YellowNeon|display_name]
+>霓虹黄
+Neon Yellow
+* [TeamColorDefinition|RedHot|display_name]
+>火红
+Hot Red
+* [TeamColorDefinition|RedBland|display_name]
+>淡红
+Bland Red
+* [TeamColorDefinition|GreenNeon|display_name]
+>霓虹绿
+Neon Green
+* [TeamColorDefinition|GreenOlive|display_name]
+>橄榄绿
+Olive Green
+* [TeamColorDefinition|PurpleBright|display_name]
+>亮紫色
+Bright Purple
+* [TeamColorDefinition|PinkDeep|display_name]
+>深粉色
+Deep Pink
+* [TeamColorDefinition|PinkHot|display_name]
+>玫红色
+Hot Pink
+* [TeamColorDefinition|PinkPale|display_name]
+>淡粉色
+Pale Pink
+* [TeamColorDefinition|BlueBasic|display_name]
+>基础蓝色
+Basic Blue
+* [TeamColorDefinition|BlueDeep|display_name]
+>深蓝
+Deep Blue
+* [TeamColorDefinition|BlueFlat|display_name]
+>扁平蓝
+Flat Blue
+* [TeamColorDefinition|CyanBright|display_name]
+>亮青色
+Bright Cyan
+* [TeamColorDefinition|GrayDarker|display_name]
+>深灰色
+Darker Gray
+* [TeamColorDefinition|AIWC_Red|display_name]
+>AIWC 红色
+AIWC Red
+* [TeamColorDefinition|AIWC_Blue|display_name]
+>AIWC 蓝色
+AIWC Blue
+* [TeamColorDefinition|AIWC_RoyalBlue|display_name]
+>AIWC 皇家蓝
+AIWC Royal Blue
+* [TeamColorDefinition|AIWC_SkyBlue|display_name]
+>AIWC 天蓝色
+AIWC Sky Blue
+* [TeamColorDefinition|AIWC_YellowFull|display_name]
+>AIWC 全黄
+AIWC Full Yellow
+* [TeamColorDefinition|AIWC_Green|display_name]
+>AIWC 绿色
+AIWC Green
+* [TeamColorDefinition|AIWC_LimeGreen|display_name]
+>AIWC 青柠绿
+AIWC Lime Green
+* [TeamColorDefinition|AIWC_LightGreen|display_name]
+>AIWC 浅绿
+AIWC Light Green
+* [TeamColorDefinition|AIWC_Teal|display_name]
+>AIWC 青绿色
+AIWC Teal
+* [TeamColorDefinition|AIWC_Purple|display_name]
+>AIWC 紫色
+AIWC Purple
+* [TeamColorDefinition|AIWC_BrownishPurple|display_name]
+>AIWC 棕紫色
+AIWC Brownish Purple
+* [TeamColorDefinition|AIWC_IndianRed|display_name]
+>AIWC 印度红
+AIWC Indian Red
+* [TeamColorDefinition|AIWC_HotPink|display_name]
+>AIWC 亮粉色
+AIWC Hot Pink
+* [TeamColorDefinition|AIWC_LightBrown|display_name]
+>AIWC 浅棕色
+AIWC Light Brown
+* [TeamColorDefinition|AIWC_DeepMaroon|display_name]
+>AIWC 深栗色
+AIWC Deep Maroon
+* [TeamColorDefinition|AIWC_LighterGray|display_name]
+>AIWC 浅灰色
+AIWC Lighter Gray
+* [TeamColorDefinition|AIWC_DarkGray|display_name]
+>AIWC 深灰色
+AIWC Dark Gray
+* [TeamColorDefinition|AIWC_Black|display_name]
+>AIWC 黑色
+AIWC Black
+* [TeamColorDefinition|AIWC_OrangeBrown|display_name]
+>AIWC 橙棕色
+AIWC Orange Brown
+* [TeamColorDefinition|AIWC_Brown|display_name]
+>AIWC 棕色
+AIWC Brown
+* [TeamColorDefinition|AIWC_DarkerOrange|display_name]
+>AIWC 深橙色
+AIWC Darker Orange
+* [TeamColorDefinition|AIWC_BrightOrange|display_name]
+>AIWC 亮橙色
+AIWC Bright Orange
+
+

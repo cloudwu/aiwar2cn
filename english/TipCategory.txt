@@ -1,0 +1,71 @@
+* [TipCategory|GettingStarted|display_name]
+>入门指南
+Getting Started
+* [TipCategory|ReturningPlayers|display_name]
+>面向回归玩家
+For Returning Players
+* [TipCategory|ReturningPlayers|description]
+>专为从初代作品来到本续作的玩家准备的信息。如果你没有玩过初代，请务必跳过本部分。
+Information specifically for players coming new to this sequel from the original.  If you didn't play the original, definitely skip this section.
+* [TipCategory|OffensiveStrategies|display_name]
+>进攻策略
+Offensive Strategies
+* [TipCategory|OffensiveStrategies|description]
+>关于如何攻击敌人的详细策略与信息。
+Detailed strategies and info on how to attack your enemies.
+* [TipCategory|DefensiveStrategies|display_name]
+>防御策略
+Defensive Strategies
+* [TipCategory|DefensiveStrategies|description]
+>关于如何防御的详细策略与信息。
+Detailed strategies and info on how to defend yourself.
+* [TipCategory|Hacking|display_name]
+>黑客
+Hacking
+* [TipCategory|Hacking|description]
+>关于使用通用纳米机械对付自己或敌人的全部知识。
+All you ever wanted to know about using general-purpose nanomachines against yourself or your enemies.
+* [TipCategory|AIFleets|display_name]
+>AI 分舰队
+AI Sub-Fleets
+* [TipCategory|AIFleets|description]
+>介绍 AI 将向你派出的各种不同类型的部队。
+This is about some different types of forces the AI will throw against you.
+* [TipCategory|AIMechanisms|display_name]
+>AI 机制
+AI Mechanisms
+* [TipCategory|AIMechanisms|description]
+>这里介绍 AI 会尝试使用的各种攻击方式及其他类似手段。
+This is about some different types of attacks and similar the AI will try.
+* [TipCategory|OtherFactions|display_name]
+>其他阵营
+Other Factions
+* [TipCategory|OtherFactions|description]
+>关于 AI 和你自身之外的其他派系的详细策略与信息。
+Detailed strategies and info on factions beyond just the AI and yourself.
+* [TipCategory|GalaxyMap|display_name]
+>银河地图
+Galaxy Map
+* [TipCategory|GalaxyMap|description]
+>这里介绍如何理解星图。
+This is about how to understand the galaxy map.
+* [TipCategory|Modding|display_name]
+>模组制作
+Modding
+* [TipCategory|Modding|description]
+>这部分与其说是讲怎么玩这款游戏，不如说是讲如何修改游戏——如果你想尝试的话。
+This is less about how to play the game, and more about how to mod it if that's something you want to do.
+* [TipCategory|QuickTips|display_name]
+>快速提示
+Quick Tips
+* [TipCategory|QuickTips|description]
+>相当随意的各种趣闻和实用建议，每次打开主菜单时会随机显示一条，作为“每日提示”。
+Quite random bits of trivia and helpful advice that gets shown at random on the main menu as the 'tip of the day' each time you open the main menu.
+* [TipCategory|Fuel|display_name]
+>燃料
+Fuel
+* [TipCategory|Fuel|description]
+>这些提示与燃料机制相关，该机制旨在为游戏增加更多挑战性。燃料是 Logistician 和 Deathwish 的必需资源，对所有其他战役类型则为可选
+These tips are related to the Fuel mechanic, a mechanic that intends to add more challenge to the game. Fuel is mandatory for Logistician and Deathwish and optional for all other campaign types.
+
+

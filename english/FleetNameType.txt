@@ -1,0 +1,62 @@
+* [FleetNameType|Random|display_name]
+>随机
+Random
+* [FleetNameType|Random|description]
+>随机生成的名称。
+Randomly generated names.
+* [FleetNameType|Ancient Gods|display_name]
+>远古神明
+Ancient Gods
+* [FleetNameType|Ancient Gods|description]
+>各种希腊和罗马神祇。由StarKelp创建
+Various Greek and Roman deities. (Created by StarKelp)
+* [FleetNameType|British Ships|display_name]
+>英国舰船
+British Ships
+* [FleetNameType|British Ships|description]
+>基于英国海军的舰船。（由StarKelp创建）
+Based upon ships of the British Navy. (Created by StarKelp)
+* [FleetNameType|US Ships|display_name]
+>美国舰船
+United States Ships
+* [FleetNameType|US Ships|description]
+>基于美国海军舰船。 (Created by StarKelp)
+Based upon ships of the United States Navy. (Created by StarKelp)
+* [FleetNameType|US States|display_name]
+>美国州名
+States of USA
+* [FleetNameType|US States|description]
+>美国各州。 （由 StarKelp 创建）
+States in the United States. (Created by StarKelp)
+* [FleetNameType|Mathematicians|display_name]
+>数学家
+Mathematicians
+* [FleetNameType|Mathematicians|description]
+>著名数学家。由Peter Ebbesen创建
+Famous Mathematicians. (Created by Peter Ebbesen)
+* [FleetNameType|Elements|display_name]
+>元素
+Elements
+* [FleetNameType|Elements|description]
+>从元素周期表中选择元素。（由StarKelp创建）
+Selection of elements from the periodic table. (Created by StarKelp)
+* [FleetNameType|Coward|display_name]
+>懦夫
+Coward
+* [FleetNameType|Coward|description]
+>一组不够勇敢的舰队名称。 （由StarKelp创建）
+A selection of less than brave fleet names. (Created by StarKelp)
+* [FleetNameType|Various Weapons|display_name]
+>各种武器
+Various Weapons
+* [FleetNameType|Various Weapons|description]
+>来自其他游戏的武器。你能认出这些参考吗？（由 DEMOCRACY_DEMOCRACY 创建）
+Weapons from other games. Can you recognize the references?  (Created by DEMOCRACY_DEMOCRACY)
+* [FleetNameType|Romans|display_name]
+>罗马人名称
+Roman Names
+* [FleetNameType|Romans|description]
+>结合著名罗马人和其他罗马名字的混合
+A mix of famous Romans and other Roman names
+
+

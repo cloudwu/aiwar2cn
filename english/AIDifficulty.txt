@@ -1,0 +1,126 @@
+* [AIDifficulty|Difficulty_1|display_name]
+>难度 1
+Difficulty 1
+* [AIDifficulty|Difficulty_1|description]
+>AI实际上处于休眠状态；此难度适合在没有真正对抗的情况下练习游戏。
+The AI is effectively dormant; this difficulty is good for practicing the game without any real opposition.
+* [AIDifficulty|Difficulty_2|display_name]
+>难度 2
+Difficulty 2
+* [AIDifficulty|Difficulty_2|description]
+>AI将仅使用其最基本的子程序。对您行动的回应将微弱。
+The AI will only utilize its most basic subroutines. Retaliation will be minimal in response to your efforts.
+* [AIDifficulty|Difficulty_3|display_name]
+>难度 3
+Difficulty 3
+* [AIDifficulty|Difficulty_3|description]
+>AI具有意识，但主要以反应性操作为主。你遇到的大部分抵抗将来自敌方领土中的防御性AI部队。
+The AI is conscious, but will operate primarily in a reactive capacity. Most of your opposition will be in the form of defensive AI forces in enemy territory.
+* [AIDifficulty|Difficulty_4|display_name]
+>难度4
+Difficulty 4
+* [AIDifficulty|Difficulty_4|description]
+>如果你已准备好应对AI的反击以及本土冲突，这将是你对更高难度下AI行为的初步了解。
+If you're ready for a little push-back from the AI and some confrontation on the homefront, this will be a good introduction to some of the behavior you can expect from higher difficulties.
+* [AIDifficulty|Normal|display_name]
+>难度 5
+Difficulty 5
+* [AIDifficulty|Normal|description]
+>AI会更加重视你的存在。你可能会发现自己的注意力需要在不同时刻分散，并且必须更加谨慎地考虑你的选择所带来的后果，以及敌人将如何应对这些选择。你持续的鲁莽扩张可能会引发AI的致命反击。
+The AI takes your presence a bit more seriously. You may find your attention split from time to time and will have to more carefully consider the repercussions of your choices and how the enemy will react to them. Ongoing reckless expansion on your part has the potential to incite a deadly response from AI.
+* [AIDifficulty|Difficulty_6|display_name]
+>难度6
+Difficulty 6
+* [AIDifficulty|Difficulty_6|description]
+>面对难度6的对手时，你的每一个选择都开始变得至关重要。你将注意到AI会使用更多狡猾的战术，而在占领资产和领土时，你需要保持警惕。其他派系的威胁程度可能取决于你如何配置他们，但AI将持续展现其存在感。
+Against a Difficulty 6 opponent, your choices are really starting to matter.  You will notice more devious tactics being used by the AI and will need to watch your back as you claim assets and territory.  Other factions have the potential to be more threatening depending on how you set them up, but the AI will continually make its presence known.
+* [AIDifficulty|Difficulty_7|display_name]
+>难度 7
+Difficulty 7
+* [AIDifficulty|Difficulty_7|description]
+>AI将不再保留实力，而是动用所有策略和资源来阻止你壮大。其经济实力仍有一定限制，尽管你早期仍可稍作骚扰，但若你威胁过大，敌人绝不会犹豫。
+This is where the AI stops holding back and utilizes all of the strategies and resources at its disposal to try and keep you at bay as your power grows.  Its economic power is still somewhat limited, and while you can still get away with being a bit of a nuisance early on, the enemy won't hesitate to put you down if you make yourself too much of a threat.
+* [AIDifficulty|Difficulty_8|display_name]
+>难度8
+Difficulty 8
+* [AIDifficulty|Difficulty_8|description]
+>如果你对功能完整的难度7 AI进行调整，给予其更公平的资源分配，并提高其对玩家行动的敏感度，最终将得到这个设定。非常适合希望真正挑战自我的资深玩家。
+If you take the fully-functional Difficulty 7 AI, provide it with a bit more fair allotment of assets, and make it more sensitive to your actions, this is where you end up.  Ideal for veteran players really looking to test themselves.
+* [AIDifficulty|Difficulty_9|display_name]
+>难度9
+Difficulty 9
+* [AIDifficulty|Difficulty_9|description]
+>难度9使AI成为一个极其难缠的对手，极大地增加了AI的优势。凭借强大的经济实力，敌人将在攻击中毫不留情，并对你的防御进行无休止的骚扰。要克服这一挑战，你必须始终保持高度警惕，防止AI利用你策略中的任何弱点。
+Making for an exceptionally tough adversary, Difficulty 9 stacks the odds in favor of the AI.  Armed with a robust economy, the enemy will be ruthless in their attacks and relentless in their harassment of your defenses.  To overcome this challenge, you will always need to be on full alert to prevent the AI from exploiting any weakness in your strategy.
+* [AIDifficulty|SuperCat|display_name]
+>难度 10
+Difficulty 10
+* [AIDifficulty|SuperCat|description]
+>在经济层面，'SuperCat' AI获得了巨大的不公平优势。军事层面，他们仍然遵循公平原则，但会在绝大多数情况下对你发动压倒性力量，且始终如一。
+>
+>一小部分硬核玩家享受这一难度等级，但对大多数人来说并不友好。即使能击败SuperCat一次也被视为至高成就，通常需要玩家发现某种不平衡战术才能达成。
+>
+>如果你有幸处于可以将自己的名字添加到“纯难度10胜利”名单的有利位置，请提交漏洞报告并附上任何关于如何（合法地）升级AI以应对你胜利策略的建议。
+>
+>玩家与开发者之间这场此消彼长的军备竞赛，促成了游戏中（及其前作）各等级AI最有趣的一些创新，同时这也是一种特定风格的残酷挑战，某些硬核玩家乐此不疲地投身其中。
+Economically, the 'SuperCat' AI gets a substantially unfair advantage.  Militarily, they still play fair but will be able to bring overwhelming force against you in most every situation, all the time.
+
+A subset of dedicated players enjoy this difficulty level, but it is not fun for most.  Beating the SuperCat even once is considered a crowning achievement, and usually involves a player discovering an unbalanced tactic.
+
+If you find yourself in the enviable position of being able to have your name added to those who win a 'pure' difficulty 10 win, please file a bug report with any tips you have on how we can (legitimately) upgrade the AI to counter your winning strategy.
+
+This back-and-forth arms race between the players and the developers has led to some of the most interesting innovations for all levels of AI for the game (and its predecessor), and it is also a very specific style of brutal gauntlet that certain dedicated individuals enjoy throwing themselves into.
+* [AIDifficulty|ModSupportDifficulty_95|display_name]
+>难度 9.5
+Difficulty 9.5
+* [AIDifficulty|ModSupportDifficulty_95|description]
+>难度9.5位于难度9与10之间。AI拥有强大的经济体系，其攻击手段极其残酷，对你的防御设施的骚扰行动也毫不留情。要克服这一挑战，你必须时刻保持高度警惕，防止AI利用你策略中的任何弱点。
+>
+>实现说明：此难度的默认猎人/守卫设置为难度8；你需要手动将猎人和守卫设置为9或10。
+Difficulty 9.5 slots in about halfway between difficulty 9 and 10. The AI has an exceptional economy, and will be ruthless in their attacks and relentless in their harassment of your defenses.  To overcome this challenge, you will always need to be on full alert to prevent the AI from exploiting any weakness in your strategy.
+
+Implementation note: The default Hunter/Warden settings for this is Difficulty 8; you will need to set the Hunter and Warden to 9 or 10 manually.
+* [AIDifficulty|ModSupportWilyBadger|display_name]
+>Wily Badger
+Wily Badger
+* [AIDifficulty|ModSupportWilyBadger|description]
+>此AI特别聪明，尽管在经济上较弱。目的是在保持游戏仍具有挑战性的同时，减少银河中舰船数量以优化多人模式体验。我的初步猜测是这将接近6.5的难度水平。
+This AI is particularly smart, though much weaker economically. The goal is to allow for a still challenging game, while keeping fewer ships in the galaxy for better Multiplayer. My first guess is that this will turn out to be around a 6.5.
+* [AIDifficulty|ModSupportPowerfulBadger|display_name]
+>强力獾
+Powerful Badger
+* [AIDifficulty|ModSupportPowerfulBadger|description]
+>这个AI特别聪明，但经济上较弱。目的是在保持游戏挑战性的同时，减少银河系中的舰船数量以提升多人模式体验。这个AI通过更早达到更高级的标记等级，并对黑客攻击和反击做出强烈反应，来弥补舰船数量的不足。我的猜测是这会达到大约7.5分
+This AI is particularly smart, though much weaker economically. The goal is to allow for a still challenging game, while keeping fewer ships in the galaxy for better Multiplayer. This AI makes up for fewer ships overall by going to higher mark levels early, and by strong responses to hacks and counterattacks. My guess is this will turn out around a 7.5
+* [AIDifficulty|ModSupportSneakyBadger|display_name]
+>狡猾的獾
+Sneaky Badger
+* [AIDifficulty|ModSupportSneakyBadger|description]
+>此AI难度的经济难度约为6级，但有一些额外的狡猾特性，例如早期解锁虫hole入侵。其飞船会更快加入猎人，并且更加谨慎。它们特别喜欢摧毁金属生成器。
+This AI Difficulty is economically around a 6, but it has some extra sneaky aspects, like early unlocking of wormhole invasions. Its ships will join the hunter more quickly, and be more cautious. They also really like killing metal generators.
+* [AIDifficulty|ModSupportCoreBadget|display_name]
+>核心獾
+Core Badger
+* [AIDifficulty|ModSupportCoreBadget|description]
+>AI在经济上较弱（约5），但会迅速攀升至标记等级。他们非常讨厌指挥站。
+The AI is weak economically (around a 5), but will climb through the mark levels very quickly. They really hate command stations.
+* [AIDifficulty|ModSupportShark|display_name]
+>鲨鱼
+Shark
+* [AIDifficulty|ModSupportShark|description]
+>此AI难度具有极强的鲨鱼反应，并且有更大的边境侵略和黑客攻击反应。收入为7的一半。
+This AI difficulty has an extremely strong shark response, and larger border aggression and hacking response. Has half the income of a 7.
+* [AIDifficulty|ModSupportLumberingBadger|display_name]
+>迟缓獾
+Lumbering Badger
+* [AIDifficulty|ModSupportLumberingBadger|description]
+>AI 难度拥有大量资源收入，但其智能参数被大幅调低。可以将其想象成一个难度 10 的 AI，只不过喝了几杯。\n\n{}
+This AI Difficulty has a ton of income, but has a lot of its intelligence knobs turned down. Think of it as a Difficulty 10 AI that has had a few drinks.
+* [AIDifficulty|ModSupportExoBadger|display_name]
+>Exo Badger
+Exo Badger
+* [AIDifficulty|ModSupportExoBadger|description]
+>这个AI的智能参数全部调至最高，但资源收入调至最低。此外，它大量依赖外星战舰
+This AI has all the intelligence knobs turned up but the income turned down. In addition, it leans heavily into exogalactic war ships
+
+
