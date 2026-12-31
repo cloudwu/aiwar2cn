@@ -18,9 +18,13 @@ local function write_file(filename, n)
 		local t = parser.read_text("english/"..name..".txt")
 		f:write ("<!-- ", name, " -->\n")
 		for _, item in ipairs(t) do
-			if item.cn then
+			local cn = item.cn
+			if cn then
+				if item.en:find "CDATA" then
+					cn = "<![CDATA[" .. cn .. "]]>"
+				end
 				f:write ('<t k="', item.key,'" v="', version, '">')
-				f:write (item.cn, "</t>\n")
+				f:write (cn, "</t>\n")
 			end
 		end
 	end
