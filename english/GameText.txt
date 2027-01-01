@@ -1908,7 +1908,7 @@ AIP Never Reduces Below: {1}
 >银河系外收入每10 AI点：{0}
 Extragalactic Income Per 10 AIP: {0}
 * [GameText|AddedPraetorianMarkLevelsAboveAmbient|text]
->超出环境基础值的元老标记等级：{0}
+>超出环境基础值的禁卫舰队标记等级：{0}
 Added Praetorian Mark Levels Above Ambient: {0}
 * [GameText|ScaleOfStrengthSentAfterPlayersLose|text]
 >玩家失去指挥站后发送的力量规模：{0} / {1}
@@ -1935,10 +1935,10 @@ AI Faction Load:
 >+{0} AI守卫难度 {1}
 +{0} AI Warden Difficulty {1}
 * [GameText|AIHunterDifficulty|text]
->+{0} AI猎人难度 {1}
+>+{0} AI猎手难度 {1}
 +{0} AI Hunter Difficulty {1}
 * [GameText|AIPraetorianDifficulty|text]
->+{0} AI Praetorian Difficulty {1}
+>+{0} AI禁卫难度 {1}
 +{0} AI Praetorian Difficulty {1}
 * [GameText|TotalLoadFromAIFaction|text]
 >总计：{0} 来自AI阵营的负载
@@ -1962,10 +1962,10 @@ This is a string version of Instigator Effect Data object {0}
 >此结构每{1}秒提升AIP {0}。
 This structure boosts AIP by {0} every {1} seconds.
 * [GameText|HunterFleet|text]
->猎杀舰队
+>猎手舰队
 Hunter Fleet
 * [GameText|WardenFleet|text]
->守备舰队
+>守卫舰队
 Warden Fleet
 * [GameText|ThisStructureTemporarilyBoostsTheAIBudget|text]
 >此建筑可暂时提升 AI 的 <color=#ff0000>{0}</color> 预算
@@ -2466,7 +2466,7 @@ Starting Budget: {0}
 >每分钟额外预算：{0}
 Bonus Budget Per Minute: {0}
 * [GameText|AllOtherIncomeIsPassiveFromDonations|text]
-><size=75%>（所有其他收入均来自哨兵或Wardens的捐赠）</size>
+><size=75%>（所有其他收入均来自哨兵或守卫舰队的捐赠）</size>
 >过度自信比率：{0}
 <![CDATA[<size=75%>(All Other Income Is Passive From Donations From Sentinels Or Wardens)</size>
 Overconfidence Ratio: {0}]]>
@@ -2495,10 +2495,10 @@ Null Target Planet
 >总计：{0} 目标星球 {1}
 Total: {0} Target Planet {1}
 * [GameText|StateOfHunterFireteamsFor|text]
->猎人小队状态：针对<{0}>:
+>猎手小队状态 <{0}>：
 <![CDATA[State of Hunter Fireteams for  <{0}>:]]>
 * [GameText|TotalHunterStrength|text]
->猎人总战斗力：{0}。
+>猎手舰队总战斗力：{0}。
 Total Hunter Strength: {0}.
 * [GameText|StrengthCapAt100AIP|text]
 >强度上限（100 AIP）：{0}
@@ -2526,10 +2526,10 @@ Top-Tier Units: {0}
 >切勿在距离敌方领地少于{0}次跳跃的位置建立营地
 Never Camp Closer Than {0} Hops To Hostile Territory
 * [GameText|StateOfWardenFireteamsFor|text]
->守卫小队的状态 for <{0}>:
+>守卫小队状态 <{0}>：
 <![CDATA[State of Warden Fireteams for  <{0}>:]]>
 * [GameText|TotalWardenStrength|text]
->总守卫力量：{0}。
+>守卫舰队总战斗力：{0}。
 Total Warden Strength: {0}.
 * [GameText|SendingWith|text]
 >发送 {0} with
@@ -2577,7 +2577,7 @@ This wave is against {0}.
 >星际列车致以问候。
 The Astro Trains send their regards.
 * [GameText|CrossPlanetAttacksFreeAMassiveAmount|text]
->跨星球攻击会一次性在银河系大范围内释放大量AI护卫舰。这不会生成新的舰船，但会将原本防守各个星球的舰船转化为对你构成的主动威胁。在看到具体内容前，你永远无法确定跨星球攻击中会出现什么，甚至无法确切知道其强度。一般来说，AIP越高，跨星球攻击越强。这些舰船转化为威胁后，最可能的结果是它们会加入猎人舰队并在稍后时间对你发动攻击，但你永远无法确定。如果你想体验更加刺激有趣的跨星球攻击，可以考虑在银河选项中启用“Tsunami CPA”选项。
+>跨星球攻击会一次性在银河系大范围内释放大量AI护卫舰。这不会生成新的舰船，但会将原本防守各个星球的舰船转化为对你构成的主动威胁。在看到具体内容前，你永远无法确定跨星球攻击中会出现什么，甚至无法确切知道其强度。一般来说，AIP越高，跨星球攻击越强。这些舰船转化为威胁后，最可能的结果是它们会加入猎手舰队并在稍后时间对你发动攻击，但你永远无法确定。如果你想体验更加刺激有趣的跨星球攻击，可以考虑在银河选项中启用“Tsunami CPA”选项。
 Cross Planet Attacks free a massive amount of AI guard ships all at once across a large area of the galaxy.  It does not generate new ships, but it turns ships that were guarding various planets into active Threat against you.  You don't know what will be in the CPA, or even exactly how strong it will be, until you see it.  The higher the AIP, the stronger the CPA, though, as a general rule.  The most likely result of these ships turning to Threat will be that they join the Hunter Fleet and strike at you at a much later time, but you never know.  If you want far more exciting and interesting CPAs, consider enabling the 'Tsunami CPA' option in the Galaxy Options.
 * [GameText|CrossPlanetAttacksFreeAMassiveAmount_2|text]
 >跨星球攻击会同时在银河系大片区域释放大量AI护卫舰。它不会生成新舰船，而是将原本守卫各星球的舰船转化为压倒性的攻击浪潮，从各个方向陆续抵达，时间跨度各异。你无法预知CPA中具体包含什么，甚至无法确切判断其强度，直到亲眼看到。一般来说，AIP越高，CPA越强。由于你选择了激动人心的Tsunami CPA选项，你将有机会摧毁大量AI舰船以强化自身防御……但与此同时，它们可能为猎手创造危险的突破口，或通过持续的规模压制逐步击溃你的防线。
@@ -7393,8 +7393,8 @@ Right click: Show text breakdown</color></size>]]>
 >针对其他阵营的可见总威胁： <color=#ff0909>{2}</color>.
 >整个银河系中针对其他阵营的总威胁： <color=#ff0909>{3}</color>.
 >
->可见守卫力量： <color=#ff0909>{4}</color>.
->针对人类的可见猎人力量： <color=#ff0909>{5}</color>.
+>可见守卫舰队战斗力： <color=#ff0909>{4}</color>.
+>针对人类的可见猎手舰队战斗力： <color=#ff0909>{5}</color>.
 <![CDATA[Total Visible Threat Against Humans: <color=#ff0909>{0}</color>.
 Total Threat Against Humans In Entire Galaxy: <color=#ff0909>{1}</color>.
 Total Visible Threat Against Other Factions: <color=#ff0909>{2}</color>.
@@ -7403,7 +7403,7 @@ Total Threat Against Other Factions In Entire Galaxy: <color=#ff0909>{3}</color>
 Visible Warden Strength: <color=#ff0909>{4}</color>.
 Visible Hunter Strength Against Humans: <color=#ff0909>{5}</color>.]]>
 * [GameText|VisibleHunterStrengthAgainstOtherFactions|text]
->可见猎人强度对其他阵营： <color=#ff0909>{0}</color>.
+>针对其他阵营的可见猎手舰队战斗力： <color=#ff0909>{0}</color>.
 <![CDATA[Visible Hunter Strength Against Other Factions: <color=#ff0909>{0}</color>.]]>
 * [GameText|VisibleThreatOnPlanetsThreatHeadedHere|text]
 >星球上的可见威胁 (+威胁正朝这里来)：
@@ -10008,10 +10008,10 @@ Not Transporting
 >舰队行为：
 Fleet Behavior:
 * [GameText|WardenMode|text]
->守备模式
+>守卫模式
 Warden Mode
 * [GameText|HunterMode|text]
->猎杀模式
+>猎手模式
 Hunter Mode
 * [GameText|FleetMetrics|text]
 >舰队指标：
@@ -10196,9 +10196,9 @@ Fleet is in Warden Mode. It will defend friendly planets, and participate in bat
 
 Click the button to cycle to the next behavior.
 * [GameText|FleetIsInHunterModeItWill|text]
->舰队处于猎人模式。它将自动游弋：防守你的星球并攻击弱小的敌方部队。
+>舰队处于猎手模式。它将自动游弋：防守你的星球并攻击弱小的敌方部队。
 >
->猎人舰队有时会触发反击，因此请确保拥有炮塔进行抵抗。
+>猎手舰队有时会触发反击，因此请确保拥有炮塔进行抵抗。
 >
 >点击按钮切换到下一个行为。
 Fleet is in Hunter Mode. It will roam automatically: defending your planets and striking weak enemy forces.
@@ -10209,7 +10209,7 @@ Click the button to cycle to the next behavior.
 * [GameText|FleetIsUnderPlayerControlDefaultIt|text]
 >舰队由玩家控制（default）。它将正常响应您的命令。
 >
->点击按钮切换到下一个行为模式：Warden Mode，然后是 Hunter Mode。
+>点击按钮切换到下一个行为模式：守卫模式，然后是猎手模式。
 Fleet is Under Player Control (default). It will respond to your orders as normal.
 
 Click the button to cycle to the next behavior: Warden Mode, then Hunter Mode.
@@ -13491,7 +13491,7 @@ Cross Planet Attacks are powerful surges of AI ships attacking your planets. Des
 >减少AI进度对你的生存至关重要。 <b>如果AI在{0}摧毁它，AIP将增加{1}。</b>
 <![CDATA[Reducing AI Progress is critical to your survival. <b>If the AI destroys it on {0} then AIP will rise by {1}.</b>]]>
 * [GameText|TheAISeesThisAsAValuable|text]
->AI认为这是一个有价值的目标，可能投入大量猎杀舰队资源来摧毁它。
+>AI认为这是一个有价值的目标，可能投入大量猎手舰队资源来摧毁它。
 The AI sees this as a valuable objective and may dedicate significant hunter fleet resources to its destruction.
 * [GameText|ReducingAIProgressIsCriticalToYour_4|text]
 >降低AI进度对你的生存至关重要。在{0}上占领并守住它将减少AI进度{1}。
@@ -15558,10 +15558,10 @@ player
 >和
 and
 * [GameText|AllGuardingUnitsWithinWormholeHopsFrom|text]
->: 所有距离该星球 <color=#ffdf72>{0} wormhole hops</color> 范围内的守卫单位，若攻击敌军力量大于该星球上 AI 力量的 <color=#ffdf72> {1}x</color>，将成为威胁（并可能加入猎人舰队）。
+>: 所有距离该星球 <color=#ffdf72>{0} wormhole hops</color> 范围内的守卫单位，若攻击敌军力量大于该星球上 AI 力量的 <color=#ffdf72> {1}x</color>，将成为威胁（并可能加入猎手舰队）。
 <![CDATA[: All guarding units within <color=#ffdf72>{0} wormhole hops</color> from this planet will become threat (and possibly join the hunter fleet) if the attacking enemy strength is greater than <color=#ffdf72> {1}x</color> the AI forces on this planet.]]>
 * [GameText|AllGuardingUnitsOnThisPlanetWill|text]
->此星球上的所有守卫单位将成为威胁（并可能加入猎人舰队）如果本地AI强度小于<color=#ffdf72> {0}x</color>该星球上的敌人。
+>此星球上的所有守卫单位将成为威胁（并可能加入猎手舰队）如果本地AI强度小于<color=#ffdf72> {0}x</color>该星球上的敌人。
 <![CDATA[: All guarding units on this planet will become threat (and possibly join the hunter fleet) if the local AI strength is less than <color=#ffdf72> {0}x</color> that enemies on this planet.]]>
 * [GameText|DisplacesEnemyBubbleForcefieldGeneratorsWhenMoving|text]
 >移动时会移开敌方的bubble-forcefield生成器。
@@ -17235,7 +17235,7 @@ Threat {0}
 >玩家
 : players
 * [GameText|ThisTypeOfShipWillStayThreatfleet|text]
->这种飞船将留在威胁舰队而非加入猎人。
+>这种飞船将留在威胁舰队而非加入猎手舰队。
 This type of ship will stay threatfleet rather than joining the Hunter.
 * [GameText|ThisShipWillStayThreatfleetSinceIt|text]
 >这艘飞船将留在threatfleet中，因为它没有针对人类。
@@ -19069,10 +19069,10 @@ Starts when it detects players occupying a planet.
 >一旦生成某物，只要银河系内存在有效敌人，就不会停止。
 Once it has spawned something, it will not stop as long as valid enemies are in the galaxy.
 * [GameText|Info_CallForAid|text]
-><color=#f25e1c>请求援助</color>: 如果该星球上的攻击者足够强大，附近行星的守卫单位将成为威胁（并可能加入猎人舰队）。最大跳跃次数: <color=#ffdf72>{0}</color>。攻击者所需强度: > <color=#ffdf72>{1}x</color> 此处的AI部队。
+><color=#f25e1c>请求援助</color>: 如果该星球上的攻击者足够强大，附近行星的守卫单位将成为威胁（并可能加入猎手舰队）。最大跳跃次数: <color=#ffdf72>{0}</color>。攻击者所需强度: > <color=#ffdf72>{1}x</color> 此处的AI部队。
 <![CDATA[<color=#f25e1c>CALL FOR AID</color>: Guarding units on nearby planets will become threat (and possibly join the hunter fleet) if the attackers on this planet are strong enough. Max hops: <color=#ffdf72>{0}</color>. Attacker strength needed: > <color=#ffdf72>{1}x</color> the AI forces here.]]>
 * [GameText|Info_DisperseGuards|text]
-><color=#f25e1c>分散守卫</color>: 如果此处的AI力量过于薄弱，这颗星球上的所有守卫单位将变为威胁（并可能加入猎人舰队）。所需AI强度：≥ <color=#ffdf72>{0}x</color> 此处的敌人。
+><color=#f25e1c>分散守卫</color>: 如果此处的AI力量过于薄弱，这颗星球上的所有守卫单位将变为威胁（并可能加入猎手舰队）。所需AI强度：≥ <color=#ffdf72>{0}x</color> 此处的敌人。
 <![CDATA[<color=#f25e1c>DISPERSE GUARDS</color>: All guarding units on this planet will become threat (and possibly join the hunter fleet) if the AI forces here are too weak. AI strength needed to stay: ≥ <color=#ffdf72>{0}x</color> the enemies here.]]>
 * [GameText|Info_Recon|text]
 ><color=#f25e1c>侦察</color>: 监视附近行星。最大跳跃次数: {0}。
@@ -19621,10 +19621,10 @@ Threat.
 >等待攻击。星球：{0}。已等待时间：{1}s.
 Waiting to attack. Planet: {0}. Time waited: {1}s.
 * [GameText|Info_WillJoinHunters|text]
->这艘飞船将在时间耗尽时离开威胁舰队并加入猎手。等待攻击：{0}s。仅存在：{1}s。
+>这艘飞船将在时间耗尽时离开威胁舰队并加入猎手舰队。等待攻击：{0}s。仅存在：{1}s。
 This ship will leave the threatfleet and join the Hunters when either time runs out. Waiting to attack: {0}s. Just existing: {1}s.
 * [GameText|Info_WillJoinHuntersNotWaiting|text]
->这艘飞船在停留足够时间后将离开威胁舰队并加入猎人。剩余时间：{0}s.
+>这艘飞船在停留足够时间后将离开威胁舰队并加入猎手舰队。剩余时间：{0}s.
 This ship will leave the threatfleet and join the Hunters after existing long enough. Time left: {0}s.
 * [GameText|Info_Exostrike|text]
 >Exostrike的一部分。目标：{0}。星球：{1}。
@@ -20071,13 +20071,13 @@ any
 >增援
 Reinforcement
 * [GameText|Warden|text]
->守备
+>守卫
 Warden
 * [GameText|Praetorian|text]
 >禁卫
 Praetorian
 * [GameText|Hunter|text]
->猎杀
+>猎手
 Hunter
 * [GameText|Wave|text]
 >波次

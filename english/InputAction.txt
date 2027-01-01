@@ -1,8 +1,8 @@
 * [InputAction|CycleFleetBehavior|display_name]
->切换舰队行为 (Warden/Hunter)
+>切换舰队行为（守卫/猎手）
 Cycle Fleet Behavior (Warden/Hunter)
 * [InputAction|CycleFleetBehavior|description]
->所选舰队将在守卫模式、猎人模式和玩家控制之间循环切换。守卫模式会防御玩家星球，猎人模式可以发动攻击。
+>所选舰队将在守卫模式、猎手模式和玩家控制之间循环切换。守卫模式会防御玩家星球，猎手模式可以发动攻击。
 The selected fleet(s) will cycle between Warden Mode, Hunter Mode and Player Control. Warden Mode defends player planets, Hunter Mode will be able to attack.
 * [InputAction|OpenFleetMetrics|display_name]
 >切换舰队指标
