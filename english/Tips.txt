@@ -5,13 +5,13 @@ The AI Sub-Fleets
 >AI 拥有若干分舰队，它们在游戏中各有不同用途。每个分舰队都有自己的预算、优势和弱点。
 The AI has a number of subfleets that it uses for various different purposes in the game. Each subfleet has its own budget, strengths and weaknesses.
 * [Tips|WardenFleet|display_name]
->Warden 舰队
+>守备舰队
 Warden Fleet
 * [Tips|WardenFleet|full_text]
->守望者舰队是一支纯粹的防御力量。它驻守在 AI 拥有的星球或中立星球上。
+>守备舰队是一支纯粹的防御力量。它驻守在 AI 拥有的星球或中立星球上。
 The Warden Fleet is a purely defensive force. It stays on planets owned by the AI or neutral planets.
 * [Tips|HunterFleet|display_name]
->猎手舰队
+>猎杀舰队
 Hunter Fleet
 * [Tips|HunterFleet|full_text]
 >猎杀舰队是 AI 使用的主要进攻性舰队，用于寻找你防御中的弱点并发起攻击。在紧急情况下它也可用于防御。猎杀舰队是一个非常强大而狡猾的对手。
@@ -33,10 +33,10 @@ There are a number of ways the AI gets Hunter Fleet ships. These include the fol
 
 The AI will also send Hunter Fleet ships against powerful factions, non-player-allied factions like the Nanocaust or Marauders. These ships will not go out of their way to attack you, but will fight you if you get in their way. This can make some planets very hard to hold if they are between the AI and its enemies.
 * [Tips|PraetorianGuard|display_name]
->禁卫军
+>禁卫舰队
 Praetorian Guard
 * [Tips|PraetorianGuard|full_text]
->禁卫军是 AI 霸主的贴身护卫。它们的出现仅限于 AI 霸主附近的星球，不过对星球的归属方不加限制。因此，如果你占领了 AI 母星附近的星球，就可以期待禁卫军对此有所反应。
+>禁卫舰队是 AI 霸主的贴身护卫。它们的出现仅限于 AI 霸主附近的星球，不过对星球的归属方不加限制。因此，如果你占领了 AI 母星附近的星球，就可以期待禁卫舰队对此有所反应。
 The Praetorian Guard is the bodyguard of the AI Overlord. It is limited to planets near the AI Overlord, though they have no restriction on who owns the planets. So if you capture a planet near the AI Homeworld you can expect the Praetorians to have something to say about it.
 * [Tips|Instigators|display_name]
 >煽动者

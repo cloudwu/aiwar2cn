@@ -95,31 +95,31 @@ Praetorian Guard Difficulty
 >禁卫军是保卫 AI 母星的精锐部队。
 The Praetorian Guard is an elite force that defends AI homeworlds.
 * [SpecialFaction|AIWarden|display_name]
->Warden 舰队
+>守备舰队
 Warden Fleet
 * [SpecialFaction|AIWarden|short_name]
->守卫者
+>守备
 Warden
 * [SpecialFaction|AIWarden|description]
->守卫舰队会保卫 AI 星球，抵御你的进攻。
+>守备舰队会保卫 AI 星球，抵御你的进攻。
 The Warden Fleet defends AI planets against your attacks.
 * [SpecialFaction|HunterFleet|display_name]
->猎手舰队
+>猎杀舰队
 Hunter Fleet
 * [SpecialFaction|HunterFleet|short_name]
->猎手
+>猎杀
 Hunter
 * [SpecialFaction|HunterFleet|description]
->猎手舰队会寻找你防御中的弱点并发起攻击。
+>猎杀舰队会寻找你防御中的弱点并发起攻击。
 The Hunter Fleet looks for weaknesses in your defenses and attacks.
 * [SpecialFaction|PraetorianGuard|display_name]
->禁卫军
+>禁卫舰队
 Praetorian Guard
 * [SpecialFaction|PraetorianGuard|short_name]
->禁卫军
+>禁卫
 Praetorian
 * [SpecialFaction|PraetorianGuard|description]
->禁卫军是保卫 AI 母星的精锐部队。
+>禁卫舰队是保卫 AI 母星的精锐部队。
 The Praetorian Guard is an elite force that defends AI homeworlds.
 * [SpecialFaction|AICrossPlanetAttacker|display_name]
 >跨星球攻击

@@ -1962,10 +1962,10 @@ This is a string version of Instigator Effect Data object {0}
 >此结构每{1}秒提升AIP {0}。
 This structure boosts AIP by {0} every {1} seconds.
 * [GameText|HunterFleet|text]
->猎人舰队
+>猎杀舰队
 Hunter Fleet
 * [GameText|WardenFleet|text]
->守卫舰队
+>守备舰队
 Warden Fleet
 * [GameText|ThisStructureTemporarilyBoostsTheAIBudget|text]
 >此建筑可暂时提升 AI 的 <color=#ff0000>{0}</color> 预算
@@ -10008,10 +10008,10 @@ Not Transporting
 >舰队行为：
 Fleet Behavior:
 * [GameText|WardenMode|text]
->守卫者模式
+>守备模式
 Warden Mode
 * [GameText|HunterMode|text]
->猎人模式
+>猎杀模式
 Hunter Mode
 * [GameText|FleetMetrics|text]
 >舰队指标：
@@ -14606,7 +14606,7 @@ Bastion worlds
 >脆弱
 vulnerable
 * [GameText|PraetorianGuard|text]
->近卫军
+>禁卫舰队
 Praetorian Guard
 * [GameText|Invulnerable_2|text]
 >无敌
@@ -20071,13 +20071,13 @@ any
 >增援
 Reinforcement
 * [GameText|Warden|text]
->守卫
+>守备
 Warden
 * [GameText|Praetorian|text]
->护民官
+>禁卫
 Praetorian
 * [GameText|Hunter|text]
->猎人
+>猎杀
 Hunter
 * [GameText|Wave|text]
 >波次
