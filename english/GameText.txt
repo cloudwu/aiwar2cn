@@ -1908,7 +1908,7 @@ AIP Never Reduces Below: {1}
 >银河系外收入每10 AI点：{0}
 Extragalactic Income Per 10 AIP: {0}
 * [GameText|AddedPraetorianMarkLevelsAboveAmbient|text]
->超出环境基础值的禁卫舰队标记等级：{0}
+>超出环境基础值的禁卫标记等级：{0}
 Added Praetorian Mark Levels Above Ambient: {0}
 * [GameText|ScaleOfStrengthSentAfterPlayersLose|text]
 >玩家失去指挥站后发送的力量规模：{0} / {1}
@@ -2466,7 +2466,7 @@ Starting Budget: {0}
 >每分钟额外预算：{0}
 Bonus Budget Per Minute: {0}
 * [GameText|AllOtherIncomeIsPassiveFromDonations|text]
-><size=75%>（所有其他收入均来自哨兵或守卫舰队的捐赠）</size>
+><size=75%>（所有其他收入均来自哨兵或守卫的捐赠）</size>
 >过度自信比率：{0}
 <![CDATA[<size=75%>(All Other Income Is Passive From Donations From Sentinels Or Wardens)</size>
 Overconfidence Ratio: {0}]]>
@@ -2498,7 +2498,7 @@ Total: {0} Target Planet {1}
 >猎手小队状态 <{0}>：
 <![CDATA[State of Hunter Fireteams for  <{0}>:]]>
 * [GameText|TotalHunterStrength|text]
->猎手舰队总战斗力：{0}。
+>猎手总战斗力：{0}。
 Total Hunter Strength: {0}.
 * [GameText|StrengthCapAt100AIP|text]
 >强度上限（100 AIP）：{0}
@@ -2529,7 +2529,7 @@ Never Camp Closer Than {0} Hops To Hostile Territory
 >守卫小队状态 <{0}>：
 <![CDATA[State of Warden Fireteams for  <{0}>:]]>
 * [GameText|TotalWardenStrength|text]
->守卫舰队总战斗力：{0}。
+>守卫总战斗力：{0}。
 Total Warden Strength: {0}.
 * [GameText|SendingWith|text]
 >发送 {0} with
@@ -7393,8 +7393,8 @@ Right click: Show text breakdown</color></size>]]>
 >针对其他阵营的可见总威胁： <color=#ff0909>{2}</color>.
 >整个银河系中针对其他阵营的总威胁： <color=#ff0909>{3}</color>.
 >
->可见守卫舰队战斗力： <color=#ff0909>{4}</color>.
->针对人类的可见猎手舰队战斗力： <color=#ff0909>{5}</color>.
+>可见守卫战斗力： <color=#ff0909>{4}</color>.
+>针对人类的可见猎手战斗力： <color=#ff0909>{5}</color>.
 <![CDATA[Total Visible Threat Against Humans: <color=#ff0909>{0}</color>.
 Total Threat Against Humans In Entire Galaxy: <color=#ff0909>{1}</color>.
 Total Visible Threat Against Other Factions: <color=#ff0909>{2}</color>.
@@ -7403,7 +7403,7 @@ Total Threat Against Other Factions In Entire Galaxy: <color=#ff0909>{3}</color>
 Visible Warden Strength: <color=#ff0909>{4}</color>.
 Visible Hunter Strength Against Humans: <color=#ff0909>{5}</color>.]]>
 * [GameText|VisibleHunterStrengthAgainstOtherFactions|text]
->针对其他阵营的可见猎手舰队战斗力： <color=#ff0909>{0}</color>.
+>针对其他阵营的可见猎手战斗力： <color=#ff0909>{0}</color>.
 <![CDATA[Visible Hunter Strength Against Other Factions: <color=#ff0909>{0}</color>.]]>
 * [GameText|VisibleThreatOnPlanetsThreatHeadedHere|text]
 >星球上的可见威胁 (+威胁正朝这里来)：
@@ -17235,7 +17235,7 @@ Threat {0}
 >玩家
 : players
 * [GameText|ThisTypeOfShipWillStayThreatfleet|text]
->这种飞船将留在威胁舰队而非加入猎手舰队。
+>这种飞船将留在威胁舰队而非加入猎手。
 This type of ship will stay threatfleet rather than joining the Hunter.
 * [GameText|ThisShipWillStayThreatfleetSinceIt|text]
 >这艘飞船将留在threatfleet中，因为它没有针对人类。
@@ -19621,10 +19621,10 @@ Threat.
 >等待攻击。星球：{0}。已等待时间：{1}s.
 Waiting to attack. Planet: {0}. Time waited: {1}s.
 * [GameText|Info_WillJoinHunters|text]
->这艘飞船将在时间耗尽时离开威胁舰队并加入猎手舰队。等待攻击：{0}s。仅存在：{1}s。
+>这艘飞船将在时间耗尽时离开威胁舰队并加入猎手。等待攻击：{0}s。仅存在：{1}s。
 This ship will leave the threatfleet and join the Hunters when either time runs out. Waiting to attack: {0}s. Just existing: {1}s.
 * [GameText|Info_WillJoinHuntersNotWaiting|text]
->这艘飞船在停留足够时间后将离开威胁舰队并加入猎手舰队。剩余时间：{0}s.
+>这艘飞船在停留足够时间后将离开威胁舰队并加入猎手。剩余时间：{0}s.
 This ship will leave the threatfleet and join the Hunters after existing long enough. Time left: {0}s.
 * [GameText|Info_Exostrike|text]
 >Exostrike的一部分。目标：{0}。星球：{1}。

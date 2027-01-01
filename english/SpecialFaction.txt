@@ -40,7 +40,7 @@ AI Main Difficulty
 >通用难度
 Universal Difficulty
 * [SpecialFaction|AI|custom_field|UniversalDifficulty|description]
->大多数情况下，让一个 AI 派系内的 AI、猎手、守卫和禁卫这几种难度保持一致，是最理想的设置。
+>大多数情况下，让一个 AI 派系内的 AI、猎手、守卫和禁卫舰队这几种难度保持一致，是最理想的设置。
 >
 >启用此设置后，子派系的难度将与主派系的难度保持一致。请注意：这意味着如果你单独修改了它们，就必须禁用此设置，否则中央设置会覆盖你的修改！
 Most of the time, having the AI, Hunter, Warden, and Praetorian Guard difficulties levels all match within an AI faction is the desired setup.
