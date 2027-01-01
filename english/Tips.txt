@@ -5,24 +5,24 @@ The AI Sub-Fleets
 >AI 拥有若干分舰队，它们在游戏中各有不同用途。每个分舰队都有自己的预算、优势和弱点。
 The AI has a number of subfleets that it uses for various different purposes in the game. Each subfleet has its own budget, strengths and weaknesses.
 * [Tips|WardenFleet|display_name]
->Warden 舰队
+>守卫舰队
 Warden Fleet
 * [Tips|WardenFleet|full_text]
->守望者舰队是一支纯粹的防御力量。它驻守在 AI 拥有的星球或中立星球上。
+>守卫舰队是一支纯粹的防御力量。它驻守在 AI 拥有的星球或中立星球上。
 The Warden Fleet is a purely defensive force. It stays on planets owned by the AI or neutral planets.
 * [Tips|HunterFleet|display_name]
 >猎手舰队
 Hunter Fleet
 * [Tips|HunterFleet|full_text]
->猎杀舰队是 AI 使用的主要进攻性舰队，用于寻找你防御中的弱点并发起攻击。在紧急情况下它也可用于防御。猎杀舰队是一个非常强大而狡猾的对手。
+>猎手舰队是 AI 使用的主要进攻性舰队，用于寻找你防御中的弱点并发起攻击。在紧急情况下它也可用于防御。猎手是一个非常强大而狡猾的对手。
 >
->AI 获得猎杀舰队舰船的方式有多种，包括以下几种：
->- 当 AI 的守卫舰船从你手中逃走时，它们会加入威胁舰队。威胁舰队是一群组织松散的 AI 舰船，试图反击你。如果它们在几分钟内没有找到合适的攻击目标，这些舰船就会加入猎杀舰队。
->- 在较高难度下，AI 也可能将其部分资源直接投入猎杀舰队舰船。
->- 每当 AI 的部队摧毁一座指挥站时，AI 就会突然获得一批猎杀舰队舰船。
->- 当你与强大的次要派系盟友作战时，AI 会生成额外的猎杀舰队舰船；这些舰船可能从一些意想不到的地方出现，去追击你的盟友。它们也会攻击你。
+>AI 可以通过以下几种方式为猎手舰队补充舰船：
+>- 当 AI 的守卫舰船从你手中逃走时，它们会加入威胁舰队。威胁舰队是一群组织松散的 AI 舰船，试图反击你。如果它们在几分钟内没有找到合适的攻击目标，这些舰船就会加入猎手舰队。
+>- 在较高难度下，AI 也可能直接拨出部分资源，为猎手舰队补充舰船。
+>- 每当 AI 部队摧毁一座指挥站，猎手舰队就会立即获得一批舰船。
+>- 当你与强大的次要派系盟友作战时，AI 会生成额外的猎手舰队的舰船；这些舰船可能从一些意想不到的地方出现，去追击你的盟友。它们也会攻击你。
 >
->AI 同样会派出猎杀舰队舰船去对付强大派系，以及 Nanocaust 或 Marauders 这类非玩家盟友派系。这些舰船不会特意去攻击你，但如果你挡了它们的路，它们就会与你交战。如果某些星球位于 AI 与其敌人之间，这可能会使这些星球极难守住。
+>AI 同样会派出猎手舰队的舰船去对付强大派系，以及 Nanocaust 或 Marauders 这类非玩家盟友派系。这些舰船不会特意去攻击你，但如果你挡了它们的路，它们就会与你交战。如果某些星球位于 AI 与其敌人之间，这可能会使这些星球极难守住。
 The Hunter Fleet is a primarily offensive fleet used by the AI to find weaknesses in your defenses and attack. It can also be used for defense in an emergency. The Hunter is a very powerful and cunning foe.
 
 There are a number of ways the AI gets Hunter Fleet ships. These include the following:
@@ -33,10 +33,10 @@ There are a number of ways the AI gets Hunter Fleet ships. These include the fol
 
 The AI will also send Hunter Fleet ships against powerful factions, non-player-allied factions like the Nanocaust or Marauders. These ships will not go out of their way to attack you, but will fight you if you get in their way. This can make some planets very hard to hold if they are between the AI and its enemies.
 * [Tips|PraetorianGuard|display_name]
->禁卫军
+>禁卫舰队
 Praetorian Guard
 * [Tips|PraetorianGuard|full_text]
->禁卫军是 AI 霸主的贴身护卫。它们的出现仅限于 AI 霸主附近的星球，不过对星球的归属方不加限制。因此，如果你占领了 AI 母星附近的星球，就可以期待禁卫军对此有所反应。
+>禁卫舰队是 AI 霸主的贴身护卫。它们的出现仅限于 AI 霸主附近的星球，不过对星球的归属方不加限制。因此，如果你占领了 AI 母星附近的星球，就可以期待禁卫对此有所反应。
 The Praetorian Guard is the bodyguard of the AI Overlord. It is limited to planets near the AI Overlord, though they have no restriction on who owns the planets. So if you capture a planet near the AI Homeworld you can expect the Praetorians to have something to say about it.
 * [Tips|Instigators|display_name]
 >煽动者
@@ -326,7 +326,7 @@ In some ways its a way to make the AI waste part of its own budget by making the
 >瓶颈是你的朋友！
 Bottlenecks Are Your Friend!
 * [Tips|Defensive_Bottlenecks|full_text]
->如果你被大量 AI 星球团团包围，你可能永远无法确切知道猎杀舰队会从何处发动打击，CPA 会从何处冒出来，甚至无法确定进攻波次会从哪里出现。
+>如果你被大量 AI 星球团团包围，你可能永远无法确切知道猎手舰队会从何处发动打击，CPA 会从何处冒出来，甚至无法确定进攻波次会从哪里出现。
 >
 >这会在 AI 进度（AIP）增长方面付出代价，但一种流行的策略是在银河系中划出一小块角落作为帝国的核心腹地，并且只留一到两个虫洞通向该区域、或从该区域通向外界。
 >
@@ -790,7 +790,7 @@ How To Get More Ships
 >
 >另外？炮塔比同级别的机动舰船更强（缺点是无法移动且更昂贵）。
 >
->你可能会遇到一些重大事件，比如跨星球攻击（CPA）或反击，或者在你没有管理好威胁值时遭遇过于强大的猎杀舰队入侵（你现在还不知道这些机制），这些事件虽然少见，但你还是应当撤回进攻舰队，全员上阵进行防守。
+>你可能会遇到一些重大事件，比如跨星球攻击（CPA）或反击，或者在你没有管理好威胁值时遭遇过于强大的猎手舰队入侵（你现在还不知道这些机制），这些事件虽然少见，但你还是应当撤回进攻舰队，全员上阵进行防守。
 There are two ways to gain more ships: science and fleets.
         
 By spending science to unlock a tech in the tech tab, you're not only strengthening a bunch of ships (increasing their mark level by 1), but you're also increasing their ship caps.  So your existing fleets get a bit bigger.
@@ -1286,7 +1286,7 @@ Devourer Golem
 >        
 >如果吞噬者游荡到你的核心星球，游戏可能就此结束，而你几乎无能为力——不过话说回来，你或许可以通过把帝国扩张得更分散一些，给自己做点"防吞噬"措施。它们其实不会摧毁你的母星指挥站，也不会永久停留。
 >
->另一方面，它们也可能超级有用：它们可能会穿过一堆 AI 星球，替你把这些星球洗劫一空，并给你一个关键的突破口来取得进展。甚至，你或许还能把猎手或看守者的舰队引到吞噬者所在的地方，让它们被啃个精光，而你自己几乎不用费什么力气。
+>另一方面，它们也可能超级有用：它们可能会穿过一堆 AI 星球，替你把这些星球洗劫一空，并给你一个关键的突破口来取得进展。甚至，你或许还能把猎手舰队或守卫舰队引到吞噬者所在的地方，让它们被啃个精光，而你自己几乎不用费什么力气。
 >
 >这基本上就是在和一个巨大而可怕、如神一般且毫无道德准则的实体同场博弈，如果你没为它带来的后果做好准备，你可能会过得很惨。但如果你处理得当，这也可以成为在高难度下取胜的一种途径——利用它播下的混乱为自己谋利。
 These invincible world-eating planetoids are something to avoid including in your campaigns unless you are okay with a fair bit of luck influencing how things go.
@@ -1472,7 +1472,7 @@ Control Groups Are Out, Fleets Are In
 >
 >不过，你可以进入舰队管理界面（侧边栏的“舰队”标签页），更改哪些舰队使用 10 个数字键中的哪一个。多个舰队可以共用同一个数字键，这样一个键就能同时选中多个舰队。如果你总是把某些舰队一起使用，这会非常有用。
 >
->舰队的定位是作为一个整体来使用，为不同位置选择合适的舰队是本作的一大关键。部分由于这些改动，你能拥有的舰队数量大幅增加，因此你可以放心地让一些舰队留在后方，在某些攻势中少做点事。你不必每次进攻敌方行星时都“全队齐上”（事实上，AI 的猎人舰队可能会趁你分心时溜过来把你消灭掉）。
+>舰队的定位是作为一个整体来使用，为不同位置选择合适的舰队是本作的一大关键。部分由于这些改动，你能拥有的舰队数量大幅增加，因此你可以放心地让一些舰队留在后方，在某些攻势中少做点事。你不必每次进攻敌方行星时都“全队齐上”（事实上，AI 的猎手舰队可能会趁你分心时溜过来把你消灭掉）。
 >
 >初代的规模更小，更强调单艘舰船；而续作规模更大，更强调如何在比以往更广的区域内运用更大规模的舰队。
 The first game let you make arbitrary groups of units called 'control groups,' which is pretty common in strategy games, and was really important because you otherwise just had one big lump of ships.
